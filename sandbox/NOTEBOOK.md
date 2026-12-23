@@ -5740,3 +5740,303 @@ first.
 - All code and text were drafted with Claude. Every publisher named asks for that to be declared and does
   not allow an AI as an author (to verify for each). The disclosure in `README.md` already says it.
 - A step that costs nothing and comes first: a public preprint, so the paper can be cited and read.
+
+## 23 December 2026, after the outside review, later: "makes sense to run stuff this way and see if the current issues/conflicts check out better"; "i did this" (hers, chat)
+
+> A free first step: a public preprint. i did this.
+>
+> Is "a longer link takes longer to cross" now your decision -> makes sense to run stuff this way and see if
+> the current issues/conflicts check out better
+
+(In each line the words before hers are ours, quoted back.)
+
+**Ours.**
+
+*"i did this".* Noted: a public preprint of paper 1 exists. This copy did not know it (`STATE.md` has paper 1
+as "with the model's author; then a reader, then arXiv"). Where it is posted is asked of her once, so that
+the state page and `README.md` can point to it. The rest of the answer on journals stands.
+
+*How the second line is read.* Not a decision: a working rule for runs. "A longer link takes longer to
+cross" is what the looks assume from here on, to see whether the open conflicts come out better; written
+into `HYPOTHESIS.md` as a working rule, and noted on its line in `WITHDRAWN.md`, which stays.
+
+*A correction of ours first* (`sandbox/time_by_length_checks_look.py`, part 1; LOG). The law "speed = step
+over root 3" was derived for a rule that leaves a wave of no wave number alone. That condition was in the
+script and the LOG line and was left out of the notebook entry above, of `HYPOTHESIS.md` and of the reply to
+her, which also said that a rule on the box diagonals that is the same every tick would have its speed
+forced to root 2. Not so. Without the condition the law is "at most step over root 3" (by hand, ours: the
+long waves of each kind see the first moments squeezed onto that kind, and squeezing only lowers the sum of
+squares). A rule that shows it, built and checked: the box rule of this afternoon made the same every tick by
+a three-state counter (6 numbers a point). It is lossless (10⁻¹⁵), steps on the 24 box diagonals and
+nothing else, does not leave the wave of no wave number alone, and travels at 4/3 in every direction on all
+six branches. So a same-every-tick rule on the box diagonals exists, and its speed is 4/3, not root 2.
+Corrected in place in `HYPOTHESIS.md` and on the state page. What the story needs is now said properly: a
+rule on the box diagonals that is the same every tick AND leaves the wave of no wave number alone, as the
+face candidate does. None has been looked for.
+
+*The open conflicts, run with the working rule* (the same look, parts 2 and 3, and the looks of today).
+
+| The conflict | With one tick a hop | With a longer link taking longer |
+|---|---|---|
+| Gravity's wave and light arrive together (measured, to verify) | Apart by root 3 = 1.73 for rules of the face candidate's kind (exact) | Together exactly for rules of that kind; the only box rules built so far are 6 % slower (0.5443 against 0.5774) |
+| Clocks run slow near a mass (measured) | No slowing from longer links; her "fewer links ... takes them farther" had the sign against it | Slow in the links' proportion, with her "same number of backturns" (run; exact) |
+| Things fall toward a mass (measured) | Needs a slope put in by hand | Toward the longer links, at the accepted rate for a light mover (run; within 0.2 % of the by-hand law) |
+| Light is late past a mass (measured, to verify) | EARLY where links were taken away (3 ticks for 3 links) | On time if links are taken away and the rest stretch to fill (0 of the 594 measured); half if as many links are each longer (300); all of it only if the links are longer AND more of them by the same share (603) |
+
+What checks out: three of the four come out better, and none worse. The slow clock and the fall stop being
+conflicts. The two waves travel together as far as rules of the right kind exist.
+
+What does not:
+- Light's lateness is still not met, and the number is now definite. Where the links are longer by a share
+  s, the measured lateness needs MORE links by the same share s; "the links stretch to fill the gap" after a
+  cube is taken away has FEWER by about s, which gives no lateness at all. (For the accepted theory this is
+  the statement that near a mass clocks slow and rulers shrink by the same share; general knowledge, to
+  verify.) Kind: a measurement, on a line, with the arithmetic done; in three directions it is still owed,
+  because there light can also be late by going round.
+- New, from the same run: with the quarter turn belonging to the joint, a wave that has crossed 3 joints
+  fewer arrives with its hand 3 quarter turns behind (exact: its record equals the even line's only after
+  those are put back). On a line that is invisible. Where two routes round a mass meet again it would show
+  as the two parts being out of step. Not a conflict with any measurement yet; nothing computed in three
+  directions.
+- Standing from this afternoon: a mover is sent back by link lengths that change roughly from link to link.
+- The first run of this look had a comparison of ours that compared nothing (it looked before the wave had
+  arrived); said in the script, redone as run 2.
+
+Nearest published: clocks slowing and rulers shrinking by the same share near a mass is the weak-field form
+of Einstein's space in the coordinates called isotropic; the count "how much of the lateness comes from
+space" is the number the measurements call gamma, measured to be 1 (general knowledge, to verify; a source
+is owed within the week, rule 19).
+
+## 23 December 2026, after the outside review, later: "is ruler shrinking like diagonal lengthening"; "paper is at zenodo I think" (hers, chat)
+
+> rulers shrinking by the same share near a mass is the standard weak-gravity form of Einstein's space (general
+> knowledge, to verify). -> is ruler shrinking like diagonal lengthening. so
+
+(The words before the arrow are ours, quoted back. Her message ends at "so".) Then, while it was being
+answered:
+
+> paper is at zenodo I think.
+
+**Ours.**
+
+*The answer: no, they are two different things, and the picture has the first and not yet the second.*
+- A diagonal that is longer to cross is the CLOCK half. Under the working rule it slows whatever beats
+  there. It does not change how many links lie between two places. And nothing inside can notice it as a
+  length: a mover's own size is a number of links, so a ruler made of matter stretches with the links it
+  lies along (exact for the rule on a line, from the looks of today).
+- "Rulers shrink near a mass" is the SPACE half, said from far away. What it means, with no coordinates:
+  more rulers fit along the way in toward a mass than the distance round the mass allows for. In her
+  objects, with a ruler being a count of links: more links along the way in than the count of links round
+  would give in a flat web.
+- So our table of this afternoon said it loosely. "Longer AND more of them" should read: longer to cross
+  (the clock half), and more links along the way in than the way round allows for (the space half).
+
+*A look, for the picture* (`sandbox/rulers_and_links_look.py`; a sheet of squares; counting only;
+expectations first, held; LOG). On a flat sheet the points at r links from a chosen point number 4r. Take
+a quarter wedge out and join the cut, so that three squares meet at the middle instead of four: 3r. Put a
+quarter wedge in, five squares at the middle: 5r. The way in is r links in all three, every point away
+from the middle still has four links, and every link still joins black to white. So:
+- **Taking links away can give the space half, if what is taken is a wedge.** With the wedge out there is a
+  third more way in than the way round allows for. That is the sign a mass needs: missing angle round the
+  middle (270° where flat has 360°), in Regge's bookkeeping.
+- With a wedge put in there is less way in than the way round allows for: extra angle, the opposite sign.
+
+*What checks out.* Her move takes space away near a mass, and taking away is the right kind of act: a wedge
+out is how a mass's mark is made. The piece taken out in her cube move, closed on itself, has exactly this
+mark: three cube corners round each of its links, 270° (in the record since this morning).
+
+*What does not.* The space LEFT BEHIND by the cube move, as built this morning with every color matched,
+has the other mark: nine corners round each joined link, 450°, extra angle (item 24 on the state page).
+So the picture has the clock half with the right sign and the space half with the wrong sign, and it is
+the same conflict as before, now said in rulers: the measured lateness of light needs the wedge-out mark in
+the space left behind. Kind: a measurement (light late and bent by twice the clock's share; general
+knowledge, to verify) against a construction of ours from her rule; the arithmetic for light crossing the
+closed-up space is not done, so it stops nothing yet.
+
+*Nearest published model.* A wedge taken out of a sheet and the cut joined is a cone; in a crystal it is
+called a disclination, and the published "geometric theory of defects" (Katanaev and Volovich, 1992) treats
+gravity-like bending by exactly such defects; in Einstein's theory in a sheet (two directions of space) a
+point mass IS a cone, the angle taken out being proportional to the mass (Deser, Jackiw and 't Hooft,
+1984). All general knowledge, to verify; nothing read for this note.
+
+*"paper is at zenodo I think".* Noted. Her archive repository's front page does not name a Zenodo record
+(looked the same day). Zenodo itself was not searched: that would put her name into a search on an outside
+service, which is hers to ask for. The link, when she has it, goes on the state page and in `README.md`.
+
+## 23 December 2026, after the outside review, later: "they just compact but no individual dots touch" (hers, chat)
+
+Sent while the question on rulers above was being answered; it continues that message, which ended at "so".
+
+> or the links don't actually compact all the way, they just compact but no individual dots touch so
+> gravitational waves is what comes out if the bending which is spread amongst the whole mass, had a certain
+> amount forming. in net they form but not at any individual point, as you zoom in closely you lose the wave
+> function
+
+**Ours.**
+
+*As read (ours, to be corrected by her):* the like-colored corners of a cube draw toward each other but
+never meet; no cube is ever taken out at any one place; the bending is shared over the whole mass and only
+the total comes to a definite amount; gravity's wave is what that total gives off; and at the scale of one
+link there is no wave to see, only in the average.
+
+*What checks out.*
+- **If no dots touch, the wiring near a mass is the wiring far away** (exact, nothing to compute): every
+  link still joins black to white, every diagonal keeps its color, and the wrong-signed mark of this
+  morning's build (nine corners round a joined link, item 24) never arises, because nothing is rejoined.
+- **"Not all the way at any one place" is the size the measurements have** (general knowledge, to verify):
+  the share by which a mass changes clocks and lengths is about 7 parts in ten thousand million at the
+  Earth's surface and 2 parts in a million at the Sun's. Whole cubes removed would have to be that rare; a
+  small change of every link is the same total.
+- **"Zoom in and you lose the wave"** is exact for any rule on a web: a wave needs at least two links to a
+  wavelength, so at one link there is no wave, only the numbers on the points.
+- **This sends the ruler question another way, and corrects our entry above.** We wrote "no, two different
+  things". Better: a ruler shrinking and a link lengthening ARE the same statement, on one condition, that
+  the ruler does not stretch along with the link. In the one-line rule as run so far the mover's size is a
+  fixed number of links, so it does stretch along, and the lengthening shows only as the slow clock. There
+  are then two ways to the space half: change the wiring (a wedge out; the look above), or keep the wiring
+  (her words here) and let the mover's size in links depend on the link's length.
+
+*A look on the second way* (`sandbox/compact_no_touch_look.py`; one line; expectations first; LOG). The
+back-turn at a joint was set two ways: A, the same at every joint (every run so far); B, growing as the
+square root of the length of the links at the joint. **B was chosen so that the measured two comes out;
+nothing here is predicted.** On links 2 % longer, light is late by 2 % in both. With A the clock is slow
+by 2.000 % and the ruler unchanged: lateness over slowness 1.0000, half the measured value. With B the
+clock is slow by 0.997 % and the ruler shorter by 0.985 % (small angle): lateness over slowness 2.0063. The
+fall of a mover at rest on a slope, run: under B exactly half of A's at the same slope (0.5000 and 0.5007),
+which with links longer by twice the share is the same fall as before. With the back-turn growing as the
+length itself (so many back-turns a unit of length, not so many a joint): no slow clock and no fall
+(0.0000). Four of five expectations held; K2 failed as written through our arithmetic (we wrote 1.02 and
+2.03; one way throughout it is 1.0000 and 2.0063).
+
+So, on a line: one number at each place (the link's length) and one rule for the back-turn give light late
+by twice the share, clocks slow by the share, rulers short by the share, and the fall, with the wiring
+untouched. Ours, unverified, and the rule B has no reason behind it yet in her picture.
+
+*What does not.*
+- **With the wiring unchanged and the back-turn as run so far (A), light is late and bent by half of what
+  is measured.** Kind: a measurement (1.75 seconds of arc at the Sun's edge, not 0.87; general knowledge, to
+  verify) against a rule of ours; the rule is replaceable, and B is one replacement.
+- **"The bending had a certain amount forming" and then a wave comes out**: a mass that sits still is
+  measured to send out no gravity wave; only masses that change their arrangement do (general knowledge, to
+  verify). This is the same point already on the state page under the steady release, where the look found
+  that a steady release leaves a standing level and no travelling wave; nothing new is added here.
+- **Compact or stretch?** Late light and slow clocks need links that take LONGER to cross near a mass. If
+  the like-colored corners draw together (their diagonal shorter), something else there must grow longer.
+  Which links shorten and which lengthen is not yet said, and is hers to say.
+
+*Nearest published models* (general knowledge, to verify; nothing read for this note).
+- **Regge's calculus** (1961): the wiring is fixed and the lengths of the links are the only things that
+  change; all bending is worked out from lengths. Her words here are its setting. She marked it important
+  on 22 December.
+- **Einstein's 1911 calculation**: light slowed near a mass with space left flat gives half the bending;
+  his 1915 theory doubled it. Rule A is the 1911 case.
+- **Dicke's "polarizable vacuum"** (1957; Wilson 1921 before him): one number at each place slows light by
+  that number, slows clocks by its square root and shortens rulers by its square root, and gives the
+  measured bending. Rule B is this, on a line.
+- **Kröner's continuous distribution of defects** in a crystal: no whole defect at any one place, a
+  density of them in the net. "In net they form but not at any individual point" is that idea.
+
+*Asked of her once, in her objects:* when the corners draw together and do not touch, which links get
+longer?
+
+## 23 December 2026, after the outside review, later: "which could get longer? the ones further away from the center of mass?" (hers, chat)
+
+> when the like-colored corners draw together without touching, which links get longer? which could get
+> longer? the ones further away from the center of mass?
+
+(The first sentence is our question, quoted back.)
+
+**Ours.** A look first (`sandbox/which_links_longer_look.py`; coordinates and sums only, no rule run;
+expectations first; four of five held, one failed as written in one case; LOG). "Flat fit" below means the
+points sit in ordinary space and each length is the plain distance. Her web is not bound to that.
+
+*What checks out.*
+- **Yes: the ones further away.** Inside one cube, in a flat fit, when both colors' corners draw toward the
+  center by a share, every one of the cube's 28 lengths shortens by that share (12 edges, 12 face
+  diagonals, 4 body diagonals); nothing in the cube gets longer (exact). So what lengthens has to be
+  outside the cube, between it and the web that stays put. That is her "they stretch to fill the gap" of
+  this morning, and her guess here.
+- **Which of them.** With the far web held still, the links pointing along the way OUT from the middle get
+  longer, and the links running ROUND the middle get shorter by half as much, so the three directions at a
+  place sum to no change (exact to first order). The way round shrinking while the way out grows has the
+  sign of the wedge taken out (the look on rulers above).
+
+*The other ways a link in the cube itself could lengthen (exact, for the record).*
+- One color in and the other OUT (black in by 1 %, white out by 1 %): the cube's edges lengthen, by 0.010 %,
+  the body diagonals do not change. But then only one color has drawn together.
+- A twist of the top over the bottom, the move toward her quarter turn: the four upright edges lengthen
+  (by 0.76 % at 10 degrees, to root 2 at the quarter turn); on the side faces two of each color's four
+  diagonals shorten and two lengthen; the top's and bottom's do not change.
+
+*What does not.*
+- **Filling the gap in a flat fit dies away too fast and cancels for light.** The stretch falls eightfold
+  for each doubling of the distance (as 1 over the distance cubed), and a ray of light passing by crosses
+  as much shortened as lengthened: net lateness zero (0.03 % and 0.009 % of the separate changes on a long
+  row; the same cancelling as the "fill the gap" line of this afternoon, now in three directions). The
+  measured things fall as 1 over the distance (the clock's share) and do not cancel (light passing is late,
+  by an amount that grows as the logarithm of the path). Kind: a measurement (general knowledge, to
+  verify) against the flat-fit reading of her rule, first-order arithmetic done. It stops the flat fit as
+  the whole story; it does not stop her rule, because her links are not bound to a flat fit.
+- **What the measurements need instead**: every link at a place longer to cross, in every direction, by a
+  share that falls as 1 over the distance. In a flat fit that is impossible (there is no room for it); in
+  a web whose lengths are free it is allowed. Run as a sum: light passing is then late by an amount that
+  keeps growing with the path, and a nearer ray is later than a farther one by exactly the logarithm's
+  amount (held), and a mover falls as 1 over the distance squared.
+
+*Where her picture already has that shape.* Her steady release (22 and 23 December): by a wave rule on the
+face web a steady release leaves a standing level of 1 over the distance (the look of that day, to 0.2 %).
+And the reading we offered then, hers to confirm, was that 1/d is how much longer the links are, a standing
+amount. Put together (ours, not a decision): a link is longer to cross by the standing level of dark
+photons\* on it. Then "further from the mass" is right for the links that change, and the change is
+largest near the mass and fades as 1 over the distance, with nothing moving in to fill anything.
+
+*Nearest published models* (general knowledge, to verify; nothing read for this note). A small region that
+shrinks inside an elastic solid (a "center of contraction"; Eshelby's inclusion, 1957): the stretch
+outside goes as 1 over the distance cubed with no change of volume, which is the flat fit above. Newton's
+potential, 1 over the distance, is the standing level left by any steady source under a wave rule
+(Poisson's equation). Dicke's polarizable vacuum (1957) is the second with light's slowness as the level.
+
+*Asked of her once:* is a link longer because the web has moved in to fill a gap, or because of the dark
+photons\* standing on it, or both?
+
+## 23 December 2026, after the outside review, later: "both" (hers, chat)
+
+Asked: is a link longer because the web has moved in to fill a gap, or because of the dark photons\*
+standing on it, or both?
+
+> both
+
+**Ours.** No new run: each half was run this afternoon, and the two are read together here.
+
+*What checks out.*
+- **The two do not get in each other's way.** The moving-in changes where the points sit, and for light
+  passing by it cancels (W4 above). The standing level makes every link slower to cross in every direction,
+  and does not cancel (W5). So with both, passing light's lateness is the level's alone, to first order.
+- **Read as two numbers on a link, it is one tidy picture**: how LONG the link is (changed by the web moving
+  in) and how SLOW it is to cross for its length (set by the standing level of dark photons\* on it). The
+  time to cross is the one times the other.
+
+*What it has to face.*
+- **The moving-in part must not show at a place.** It makes the links along the way out longer and those
+  running round shorter. Light's speed at a place is measured to be the same in every direction, very
+  finely (general knowledge, to verify). So matter has to read that part as plain distance: a ruler that
+  keeps its real length and spans fewer of the longer links. On a line that is the back-turn growing as
+  the link's length, so many back-turns a unit of length, which gave no slow clock and no fall (K4 above,
+  held). Kind: a measurement against a rule of ours for the mover; the rule is ours to fit.
+- **The level part must show, in the measured proportions**: on a line that is the back-turn growing as
+  the square root of the slowness (K1 to K3 above), chosen to give the two, with no reason behind it yet.
+- So "both" asks the mover to tell the two apart: back-turns in proportion to a link's length, and to the
+  square root of its slowness. Each half was run on a line; the two together were not, and nothing has
+  been run in three directions.
+
+*Nearest published model* (general knowledge, to verify): Dicke's polarizable vacuum (1957) is exactly
+this split: space itself left flat, and one number at each place for how slow light is there, with clocks
+and rulers following its square root.
+
+## 23 December 2026, after the outside review, later: "proceed with the runs and try to get closer to a toy structure" (hers, chat)
+
+> proceed with the runs and try to get closer to a toy structure that can describe this and match rules. I
+> will return in 3 hours. commit and push then continue on another branch
+
+**Ours.** Done in that order: the full test suite, the commit of everything up to her "both", the push;
+then a new branch for the runs that follow. What is run on the new branch has its own entries below.

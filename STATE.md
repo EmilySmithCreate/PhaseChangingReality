@@ -264,13 +264,62 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   prior-work search for these steps; the built photon.
 - **Gravity's wave and light travelling together** (her question, 23 December, later; notebook;
   `sandbox/speed_by_length_look.py`; LOG). Exact, a two-line derivation of ours checked on four rules: a
-  lossless one-speed rule whose steps all have one length L travels at L over root 3. With one tick a hop
+  lossless one-speed rule whose steps all have one length L, and which leaves a wave of no wave number alone,
+  travels at L over root 3; without that condition at most L over root 3 (corrected the same day; the
+  condition had been left out here). With one tick a hop
   the face, body and box lanes therefore run at 0.8165, 1 and 1.4142 edges a tick, and gravity and light
   cannot arrive together unless their steps are of one length (her instinct, exact; no face of the web has
   a diagonal of root 6). With a hop's time in proportion to its length every lane runs at 1 over root 3
   of the link-crossing speed and they arrive together with nothing matched. Asked of her once: whether
-  "a longer link takes longer to cross" is now her decision. Next look: a rule on the box diagonals that
-  is the same every tick.
+  "a longer link takes longer to cross" is now her decision. Her answer: a working rule for runs ("makes
+  sense to run stuff this way and see if the current issues/conflicts check out better"); in
+  `HYPOTHESIS.md` as that, `WITHDRAWN.md` unchanged but for a note.
+- **The open conflicts under the working rule** (23 December, later; notebook, with a table;
+  `sandbox/time_by_length_checks_look.py`; LOG). Better: the slow clock (now the right sign, exact), the
+  fall (the accepted rate), and the two waves together (exact for rules that leave a wave of no wave number
+  alone; the face candidate does, and the only box rules built so far do not and are 6 % slower). Not met:
+  light's lateness past a mass. On a line it is nothing if links are taken away and the rest stretch to
+  fill, half the measured if as many links are each longer, and all of it only if the links are longer and
+  more of them by the same share; the cube move takes links away. New: a wave that crosses fewer joints
+  arrives with its hand that many quarter turns behind. Next look: a rule on the box diagonals that is the
+  same every tick and leaves a wave of no wave number alone.
+- **A public preprint of paper 1 exists** (hers, 23 December: "i did this"; "paper is at zenodo I think").
+  Not known to this copy before; the link is still owed for this page and `README.md`. Zenodo was not
+  searched (her name would go into the search; hers to ask for).
+- **"is ruler shrinking like diagonal lengthening"** (hers, 23 December, later; notebook, with the answer;
+  `sandbox/rulers_and_links_look.py`; LOG). No: a diagonal that is longer to cross is the clock half;
+  "rulers shrink" is the space half, which in her objects is more links along the way in than the way round
+  allows for. A wedge taken out of a sheet gives it (3r points at r links where flat has 4r): the sign a mass
+  needs, and the mark of the piece her cube move takes out. The space the move leaves behind, as built, has
+  the opposite mark (item 24). So: clock half right, space half with the wrong sign; the same conflict.
+- **"they just compact but no individual dots touch"** (hers, 23 December, later; notebook, with the answer;
+  `sandbox/compact_no_touch_look.py`; LOG). Not a decision yet. If no dots touch the wiring stays, and the
+  wrong-signed mark of item 24 never arises. It also corrects our answer just above: a ruler shrinking and a
+  link lengthening are the same statement provided the ruler does not stretch with the link. On a line, with
+  the back-turn as run so far, light is late by once the clock's share (half the measured bending); with a
+  back-turn growing as the square root of the link's length (ours, **chosen to give the two**, no reason
+  behind it yet) light is late by 2.006 times the clock's share, rulers are short by the share, and the fall
+  is unchanged. Asked of her: which links get longer when the corners draw together. Owed: sources (Regge
+  1961, Einstein 1911, Dicke 1957, Kröner); the same in three directions.
+- **"which could get longer? the ones further away from the center of mass?"** (hers, 23 December, later;
+  notebook, with the answer; `sandbox/which_links_longer_look.py`; LOG). Yes: in a flat fit nothing inside a
+  cube whose two colors draw in can lengthen, so it is the links outside, those along the way out (longer)
+  with those running round shorter by half as much. But filling a gap in a flat fit fades as 1 over the
+  distance cubed and cancels for passing light, where the measurements need every link longer by a share
+  fading as 1 over the distance. Her steady release already leaves a standing level of that shape; "a link
+  is longer by the standing level on it" is ours, not a decision. Asked of her: longer because the web
+  moved in, because of the dark photons\* standing on it, or both. Owed: a source for the elastic case.
+- **Her answer: "both"** (23 December, later; notebook; `HYPOTHESIS.md`, 23 December bullets). Read as two
+  numbers on a link: how long it is (the web moving in) and how slow it is to cross for its length (the
+  standing level of dark photons\*). No new run. To face: the moving-in part must not show at a place
+  (light's speed the same in every direction, to verify), which on a line is the back-turn growing as the
+  length (K4, held); the level part must show (the back-turn as the square root of the slowness, K1 to K3,
+  chosen). Next looks: the two together on one line; then a mover in three directions, which does not
+  exist yet.
+- **Committed and pushed at her word, 23 December, later** ("commit and push then continue on another
+  branch"): the records and looks from her working rule to her "both". The runs she asked for next ("proceed
+  with the runs and try to get closer to a toy structure that can describe this and match rules") are on a
+  new branch.
 - **Her spelling instruction** (23 December, later; notebook): quotes of hers are spelled correctly where
   the word meant is clear, from that entry on and in today's entries; older entries are as typed.
 - **Her question on journals for paper 1** (23 December, later; notebook, with the answer): not yet, and

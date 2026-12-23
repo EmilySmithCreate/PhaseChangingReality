@@ -359,14 +359,29 @@ earlier line of this page disagree, these are later.*
   wholly inside a single cube, and 24 of them (12 black, 12 white) pass through it, each with one end on a
   corner of it, so the collapse of one cube removes no whole diagonal of light's and matter's lane and draws
   one end of each of those 24 into the two dots. *Exact:* a lossless rule whose
-  long waves have one speed exists on the 24 box steps (ours; it changes from tick to tick; one fixed from
-  tick to tick has not been looked for, and no prior-work search has been made for these steps). *Exact, by
+  long waves have one speed exists on the 24 box steps (ours; it changes from tick to tick; one that is the
+  same every tick was built the same day with a three-state counter, 6 numbers a point; no prior-work search
+  has been made for these steps). *Exact, by
   a two-line derivation of ours checked on four rules:* a lossless one-speed rule whose steps all have one
-  length L travels at L over root 3. So with one tick a hop gravity's wave on the face diagonals and light on
-  the box diagonals cannot travel together (0.8165 against 1.4142 cube edges a tick), and with a hop's time
-  in proportion to its length they travel together exactly, each at 1 over root 3 of the link-crossing speed.
-  Which of the two holds is hers (the hop-time question, still open). The earlier line, light on the body
+  length L, and which leaves a wave of no wave number alone, travels at L over root 3; without that last
+  condition, at most L over root 3. *(Corrected by us the same day: the condition had been left out of this
+  line. The counter rule on the box diagonals does not meet it and travels at 4/3, not root 2.)* So with one
+  tick a hop, rules of that kind on the face diagonals and on the box diagonals cannot travel together
+  (0.8165 against 1.4142 cube edges a tick), and with a hop's time in proportion to its length they travel
+  together exactly, each at 1 over root 3 of the link-crossing speed. **A working rule for runs, not yet a
+  decision** (hers, 23 December, on whether "a longer link takes longer to cross" is her decision: *"makes
+  sense to run stuff this way and see if the current issues/conflicts check out better"*). The earlier line, light on the body
   diagonals, is in `WITHDRAWN.md`, section 9.
+- **Why a link near a mass is longer: both** (hers, 23 December, asked whether a link is longer because the
+  web has moved in to fill a gap or because of the dark photons\* standing on it: *"both"*; and the same
+  day: *"or the links don't actually compact all the way, they just compact but no individual dots touch"*,
+  *"in net they form but not at any individual point"*, and that the links that could get longer are *"the
+  ones further away from the center of mass"*). Ours, from looks of the same day (`sandbox/LOG.md`), on a
+  line and by sums only: the moving-in lengthens the links along the way out and shortens those running
+  round, fades as 1 over the distance cubed and cancels for passing light; the standing level, 1 over the
+  distance, is what can carry late light, slow clocks and the fall. Read as two numbers on a link (how long
+  it is; how slow it is to cross for its length). Not shown: either in three directions; why matter would
+  read the two differently, which the measurements need.
 - **Tabled by her, 23 December:** two opposite half curls cancelling to give cubes back (*"table this for now
   if not helpful"*).
 - **A released dark photon\* takes no energy away** (hers, 23 December: *"it is just the result of mass, a
