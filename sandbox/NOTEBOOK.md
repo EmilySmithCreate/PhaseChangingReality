@@ -6040,3 +6040,333 @@ and rulers following its square root.
 
 **Ours.** Done in that order: the full test suite, the commit of everything up to her "both", the push;
 then a new branch for the runs that follow. What is run on the new branch has its own entries below.
+
+## 23 December 2026, later, on the branch numbers-on-the-links: a structure for her web in three directions (ours; the runs she asked for)
+
+Her instruction is the entry before this one. No words of hers are added here. Everything below is ours,
+sandbox only, written while she was away; the design brief for her decision is
+`docs/design/numbers_on_links_brief_2026-12-23.md` and the numbers are in `sandbox/LOG.md`.
+
+*What was tried.* Until today every clock, ruler and fall was on a line. The line's rule has a twin on her
+web. A number sits on every link for each direction of travel. At a point every arriving number feeds every
+departing one alike, less the number that arrived along that link, which is sent straight back. A back-turn
+theta is added for matter (none for a wave). Each link is crossed in its own number of sub-ticks.
+
+*What checks out* (each a sandbox look, expectations written first).
+- **It exists on all three kinds of step and loses nothing whatever the links' lengths** (exact; N1, N5).
+- **One relation for wave and matter**, cos(w) = cos(theta) times the mean of cos(k.h) over the steps at a
+  point (to 1e-15). On a line it is this morning's relation. For long waves: w^2 = theta^2 + k^2 L^2 / 3.
+- **Her question of the afternoon, one speed for gravity's wave and light**: under time by length the long
+  waves of the face, body and box webs all travel at 0.57735 of the link-crossing speed, in every direction.
+  At a wavelength of 25 cube edges the speed differs by direction by 0.09 %, 0.35 % and 0.26 %. (After the
+  audit: this follows from the working rule for any steps of one length, cube edges included, so it is not
+  a test of her picture.)
+- **Slower links make light late** by exactly the by-hand amount (734.9 sub-ticks through 300 layers 2 %
+  slower), with one part in ten million thrown back.
+- **A mover falls toward slower links**, at the line's rate times L^2 / 3: 1.0001 of by hand with the same
+  back-turn everywhere, 0.4996 and 0.5008 with this afternoon's chosen back-turn, 0.0010 with the back-turn
+  growing as the slowness itself.
+- **Her "both" as two numbers on a link**: where links get longer and less slow by the same share, so that
+  every link takes the same time, the mover still falls, to the slower side, at -0.5000. Only the slowness's
+  slope counts. (After the audit: this figure is the chosen back-turn put through the by-hand formula; in
+  that run the rule never sees a length.)
+- **Her steady release leaves a standing level of 1 over the distance**: (9/pi) q / r within 0.7 % in three
+  directions; a change arrives at the wave's speed.
+- **The whole chain once, in three directions**: release, level, slowness, fall. A mover put at rest 18, 24
+  and 32 from a steady release falls straight toward it, by 0.963 to 0.983 of the by-hand distance. (In that
+  run a place is slow by a number held at each point, the published way, not by longer links; the level is
+  frozen before the mover goes in; and the by-hand distance is worked out from the run's own packet.)
+
+*What does not* (as prominent as the above; the brief's section 3 has all ten).
+- **No hand.** The numbers are plain. Nothing curls or twists. The plainest way to add a hand (an arrow
+  across each link) was tried and fails for light on all three webs: a third wave pointing along its path,
+  and a crosswise speed that depends on direction even for the longest waves (7.7 %, 20 %, 7.7 %). Exact
+  cause: a pair of sums over the steps that all three of her diagonals miss on the same side.
+- **The factor of two is put in**, by the choice of how the back-turn follows the slowness.
+- **The web's moving-in shows**: a stretch e along the way out with time by length changes the wave's speed
+  by +0.87 e along it and -0.44 e across it (face and box; 1.0 and 0.5 on the body web). Light's speed at a
+  place is measured the same in every direction, very finely (general knowledge, to verify). So the moving-in
+  must be far smaller than the slowness, or not timed by plain length. Kind: a measurement; number owed.
+  (After the audit: these figures are in plain lengths. For a ruler that counts links the same stretch
+  gives -0.125 e along and +0.0625 e across on the face and box webs and nothing on the body web.)
+- **The level is not on the links.** The links carry its slope and its rate of change (exact: the two
+  numbers on a link differ by a sixth of the difference of level between its ends). The level itself needs
+  a home: one more number at a point, or the links' own lengths.
+- **Most patterns do not travel**: d - 2 of the d at every point. They are flows round closed rings of
+  like-colored diagonals (the smallest: a triangle of three face steps; on the box web three box steps a
+  third of a turn apart about a cube's long diagonal). They never move. For a wave they do not feel slower
+  links and send nothing out. (Corrected after the audit: I had written that of every ring. With a back-turn
+  a ring on links of unequal time leaks: 1.32 of 8.0 gone after 300 sub-ticks at a back-turn of 0.3.) A
+  likeness to her ring and her thirds, not a result, and a weaker one than I wrote: matter has a back-turn.
+- **The passing numbers ring on** after a release is turned on (2 to 11 % of their peak 70 ticks later).
+- **Gravity's wave here is a plain number**, where the measured ones stretch across their path in two ways.
+- **Movers fall alike only for small back-turns** (a factor theta / tan theta).
+
+*What failed as written, and why* (all in the LOG and in each look's header).
+- N4, one of three: the box web's mover relation is 0.9988 of a by-hand value that left out the next term;
+  I had allowed 1e-3.
+- The release look, run 1: the sign of the by-hand level was wrong (my slip in summing over time); in size
+  it held. Run 2, sign corrected, held. "The passing numbers die away" failed in both runs.
+- The fall on the web, run 1: 0.887, because I set the links' times as a staircase (one jump every 125
+  layers). Mixed finely: 1.0001.
+- The chain, run 1: 0.76 to 1.06 of by hand, because the packet was too small and spread across the field.
+  Run 2, a wider packet and a by-hand figure worked out where the packet actually is: 0.963 to 0.983.
+- The ring's turn on the face web: I wrote the wrong turn (the axis was right); corrected and rerun.
+- One allowance (Y5) was widened before its first run, on my seeing by hand that what is left over is of the
+  second order (at the first allowance it would have failed); one count (the arrow look's still patterns)
+  was corrected before its run.
+
+*Nearest published model.* It is published, which is good news: its mathematics can be used. The point's
+rule with a back-turn is the scattering matrix of de Toro Arias and Vanneste (J. Phys. I France 7, 1071,
+1997; arXiv:cond-mat/9808099), with the Klein-Gordon equation as its limit; without the back-turn it is the
+node of the transmission-line mesh engineers use for waves and of the "scattering quantum walk" (Hillery,
+Bergou and Feldman 2003). We wrote it down from the line's rule and found the papers afterwards. The search
+note is `docs/reading/notes/2026-12-23_prior_work_network_of_delay_lines.md` (a search agent's; the 1997
+paper's scattering matrix and its "Discussion of the wave equation" also read by us in the arXiv source).
+Not found in that search: this rule on the 24 box steps, or a network with links slower near a mass that
+gives the factor of two. The published "polarizable vacuum" (Dicke; Puthoff) has the factor of two for a
+smooth medium, as noted this afternoon.
+
+*For her, asked once, in the brief:* numbers on the links or at the points; what the rings are; where the
+level is kept; what on a link turns; and whether the line on cube edges is open for a rule of light.
+
+## 23 December 2026, later still, on the branch numbers-on-the-links: the day's audit, and three more looks (ours)
+
+No words of hers are added here. Everything below is ours, written while she was away.
+
+*The audit (rule 22).* A fresh session of another model read the day's record and the seven looks of this
+branch, with the questions and not the conclusions. Its report is kept as received, with our response to each
+of its 19 findings, in `docs/handoffs/AUDIT_2026-12-23.md`. We reran its two computations and they gave its
+figures. All 19 findings were right or fair. The ones that matter most to her:
+- **A sentence of ours was false for matter.** We wrote that the rings of flow "do not feel slower links, and
+  send nothing out". That was run only for a wave. With a back-turn (matter) a ring on links of unequal time
+  leaks. Corrected above and in the brief; the computation is now `sandbox/network_ring_backturn_look.py`.
+- **We had written a question of hers into `HYPOTHESIS.md` as a statement.** She asked: "which could get
+  longer? the ones further away from the center of mass?" The page said the links that could get longer
+  "are" those. Corrected to the question.
+- **We had shortened a quotation.** She wrote "as you zoom in closely you lose the wave function"; the brief
+  quoted it without "function" and marked it as holding. Restored, and asked of her in the brief: is her
+  "wave function" the wave of this structure, or something else? (Our line of the earlier entry, "Zoom in
+  and you lose the wave is exact for any rule on a web", answers only the first reading.)
+- **The equal speed of gravity's wave and light was put in, not found.** For the plain rule any set of steps
+  of one length travels at 1 over root 3 of the link-crossing speed, cube edges included.
+- **The brief leaned on a set-aside idea without saying so**: a number kept at each point (the level; the
+  held number of the closing run) is close to "One number on each point of one color's web as gravity's
+  carrier", which she set aside. The brief now quotes that line and asks once.
+- **The "moving-in shows" figure depends on the ruler**: in plain lengths +0.87 e and -0.44 e; with a ruler
+  that counts links -0.125 e and +0.0625 e (face, box) and nothing (body).
+- *A correction to the earlier entry on which links could get longer* (that entry is committed and left as
+  written): for "black in by 1 %, white out by 1 %" we wrote that the cube's edges lengthen by 0.010 % and
+  the body diagonals do not change. The look's output shows 18 lengths longer, among them all six white face
+  diagonals, by 1 %. The largest lengthening had been left out.
+
+*The chain a third time, for the audit's doubt about 2.59 against 3.16* (`sandbox/network_loop_look.py run3`;
+read by a second fresh reader the same day). Slowness five times weaker, movers from 16, 20 and 26. Each fall is 0.96 to 0.99 of by hand
+(held). The fall from 16 over the fall from 26 is 2.34, by hand 2.26, where plain 1 over the distance
+squared gives 2.64: **failed** what I wrote before the run. The likely cause is the packet's own width (a
+round thing that reaches toward the source is pulled less than a point; by arithmetic 2.2 to 2.5; not shown
+by a run), and not mainly the strong slowness or the release's front. That covers the by-hand 2.26; the gap
+between by hand and the run (2.34) comes from the shortfall growing with distance and is not explained. So
+the fall has not been shown to go as 1 over the distance squared directly; the level's slope has. (The
+run's output file prints "C3 HELD", which is run 2's test reused; the verdict here was read from the figures.)
+
+*Light passing the release* (`sandbox/network_bending_look.py`, three runs; read by a second fresh reader the same day).
+- **Checks out:** a packet of the wave sent past the steady release, 24 and 32 to the side along a cube edge
+  and 24 to the side along a face diagonal, turns TOWARD the release, and its sideways move after 100 ticks
+  is 1.002, 1.008 and 0.996 of what rays worked out by hand give. That is all that was measured.
+- **"Twice" is put in, entirely** (corrected after the second audit; I had listed it under what checks
+  out): read against a thing that crosses at light's speed and falls as a mover with a small back-turn does,
+  light's turn is 2.03, 2.03 and 2.04. No such thing is run. Its turn is a formula with this afternoon's
+  chosen half written into it, so the figure is 2 times (light's turn over the rays' turn).
+- **Does not:** the "twice" is not predicted. It is this afternoon's chosen back-turn showing up. The
+  slowness is a number held at each point, not a longer link; the level is frozen; the bend is read inside
+  the block.
+- **Failed as written:** run 1 in every part but the total (a packet too narrow for its path fanned out to
+  the block's width, and my measure counted its far edge on the wrong side of the block; with no slowness at
+  all it read 0.36 of sideways move). Run 2: the "twice" read 1.89, 1.84, 1.84, outside the 1.9 to 2.1
+  allowed, because I let the falling thing cross at the packet's speed and fall at the long waves' rate
+  (by arithmetic 1.89); and with no slowness the sideways move was 1.1e-4, not under 1e-6. Run 3 is the
+  reading corrected after the miss was understood, so it is not a fresh test.
+- **Nearest published:** light bending in a medium whose slowness varies is the textbook ray rule; the
+  "polarizable vacuum" (Dicke; Puthoff) is that rule for gravity (general knowledge, to verify; as noted
+  this afternoon).
+
+*A hand for light* (`sandbox/network_hand_look.py`, two runs; read by a second fresh reader the same day).
+- **Checks out:** an arrow across each link (two numbers for each direction of travel). A point gathers the
+  arriving arrows two ways, their sum and their turning about the point, sends both back out on every link,
+  and takes off each arriving arrow going straight on. On the face, the body and the box steps alike this is
+  lossless, and its long waves are exactly two, both pointing across their path, at one speed in every
+  direction tried: half a link a tick. By hand its long waves obey two equations of the form of Maxwell's
+  for light. Two crosswise waves of one speed add into a right-turning and a left-turning wave: a hand, on
+  the diagonals alone. The cube edges are not needed for it.
+- **In place** (`sandbox/network_hand_block_look.py`): flat sheets of the wave along a cube edge, on the
+  face and box webs. The right-turning sheet keeps its hand (+1.00000), the left-turning its own (-1.00000),
+  the one-direction sheet keeps its direction, nothing is lost. Failed as written for one of two: the box
+  web's sheets move at 0.989 of the table's speed, where I allowed 1 % (face 0.998); not explained.
+- **A mover comes of it** (`sandbox/network_hand_mover_look.py`, all four expectations held): send a share
+  sin(theta) of every arriving arrow straight back, with a quarter turn, and keep cos(theta) of the light
+  rule. At rest it beats at theta; its long waves are two crosswise ones with
+  w^2 = theta^2 + (theta / tan theta) (L/2)^2 k^2 in every direction, on the face, body and box steps alike;
+  its top speed for a small back-turn is light's. This is the nearest thing in the structure to her
+  "matter is slower than light because it needs to do some back-turns": read our way (an interpretation, not
+  a result), matter here is light that is partly sent straight back. A third, lengthwise pattern beats at theta and does not travel; not understood.
+- **And that mover falls** (`sandbox/network_hand_fall_look.py`, in place, all four expectations held): a
+  flat sheet of it at rest, where the back-turn rises gently along a cube edge, moves toward the smaller
+  back-turn at 0.999 (face web) and 0.996 (box web) of the by-hand rate, and keeps its arrow's direction.
+  Only the back-turn's slope is tried there; light is not made slow, so nothing about "twice".
+- **Does not:** a back-turn written the first way (every arrow turned and sent on) does not make a mover
+  (the waves stay as fast as light). In place it has been run only as flat sheets along a cube edge. No
+  fall, slowness or release has been run with arrows. It is light's kind of wave, not the stretch-and-squeeze kind
+  measured for gravity's wave. And its speed, half a link a tick, is not the plain rule's 0.577: with light
+  on the box diagonals by this rule and gravity's wave on the face diagonals by the plain rule, time by
+  length gives light 0.866 of gravity's speed, where the two are measured equal to about one part in a
+  thousand million million (general knowledge, to verify). Kind: a measurement; it stops that pairing as it
+  stands. (Arithmetic only, one combination among several, not a result: box links crossed in 3 sub-ticks and
+  face links in 2 would make them exactly equal, but 3 to 2 is not the ratio of their lengths.)
+- **Failed as written:** nothing in run 1 failed by its letter, but what it showed was against what I
+  expected: the first rule I wrote (the arriving arrow taken off straight back) is not the published node I
+  took it for, it carries a lengthwise wave and speeds that differ by direction, and my by-hand line, which I
+  expected to fail, was right to five places. My check against the published pattern was too weak to tell
+  the two rules apart.
+- **Nearest published:** the engineers' "symmetrical condensed node" for light on a cubic grid (Johns 1987;
+  from memory, not read, to verify; *searched later the same day, see the paragraph "The arrow rule in print"
+  below: on the cube edges it is that node*). On the cube edges the second rule has that node's pattern and its speed
+  of half a link a tick. Whether that node has been put on face, body or box diagonals has not been searched;
+  a search is owed before anything is said about it (rule 15).
+
+*For her, added to the brief's questions:* whether the withdrawn line on a number at each point is open for
+holding the level; what she means by "wave function"; whether an arrow across a link is her half curl; and
+whether what travels is plain numbers, arrows, or both (a plain wave at 0.577 of a link a tick outruns the
+arrows' light at a half).
+
+*A second fresh reader, the same day, for the looks made after the first audit* (rule 22; its report is kept as
+received in `docs/handoffs/AUDIT_2026-12-23.md`, second part, with our response). It rebuilt the two arrow
+rules from the headers' words with its own code and found them sound: the light rule's two crosswise long
+waves at half a link a tick along eleven directions, and the mover's relation to five places. Its ten findings
+were all right or fair. The ones that matter to her:
+- **One check of mine passed without testing anything** (G8 of the hand look): its window left the traveling
+  waves out. The conclusion I drew from a scratch probe instead (the first way of writing the back-turn
+  makes no mover) the auditor reproduced.
+- **"Twice" in the light-bending look is put in entirely by construction.** Corrected above and in the brief.
+- **A miss I had called "not explained" is explained** (the box web's sheet 1.2 % slow): the auditor computed
+  it as the sheet's spread of wave numbers. Nothing is wrong with the rule.
+- **Beyond long waves the arrow rule's speed depends on direction** (the auditor's computation: at a
+  wavelength of about 8 cube edges, 1 to 6 % under half a link a tick, differently by direction). The two
+  crosswise waves still keep one beat exactly, so a turning wave keeps its hand.
+- The output file of the chain's third run prints "HELD" beside tests it reused from the second run; the
+  failed expectation was read from its figures. Noted in the look's header and the LOG.
+
+*A squeeze in place of the arrow, for gravity's wave* (`sandbox/network_squeeze_look.py`, two runs; ours; a
+first look, unaudited). The brief's open piece was a rule for gravity's wave with the arrows' speed and the
+measured kind (it stretches space one way across its travel and squeezes it the other; general knowledge, to
+verify). The first try, built as the arrow rule for light was, with a squeeze across each link where the arrow
+was. Expectations written before the run.
+- **Checks out:** it loses nothing, on the face, body and box steps. Its two forms ("plus" and "cross") go at
+  one speed in every direction tried.
+- **Does not, as guessed beforehand:** the speed depends on the direction of travel: 0.632 to 0.690 of a link
+  a tick on the face steps and on the box steps, 0.577 to 0.729 on the body steps. Gravity's wave is measured
+  to have one speed (a measurement, to verify). And there are slower waves of a kind that is not measured.
+  So this rule does not carry gravity's wave on any one kind of diagonal.
+- **Nearest published** (from memory, to verify, not read): the same trouble is why the lattice gases of the
+  1980s used several sets of steps with weights in three dimensions (Frisch, Hasslacher and Pomeau 1986).
+- **One exact thing found on the way** (run 2): turning every arrow a quarter turn about its own link leaves
+  the arrows' light rule exactly as it was. So in that rule a right-turning wave never becomes a left-turning
+  one, at any wavelength, in any direction: the hand is kept by the rule's own make. "Straight back" swaps
+  the two, so the arrows' mover mixes them (what that does to the mover has not been run).
+- Not tried: her three kinds of diagonal together with weights.
+
+*The arrow rule in print* (a prior-work search by an assistant agent, rule 15;
+`docs/reading/notes/2026-12-23_prior_work_arrow_node_on_diagonals.md`; ours, with each item marked there as read in
+the body, abstract only, or our inference).
+- **Checks out:** on the cube edges the arrow rule for light IS a published one, the engineers' "symmetrical
+  condensed node" (Johns 1987): the same table of numbers after relabeling, the same speed of half a link a
+  tick (the agent's check against the table as reprinted in two theses, run again by me; Johns's own paper
+  seen as an abstract only). Engineers have used it since 1987 to work out real aerials and circuits. It was
+  built from four plain rules: charge is kept, magnetic flux is kept, the electric field is continuous, the
+  magnetic field is continuous. This is good news: the rule is not a guess of ours.
+- **Also in print:** a relative on the twelve face diagonals, one arrow direction a step where ours has two,
+  at the same speed (Mendoza and Muñoz 2010). Light on the eight body diagonals built another way, at 0.577
+  of a link a tick (Bisio, D'Ariano and Perinotti; Brun and Mlodinow), and uneven by direction in a way those
+  authors offer as a prediction. Those are targets to compare against, not support (rule 13).
+- **Not found in this search** (34 queries, listed in the note): the two-arrow node on the face, body or box
+  diagonals; a share sent straight back on such a node (our mover); anything at all on the box steps
+  (1,1,2). The likeliest place for the first, Vanneste's "A wave automaton for Maxwell's equations" (2001),
+  could not be opened.
+- **What the published work says against it, which ours inherits:** only 6 of the numbers at a point are
+  field; the other 18 (face) or 42 (box) make patterns that are not light, some of which do not travel. Short
+  waves go unevenly by direction. And every published node with links of unequal length makes the travel times
+  equal by keeping numbers waiting at the point; none was found that simply lets a longer link take longer.
+- One sentence from the engineers' side for her: such waiting numbers "may for instance add mass to a field
+  much alike a Higgs field" (Hein, read in the body; the paper he cites for it was not read).
+
+## 23 December 2026, evening: why the squeeze's speed depends on direction, and "4 steps x 3 and 3 steps by 4" (hers)
+
+Her words, on her return, in answer to the report of the squeeze look (clear typos corrected under her
+instruction of this day):
+
+> but its speed depends on direction: by 9 % on face and box diagonals, 22 % on body. explain? why?
+>
+> could the projection of the face diagonals run in the body and average to the same speed per 12 blocks,
+> where gravity moves 4 steps x 3 and light 3 steps by 4?
+>
+> commit and push. then update what I might write on that guy's linkedin post
+
+Her instruction to commit and push is for the branch `numbers-on-the-links-2026-12-23`. Her question (rule 21)
+and her idea are answered in the paragraph that follows this entry.
+
+Ours, the answer (23 December 2026, evening; rule 21), and one more run of the squeeze look for her idea
+(`sandbox/network_squeeze_look.py run3`; a first look, unaudited).
+
+*Why the squeeze's speed depends on direction.* An arrow points one way. When a point adds up arriving arrows
+and sends them on, the only thing about the web that enters is how its steps pair up two at a time, and a
+cube's steps, taken two at a time, are as even as a ball's. A squeeze has two directions in it (stretch along
+one, squeeze along another). Adding up squeezes and sending them on brings in the steps four at a time (and
+six), and taken four at a time a cube's steps are not as even as a ball's: they can tell the cube's edges from
+its diagonals. The same thing is known for crystals built on a cube: light goes through at one speed in every
+direction, sound does not, because sound is a squeeze (general knowledge, to verify). The body steps are worst
+(22 %) because there are only eight of them. Kind: the unevenness is exact for this rule (computed); what
+stops it is a measurement (gravity's wave has one speed, to verify).
+The number that says it, worked by hand and checked by the run: add up x⁴ − 3x²y² over the steps; zero means
+even. Face steps −4, body steps −16, box steps −72. All three kinds of diagonal lean the same way, so no mix
+of them can cancel. The cube's edges lean the other way (+2 a set): the 12 face steps with each cube edge
+counted twice give exactly 0.
+
+*Her "4 steps x 3 and 3 steps by 4".* My reading, which she has been asked to check: gravity's wave on the
+face diagonals takes 4 steps while light on the box diagonals takes 3, a face step taking 3 parts of time and
+a box step 4, so both use 12 parts.
+- **Checks out:** with those two numbers light's speed lands INSIDE the range of the squeeze's speeds. It is
+  the only pair of whole numbers up to 6 that does. So 3 and 4 is the closest pairing of the day.
+- **Does not:** it is not equal. By direction gravity's wave would be from 2.6 % slower than light to 6.2 %
+  faster, and 3 % faster on average. The two are measured equal to about one part in a thousand million
+  million (to verify). An average does not help a single wave: a wave going one way goes at that direction's
+  speed. And 3 to 4 is not the ratio of the two lengths (1 to 1.73), so it is not "a longer link takes longer".
+- **Nearest published** (from memory, to verify): an average over directions is real physics when the web is
+  not one lined-up crystal but a jumble of small patches facing every way; then long waves see only the
+  average, and it is even. Random lattices (Christ, Friedberg and Lee 1982) and sprinkled points (causal
+  sets) are built on that. And the cure for the fourth-power unevenness on one lined-up web is the lattice
+  gases' (d'Humieres, Lallemand and Frisch 1986): the 24 steps of a lattice in four directions, whose shadow
+  in three is the face diagonals plus the cube edges twice. That lattice is the D4 lattice of the paper read
+  on 22 December.
+- **Not asked again:** cube-edge carriers are withdrawn ("Only the diagonals count for anything", 22
+  December; `WITHDRAWN.md`, the line "Gravity carried on the cube's edges"). The brief already asks once
+  whether that line is open (section 3, item 1, for light); the same question now bears on gravity's wave,
+  and nothing is built on it.
+- **Asked of her:** a sketch of "the projection of the face diagonals run in the body", which I could not
+  read with certainty; and whether her web faces the same way everywhere or is turned differently from
+  place to place.
+
+*Later the same evening, two more runs of the squeeze look* (`run4`, `run5`; ours; unaudited).
+- **A credit I owed:** the sums that say why the squeeze is uneven (−4 for the face steps, made 0 by the cube
+  edges twice) are already in print, in Table 1 of the second D4 preprint read this morning
+  (`docs/reading/notes/kulkarni_d4_2026-12-23.md`). That note's corrections also record another way to
+  balance them: straight like-colored steps of two cube edges.
+- **Tried that, and my guess was wrong.** The straight step of two cube edges is the long edge of her
+  1 × 1 × 2 box; it joins black to black and is not a cube-edge link. I put the squeeze rule on the 12 face
+  steps and these 6 together, with the long steps counted at a weight, and guessed the unevenness would
+  shrink but not go away. It goes away: at a weight of 0.5766 the stretch-and-squeeze waves go at one speed,
+  0.9986 of a cube edge a tick, in 400 directions to one part in ten million, and the slower waves at
+  exactly half that.
+- **What it is not:** one knob tuned after the fact, a number I do not recognize; one tick a step whatever
+  its length; long waves only; nothing run in place; the slower waves of an unmeasured kind are still there;
+  and the speed is not the arrows' light's on any of her diagonals. A candidate set of steps, no more.
+- **Asked of her:** is the long edge of the 1 × 1 × 2 box one of her web's like-colored links?

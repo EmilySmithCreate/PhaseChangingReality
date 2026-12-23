@@ -320,6 +320,64 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   branch"): the records and looks from her working rule to her "both". The runs she asked for next ("proceed
   with the runs and try to get closer to a toy structure that can describe this and match rules") are on a
   new branch.
+- **On the branch `numbers-on-the-links-2026-12-23` (ours, sandbox only, while she was away): a structure for
+  her web in three directions.** One home: `docs/design/numbers_on_links_brief_2026-12-23.md`, a brief for
+  her decision, with a current-definitions box; numbers in `sandbox/LOG.md`; the notebook entry of the same
+  day. In short: a number on every link for each direction of travel, one rule at every point with a
+  back-turn for matter, each link crossed in its own time. It is a published construction (de Toro Arias and
+  Vanneste 1997; reading note `docs/reading/notes/2026-12-23_prior_work_network_of_delay_lines.md`).
+  *Holds:* lossless whatever the links' lengths; one relation for wave and matter; the face, body and box
+  webs' long waves at one speed under time by length (her question of the afternoon; it follows from the
+  working rule for any steps of one length, so it is not a test of her picture); slower links make
+  light late by the by-hand amount; a mover falls toward slower links at the line's rate times L²/3; a
+  steady release leaves a standing level of 1 over the distance; and the whole chain (release, level,
+  slowness, fall) run once in three directions, the mover falling toward the release within 4 % of by hand
+  (in that run a place is made slow by a number held at each point, the published way, not by longer links,
+  and the level is frozen before the mover goes in).
+  *Does not:* no hand, curl or twist (the plainest arrow rule fails for light on all three webs); the factor
+  of two is put in; the web's moving-in shows to a wave (a number is owed; in plain lengths, seven times
+  less for a ruler that counts links); the level has no home on the links; most patterns are rings that
+  never move (and with a back-turn a ring on links of unequal time leaks); gravity's wave is a plain number.
+  *After the audit, the same day (read by a second fresh reader the same day, all but the last look):* light passing the release turns toward it as the by-hand
+  rays say (sideways move within 1 %), and by twice the turn of a thing falling as the mover does, which is
+  the chosen back-turn written into the comparison, wholly by construction (`sandbox/network_bending_look.py`, three runs, the
+  first two failed in part). A second arrow rule gives light a hand on the diagonals alone: two crosswise
+  long waves at half a link a tick in every direction on the face, body and box steps
+  (`sandbox/network_hand_look.py`); in place, flat sheets along a cube edge keep their hand exactly on the
+  face and box webs (`sandbox/network_hand_block_look.py`; the box web's speed 1.2 % under the table's,
+  which a second fresh reader computed to be the sheet's spread of wave numbers). That second reader (same
+  file, second part; ten findings, all right or fair, corrected in place) rebuilt both arrow rules with its
+  own code and found them sound for long waves; at shorter waves the speed depends on direction.
+  *Last look of the day (unaudited):* a squeeze across each link in place of the arrow, as a first try at
+  gravity's wave of the measured kind, **fails**: its speed depends on direction by 9 to 22 %
+  (`sandbox/network_squeeze_look.py`). On the way: the arrows' light rule keeps a wave's hand exactly.
+  Her "gravity moves 4 steps x 3 and light 3 steps by 4" (evening; run 3, on our reading): the only small pair
+  that lands light inside the squeeze's range, 3 % off on average, uneven by direction; and by arithmetic no
+  mix of her three kinds of diagonal can even it out (the cube edges would; asked of her once). With the
+  straight like-colored step of two cube edges added at one tuned weight (0.5766) the squeeze has one speed in
+  every direction (runs 4 and 5; a candidate, unaudited; whether that step is a link of her web is asked). A mover comes of the same rule when a share of every arriving arrow is sent straight back
+  (`sandbox/network_hand_mover_look.py`): rest beat θ, one top speed in every direction, light's own for a
+  small back-turn; a flat sheet of that mover falls toward a smaller back-turn at the by-hand rate
+  (`sandbox/network_hand_fall_look.py`). The arrow rule's speed is not the plain rule's: light by the arrow rule on the box diagonals and gravity's wave by the plain rule on the
+  face diagonals do NOT travel together under time by length (0.866), against a measurement.
+  *Asked of her, in the brief, once:* numbers on the links or at the points; what the rings are; where the
+  level is kept; what on a link turns; whether the line on cube edges is open for a rule of light; whether
+  the withdrawn line on a number at each point is open for holding the level; what "wave function" meant
+  in "as you zoom in closely you lose the wave function"; whether what travels is plain numbers, arrows
+  or both.
+  *Audited the same day* (rule 22) by a fresh session of another model: `docs/handoffs/AUDIT_2026-12-23.md`,
+  as received, with a response to each of its 19 findings; all 19 were right or fair, and the record was
+  corrected in place (among them: a sentence of ours on the rings was false for matter; a question of hers
+  had been written into `HYPOTHESIS.md` as a statement; one quotation had been shortened).
+  *Owed:* a second reading of the 1997 paper and its sequel on spin; the published arrow node (Johns 1987)
+  read in its own paper (checked against it as reprinted, the same day: on the cube edges the arrow rule is that
+  node; `docs/reading/notes/2026-12-23_prior_work_arrow_node_on_diagonals.md`), and Vanneste 2001 read; `REFERENCES.bib` entries for the note's sources; sources for
+  every "general knowledge, to verify" above; the loop run live; the arrow rule run in place as a packet and off the cube edge; the fall shown to go
+  as 1 over the distance squared with a mover small against its distance (the chain's third run, with a
+  weak slowness, gave 2.34 where the plain figure is 2.64; likely the packet's width, by arithmetic only).
+  *Not committed and not pushed:* the branch's work is in the working tree, waiting for her word (her
+  instruction was to commit and push the work before, then continue on another branch). The repository
+  has no tests workflow of its own to check after a push.
 - **Her spelling instruction** (23 December, later; notebook): quotes of hers are spelled correctly where
   the word meant is clear, from that entry on and in today's entries; older entries are as typed.
 - **Her question on journals for paper 1** (23 December, later; notebook, with the answer): not yet, and

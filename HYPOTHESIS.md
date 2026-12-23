@@ -269,7 +269,7 @@ earlier line of this page disagree, these are later.*
 - **Spreading; near and far.** Diagonal to diagonal with nothing lost; the share of collapse at a distance
   follows the arrow's length (1/d), not the count of dark photons (1/d²). The cube move happens at the mass and
   is the source; further out the effect is fewer new lines of space starting.
-- **The dark photon\*** is massless and as fast as light: a hop takes time in proportion to the diagonal's length. *(The second half superseded by her on 23 December: "the diagonal's length does not matter of change anything. it moves at the speed of light.")*
+- **The dark photon\*** is massless and as fast as light: a hop takes time in proportion to the diagonal's length. *(The second half superseded by her on 23 December: "the diagonal's length does not matter or change anything. it moves at the speed of light.")*
   It goes straight ahead along a face diagonal while its hand turns a quarter turn a step (4 steps to a full
   turn); light on a body diagonal turns a third of a turn a step (3 steps) *(from 23 December, by her decision,
   light's steps are box diagonals, three of them winding once round a body diagonal)*. A heavy, slower dark photon (a chat
@@ -313,7 +313,7 @@ earlier line of this page disagree, these are later.*
 - **The dark photon\* is gravity's wave** (hers, 23 December: *"yes the released dark photon\* moves as a
   wave, gravitational wave."*). Two with half curls curving opposite ways cancel, *"(to reexpand cubes?)"*,
   her question mark.
-- **The diagonal's length changes nothing about its travel** (hers, 23 December: *"the diagonal's length does not matter of change anything. it moves at the speed of light."*; *"the arrow
+- **The diagonal's length changes nothing about its travel** (hers, 23 December: *"the diagonal's length does not matter or change anything. it moves at the speed of light."*; *"the arrow
   is the speed of light"*). The lane is the face diagonals (*"I did mean 'The face diagonals as the traveling
   lane"*); the drawing was read right (*"yes drawing read right"*); *"it moves outward in every direction"*.
   How this stands with "Length has no cost, except that time moves slower" above is asked of her.
@@ -323,7 +323,7 @@ earlier line of this page disagree, these are later.*
   *"matter moves slower than light because it needs to do some backturns at the quark level. so near mass,
   the proton has to move through space with kinks. there are less links there covering the same space so
   everything moves one tick per tick (photons/light/gravity) but that tick takes them farther in comparison
-  to how far they would go if there werent matter or missing squares. and moving really fast also affects
+  to how far they would go if there weren't matter or missing squares. and moving really fast also affects
   things in a similar way."*). Ours, the same day (notebook): the back-turns and the fast mover agree with
   the hop rule already run; "less links ... takes them farther" has the sign against two measurements (the
   late radar echo past the Sun; the slow clock itself). Not a decision yet; two questions asked of her.
@@ -337,7 +337,7 @@ earlier line of this page disagree, these are later.*
   black hole, the ruberband is on the propeller and keeps building intergt into the band until it breaks and
   releases that energy. so i need to know if gravity can cause that in a space with no escape."*). Her
   question is owed an answer from read sources (`STATE.md`).
-- **Where the collapse takes links** (hers, 23 December: *"it takes links in a distribution thruogh the mass
+- **Where the collapse takes links** (hers, 23 December: *"it takes links in a distribution through the mass
   that nets to what we see in macro/wave reality"*). Ours, from a look of the same day (`sandbox/LOG.md`): in
   Einstein's space at a moment of rest the curvature number R at a place is 16π times the mass density there,
   and outside the mass it is zero at every point. *Corrected 23 December after the outside review: reading R as
@@ -361,7 +361,8 @@ earlier line of this page disagree, these are later.*
   one end of each of those 24 into the two dots. *Exact:* a lossless rule whose
   long waves have one speed exists on the 24 box steps (ours; it changes from tick to tick; one that is the
   same every tick was built the same day with a three-state counter, 6 numbers a point; no prior-work search
-  has been made for these steps). *Exact, by
+  has been made for these hop rules; a search of 23 December for the delay-line rule on these steps found
+  none, `docs/reading/notes/2026-12-23_prior_work_network_of_delay_lines.md`). *Exact, by
   a two-line derivation of ours checked on four rules:* a lossless one-speed rule whose steps all have one
   length L, and which leaves a wave of no wave number alone, travels at L over root 3; without that last
   condition, at most L over root 3. *(Corrected by us the same day: the condition had been left out of this
@@ -375,8 +376,8 @@ earlier line of this page disagree, these are later.*
 - **Why a link near a mass is longer: both** (hers, 23 December, asked whether a link is longer because the
   web has moved in to fill a gap or because of the dark photons\* standing on it: *"both"*; and the same
   day: *"or the links don't actually compact all the way, they just compact but no individual dots touch"*,
-  *"in net they form but not at any individual point"*, and that the links that could get longer are *"the
-  ones further away from the center of mass"*). Ours, from looks of the same day (`sandbox/LOG.md`), on a
+  *"in net they form but not at any individual point"*, and her question of which links could get longer:
+  *"the ones further away from the center of mass?"*). Ours, from looks of the same day (`sandbox/LOG.md`), on a
   line and by sums only: the moving-in lengthens the links along the way out and shortens those running
   round, fades as 1 over the distance cubed and cancels for passing light; the standing level, 1 over the
   distance, is what can carry late light, slow clocks and the fall. Read as two numbers on a link (how long
@@ -389,7 +390,7 @@ earlier line of this page disagree, these are later.*
 - **Energy from the existence of mass** (hers, 23 December; her claim about reality: *"it is that force that
   keeps compacting creating enough energy that a black hole can create enough energy to build the stores,
   many universes of great energy from even a single black hole. that can only happen if energy is created
-  from the existance of mass, more than was initially released from the stores in the black hol."*). How
+  from the existence of mass, more than was initially released from the stores in the black hole."*). How
   this stands with "Energy is conserved across the change" above is asked of her; ours on it is in the
   notebook. Her maybe of the same message: *"maybe its longing to meet its missing antimatter, the
   separation accross universes creating a constant force."*
