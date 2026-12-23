@@ -375,8 +375,8 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   every "general knowledge, to verify" above; the loop run live; the arrow rule run in place as a packet and off the cube edge; the fall shown to go
   as 1 over the distance squared with a mover small against its distance (the chain's third run, with a
   weak slowness, gave 2.34 where the plain figure is 2.64; likely the packet's width, by arithmetic only).
-  *Not committed and not pushed:* the branch's work is in the working tree, waiting for her word (her
-  instruction was to commit and push the work before, then continue on another branch). The repository
+  *Committed and pushed on her word of the evening of 23 December* ("commit and push"), on the branch
+  `numbers-on-the-links-2026-12-23`; no pull request opened for it yet (hers to ask for). The repository
   has no tests workflow of its own to check after a push.
 - **Her spelling instruction** (23 December, later; notebook): quotes of hers are spelled correctly where
   the word meant is clear, from that entry on and in today's entries; older entries are as typed.
