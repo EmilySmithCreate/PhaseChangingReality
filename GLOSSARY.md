@@ -25,6 +25,11 @@ knowledge unless a source is named, and a source not yet read is marked so.
 | the strange loop | strange loop, after Hofstadter (*Gödel, Escher, Bach*, 1979; *I Am a Strange Loop*, 2007) | | His term: through the levels of a hierarchy and back to the start. Used with credit, never as ours. |
 | curved space moves matter | (the author's framing, 24 September) | | Say it this way round in our pages. Einstein has both directions ("matter tells spacetime how to curve; spacetime tells matter how to move"); what is really opposite here is the cause of the curve: space's own drive to curve, with matter supplying the energy it takes. |
 | curve-first gravity | (the author's coined term, 24 September; no standard term) | | Her account of gravity: space has its own drive to curve, and matter supplies the energy that starts the curve rather than causing it. Named against general relativity, where mass-energy is the source of the curve. Web search, 24 September: no use of "curve-first gravity" or "curvature-first gravity" found. Nearby names that mean something else: "curvature-scaling gravity" (arXiv:1302.6506, a fourth-order theory) and "curvature-matter coupling" (modified-gravity models, e.g. arXiv:2203.03295); neither read by us. A name for a proposed mechanism, not a result: no test of it has run yet (T13 rung 3, the 3D model). |
+| curl\* and **uncurl** (the wiring's pair) | a link on one square more than flat space's (curl), or one fewer (uncurl); surplus and deficit squares | curl costs 4(λ − 1), uncurl 4 | A property of the WIRING. The zero-total rule (step 7) is about this pair. Exact (looks of 20 November 2026): when a curled region is opened, the curl inside goes and the uncurl appears along its border, in unequal amounts. Not the same as anti-curl; do not use the two words for each other (added 20 November 2026 after they were run together). **Decided by her the same day: two things, and the zero-total rule is a separate rule from the one-to-one rule.** |
+| curl\* and **anti-curl** (her two kinds) | matter and antimatter: the black-to-black and white-to-white diagonals of one square | c in [−1, 1] on a square | A STATE on the squares (`graphity.curl_pairs`, Update 156). Always made as equal pairs, by her rule; the energy cannot tell the two apart; the feet of a burp carry opposite kinds. |
+| the web | one color's face diagonals: the face-centered cubic lattice, cut into tetrahedra and octahedra | | Added 22 December 2026 (the handoff's word; hers to keep or change). Twelve neighbors a point. Exact: round every face diagonal sit two tetrahedra and two octahedra, 360°. Where gravity is read, by her decision of that day ("Only the diagonals count for anything"). |
+| the move; collapse | removing one cube and closing the hole with colors matched | | Hers, 22 December 2026: the top twisted and shifted "so that black meets black and white meets white". Exact: the colors match with a quarter turn either way, or with a mirror flip across a mid-line of the face (corrected 23 December 2026; this row had "only with a quarter turn"); a straight shift does not fit; all three face pairs closed by the same screw give 2 points and 4 links, the published hypercubical manifold (Poincaré 1895; the 3-sphere divided by the quaternion group). |
+| dark photon*; dark light | nearest: the graviton (hers, 23 December 2026: "I think these may be the same thing"); see the note | | Hers, 22 December 2026: what a dark matter and a dark antimatter loop release when they meet, two each time; massless and as fast as light; straight along a face diagonal, its hand turning a quarter turn a step. She does not hold that it spills into ordinary light. **\*Differs from published physics:** there a "dark photon" is a proposed partner of the photon, the carrier of a force between dark particles, which may mix weakly with light and does not carry gravity; searched for and not found (general knowledge, to verify). **The word stays, by her decision of 22 December 2026:** "I think dark photon is still the right word as it is what a pair of is released when a particles of dark and antidark collide." |
 | the curling cost | the local term's excess over curvature, 4(λ − 1) per surplus square | 4(λ − 1)X | The author's rule is the published curvature plus this one term (VISION Update 23): every link closing a third small loop, i.e. curled tight, costs 4(λ − 1) extra. Zero at λ = 1; zero wherever space is smooth. A constant of our loop, in her account. |
 | curled; curling | same-kind points sharing more neighbours than in flat space | S_e > 2 on its links | A square is two points of one kind sharing two neighbours of the other; in flat space a point and the same-kind point two steps away in a straight line share one, and around a tight curl they share two. So curling is the same kind of point getting closer, in the sense of sharing more neighbours; links have no length in the toy. The hard-core rule caps it at two shared neighbours (Q2). The owner's description, agreed 20 October 2026: "sharing more neighbors is a better description" (than shortening a link). |
 | coil | writhe (Wr) of a closed loop; its loop total = twist + coil (Călugăreanu) | Wr | The owner's word from 29 October 2026 for what the record called 'fold' until then: how much the loop's own path winds through space, a real number, about 0.5 per turn of the tightest lattice helix. Not a count and not in the energy. |
@@ -37,6 +42,32 @@ knowledge unless a source is named, and a source not yet read is marked so.
 | a storage pool | the stores | | Energy held neither in open space nor in a curled region; the bath of stores of the sealed machinery (Q12), pooled under Update 62. Added 19 October 2026. |
 | a turn | one universe's life, from its burp to its last black hole dissolving | | The unit of the loop (Updates 23, 44, 59). Its end sets the network's temperature (Update 70). Timed by the universe's own clock; no turn of the whole loop at once, since no clock runs across universes (Updates 68, 72). Added 19 October 2026. |
 | the observer window | the span of a universe's age in which observers like us can exist and can still learn its history | T_obs, W(t) | Inside a turn: a later start (the first observer-like conditions) and an earlier end (the last observer-hosting star), and the cap of about 10¹¹ years after which the history is unreadable (`docs/design/loop_measure_brief.md`). Its reference class is declared before any count (PREREGISTRATION T72). Added 19 October 2026. |
+
+## The asterisk (her rule of 22 December 2026)
+
+"use an asteric noting where my definitions conflict published/ accepted physics." A word of hers that published
+physics uses for something else carries an asterisk, here and wherever it meets an outside reader, and its
+glossary line says what the published meaning is. The word itself stays hers. Her yes of 23 December 2026:
+"yes we should note when we are using terms and describing them in a way that contradicts what they may have
+learned as accepted science, but i think mine are right or can be refined into truth with enough work".
+
+Marked, with the published meaning beside hers:
+
+- **dark photon\*** (its line above).
+- **curl\***. Published: an operation in mathematics that says how much a field of arrows circulates round a
+  point. Hers: what a square's diagonal carries (the two lines above), in two opposite kinds, matter and
+  antimatter.
+- **dark matter\***. Published: the name for whatever supplies the extra pull that is measured in galaxies and
+  the early sky; its make-up is not known. Hers: a named object, a loop the move makes, with an opposite kind
+  (dark antimatter) that it cancels with into two dark photons\*.
+- **twist\***. Published: several unrelated uses (the twist of a ribbon or a field line; "torsion" in
+  geometry). Hers: a signed thing on a diagonal whose sign is the diagonal's color, matter and antimatter.
+- **charge\***. Published: a conserved quantity that sets how strongly a particle feels light; a thing made of parts
+  carries the sum of its parts' charges (a proton's is its three quarks': two thirds, two thirds and minus one
+  third of the electron's size). *(Corrected 23 December 2026 after the outside review: this line said charge
+  "is not made of anything smaller".)* Hers: twist carried by spin.
+
+The star says "this word is used differently here"; it does not say which use is right.
 
 ## Levels of description (added 19 October 2026 at the owner's request)
 
