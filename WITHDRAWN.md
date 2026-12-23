@@ -175,6 +175,7 @@ Format: **withdrawn idea** → what replaced it (or "open / hers to propose") �
 - **The long warm T37 tubes as a "mosaic"** → melted — O88.
 - **Durations in chain sweeps** → the fair clock (N/96) for new kinetic runs; its first prediction missed at one point; keeping it is hers — U41, U46.
 - **Light carried on the edges** (U97) → light on the body diagonals, gravity on the edges — U142.
+- **Light on the body diagonals** (U142; "light stays on the body diagonals", 22 December 2026) → light on the box diagonals (hers, 23 December 2026: "my proposal is that light lane is box diagonals not body diagonals", then "yes please update and commit"); the body diagonal stays as the axis that three box steps wind round, and the built photon (`graphity.twist.Photon`, `diagonals.py`) still steps on body diagonals — notebook, 23 December 2026.
 - **The two kinds of point as "a curling kind and an uncurling kind"** (U74) → black and white alike within a kind; curl and anti-curl as a state on the squares — U152, U156.
 - **"Every count-restoring pair of switches puts the space back"** → a bug; no such pair within two links exists — U128, U129.
 - **The pair-tie walls, patches, bath and push looks on a rod with no uncurl** (U124, U125) → none of those numbers carries over — U129.

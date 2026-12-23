@@ -162,7 +162,8 @@ none; it meets gravity and not light. The neutrino is two-sided, two half-twist 
 the toy's scrap is this dark matter is open.
 
 The dark-matter particle holds the most energy and mass of any particle: it can take no more curl or spin, and
-it meets gravity more strongly and light not at all, since light travels the body diagonals and not the edges.
+it meets gravity more strongly and light not at all, since light travels the box diagonals (hers, 23 December
+2026; before that, the body diagonals) and not the edges.
 
 ### 6. Dark energy is the energy of space itself.
 
@@ -186,7 +187,8 @@ decisions of that day below.
 ### 8. Black holes curl space back, and each one births many daughters.
 
 Gravity is carried on the edges, which are square edges in the slab and cube edges in open space, so it acts in
-two and three dimensions; light travels the body diagonals, which need a cube, so it exists only in three. Gravity
+two and three dimensions; light travels the box diagonals (hers, 23 December 2026; before that, the body
+diagonals), which need three directions, so it exists only in three. Gravity
 arrives with moving matter: a link's length is set by its own curl, the lengths relax at no cost while twist and
 charge stay fixed, the total length is fixed near matter, and light is delayed passing matter. Space has its own
 drive to curve; matter supplies the energy that starts it. Inside the horizon gravity pays a Klein store's extra
@@ -269,7 +271,8 @@ earlier line of this page disagree, these are later.*
   is the source; further out the effect is fewer new lines of space starting.
 - **The dark photon\*** is massless and as fast as light: a hop takes time in proportion to the diagonal's length. *(The second half superseded by her on 23 December: "the diagonal's length does not matter of change anything. it moves at the speed of light.")*
   It goes straight ahead along a face diagonal while its hand turns a quarter turn a step (4 steps to a full
-  turn); light on a body diagonal turns a third of a turn a step (3 steps). A heavy, slower dark photon (a chat
+  turn); light on a body diagonal turns a third of a turn a step (3 steps) *(from 23 December, by her decision,
+  light's steps are box diagonals, three of them winding once round a body diagonal)*. A heavy, slower dark photon (a chat
   session of 21 December, not otherwise in this record) is set aside. *\*Differs from published physics, which
   uses "dark photon" for a different, proposed particle (`GLOSSARY.md`). The word stays, by her decision of the
   same day: "I think dark photon is still the right word as it is what a pair of is released when a particles
@@ -346,6 +349,24 @@ earlier line of this page disagree, these are later.*
   stretching", the links round the join stretch by 1.4 to 6 %, the closure is definite and does not depend on
   the size of the block, and about 424° of the 450° of extra angle round each joined black-to-white link
   stays. Which links stretch, and whether "fill" means exactly the room that was lost, are not in her words.
+- **Light travels the box diagonals, not the body diagonals** (hers, 23 December: *"my proposal is that
+  light lane is box diagonals not body diagonals. as collapsing always happens black to black white to white
+  corners meeting and becoming a loop or getting closer to meeting then flattening out as a wave moving at the
+  speed of light."*; made a decision the same day: *"yes please update and commit"*; spelling corrected at
+  her word). Ours, from looks of the same day (`sandbox/LOG.md`). *Exact:* a box diagonal always joins like
+  colors and a body diagonal unlike; three box steps a third of a turn apart make four body diagonals in a
+  line, so the body diagonal is the spiral's axis and the box diagonals are its steps; no box diagonal lies
+  wholly inside a single cube, and 24 of them (12 black, 12 white) pass through it, each with one end on a
+  corner of it, so the collapse of one cube removes no whole diagonal of light's and matter's lane and draws
+  one end of each of those 24 into the two dots. *Exact:* a lossless rule whose
+  long waves have one speed exists on the 24 box steps (ours; it changes from tick to tick; one fixed from
+  tick to tick has not been looked for, and no prior-work search has been made for these steps). *Exact, by
+  a two-line derivation of ours checked on four rules:* a lossless one-speed rule whose steps all have one
+  length L travels at L over root 3. So with one tick a hop gravity's wave on the face diagonals and light on
+  the box diagonals cannot travel together (0.8165 against 1.4142 cube edges a tick), and with a hop's time
+  in proportion to its length they travel together exactly, each at 1 over root 3 of the link-crossing speed.
+  Which of the two holds is hers (the hop-time question, still open). The earlier line, light on the body
+  diagonals, is in `WITHDRAWN.md`, section 9.
 - **Tabled by her, 23 December:** two opposite half curls cancelling to give cubes back (*"table this for now
   if not helpful"*).
 - **A released dark photon\* takes no energy away** (hers, 23 December: *"it is just the result of mass, a
@@ -544,7 +565,7 @@ earlier line of this page disagree, these are later.*
   are hers to reconcile with one doughnut (the two halves of the doughnut as the two slabs is our reading).
 - **Gravity acts in two and three dimensions; light only in three** (late 6 November): cube edges are square edges,
   so gravity is carried on the edges of the slab as of open space; light travels the body diagonals, which need a
-  cube. Step 8's and the Gravity definition's "three-dimensional only" are corrected by this. *Exact:* the toy's
+  cube *(23 December 2026: light's lane is the box diagonals, by her decision; they too need three directions)*. Step 8's and the Gravity definition's "three-dimensional only" are corrected by this. *Exact:* the toy's
   lengths have only a six-link form; the four-link form is to be derived before the drift is built.
 
 ---
@@ -600,7 +621,9 @@ earlier line of this page disagree, these are later.*
 - **Light and gravity** (hers, Update 142): gravity travels through the cube edges; light travels through the
   body diagonals, whose length is derived from the cube's edges by geometry with no new constant. **22 December
   2026 (hers):** only the diagonals count; gravity is on the face diagonals and its dark photons travel them;
-  light stays on the body diagonals. The edge half of this line is the earlier picture.
+  light stays on the body diagonals. The edge half of this line is the earlier picture. **23 December 2026
+  (hers):** light's lane is the box diagonals, not the body diagonals; the body diagonal is the axis the box
+  steps wind round.
 
 ### Particles (the standing loop rules; `docs/design/twist_curl_rules_current.md` is the full sheet)
 
@@ -626,7 +649,10 @@ earlier line of this page disagree, these are later.*
   its length.
 - **The photon** (hers): half a curl with one unit of spin, moving along the body diagonals as a smooth spiral
   at one link per tick, costing nothing to pass; its energy is its curl per link, set by its wavelength
-  (`graphity.twist.Photon`). Excitation is of the electron's orbit, the known science.
+  (`graphity.twist.Photon`). Excitation is of the electron's orbit, the known science. **23 December 2026
+  (hers):** its lane is the box diagonals. *Exact:* three box steps a third of a turn apart make four body
+  diagonals in a straight line, so the "smooth spiral" along a body diagonal is box steps winding round it.
+  The built object still steps on body diagonals; the code is not changed.
 - **Pairs and annihilation** (hers): curl is always made in pairs, curl with anti-curl, twist +θ with −θ; two
   photons closing an open diagonal make a matter and an antimatter loop; a black and a white twist meeting
   cancel, their curl leaving as photons. Pair creation and cancellation conserve net twist (built,

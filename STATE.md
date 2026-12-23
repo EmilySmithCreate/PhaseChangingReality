@@ -26,7 +26,8 @@ names its kind; only a measurement can stop an idea. The status page carries the
    black hole of 18 to 36 kg (arithmetic from the two numbers, ours, to verify).
 6. **Curve-first, in the build** (claim against toy). In `graphity.lengths` a link's length is set by its curl:
    matter setting the curve. The earlier drive of space's own was set aside (`WITHDRAWN.md`, section 5).
-7. **The speed of gravity** (measurement). Light moves one link per tick on the body diagonals; the lengths
+7. **The speed of gravity** (measurement). Light moves one link per tick on the body diagonals (from 23 December, by her decision, on the box
+   diagonals); the lengths
    settle at once in the build. Gravity's waves and light are measured to arrive together to about one part in
    10¹⁵ (GW170817; general knowledge, to verify). The picture does not say how fast a change in the lengths
    travels. *22 December: a candidate. Her dark photon is massless and as fast as light, a hop taking time in
@@ -199,6 +200,87 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   contradicted by the corrected record; two of its sentences wait on her (a face step taking "less time in
   the same proportion", and the dark light "taken back as fast as it is made"). The status page still holds
   her decisions of 21 December that this copy does not ("Not in this record", below).
+- **Her question on Kulkarni's repository and a public comment** (notebook, verbatim, with the answer): the
+  repository is public (MIT). What there is to share: our rebuild of his static calculation, his Table 2
+  to 0.0004 once his script was read, and one question about the part of his source the equations cannot
+  answer. A comment for his LinkedIn post was drafted in chat for her; nothing was sent or posted by us.
+  Written after the commit below, so not in it.
+- **The three open questions, with their options** (at her word, "explain my different options and their
+  implications"; notebook): a hop's time (one tick a hop; longer for a longer link; leave open), which
+  point is removed first (a corner; the middle of 27 points; no order), and her decisions of 21 December
+  (bring in now, marked; get that chat's record first; only curve-first now; leave). None is chosen yet.
+- **"A longer link takes longer to cross": her direction for looks** (23 December, later; notebook,
+  verbatim; not yet her decision, so `WITHDRAWN.md` is unchanged), and her question what a longer segment
+  does to the wave. A look on one line (`sandbox/longer_segment_look.py`, four runs; LOG): the wave is late
+  by exactly the extra length and otherwise untouched; a mover's clock runs slower in the links' proportion
+  with the same back-turn a hop; a mover falls toward the longer links at the accepted rate for a light
+  mover (within 0.2 % of the by-hand law on a fine line). Two of our lines failed in run 1 through a rough
+  mix of lengths and a faulty measure of ours, and held in run 2; one line of run 2 and the line of run 3
+  failed as written. Found: a mover is partly sent back where the length changes from link to link (2.6 %
+  at a sudden change of 10 %, 17 % through a random mix). Held in run 4, after run 3 failed as written through our measure: with the change spread evenly (one unit longer every 5 links, over 100 links) 0.027 % of the mover does not go on, against 5.2 % for the sudden change, and it comes out ahead by 1.003 of the by-hand distance. So a smooth change of length lets a mover through; a rough one does not.
+  Not shown and against it by general knowledge (to verify): the rule gives light the clock's half of the
+  measured lateness only; the other half needs more links near a mass, and the cube move takes links away.
+- **His work beside hers** (her question; notebook): what matches (the face-centered web, flaws as
+  particles, lengths as gravity, angles between flat pieces), what sits in the same places as different
+  things (his matter where her body diagonals cross; his dark matter on her other color's points), and what
+  has no counterpart either way. Two of his papers read; the rest from his post only.
+- **The prior-work search for the face-diagonal rule**, at her word ("can we do a search?"; a fresh
+  session; the one home is `docs/reading/notes/2026-12-23_prior_work_face_diagonal_hop_rule.md`). Not found,
+  with a published proof beside it: no lossless rule with 2 numbers a point exists on the twelve face
+  diagonals (D'Ariano and Perinotti 2014; D'Ariano, Erba and Perinotti 2017). The candidate has 4 and
+  weighs the three planes unequally, so it is outside those proofs: nothing read contradicts it and nothing
+  confirms it. For more than 2 numbers the published work read gives no classification. What weakens it:
+  it is a rule of the electron's kind and not of light's kind; its copies at short waves ("doublers")
+  have not been looked for; it may be a known rule in disguise (three one-direction steps taken in turn).
+  Still owed: a closed form, a second reader, the doubler look.
+- **Her answer on which point goes first** (23 December, later; notebook, verbatim): none, and no color
+  first. "I'd expect the 6 faces with each pair of same color points combining at once. into a single dot
+  pair at once, at least on average"; or in two steps, "the first twist reduces 6 pairs to 1 pair and the
+  second removes that last one". A counting look (`sandbox/faces_at_once_look.py`; LOG) found each of
+  these exact: all six at once leave one black dot and one white dot, which is what the cube move as built
+  already does; the top onto the bottom by a quarter turn takes six pairs to one pair of each color and the
+  second step ends with the same two dots; face by face one color goes first, two faces each way, so "on
+  average" is exact; five faces cannot combine without the sixth. Not in `HYPOTHESIS.md` yet: she gave two
+  versions. Asked of her once (chat): after the second step, are the last two dots still there or gone?
+- **Her variant with a 1 × 1 × 2 body, and her own objection to it** (23 December, later; notebook,
+  verbatim): the collapse "would need a 2x2x2 cube to eliminate the bodies creating matter but that would
+  create regular photons which does not happen". A counting look (`sandbox/block_contents_look.py`; LOG)
+  agrees, with one correction of ours made the same day: no box diagonal lies wholly inside a single cube
+  (12 face, 4 body, 0 box), though 24 pass through it with one end on a corner each; the 1 × 1 × 2 body holds 4
+  and the 2 × 2 × 2 cube 48, black and white equal; and only the single cube's colors ask for a quarter
+  turn (the body asks for half turns, the larger cube for none). So the option "the middle of 27 points"
+  is ruled out by her. Her "we are still working on a cohesive mechanical drawing": yes; the three things
+  missing are listed in the notebook entry.
+- **Her decision: light's lane is the box diagonals, not the body diagonals** (23 December, later; proposed,
+  then decided the same day, "yes please update and commit"; notebook; in `HYPOTHESIS.md`, `WITHDRAWN.md`
+  section 9 and `TOY.md`; the code still steps on body diagonals). Her reason: collapsing
+  always brings like-colored corners together, into a loop or into a wave. A look
+  (`sandbox/light_on_box_look.py`; LOG; all four lines held): box steps join like colors and reach every
+  point of one color; three of them a third of a turn apart make four body diagonals in a line, so her older
+  "smooth spiral" along a body diagonal, a third of a turn a step, is box steps winding round it; a
+  lossless rule of ours on the 24 box steps has one long-wave speed, 4/3 of an edge a tick. That one rule
+  does not travel with the face candidate (1.633 with one tick a hop, 0.943 with time by length), which
+  stops that pair of rules and not the decision. Owed: a search for a rule fixed from tick to tick; a
+  prior-work search for these steps; the built photon.
+- **Gravity's wave and light travelling together** (her question, 23 December, later; notebook;
+  `sandbox/speed_by_length_look.py`; LOG). Exact, a two-line derivation of ours checked on four rules: a
+  lossless one-speed rule whose steps all have one length L travels at L over root 3. With one tick a hop
+  the face, body and box lanes therefore run at 0.8165, 1 and 1.4142 edges a tick, and gravity and light
+  cannot arrive together unless their steps are of one length (her instinct, exact; no face of the web has
+  a diagonal of root 6). With a hop's time in proportion to its length every lane runs at 1 over root 3
+  of the link-crossing speed and they arrive together with nothing matched. Asked of her once: whether
+  "a longer link takes longer to cross" is now her decision. Next look: a rule on the box diagonals that
+  is the same every tick.
+- **Her spelling instruction** (23 December, later; notebook): quotes of hers are spelled correctly where
+  the word meant is clear, from that entry on and in today's entries; older entries are as typed.
+- **Her question on journals for paper 1** (23 December, later; notebook, with the answer): not yet, and
+  probably not those five first; a reader and the owed red-team pass come before a referee.
+- **Committed at her word, 23 December, later** ("yes please update and commit"), on the same branch; not
+  pushed. The full suite passed first (1527 passed, 74 skipped, 1 xfailed; no file under `src/` or `tests/`
+  was touched). Left out again: `results/ashley-run-outputs-2026-11-07/`.
+- **"what chat do you mean?"** (rule 21; notebook): the conversation of 21 December that the handoff of
+  22 December and the status page point to. Which one it was is not known here; this session is Claude Code
+  and cannot see her other conversations.
 - **Committed and pushed at her word, 23 December**, on the branch `gravity-on-the-diagonals-2026-12-23`: everything
   uncommitted in this copy since 20 November. The full suite passed first (1527 passed, 74 skipped, 1 xfailed; no file under
   `src/` or `tests/` was touched). Left out: `results/ashley-run-outputs-2026-11-07/`.
