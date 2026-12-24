@@ -6597,3 +6597,235 @@ What this means for her words of today, each objection with its kind:
   where lengths and clocks are changed in net (the 1 over the distance), and it is the nearer home for her
   "carrying the length outward" than the traveling wave is. Her picture has one thing doing both; nothing
   measured forbids that as far as we have checked.
+
+## 24 December 2026, later still: wave said, field meant (hers, chat)
+
+> The detected waves are reported to be of the stretch-and-squeeze kind (to verify). A wave that brought
+> length with it would swell a ring in every direction at once, which is a different pattern. I have not
+> done the arithmetic of how much of that pattern the measurements allow. -> but the starting point is the
+> center of mass, so it squeezes there and stretches outward in all directions. so that is the field, but
+> when the mass changes that forms the wave, which is that change/ a different stretching, traveling at
+> light speed. so I was saying wave but meant field.
+
+(The words before the arrow are ours, quoted back; the rest is hers.)
+
+Read by us as: what stands round a mass is a field, not a wave: space is squeezed at the center of the mass
+and stretched outward from it in every direction. A wave is what forms when the mass changes: the change
+itself, "a different stretching", traveling at light's speed. Where her words of earlier today and of
+23 December say "wave" for what stands, "field" is meant.
+
+**Ours** (no new run: the two looks that bear on it ran on 23 December; two sources read in full today).
+
+*What checks out.*
+- *Field and wave are two things, and that is the published structure.* The review read earlier today
+  (arXiv:0903.0338, subsection "Gravitational field vs gravitational waves") keeps the standing field of a
+  mass apart from the waves it gives off. Her 23 December decision already had it: a steady release, and
+  "mass changes, rate immediately changes and that travels at the speed of light".
+- *It answers our objection of this morning.* The measurement we raised is about waves that travel. A
+  pattern that swells every direction alike is not ruled out for what stands round a mass; in the published
+  picture that is where lengths and clocks are changed in net. So "the dark light carries the length
+  outward", read as the field, does not meet that measurement at all.
+- *In the plain rule both halves were already run* (`sandbox/network_release_look.py`, 23 December): the
+  standing total is the same in every direction (level times distance within 0.7 % along a cube edge, a
+  face diagonal and the long diagonal: R2b), and a change at the source arrives at the wave's speed (R4b).
+- *"a different stretching"* fits what is measured: the wave's stretching is of another kind than the
+  field's.
+
+*What does not, or is not there yet.*
+- *A measurement, read today, and it stops the plain rule as the wave's rule, not her idea.* GW170814
+  (Abbott et al., Physical Review Letters, published 6 October 2017; arXiv:1709.09660, read in full): "purely
+  tensor polarization is strongly favored over purely scalar or vector polarizations", with "Bayes' factors
+  of more than 200 and 1000 in favor of the purely tensor polarization against purely vector and purely
+  scalar, respectively". The paper says these are "only the simplest possible" models: all of one kind
+  against all of another, not a mixture. In the plain rule a change at the source travels as the same
+  all-directions-alike swelling as the field, because one number on a link cannot stretch one way and
+  squeeze the other. That is the kind this measurement disfavors. It is why the squeeze look of 23 December
+  exists; her picture does not yet say what makes the wave's stretching different from the field's.
+- *A theory's structure, with a measurement behind it to verify:* "when the mass changes that forms the
+  wave". In Einstein's theory what gives off a wave is a change in how the mass is arranged (the second
+  rate of change of its mass moment; verified this morning, the review's equation `hjk`), and a round mass
+  that only swells or shrinks in place gives off none (general knowledge, to verify; not found in the
+  review). And an amount of mass cannot change by itself: the energy has to go somewhere or come from
+  somewhere.
+- *Still standing from 23 December, not new:* which way the net change of length goes near a mass (the
+  state page's item 24).
+
+*Nearest published.* Einstein's split into a standing field and a traveling wave. For a wave that does
+swell a ring in every direction at once: the scalar wave of the Brans-Dicke theory, "the breathing mode",
+which "expands a transverse ring of test particles without changing its shape" (the review, the passage on
+other polarizations).
+
+*Our question of this morning* (does a link read what passes through it or the total that stands): her
+"that is the field" is read by us as the total that stands. *Inferred*, hers to confirm; the one-piece look
+is to be built on that reading.
+
+*Done.* `HYPOTHESIS.md`: one clarifying line under her statement of this morning. The story version: two
+suggestions laid in the gravity paragraph for her to accept or reject, nothing saved ("wave" to "field" in
+the three places where it means what stands; one new sentence, "When the mass changes, the change travels
+outward as a wave, a different stretching, at the speed of light.").
+
+## 24 December 2026, later still: the journal named (hers, chat)
+
+> EPJ Plus is the journal you mean it has dead links to explain the details to the author
+
+**Ours** (rule 21). Noted: the journal is EPJ Plus. We could not open its pages either: the publisher's
+journal pages answered "service unavailable" to three tries, and the journal's own site refuses automated
+readers. Two addresses turned up by a search today, for her to try in a browser (neither opened by us):
+`link.springer.com/journal/13360/submission-guidelines` (the publisher's submission guidelines) and
+`www.epj.org/images/stories/instructions/instructions_epjplus.pdf` (the journal's instructions for authors
+as a PDF; the search dates it about six years old). From search results only, not from opened pages: the
+publisher's LaTeX template is recommended and Word is accepted; the source and a PDF are sent together; a
+large language model cannot be an author, and its use is to be documented in the Methods section (routine
+copy editing aside). Not found today: the rule on a paper already public as a preprint, and where exactly
+the subscription route is chosen.
+
+## 24 December 2026, afternoon: "can you use this information to define the math for the cohesive story that fits?" (hers, chat)
+
+She pasted back our three paragraphs of the entry above (the measurement that stops the plain rule as the
+wave's rule; "when the mass changes that forms the wave" as a theory's structure; the nearest published
+models) and wrote:
+
+> can you use this information to define the math for the cohesive story that fits?
+
+Read by us as: write down, in her objects, the rule that gives all of these at once: a standing field round
+a still mass that changes lengths and clocks in net and falls as 1 over the distance; a pull that falls as
+1 over the distance squared; a change that travels at light's speed; a traveling wave of the
+stretch-one-way, squeeze-the-other kind and no all-directions wave; nothing given off by a round mass that
+only swells; a still mass that loses nothing.
+
+**Ours** (the look was written with its expectations and run after the lines above:
+`sandbox/field_and_wave_math_look.py`, nine expectations, all held, only our algebra at risk; the full
+statement is section 7 of `docs/design/numbers_on_links_brief_2026-12-23.md`, its one home).
+
+*The answer.* Yes. One published rule gives every item on the list at once: Einstein's rule for weak
+gravity (1916, 1918). Written in her objects it needs ten numbers at a point: the six face-diagonal lengths
+(hers already, "six at a point"), one clock, and three numbers for how much quicker a link is to cross one
+way than the other. All ten obey one wave rule at light's speed, each fed by its own source, and the
+source's energy and momentum are neither made nor lost.
+
+*What checks out.*
+- Her six face-diagonal lengths are exactly the right carrier: six lengths are one stretch table, no more
+  and no less (cube edges hold 3 of the six, body diagonals 4, the 12 box diagonals six with six to spare).
+- The six split into one number for "every direction alike" (her field) and five for "one way longer,
+  another shorter" (the kind of the measured wave).
+- Her field, her "both", the pull as 1 over the distance squared, light bent twice, a change traveling at
+  light's speed, a still mass losing nothing, and a round swelling giving off nothing all follow.
+- The condition that energy is not made or lost, which we raised this morning as a difficulty, is what
+  removes the all-directions wave: with it, only the two stretch-and-squeeze patterns can be read (to
+  8e-16 in 1,000 trials); without it, an all-directions wave appears.
+
+*What does not, or is not there.*
+- It is adopted, not derived: nothing says why a collapse would feed the numbers this way.
+- It is not a rule on the web: no lossless rule is known to us that carries the six lengths at one speed in
+  every direction on her diagonals.
+- In it nothing flows out of a still mass (a theory's structure; her release gives the same standing
+  numbers).
+- The arithmetic owed since this morning, done: if only an all-directions number traveled by the plain
+  rule, two equal masses in orbit would send an all-directions wave of sin^2(i)/(1 + cos^2(i)) of the
+  published wave: none face-on, a third at 45 degrees, equal edge-on. Whether a mixture of that size is
+  ruled out by measurement was not looked up.
+
+*Nearest published.* It is the published model: linearized general relativity. For lengths of links as the
+carrier of the stretch table: Regge's calculus (read 23 December) and the two D4 preprints (read
+23 December).
+
+*Asked of her once* (the brief's questions 8 to 10): whether the flow of energy and the pushes inside matter
+feed the field along with the amount of energy; whether a link is longer and a clock slower by one and the
+same share (her "both", read by us as yes); whether a link near a moving mass may be quicker to cross one
+way than the other.
+
+## 24 December 2026, afternoon, later: her answers to the three questions; "can you redo the work using box diagonals?" (hers, chat)
+
+> (23 December 2026: by her decision light's lane is the box diagonals; this code is unchanged and still
+> puts light on the body diagonals.)* -> can you redo the work using box diagonals?
+>
+> yes commit and push our decisions
+>
+> Three questions the math needs from your picture
+> Does the flow of energy, and the pushing inside matter, feed the field along with the amount of energy?
+> Those two are what make a wave of the stretch-and-squeeze kind. -> if that is what makes sense with the
+> other constraints. i think it is the matter's vibration that feeds / maintains the standing field.
+> Near a still mass, is a link longer and a clock slower by the same share? I read your "both" as yes. yes
+> if this matches observations.
+> Near a moving mass, may a link be quicker to cross one way than the other? i don't know what do
+> observations say
+
+(The line in brackets is from `TOY.md`, the code map's row for `u1.py` and `diagonals.py`; the three
+questions are ours, quoted back; her words are after each arrow and at the end of the second and third.)
+
+Read by us as: (1) a request to rebuild, for the box diagonals, what `graphity.diagonals` does for the body
+diagonals; (2) her word to commit and push; (3) on what feeds the field: yes to the flow of energy and the
+pushes inside matter if the other constraints need it, and an idea of hers, that the matter's vibration is
+what feeds and maintains the standing field; (4) the same share for a link's length and a clock: yes, if it
+matches observations; (5) one way against the other near a moving mass: a question to us, what do
+observations say.
+
+**Ours.**
+
+*"can you redo the work using box diagonals?"* Done, like for like: `src/graphity/box_diagonals.py` with
+`tests/test_box_diagonals.py` (nine tests, all pass, the old module's four beside them). The old module,
+`graphity.diagonals`, is kept unchanged because registered results were made with it.
+- *What it holds.* The 24 box-diagonal steps (every arrangement of 1, 1, 2 with signs). Exact, tested: a step
+  joins two points of one color; the steps reach every point of that color and none of the other; three of
+  them, a third of a turn apart, add to (4, 4, 4). A step crosses a box of two cubes; its length is derived
+  from those cubes' edges by geometry, root 6 when flat, with no new constant. The light reader is the
+  shortest path in ticks over the steps, a tick for each unit of length; checked against networkx on a random
+  field.
+- *What changes from the body lane (exact).* In flat space the reader's light goes at 0.8165 of a link a
+  tick along a cube edge, 0.8660 along a face diagonal, 0.9428 along a body diagonal and 1 along a box
+  diagonal. On the body lane the same reader gives 0.5774 along a cube edge and 1 along a body diagonal. So
+  the reader's light is uneven by direction on both lanes, and less so on hers (18 % against 42 %). This is
+  a ray that can only zigzag; the wave rules of 23 December are the other picture.
+- *A first comparison* (`sandbox/box_lane_delay_look.py`; LOG): for the same stretched links, light along a
+  cube edge is delayed by a larger share on the box lane. With only the links along the path longer: twice
+  the share (held, 1.9997). With every link longer alike: the same share (held). Past the relaxed halo of
+  the old tests: 3.6 to 6.1 times, where we guessed between 1 and 3 (failed; why was not found).
+- *What it does not settle, said in the module's header.* Its lengths are still derived from the cube
+  edges, and a longer diagonal still takes longer: the old module's two rules, kept so the redo is like for
+  like. Her words of 22 December (only the diagonals count) and of 23 December (the diagonal's length does
+  not matter) point elsewhere; a reader fed by her six face-diagonal lengths is the next step once that
+  rule is hers. Nothing registered was rerun: T85 and the other light results stand as made, on the body
+  lane; rerunning any of them on the box lane needs a registration first (rule 4).
+
+*Her three answers* (rule 21; the one home is the end of section 7 of the brief).
+- *The same share for a link and a clock: "yes if this matches observations."* It matches. Light's delay
+  past the Sun, timed with the Cassini spacecraft, agrees with the equal-shares value to a thousandth of a
+  percent (read today in full text: C. M. Will, "The Confrontation between General Relativity and
+  Experiment", arXiv:1403.7377). Now in `HYPOTHESIS.md` as hers.
+- *"what do observations say"* on a link quicker one way than the other near a moving mass: yes. Gravity
+  Probe B measured the dragging of space round the spinning Earth, in agreement with Einstein's rule "with a
+  precision of ... 20 percent for the frame-dragging effect" (the same review). Measured, and small.
+- *"i think it is the matter's vibration that feeds / maintains the standing field."* What checks out: it
+  has a home in the structure of 23 December, where a thing at rest still beats and its energy at rest is
+  that beat, so her sentence reads "a thing feeds the field in proportion to its beat"; and it is in step
+  with published physics, where every kind of energy gravitates and most of the mass of ordinary matter is
+  the energy of motion inside its protons and neutrons (general knowledge, to verify). What does not (a
+  theory's structure, not a measurement): in the published rule a standing field needs no upkeep. Nothing
+  was run for it; the look that would test it is the one-piece chain of this morning with the release set
+  by the mover's own beat.
+
+*Committed and pushed at her word* ("yes commit and push our decisions"), after the full suite.
+
+## 24 December 2026, afternoon, later still: "I agree w 10 number math" (hers, chat)
+
+> I agree w 10 number math
+
+Read by us as her decision: the rule of section 7 of `docs/design/numbers_on_links_brief_2026-12-23.md` is
+taken as the math of her picture for weak gravity: ten numbers at a point (her six face-diagonal lengths,
+one clock, three one-way numbers), all obeying one wave rule at light's speed, each fed by its source, with
+the source's energy and momentum neither made nor lost.
+
+**Ours.** Recorded as her decision in `HYPOTHESIS.md`, with what kind each part is: the rule is published
+(Einstein's, for weak gravity), written in her objects by us, taken by her; it is not derived from her
+collapse. The brief's section 7 is its one home, and the brief's definitions box has it as D9.
+- *One check run before recording* (`sandbox/field_and_wave_math_look.py run2`; LOG): `WITHDRAWN.md`,
+  section 5, sets aside one number on each point as gravity's carrier, and the math speaks of a clock's
+  number "at a point". Held: the clock's number needs no home at a point. Each face diagonal's length and
+  its two crossing times give back all ten, and the clock's share is the part of the crossing time that all
+  six links through a point have in common. Not shown: that a rule on the web keeps the six copies equal.
+- *What follows for two earlier lines of hers, ours, hers to confirm.* From far away a longer link takes
+  longer to cross (her working rule of 23 December; the measured delay). On the spot light's speed is the
+  same everywhere (her "the only true speed is light speed"). In this math both hold.
+- *What stays open, unchanged by her agreement:* a rule on the web that carries the ten at one speed in
+  every direction; why a collapse feeds them; which way the net length goes near a mass (the state page's
+  item 24); her steady release beside a field that, in this math, stands without upkeep.

@@ -163,13 +163,56 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   lengths, its size falls as 1 over the distance and its energy through a unit of area as 1 over the
   distance squared. Corrected: it stretches one way and squeezes the other with the area kept, so it
   carries no length in net; our "published physics" for "a wave that carries space length" said too much.
+- **Wave said, field meant** (hers, 24 December, later still; notebook, with the answer; `HYPOTHESIS.md`).
+  What stands round a mass is a field (squeezed at the center, stretched outward in every direction); a
+  wave is the change that travels when the mass changes, "a different stretching". This removes our
+  objection of the morning from the field. Read in full the same day (arXiv:1709.09660): the detected
+  wave GW170814 favors the stretch-and-squeeze kind over the all-directions kind by more than 1000, all
+  of one against all of the other. In the plain rule a change travels as the all-directions kind, so the
+  plain rule is not the wave's rule; what makes the wave's stretching different is not in her picture
+  yet. Our reading, inferred: a link reads the total that stands. Next: the one-piece look on that
+  reading. Two suggestions wait for her in the story version ("wave" to "field"; one new sentence).
+- **The math for the field and the wave** (hers, 24 December, afternoon: "can you use this information to
+  define the math for the cohesive story that fits?"; notebook; the one home is section 7 of
+  `docs/design/numbers_on_links_brief_2026-12-23.md`; `sandbox/field_and_wave_math_look.py`, nine
+  expectations, all held, only our algebra at risk; LOG). Ours, a proposal: Einstein's rule for weak
+  gravity in her objects, ten numbers at a point (her six face-diagonal lengths, one clock, three one-way
+  numbers). Exact: six face-diagonal lengths are one stretch table; with a source that conserves energy
+  and momentum only the two stretch-and-squeeze patterns can be read, and a round swelling gives nothing.
+  Not given: a rule on the web that carries it; any derivation from the collapse. Three questions asked of
+  her once (the brief's 8 to 10); answered the same day (below).
+- **Light on the box diagonals, in `src/`** (hers, 24 December: "can you redo the work using box
+  diagonals?"; notebook). `src/graphity/box_diagonals.py`, `tests/test_box_diagonals.py` (nine tests);
+  the code map in `TOY.md`. The like-for-like redo of `graphity.diagonals`, which is kept. Exact: the
+  reader's flat-space speed is 0.8165 to 1 of a link a tick by direction (the body lane: 0.5774 to 1).
+  A first comparison (`sandbox/box_lane_delay_look.py`; LOG): the box lane's delay share is twice the body
+  lane's for links stretched along the path, equal for links stretched alike, and 3.6 to 6.1 times past
+  the old tests' halo (our guess of 1 to 3 failed). Not done: no registered light result was rerun on
+  the new lane (each needs a registration first); the lengths are still derived from the cube edges.
+- **Her answers to the brief's questions 8 to 10** (hers, 24 December; notebook; `HYPOTHESIS.md`; the end
+  of the brief's section 7). A link longer and a clock slower by the same share: "yes if this matches
+  observations", and it does (Cassini, a thousandth of a percent; arXiv:1403.7377, read). What feeds the
+  field: "the matter's vibration", hers; the flow of energy and the pushes inside matter "if that is what
+  makes sense with the other constraints". One way against the other near a moving mass: she asked what
+  observations say; they say yes (Gravity Probe B, 20 percent; the same review).
+- **The ten-number math is hers** (24 December: "I agree w 10 number math"; notebook; `HYPOTHESIS.md`;
+  the brief's D9 and section 7). Published (Einstein's rule for weak gravity), written in her objects,
+  taken, not derived. Run before recording: all ten are read from the links through a point, so no
+  number is kept at a point (LOG). Next, in order: a rule on the web that carries the six lengths at one
+  speed in every direction (the squeeze candidate is the nearest thing built); the one-piece look with
+  the release set by a mover's beat (her "the matter's vibration").
+- **Committed and pushed again at her word** ("yes commit and push our decisions"), to the open pull
+  request 6, after the full suite (1536 passed, 74 skipped, 1 xfailed). The day has more than three
+  decisions, so a fresh reader's audit is owed (rule 22); it was started before this commit and its
+  findings are not in it.
 - **The preprint of paper 1, with its link** (hers, 24 December): https://zenodo.org/records/24310341,
   doi:10.5281/zenodo.24310341, published 17 November 2026, three files. On 24 December: 36 views, 32
   downloads, robots already left out by Zenodo's rule. Her questions on the counts are answered in the
   notebook. `README.md` names it.
 - **Her plan for paper 1** (hers, 24 December: "i think i should submit as is to the journal that reads it
-  for free even if it takes time i can keep working on finding a reader"). Read by us as EPJ Plus; which
-  journal is asked of her once. To verify on the journal's own pages before sending: that the subscription
+  for free even if it takes time i can keep working on finding a reader"). EPJ Plus, confirmed by her the
+  same day; she finds dead links on its pages for authors, and we could not open them either (notebook,
+  with two addresses to try). To verify on the journal's own pages before sending: that the subscription
   route charges nothing, its rule on a paper already public as a preprint, its rule on declaring AI
   drafting. Owed by us first if the paper quotes T60: the red-team pass (`RESULTS.md`).
 - **Committed and pushed at her word of the day, and a pull request opened for the branch**

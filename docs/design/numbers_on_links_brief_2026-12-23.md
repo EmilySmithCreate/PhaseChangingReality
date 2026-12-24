@@ -40,6 +40,7 @@ or along it.
 | D6 | Near a mass a mover's beat at rest falls as the square root of light's slowness there. Where a place is slow because its links take longer, that is a back-turn growing as the square root of the slowness (times the link's length, if the link is also longer). Where it is slow because of a number held at the point (the published way, used in the closing run), it is a back-turn falling as the square root of the slowness. | ours, **chosen so that light's lateness is twice the clock's slowness**; no reason behind it yet | K1 to K4 (line), Z2b, Z4, C2b, run |
 | D7 | The level at a point is the running total of everything that has arrived there. A link's slowness follows the level. | ours, a candidate; the first half is run (R2), the second is not built | R2, R3, R4 run; the loop from level to slowness: not run |
 | D8 | A mass adds the same amount to every number leaving its point, every tick. | hers in idea (the steady release); the form is ours | R2, run; "the amount is set by the mass": not built |
+| D9 | For weak gravity, ten numbers at a point, all read from the links through it: the six face-diagonal lengths; the clock's share (the part of a link's crossing time, over its length's, that all six links share); three one-way numbers (the part that differs between a link's two directions). All ten obey one wave rule at light's speed, each fed by its source; the source's energy and momentum are neither made nor lost (section 7). | published (Einstein's rule for weak gravity, 1916 and 1918), written in her objects by us; taken by her on 24 December ("I agree w 10 number math") | the relations: `field_and_wave_math_look.py`, run (ten expectations, algebra only); a rule on the web that carries the ten at one speed in every direction: not built |
 
 ## 1. What was found (all on 23 December 2026; numbers in `sandbox/LOG.md`)
 
@@ -362,3 +363,129 @@ this node on the 24 box steps, or a network with links longer near a mass that g
   arrows' mover as a packet, a way to make the arrows' light slow at a place, the fall and light's bend
   there, and a steady release made of arrows.
 - A second reading of the 1997 paper's body by a fresh reader, and its sequel on spin.
+
+## 7. The field and the wave: the math in her objects (24 December 2026; written by us as a proposal, taken by her the same day: "I agree w 10 number math")
+
+**Why this section.** Hers, 24 December: what stands round a mass is a *field*; a *wave* is the change that
+travels when the mass changes, "a different stretching, traveling at light speed"; and "can you use this
+information to define the math for the cohesive story that fits?" What follows is **Einstein's rule for weak
+gravity (published, 1916 and 1918), written in her objects**. It is not derived from her collapse. It is the
+one published rule that gives every item on her list at once, and each relation below was checked by number
+the same day (`sandbox/field_and_wave_math_look.py`, nine expectations, all held; only our algebra was at
+risk). Units with G = c = 1 unless written out.
+
+**The numbers at a point: ten.**
+
+| What | How many | In her objects | Fed by |
+|---|---|---|---|
+| lengths | 6 | the share by which each of the six face diagonals through the point is longer (hers, 23 December: "six at a point") | pushes and pulls inside matter, and the rule below |
+| clock | 1 | the share by which every clock at the point is slow | the amount of energy |
+| one-way | 3 | how much quicker a link is to cross one way than the other | a flow of energy (a moving mass) |
+
+- *Exact (G1, G2):* six face-diagonal lengths are exactly one "stretch table" (a symmetric table of 3 by 3,
+  six entries; the published strain or metric). Cube edges can hold only 3 of the six, body diagonals 4; the
+  12 box diagonals hold six with six to spare. The share by which a link along direction n is longer is half
+  of h_ij n_i n_j.
+- *Exact (G3):* the six split into **one and five**. The one is their sum: every direction longer alike (the
+  *swell*). The five are differences: longer one way, shorter another, no change in sum (the *shape*).
+- A link's crossing time, by the same published rule: longer by its own length share, plus the clock share,
+  plus or minus the one-way number along it. This is the "two numbers on a link" of section 1 (how long; how
+  slow), with the one-way part added.
+
+**The rule.** Each of the ten obeys the same wave rule at light's speed, fed by its source:
+`(second rate of change in time) - (the sum of second rates of change in space) = 16 pi G / c^4 times the source`
+(for the "trace-turned" numbers; the published linearized Einstein equation in the Lorenz gauge). And one
+condition: **the source's energy and momentum are neither made nor lost.**
+
+**What follows (all published; the ones marked run were checked by number today).**
+
+1. *The field of a still mass.* The clock is slow by the share u = G M / (c^2 d), and all six lengths are
+   longer by the same u: the swell alone, no shape, falling as 1 over the distance. This is her "both"
+   (longer and slower by the same share) and her "stretches outward in all directions".
+2. *The pull.* A thing falls at c^2 times the slope of u: G M / d^2, 1 over the distance squared.
+3. *Light's bending.* Half from the clock share and half from the length share: twice the clock's part
+   alone, the measured amount (the record's "kinks of twice", 23 December).
+4. *A change travels at light's speed*, because every one of the ten obeys the one wave rule (hers,
+   23 December: "that travels at the speed of light").
+5. *The wave.* Far from a source whose arrangement changes, the six lengths carry 2 G / (c^4 d) times the
+   second rate of change of the source's mass moment (read 24 December: arXiv:0903.0338, its equation `hjk`).
+   **Run (W1):** of everything that travels, what a free-floating thing can read is exactly two patterns,
+   both of the shape kind and both across the direction of travel: the published "plus" and "cross". On the
+   six diagonals, for a wave along z: plus reads 0, 0, +1/4, +1/4, -1/4, -1/4; cross reads +1/2, -1/2, 0, 0,
+   0, 0. No swell can be read, though the swell numbers travel too.
+6. *Why no all-directions wave: conservation.* **Run (W1, W3):** the readable swell cancels exactly when the
+   source conserves energy and momentum, and does not cancel when it does not. So our objection of the
+   morning ("an amount of mass cannot change without the energy going somewhere") is not a difficulty for
+   her picture: it is the very condition that removes the wave the measurement disfavors.
+7. *A round mass that only swells or shrinks gives off nothing readable.* **Run (W2).**
+8. *A still mass loses nothing.* The energy a wave carries goes as the square of the rate of change of its
+   numbers (read 24 December: the same review, its equation `flux`); a standing field has no rate of change.
+
+**In her words.** The *field* is items 1 to 3: numbers that stand. *Dark light* standing round a mass is
+those numbers. *The dark photon\*, gravity's wave*, is the two readable patterns of item 5 (the published
+graviton also has two, general knowledge, to verify; hers, 23 December: "I think these may be the same
+thing").
+
+**What the plain rule gets wrong, with the arithmetic (run, P1; ours, by hand).** One number on a link can
+only swell. If that alone traveled, fed by the amount of mass, two equal masses in a round orbit would send
+an all-directions wave of sin^2(i) / (1 + cos^2(i)) of the published plus wave in size (i the orbit's tilt to
+the line of sight): none seen face-on, a third at 45 degrees, equal seen edge-on. Against a measurement:
+GW170814 favors all-shape over all-swell by more than 1000 (read 24 December; all of one against all of the
+other, so a mixture of this size is not ruled out by that sentence; the arithmetic for mixtures is not done).
+
+**What this section does not give (as prominent as the above).**
+- *No rule on the web.* These are the numbers a rule must carry and the relations it must keep. No lossless
+  rule is known to us that carries the six lengths at one speed in every direction on her diagonals. The
+  squeeze candidate of section 3 (face steps with the long edge of the box at weight 0.5766) carries the
+  five shape numbers; it is one knob tuned after the fact and unaudited.
+- *No derivation from the collapse.* Nothing here says why a cube's worth of space collapsing would feed the
+  ten numbers this way. The math is adopted, not earned.
+- *The steady release.* In this rule nothing flows out of a still mass; the field stands. Her release gives
+  the same standing numbers in the plain rule (`network_release_look.py`): a theory's structure, either way.
+- *Which way the net length goes near a mass* (the state page's item 24) is untouched.
+- *Weak gravity only.* Near a black hole the published rule is no longer this simple one.
+
+**For her decision (asked here once; numbered on from section 5).**
+
+8. *The source.* Is what feeds the field everything that has energy (hers already: "Any kind of energy does
+   this, in proportion to how much there is"), and with it the flow of energy and the pushes and pulls inside
+   matter? The math needs all three; the last two are what make a wave of the shape kind.
+9. *The same share.* Near a still mass, is a link longer and a clock slower by one and the same share? (Her
+   "both" of 23 December, read by us as yes.) The measured bending of light needs it.
+10. *One way and the other.* Near a moving mass, may a link be quicker to cross one way than the other? The
+    math has three such numbers; nothing in her picture has asked for them yet.
+
+**Her answers (24 December 2026, the same afternoon), and what observations say.**
+
+- *Question 8.* Hers: "if that is what makes sense with the other constraints. i think it is the matter's
+  vibration that feeds / maintains the standing field." Ours: the first half is a yes on a condition, and the
+  condition holds inside this rule (items 5 and 6 need all three sources). The second half is an idea of
+  hers and it has a home here: in the structure of section 1 a thing at rest still beats, its beat is its
+  clock, and its energy at rest is that beat; so "the matter's vibration feeds the field" reads as "a thing
+  feeds the field in proportion to its beat". Published and in step with it (general knowledge, to verify):
+  every kind of energy gravitates, and most of the mass of ordinary matter is the energy of motion inside
+  its protons and neutrons, not the rest mass of their parts. Not in step (a theory's structure): in the
+  published rule a standing field needs no upkeep; nothing "maintains" it.
+- *Question 9.* Hers: "yes if this matches observations." It does: light's delay past the Sun, timed with
+  the Cassini spacecraft, agrees with the equal-shares value to a thousandth of a percent (read 24 December:
+  C. M. Will, "The Confrontation between General Relativity and Experiment", arXiv:1403.7377, the caption
+  of its figure of the measurements of (1 + gamma)/2). In `HYPOTHESIS.md` as hers.
+- *Question 10.* Hers: "i don't know what do observations say". They say yes: near a spinning mass space is
+  dragged round, so a path one way round is quicker than the other way. Gravity Probe B, four gyroscopes
+  in orbit round the Earth, measured it "in agreement with general relativity, with a precision of ... 20
+  percent for the frame-dragging effect" (the same review, read 24 December). So the three one-way numbers
+  are measured, and small. Whether her picture takes them is hers to say; nothing in it forbids them.
+
+**Taken by her, 24 December 2026:** "I agree w 10 number math". Definition D9 at the head of this page;
+`HYPOTHESIS.md` has the line. **Exact, run the same hour (L1):** the ten need no number kept at a point. Each
+face diagonal has a length share and two crossing-time shares, one each way, 18 link numbers in all; from
+them the six lengths, the clock's share (the same on all six links) and the three one-way numbers all come
+back, to rounding. So the line of `WITHDRAWN.md`, section 5, against one number on each point is not
+touched. What a rule on the web must then do, and no look has shown: keep the six copies of the clock's
+share equal.
+
+**What follows for two of her earlier lines (ours; hers to confirm).** Seen from far away, a longer link
+takes longer to cross, by its length's share and the clock's: her working rule of 23 December, and the
+measured delay of light past the Sun. Measured on the spot, with the rulers and clocks that are there,
+light's speed comes out the same everywhere: her "the only true speed is light speed and light goes that
+speed everywhere". In this math both hold; they are the same fact read from two places.
