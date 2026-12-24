@@ -379,6 +379,23 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   clock's share, not twice). Owed, cheapest first: the falloff with distance (the share must go as one
   over the distance, which a spreading ripple's square does not); the six lengths from ropes in several
   directions; the wiring with nodes closer. The night's work is unaudited. Committed and pushed at her word ("commit and push", 24 December, night); the full suite before it: 1,539 passed, 74 skipped, 1 expected failure.
+- **T113, the falloff on her web, registered, the laptop sizes read, the two largest sizes going to
+  the cloud** (her "proceed with the calculation and a branch to kick off the runs in aws", 24 December,
+  night; `PREREGISTRATION.md` T113, the one home of the numbers; `RESULTS.md`). The first owed item above,
+  as a registered test: a source at one point of the face-diagonal web inside a ball, four simple rules
+  of spreading (`graphity.falloff`, 15 tests). Radii 16 to 48: the plain wave rule fed steadily gives a
+  height that falls as one over the distance and a change that arrives at a fixed speed (by the letter at
+  radius 48; at 24 and 32 there are only three near probes); a walk that turns gets the falloff and is far
+  too slow; the square of the slope of a ripple sent out by a vibration falls as one over the distance
+  *squared*. So, ours and unverified: her stable field with a change at light's speed is what a wave
+  rule's height does, and the swinging-rope share cannot be the square of a ripple the mass sends out
+  (it falls too fast); a reading that might survive, **not yet put to her**: the ropes swing everywhere
+  and a mass changes the size of the swing a little. Our by-hand word for the walks' arrival failed at all
+  eight runs; one look says the ball's edge is most of why (`sandbox/walk_arrival_edge_look.py`, LOG; its
+  third expectation failed, so not closed). **Next, after the commit that holds the held-out numbers:**
+  radii 64 and 96 (96 held out), eight jobs from the archive repository's branch
+  `t113-falloff-2026-12-24`; then fetch and read. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
+  the six lengths, or the wiring near a mass. Unaudited.
 - **The blind outside review, answered** (the report as received:
   `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
   `sandbox/review_checks_look.py`, expectations first, four of four held; LOG). Right on every point we

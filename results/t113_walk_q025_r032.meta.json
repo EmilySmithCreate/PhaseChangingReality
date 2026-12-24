@@ -1,0 +1,61 @@
+{
+  "config": {
+    "name": "t113_walk_q025_r032",
+    "_purpose": "T113 (PREREGISTRATION.md, registered 24 December 2026 before any run): a steady release at one point of the face-diagonal web; how the height falls with distance and how long a change takes to arrive. Radius 96 is the held-out size.",
+    "rule": "walk",
+    "radius": 32,
+    "turn": 0.25,
+    "source": 1.0,
+    "ticks": 338,
+    "probes": [
+      4,
+      6,
+      8,
+      12,
+      16
+    ],
+    "series_every": 1
+  },
+  "package": "0.1.0",
+  "python": "3.12.10",
+  "numpy": "2.0.0",
+  "points_in_ball": 68569,
+  "diffusion_constant_by_hand": 2.333333333333333,
+  "injected": 338.0,
+  "absorbed": 247.85045212534163,
+  "inside": 90.1495478746576,
+  "count_residual": -7.958078640513122e-13,
+  "relative_change_over_last_hundredth": {
+    "4": 2.3337938551564768e-05,
+    "6": 3.809339974601585e-05,
+    "8": 6.0491016221137214e-05,
+    "12": 0.00010000725696735497,
+    "16": 0.0001309462192509198
+  },
+  "git_commit": "af38e302b06772e873706c10dea95651b940c13b",
+  "git_dirty": true,
+  "git_untracked_count": 25,
+  "git_untracked": [
+    "results/ashley-run-outputs-2026-11-07/README.txt",
+    "results/ashley-run-outputs-2026-11-07/coupled_bh_expansion_look_2026-11-07.txt",
+    "results/ashley-run-outputs-2026-11-07/crystal_snap_tilt_look_2026-11-07.txt",
+    "results/ashley-run-outputs-2026-11-07/direction_clues_look_2026-11-07.txt",
+    "results/ashley-run-outputs-2026-11-07/sn_tilt_by_distance_look_2026-11-07.txt",
+    "results/t113_walk_q025_r016.csv",
+    "results/t113_walk_q025_r016.meta.json",
+    "results/t113_walk_q025_r024.csv",
+    "results/t113_walk_q025_r024.meta.json",
+    "results/t113_walk_q100_r016.csv",
+    "results/t113_walk_q100_r016.meta.json",
+    "results/t113_walk_q100_r024.csv",
+    "results/t113_walk_q100_r024.meta.json",
+    "results/t113_wave_steady_r016.csv",
+    "results/t113_wave_steady_r016.meta.json",
+    "results/t113_wave_steady_r024.csv",
+    "results/t113_wave_steady_r024.meta.json",
+    "results/t113_wave_steady_r032.csv",
+    "results/t113_wave_steady_r032.meta.json",
+    "results/t113_wave_vib_r016.csv"
+  ],
+  "seconds": 10.7
+}

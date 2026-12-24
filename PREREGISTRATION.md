@@ -411,3 +411,68 @@ lattice rings behind its front, which may push t_half off a fixed speed at the n
 **What this cannot show.** Neither rule is the toy's energy and neither is her rule. A pass says a rule of
 that kind does both on her web; it says nothing about why a mass would feed it, about the six lengths, or
 about the wiring near a mass.
+
+**Reading of the laptop sizes** (24 December 2026; `results/t113_*_r016.csv`, `_r024`, `_r032`, `_r048`,
+sixteen runs from commit `af38e30`, every setting that was run; the walks' counts balance, released = inside
++ swallowed, to 13 digits). The words are the registered ones, by the letter.
+
+| rule | falloff slope at 16, 24, 32, 48 | word | arrival slope at 16, 24, 32, 48 | word |
+|---|---|---|---|---|
+| walk, turn 1 | -1.045, -1.001, -0.997, -0.996 | ONE OVER DISTANCE at all four | 1.257, 1.342, 1.418, 1.503 | **OTHER** at all four |
+| walk, turn 0.25 | -1.160, -1.113, -1.079, -1.051 | OTHER at 16 and 24, ONE OVER DISTANCE at 32 and 48 | 1.208, 1.502, 1.552, 1.612 | **OTHER** at all four |
+| wave, steady | -1.012, -1.003, -0.993, -0.986 | ONE OVER DISTANCE at all four | not read (one probe), 0.847, 0.847, 0.940 | OTHER at 24 and 32, AT A FIXED SPEED at 48 |
+| wave, vibrating (slope squared) | -2.294, -2.177, -2.122, -2.064 | OTHER at 16, LIKE A LAMP at 24, 32, 48 | not read | |
+
+Read beside, not scored: d times the height 0.455, 0.463, 0.467, 0.471 (walk, turn 1; by hand 0.477); 0.0724,
+0.0703, 0.0696, 0.0689 (turn 0.25; 0.0682); 0.1956, 0.1955, 0.1960, 0.1972 (steady wave; 0.199). The steady
+wave's d / t_half 0.80, 0.849, 0.849, 0.858 (0.894): its half-way ticks at distances 4, 6, 8, 12, 16 are 5,
+7, 9, 14, 18, each the first whole tick after d / 0.894. The walks' t_half D / d^2 0.53 to 0.70 (1.10 by
+hand). A walk's change is slow in plain numbers whatever its word: at radius 48 the half-way tick at distance
+16 is 413 (turn 1) and 63 (turn 0.25) against the steady wave's 18.
+
+**Scored against what was written.**
+- *Hers (inferred):* the rule that is hers reads ONE OVER DISTANCE and AT A FIXED SPEED. Of the rules tried,
+  only the steady wave's height reads both, and by the letter only at radius 48 (at 24 and 32 there are three
+  probes, at 4, 6 and 8, and whole ticks put the slope at 0.85). The held-out size decides.
+- *Ours, the steady wave* (both words): held at 48; OTHER on arrival at 24 and 32, the miss we had flagged
+  ("may push t_half off a fixed speed at the nearest probes"), for a plainer reason than the one we gave
+  (whole ticks at three near probes, not ringing).
+- *Ours, the vibrating wave's slope squared* (LIKE A LAMP): held at 24, 32 and 48; OTHER at 16, where there
+  are two distances. The square of a sent-out ripple's slope falls as one over the distance squared.
+- *Ours, the walks' falloff* (ONE OVER DISTANCE): held, with the flagged misses at turn 0.25, radii 16, 24.
+- ***Ours, the walks' arrival (SPREADS SLOWLY): FAILED at all eight.*** Rule 11: previous claim, "a turning
+  walk's half-way time grows as the distance squared" -> failed because, as far as one look goes, of the
+  ball's edge: the registered reading takes half of the *final* height, the swallowing edge lowers the final
+  height by (1 - d / Re), and half of a lower height is reached sooner the nearer the probe is to the edge;
+  we corrected the falloff for the edge and did not think to correct the arrival. The exact test that tells
+  "the edge" from "this walk does not spread like heat": the closed form for heat from a steady point source
+  in a ball with a swallowing edge, compared probe by probe (`sandbox/walk_arrival_edge_look.py`, **run**;
+  LOG). It gives each half-way time at turn 1 within 3.5 % at every probe of every radius, and at turn 0.25
+  within 3 % at the three probes from distance 16 on and by up to 24 % nearer in; its slopes are 1.30, 1.39, 1.45, 1.53 (turn 1) and 1.41, 1.46, 1.50, 1.56
+  (turn 0.25) against the measured rows above. The look's own third expectation, slopes within 0.05 in six
+  of eight runs, **failed** (four of eight; misses of 0.053 to 0.198, the largest at turn 0.25, radius 16),
+  so by the look's letter the second cause is not excluded. -> Replacement, **not promoted**: "the walk's
+  half-way times are heat's in a ball with a swallowing edge, and its registered slope stays below 2 at every
+  size". -> New test: the formula's numbers for radii 64 and 96, written below before those runs.
+
+**The held-out size, radius 96: numbers and ranges, written 24 December 2026 from radii 16 to 48 before the
+cloud runs are submitted** (rule 14; radius 64 runs beside it and is not held out). Each size claim is
+scored at 96 alone: the number inside its range, and the word.
+
+| rule | falloff slope at 96 | word | arrival slope at 96 | word | d times height |
+|---|---|---|---|---|---|
+| walk, turn 1 | -0.995 (-1.010 to -0.985) | ONE OVER DISTANCE | 1.62 (1.58 to 1.67) | OTHER | 0.474 (0.472 to 0.477) |
+| walk, turn 0.25 | -1.026 (-1.040 to -1.015) | ONE OVER DISTANCE | 1.69 (1.62 to 1.76) | not called: the range holds the line at 1.70 between OTHER and SPREADS SLOWLY | 0.0684 (0.0679 to 0.0689) |
+| wave, steady | -0.985 (-1.000 to -0.965) | ONE OVER DISTANCE | 0.960 (0.94 to 0.98) | AT A FIXED SPEED | 0.198 (0.196 to 0.200) |
+| wave, vibrating (slope squared) | -2.03 (-2.07 to -1.99) | LIKE A LAMP | not read | | |
+
+How each was got. Falloff slopes: the trend of the four radii (turn 0.25: its distance from -1 has gone as
+2.5 / R; the steady wave's slope has risen by about 0.016 a doubling of R, which continued would give
+-0.970, and we give it less than that, on no better ground than that d times the height looks to be
+levelling off at its by-hand value; the range holds both; the vibrating wave's distance
+from -2 has more than halved from 24 to 48). Walks' arrival: the look's formula at radius 96 (1.634 at turn
+1, 1.645 at turn 0.25) moved by the measured-minus-formula gap of the largest radii (-0.03 shrinking;
++0.05). Steady wave's arrival: the pattern "the first whole tick after d / 0.894" continued to the two new
+probes (27 at distance 24, 36 at distance 32), with one tick either way on those two; its d / t_half 0.867
+(0.859 to 0.876). The formula's radius-64 numbers, for the record and not scored as a size claim: walks'
+arrival slopes 1.573 and 1.591.
