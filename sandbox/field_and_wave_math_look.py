@@ -22,6 +22,13 @@ objects; nothing here derives it from her collapse):
   * What anything that floats freely can read of a passing wave is the tidal table
         R_ij = 1/2 ( w^2 h_ij + k_i k_j h_00 + w k_i h_0j + w k_j h_0i ).
 
+NOTE, 24 December, after the blind outside review (docs/handoffs/REVIEW_RESPONSE_2026-12-24.md), two
+lines of this header are wrong as written and are left as they were run: (1) her "both" answered which
+of two causes makes a link longer, not "longer AND slower to cross"; her answer to that was "yes if
+this matches observations". (2) The Lorenz condition does not hold "exactly when the source conserves":
+a source that conserves makes the condition's miss a free wave, which stays zero only if it starts zero.
+And the sources' shares, on one scale: clock (E + p)/4, a length (E - p)/4 + T_nn/2, one-way T_0n.
+
 EXPECTATIONS (written before computing):
   G1. Which of her link sets can hold a stretch in every form. The number of independent stretches a set of
       directions can read (rank of the table from the six h_ij to the stretches): cube edges 3, face

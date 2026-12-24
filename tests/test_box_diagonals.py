@@ -150,3 +150,13 @@ def test_a_relaxed_halo_lengthens_box_diagonals_near_curl_for_negative_alpha():
     near = bd.light_ticks(box, (2, 4, 4), (6, 4, 4))
     far = bd.light_ticks(box, (2, 0, 0), (6, 0, 0))
     assert near > far
+
+
+def test_whole_number_input_gives_the_same_lengths_as_decimal_input():
+    # found by the blind outside review of 24 December 2026: the output inherited the input's number type,
+    # so a field of whole numbers gave a flat box diagonal of 2, not root 6
+    assert np.allclose(bd.box_lengths(np.zeros((3, 6, 6, 6), dtype=int)), ROOT6)
+    whole = np.random.default_rng(13).integers(-1, 2, size=(3, 6, 6, 6))
+    assert whole.dtype.kind == "i"
+    assert np.array_equal(bd.box_lengths(whole), bd.box_lengths(whole.astype(float)))
+    assert bd.box_lengths(whole).dtype == np.float64

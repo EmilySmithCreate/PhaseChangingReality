@@ -6927,3 +6927,168 @@ LOG). All of the follow-up that we could check holds.
   has not been pasted here, so there is nothing to file yet. Owed when she pastes it: filed as received, and
   answered claim by claim.
 - *Committed and pushed* at her word, with everything since the audit's corrections.
+
+## 24 December 2026, later still: "please explain my options in detail" (hers, chat)
+
+She quoted the two things we had said were waiting for her and asked:
+
+> "how slow a link is to cross for its length" is one of a link's numbers, and the two suggestions in the
+> story version. -> please explain my options in detail
+
+**Ours: the answer given (rule 21).** No decision of hers is recorded here; these are the options as told.
+
+*What is fixed whichever she chooses (a measurement).* Near a mass two effects of equal size are needed in
+the large: clocks run slow by a share u (general knowledge, to verify), and passing light is late and bent
+by twice what slow clocks alone would give (Cassini, read today). The question is where the second effect
+lives in her web.
+
+*On "how slow a link is to cross for its length":*
+1. *Yes, a number the link holds.* Two numbers a link: its length and its slowness. It is what the
+   ten-number math needs as written; the fall is the difference in slowness between the links on either side.
+   Costs: a rule for the slowness; no reason from her collapse why it equals the length's share near a still
+   mass; twelve crossing-time numbers a point where the math uses four; the reading is provisional (a
+   relabeling leaks, 1.6 % at 16 cube edges). It sits beside her decision "the diagonal's length does not
+   matter or change anything. it moves at the speed of light" and needs her word on how; and it is near
+   `WITHDRAWN.md`, section 5, "A quantity on the points of space as the carrier of a pull ... do not propose
+   a point field" (on links, but nearly the same on all links at a point).
+2. *Yes, but only in net.* No single link holds it; every hop is one tick, as she decided; the slowness is
+   what many links add up to. Her words of 23 December: "in net they form but not at any individual point,
+   as you zoom in closely you lose the wave function". Keeps her decision and touches no withdrawn line; the
+   ten-number math is then the description in the large. Costs: the toy must give both effects from hops
+   alone; the state page's item 24 (the cube move as built leaves the opposite sign) becomes the first
+   problem; and if the wiring never changes and every hop is one tick, nothing can be late, so either the
+   wiring changes near a mass or light is turned back part of the time (ours, unverified).
+3. *No: only a length, and time follows length.* One number a link. Stopped by a measurement as it stands:
+   light's delay and bending come out half the measured (arithmetic of 23 December). It is also the line of
+   `WITHDRAWN.md`, section 5, "A hop taking time in proportion to the diagonal's length (hers, 22 December
+   2026) → superseded by her"; listed because she asked for her options, not proposed.
+4. *Not decided yet.* It stays "ours", a working assumption for runs (the brief's D5), and `HYPOTHESIS.md`
+   does not change.
+Nothing that can be measured tells 1 from 2 at scales of many links (a theory's structure, not a
+measurement). Our recommendation, as ours: 4 for now, with link numbers used in runs as a stand-in, leaning
+to 2 as the reading that keeps her own decision.
+
+*On the two suggestions in the story version (both still waiting, revision 5121):*
+- *First: "wave" to "field", three places in the gravity paragraph.* Accept (it is her own correction, "I was
+  saying wave but meant field"); or reject (a reader who knows physics takes a wave to carry energy away,
+  against "The mass loses nothing by this" in the same paragraph). We missed one: the next paragraph begins
+  "Where that wave is higher", which should change with it.
+- *Second: the new sentence "When the mass changes, the change travels outward as a wave, a different
+  stretching, at the speed of light."* As it is (her words, but too wide in the math she agreed to: a change
+  of amount alone, or steady motion, makes no wave); or reworded, "When masses are shaken, or swing round
+  each other, the change travels outward as a wave ..." (matches the math and the story's own later line
+  about two black holes merging); or rejected (the story then goes from a steady field to "the wave of
+  gravity" with nothing joining them). Our recommendation, as ours: the reworded one.
+
+## 24 December 2026, later still: vibration is the clock; angles bend light; "we can let this idea go"; "part 2 accept" (hers, chat)
+
+Her message, after the options above (clear typing slips corrected, wording hers). Its first line is the path
+of the blind review's report, now saved in the repository:
+
+> C:\Users\emily\Documents\GitHub\PhaseChangingReality\docs\handoffs\REVIEW_REPORT_2026-12-24.md
+>
+> late and bent by twice what slow clocks alone
+>
+> what slows clocks? vibration/quarks moving back and forward and around the box diagonals. vibration is
+> slower on tighter links. vibration is the clock. near mass = tighter links
+>
+> passing light is bent by the angles formed from the box diagonals shrinking. what slows clocks is the
+> length change. it's one directional. light bending is 2 directional, the angle.
+>
+> the diagonal's length does not matter or change anything -> we can let this idea go.
+>
+> No single link holds it. this is true. it takes at least 2 box diagonals to form an angle.
+>
+> part 2 accept.
+
+Read by us as five things, each hers: (1) an idea: a clock is the vibration of quarks back and forth and
+round the box diagonals, slower on tighter links, and links are tighter near a mass; (2) an idea: clock
+slowing is the length change, along one direction, and light's bending is the angle formed between box
+diagonals as they shrink, which takes two directions; (3) a withdrawal: her decision of 23 December, "the
+diagonal's length does not matter or change anything", is let go; (4) a decision on the first question of
+the entry above: no single link holds the second effect, since an angle takes at least two box diagonals;
+(5) a decision on the story version: accept.
+
+Her next message, while the above was being worked on (it names which wording of the story's second
+sentence she takes):
+
+> Accept reworded (my recommendation). "When masses are shaken, or swing round each other, the change
+> travels outward as a wave, a different stretching, at the speed of light." This matches the math and the
+> story's own later line about two black holes merging.
+
+**Ours (rule 21: her ideas answered in the record; the full account is the brief's section 8).**
+
+- *What checks out.* Her split is the published one. Told from clocks that stand still, light's turn past a
+  mass has a part that needs no angle (ticks slower nearer the mass) and a part that is all angle (space
+  curving). And "no single link holds it" is exact: with every link at a point longer by one share there is
+  no angle at all (`sandbox/clock_and_angle_look.py`, B2). A web of triangles with each link longer by the
+  share u shows the angle part directly: the corners that go missing round each point add up, over the far
+  side of the light's path, to half the measured turn (B1, to 0.01 %).
+- *What does not.* "Light bending is the angle" by itself is half of the measured bending; the clock's
+  slope is the other half (a measurement, with the arithmetic done: A1, A2). And the sign: with links
+  shorter near a mass at the same count as far away, the angles turn light away and cancel the clock's
+  half, so light would not bend (B3, A3). What is seen needs more room along the way in near a mass. "The
+  box diagonals shrinking" fits that only if more of them then lie along the way in (the shrinking-rulers
+  telling); which of the two she means by "tighter" is asked once.
+- *Nearest published.* Regge's calculus (read 23 December): curving of space is the angle missing where
+  pieces of given lengths meet. And the telling of weak gravity in which rulers shrink and clocks slow by
+  one share (Dicke 1957, Puthoff's "polarizable vacuum"; general knowledge, to verify). One number doing
+  both is what those have.
+- *Her withdrawal* is in `WITHDRAWN.md`, section 5, and `HYPOTHESIS.md`. We did not read it as bringing
+  back "a hop takes time in proportion to the diagonal's length"; she did not say so.
+- *Her answer "No single link holds it"* is recorded as hers; that it sets aside the brief's D5 (a second
+  number on a link) is our reading, hers to correct.
+- *The story version* (public; its revision 5121 to 5128): the first suggestion accepted (wave to field,
+  three places); "Where that wave is higher" changed to "field" with it; the second suggestion withdrawn
+  and her chosen sentence written in. One line there still states what she let go ("The length of a step
+  changes nothing: dark light moves at the speed of light, as light does"); a suggestion to cut it to "Dark
+  light moves at the speed of light, as light does" waits in the document for her.
+
+## 24 December 2026, evening: the blind outside review, read and answered (ours)
+
+The report she saved is `docs/handoffs/REVIEW_REPORT_2026-12-24.md`; our answer, claim by claim, is
+`docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`. Four of its calculations were rerun here before anything
+was changed (`sandbox/review_checks_look.py`, four of four held). Earlier entries of this notebook stay as
+typed; these lines of ours in them are now known to be wrong or too strong, by the review's numbering:
+
+- *24 December, "it does not carry length in net"* (review 1.11): "leaves no length behind" said too much.
+  Keeping a ring's area does not stop a lasting change of its lengths, and a lasting change left by a
+  passing burst is published as the gravitational-wave memory effect (the reviewer's source: Favata,
+  arXiv:1003.3486; not opened by us, to verify). This bears on her "carrying the length ... outward".
+- *23 December, the faces combining* (review 1.12): three faces leave one dot for both colors at once in
+  12 of the 20 choices, not 16; the look counted black alone (rerun: V4).
+- *23 December, later entries* (review 1.19, not rechecked line by line by us): the 594-tick comparison was
+  an assumed target, not a measurement; "no contact" does not establish that the wiring is fixed; the line
+  that no arrow fall had been run stands against the arrow-fall look before it; rough mixtures were set
+  aside without a measured limit; counts of diagonals in a block were carried over into statements about
+  which particles are made, which no look modeled.
+- *Her questions the review found unanswered in the record* (rule 21; owed, `STATE.md`): the line-by-line
+  breakdown of the public comment; the updated wording for it; and whether anyone uses "dark light carries
+  space length" as a mechanism, which our answer covered only as a phrase.
+
+## 24 December 2026, evening: "tighter" means more, shorter links; "commit and push" (hers, chat)
+
+We had asked once: by "tighter", more and shorter links along a stretch near a mass, or the same links
+pulled taut? Her answer, quoting the first half of the question back, and her instruction:
+
+> By "tighter", do you mean more, shorter links along a stretch near a mass
+>
+> commit and push
+
+Read by us as: more, shorter links along a stretch near a mass (hers). And her word to commit and push
+everything since the last commit, on the branch `numbers-on-the-links-2026-12-23`.
+
+**Ours.**
+- *What checks out.* This is the telling that gives the measured sign. More, shorter links along the way in
+  is more room along the way in than the way round allows for, which is what light's bending toward a mass
+  needs (`sandbox/clock_and_angle_look.py`, B1 against B3). With the vibration on each link slower by the
+  same share, light that crosses one link a local tick is late by twice the clock's share (by hand, the
+  same look), the measured value. No new run was needed: the look already has both readings.
+- *What does not line up yet* (stated, not asked again). Two earlier lines of hers point the other way:
+  "mass collapses some space cubes" takes links away near a mass, and "the links change length, they
+  stretch to fill the gap" makes the ones left longer; and the cube move as built leaves less room near a
+  mass (the state page's item 24). So the picture now needs a step that says where the extra links near a
+  mass come from. Nothing built makes them.
+- *Nearest published* (general knowledge, to verify): the shrinking-rulers telling of weak gravity, where
+  near a mass every ruler is shorter and every clock slower by one share, so more rulers fit along the
+  way in.

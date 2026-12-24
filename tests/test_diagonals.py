@@ -46,3 +46,13 @@ def test_a_relaxed_halo_lengthens_diagonals_near_curl_for_negative_alpha():
     near = diagonals.light_ticks(diag, (2, 4, 4), (6, 4, 4))
     far = diagonals.light_ticks(diag, (2, 0, 0), (6, 0, 0))
     assert near > far
+
+
+def test_whole_number_input_gives_the_same_lengths_as_decimal_input():
+    # found by the blind outside review of 24 December 2026: the output inherited the input's number type,
+    # so the mean of four whole-number edges was cut down to a whole number
+    whole = np.random.default_rng(13).integers(-1, 2, size=(3,) + DIMS)
+    assert whole.dtype.kind == "i"
+    assert np.array_equal(diagonals.cube_edge_lengths(whole), diagonals.cube_edge_lengths(whole.astype(float)))
+    assert np.array_equal(diagonals.diagonal_lengths(whole), diagonals.diagonal_lengths(whole.astype(float)))
+    assert diagonals.cube_edge_lengths(whole).dtype == np.float64

@@ -116,3 +116,9 @@ three of three held; its line in `sandbox/LOG.md`). We found nothing in the foll
 One note on point 3. The reviewer cites S1's 192 "under exact endpoint agreement". That is the count for the
 reading we had already dropped. T2 shows the same number bears on the reading we kept: it is the number of
 lines of links, and a pattern alternating along a line is invisible at every point either way.
+
+## Later the same day
+
+The blind review's report was saved by the owner as `REVIEW_REPORT_2026-12-24.md` in this folder. It is
+answered claim by claim in `REVIEW_RESPONSE_2026-12-24.md`. The statements above that the report "is not
+written" and "has not been given to us" describe the hour they were written in.

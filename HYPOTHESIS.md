@@ -269,10 +269,10 @@ earlier line of this page disagree, these are later.*
 - **Spreading; near and far.** Diagonal to diagonal with nothing lost; the share of collapse at a distance
   follows the arrow's length (1/d), not the count of dark photons (1/d²). The cube move happens at the mass and
   is the source; further out the effect is fewer new lines of space starting.
-- **The dark photon\*** is massless and as fast as light: a hop takes time in proportion to the diagonal's length. *(The second half superseded by her on 23 December: "the diagonal's length does not matter or change anything. it moves at the speed of light.")*
+- **The dark photon\*** is massless and as fast as light: a hop takes time in proportion to the diagonal's length. *(The second half superseded by her on 23 December: "the diagonal's length does not matter or change anything. it moves at the speed of light."; on 24 December she let that line go in its turn: "The diagonal's length and its travel", below.)*
   It goes straight ahead along a face diagonal while its hand turns a quarter turn a step (4 steps to a full
   turn); light on a body diagonal turns a third of a turn a step (3 steps) *(from 23 December, by her decision,
-  light's steps are box diagonals, three of them winding once round a body diagonal)*. A heavy, slower dark photon (a chat
+  light's steps are box diagonals, three of them winding once round a body diagonal; the lane is her decision, the winding is a path of ours that the steps allow and no rule yet makes light follow: the blind review of 24 December, 1.8)*. A heavy, slower dark photon (a chat
   session of 21 December, not otherwise in this record) is set aside. *\*Differs from published physics, which
   uses "dark photon" for a different, proposed particle (`GLOSSARY.md`). The word stays, by her decision of the
   same day: "I think dark photon is still the right word as it is what a pair of is released when a particles
@@ -313,10 +313,10 @@ earlier line of this page disagree, these are later.*
 - **The dark photon\* is gravity's wave** (hers, 23 December: *"yes the released dark photon\* moves as a
   wave, gravitational wave."*). Two with half curls curving opposite ways cancel, *"(to reexpand cubes?)"*,
   her question mark.
-- **The diagonal's length changes nothing about its travel** (hers, 23 December: *"the diagonal's length does not matter or change anything. it moves at the speed of light."*; *"the arrow
-  is the speed of light"*). The lane is the face diagonals (*"I did mean 'The face diagonals as the traveling
+- **The diagonal's length and its travel** (hers). On 23 December: *"the diagonal's length does not matter or change anything. it moves at the speed of light."*; *"the arrow
+  is the speed of light"*. **Let go by her on 24 December:** *"the diagonal's length does not matter or change anything -> we can let this idea go."* (`WITHDRAWN.md`, section 5). What she gives in its place is "Vibration is the clock", below. She did not say that a hop's time in proportion to its length is restored; that stays a working rule for runs. Still hers: the lane is the face diagonals (*"I did mean 'The face diagonals as the traveling
   lane"*); the drawing was read right (*"yes drawing read right"*); *"it moves outward in every direction"*.
-  How this stands with "Length has no cost, except that time moves slower" above is asked of her.
+  How this stood with "Length has no cost, except that time moves slower" above was asked of her; her letting the line go answers it.
 - **The dark photon\* and the published graviton may be one thing** (hers, 23 December: *"I think these may be
   the same thing."*).
 - **Why clocks run slow near mass, her explanation** (hers, 23 December, asked of us whether it makes sense:
@@ -386,7 +386,7 @@ earlier line of this page disagree, these are later.*
 - **Tabled by her, 23 December:** two opposite half curls cancelling to give cubes back (*"table this for now
   if not helpful"*).
 - **A released dark photon\* takes no energy away** (hers, 23 December: *"it is just the result of mass, a
-  very weak force at distance, but a everpresent source of the stable gravitational force."*).
+  very weak force at distance, but a everpresent source of the stable gravitational force."*). *Ours (the blind review of 24 December, 1.19): beside "the dark photon\* is gravity's wave" above this needs one more word from her. In the ten-number math a standing field takes no energy away and a wave does. Not yet asked.*
 - **What is taken back is the dark matter; the dark light is what moves, and it carries the length
   outward** (hers, 24 December, correcting a sentence of ours in the story version: *"the dark matter is,
   dark light is outcome that moves, carrying the length from the compacted diagonals outward along the
@@ -408,7 +408,7 @@ earlier line of this page disagree, these are later.*
   with the Cassini spacecraft, agrees with the equal-shares
   value to a thousandth of a percent (read 24 December: Will, arXiv:1403.7377, the caption of its figure
   of the measurements of (1 + gamma)/2).
-- **What feeds the standing field is the matter's vibration** (hers, 24 December: *"i think it is the
+- **What feeds the standing field: she thinks the matter's vibration** (hers, 24 December, an idea and not a decision; our headline first dropped her "i think": the blind review, 1.8: *"i think it is the
   matter's vibration that feeds / maintains the standing field."*). On whether the flow of energy and the
   pushes inside matter feed the field as well as the amount of energy: *"if that is what makes sense with
   the other constraints."* Ours: they are needed by the rule of section 7 of
@@ -417,7 +417,7 @@ earlier line of this page disagree, these are later.*
   the other she asked of us (*"i don't know what do observations say"*). The answer, corrected after the
   day's audit, is in the brief's section 7 (her answers, question 10): measured consequences near a
   spinning mass and in orbits; no timing of a link one way against the other that we have read.
-- **The ten-number math** (hers, 24 December: *"I agree w 10 number math"*). For weak gravity the math of
+- **The ten-number math** (hers, 24 December: *"I agree w 10 number math"*). *What she agreed to is the proposal as it stood when she answered; the corrections listed below came after, are ours, were told to her in chat, and are not hers until she says so (the blind review, 1.7).* For weak gravity the math of
   her picture is the rule of section 7 of `docs/design/numbers_on_links_brief_2026-12-23.md`, its one
   home. Ten numbers at a point: the shares by which the six face diagonals through it are longer (hers
   already, "six at a point"); the share by which clocks there are slow; and three numbers for how much
@@ -455,11 +455,43 @@ earlier line of this page disagree, these are later.*
   cross: by its length's share (her working rule of 23 December, half the measured delay) and again by
   the clock's (the other half). Measured on the spot with the rulers and clocks there, light's speed
   is the same everywhere, which is her "the only true speed is light speed and light goes that speed
-  everywhere". Both hold. Her "the diagonal's length does not matter or change anything" is not
-  marked as changed.
+  everywhere". Both hold. Her "the diagonal's length does not matter or change anything" she let go herself
+  later the same day ("The diagonal's length and its travel", above).
+  *Corrected after the blind outside review the same day (`docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`):* the sources' shares were still
+  not on one scale (the clock: a quarter of the energy plus the pushes; a length: a quarter of the energy
+  less the pushes, plus half the push along it; the brief has them); a source that conserves does not by
+  itself keep the side condition, which must also hold at the start; "shaken" is still wider than the
+  math (a round body pulsing in and out sends nothing); and "one number on a link can only swell" was
+  wrong as written (six links with a number each hold the stretch-and-squeeze patterns; one number
+  shared by all the links at a point cannot).
   *Not in it:* a rule on the web that carries the ten; why a collapse would feed them so; whether her
   cube move gives the math's sign for the length near a mass (as built it gives the opposite: the state
   page's item 24); anything beyond weak gravity.
+- **Vibration is the clock; near a mass the links are tighter** (hers, 24 December: *"what slows clocks?
+  vibration/quarks moving back and forward and around the box diagonals. vibration is slower on tighter
+  links. vibration is the clock. near mass = tighter links"*). An idea of hers; no rule on the web yet makes
+  a link tighter near a mass or a vibration slower on it. **"Tighter" means more, shorter links along a stretch near a mass** (hers, 24 December, her answer to
+  our question whether she meant that or the same links pulled taut). Ours: that is the telling that gives
+  the measured sign, more room along the way in than the way round allows for. It does not yet line up
+  with "mass collapses some space cubes" and "they stretch to fill the gap" above, which take links
+  away and lengthen the rest: nothing built says where the extra links near a mass come from (the state
+  page's item 24).
+- **What slows clocks is the length change, one direction; what bends light is the angle, two directions**
+  (hers, 24 December: *"passing light is bent by the angles formed from the box diagonals shrinking. what
+  slows clocks is the length change. it's one directional. light bending is 2 directional, the angle."*).
+  Ours, from a look of the same day (`sandbox/clock_and_angle_look.py`; the brief's section 8 is its home):
+  her split is the published one, with one correction. Told from clocks that stand still, light's turn
+  past a mass has two equal parts. One needs no angle (ticks slower nearer the mass). The other is all
+  angle: where links of different length meet, the corners round a point stop adding to a full turn, and
+  those missing angles add up to half the measured turn (run). So the angle is half of light's bending
+  and the clock's slope is the other half; and the measured sign needs more room along the way in near a
+  mass, not less.
+- **No single link holds the angle** (hers, 24 December, on where the second effect lives: *"No single link
+  holds it. this is true. it takes at least 2 box diagonals to form an angle."*). Exact (the same look):
+  with every link at a point longer by one share there is no angle; only a difference between the lengths
+  round a point makes one. So "how slow a link is to cross for its length" (the brief's D5) is not taken by
+  her as a second number on a link; it stays ours, a stand-in for runs (our reading of her answer, hers to
+  correct).
 - **Energy from the existence of mass** (hers, 23 December; her claim about reality: *"it is that force that
   keeps compacting creating enough energy that a black hole can create enough energy to build the stores,
   many universes of great energy from even a single black hole. that can only happen if energy is created
@@ -779,7 +811,7 @@ earlier line of this page disagree, these are later.*
   halos differ, so ONE α is not yet shown. **Superseded by her decision of 22 December 2026** ("Only the
   diagonals count for anything"): the carrier is no longer the edge lengths. What carries gravity on the face
   diagonals: their own lengths, six at a point (her "yes exactly" of 23 December, above); the rule those
-  lengths follow is not yet defined. `graphity.lengths`,
+  lengths follow in the large is the ten-number math she took on 24 December (above); the step-by-step rule on the web that would produce it is not yet defined. `graphity.lengths`,
   T84 and T100 stand as built and as scored, on edges.
 - **What the lengths lack** (ours, exact and measured): the time half of Einstein's two parts. The toy's own
   clock, each point's count of accepted moves, runs *faster* near a knot (T101), the wrong sign. **Option B**

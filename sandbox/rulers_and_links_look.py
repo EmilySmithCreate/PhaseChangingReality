@@ -20,6 +20,11 @@ EXPECTATIONS, written before computing:
   R2. So counted in links, the way round at r links out is 4r, 3r, 5r, where the way in is r in all three: with
       the wedge out there is a third more way in than the way round allows for (4/3), with the wedge in a fifth
       less (4/5).
+
+NOTE, 24 December, after the blind outside review (its 1.16): R1 counts the points at r links out. They
+are all one color, so no link joins one to the next. "The way round" in R2 is that count taken as a
+length, a convention; no path round was walked. Going round by links takes two hops between neighbors
+on the ring, or another stated rule.
 """
 import sys
 from pathlib import Path

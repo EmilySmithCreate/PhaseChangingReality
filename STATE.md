@@ -144,7 +144,7 @@ the speed of a change in the lengths; (5) a reader for paper 1.
 - **The public story version is brought up to her decisions of 23 December**, at her word ("yes update to
   12/23 insights and hypothesis"); edited directly, its revision 5105 to 5114. Changed: light's lane (box
   diagonals, three steps winding once round a cube's long diagonal; one turn about 6.9 link lengths against
-  dark light's 5.7); a step's length changes nothing about the speed; dark light is gravity's wave; her
+  dark light's 5.7; *both figures are the advance along the axis in one full turn, in cube edges, 4 root 3 against 4 root 2; light's three steps travel 3 root 6 = 7.35 to make it. Stated after the blind review, 1.8*); a step's length changes nothing about the speed; dark light is gravity's wave; her
   correction of the day (below); a note that published physics uses "dark photon", and one paper "dark
   light", for a different, proposed particle; its date. Not changed: anything from the branch's sandbox
   work (candidates of ours, not decisions of hers). The status page (the private web page) was not touched.
@@ -293,12 +293,67 @@ the speed of a change in the lengths; (5) a reader for paper 1.
      of places: 192 of 1,536 patterns of link lengths read as nothing at every point.
   3. *Its relabeling that changes nine of the ten* is reproduced exactly and recorded in the brief.
   4. *The blind review and the full suite are done, the reviewer says* (the suite: 1,537 passed, 74
-     skipped, 1 expected failure, as ours). **The blind review's report has not been given to this
-     session and is not in the repository.** Owed: to file it as received as
-     `docs/handoffs/REVIEW_REPORT_2026-12-24.md` when she pastes it, and to answer it claim by claim
-     (the convention of 23 December).
+     skipped, 1 expected failure, as ours). The blind review's report was saved by her later the same day as
+     `docs/handoffs/REVIEW_REPORT_2026-12-24.md` and is answered claim by claim in
+     `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md` (the bullet after next).
   Committed and pushed at her word with everything since the audit's corrections. Records and one
   sandbox look only; nothing under `src/` or `tests/` changed since the full suite passed (1,537).
+- **Her answers of the evening** (hers, 24 December; notebook first; the brief's new section 8 is their
+  home; `HYPOTHESIS.md`, `WITHDRAWN.md` section 5).
+  1. *Let go by her:* "the diagonal's length does not matter or change anything -> we can let this idea
+     go." Time in proportion to length is not thereby restored as a decision.
+  2. *Her ideas:* "vibration is the clock ... vibration is slower on tighter links ... near mass =
+     tighter links"; "what slows clocks is the length change. it's one directional. light bending is 2
+     directional, the angle."
+  3. *Her answer on where the second effect lives:* "No single link holds it. this is true. it takes at
+     least 2 box diagonals to form an angle." So the brief's D5 (a second number on a link) is not taken
+     by her.
+  4. *The story version:* "part 2 accept", then "Accept reworded". Applied to the public story version
+     (its revision 5121 to 5128): "wave" to "field" in the three places of the gravity paragraph and in
+     "Where that field is higher" after it; the new sentence "When masses are shaken, or swing round each
+     other, the change travels outward as a wave, a different stretching, at the speed of light." One
+     sentence there now states the line she let go ("The length of a step changes nothing"); a
+     suggestion to drop those words waits for her in the document.
+  A look the same evening (`sandbox/clock_and_angle_look.py`, expectations first, six of six held, two
+  of them identities; LOG): her split of light's bending into a clock part and an angle part is the
+  published one; the angles where links of different length meet add up to half the measured turn and
+  the clock's slope gives the other half; no single link holds an angle (exact); with links shorter
+  near a mass at the same count light would not bend at all, so the measured sign needs more room along
+  the way in. Asked of her once: by "tighter", more and shorter links, or the same links pulled taut?
+  **Her answer the same evening: more, shorter links along a stretch near a mass** (notebook;
+  `HYPOTHESIS.md`). That is the telling with the measured sign. Not lining up with it yet: her collapse
+  takes cubes away near a mass and the links left "stretch to fill the gap" (fewer and longer), and
+  the cube move as built leaves less room near a mass (item 24 of "Not lining up"). Owed: a step that
+  says where the extra links near a mass come from.
+- **The blind outside review, answered** (the report as received:
+  `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
+  `sandbox/review_checks_look.py`, expectations first, four of four held; LOG). Right on every point we
+  could check; one misreading (the two lengths of a turn). What changed:
+  1. *A defect in `src/`, fixed.* A field of whole numbers gave a flat box diagonal of 2, not 2.449 (the
+     output took the input's number type). `diagonals.py`, `box_diagonals.py`; one new test each,
+     failing before the fix.
+  2. *The squeeze weight has an equation.* 0.5766172371 is the positive root of
+     (3 root 2 + 4t)^2 (5 + 2t) = 32 (9/2 + 3t), t the weight squared (the reviewer's; rerun by us on
+     200 new directions: spread 2.7e-7 at the root, 2.4e-4 at 0.001 either side). Why the web would have
+     those steps at that weight is open.
+  3. *The middle-of-the-link reading:* the reviewer's own zero-tide example comes back with its false
+     tidal entry to eight places. The next reading of the web has a test with a known answer of zero.
+  4. *Ours, corrected in place:* the sources' shares (still not on one scale after the audit); "cancels
+     exactly when" the source conserves; "one number on a link can only swell"; the speed limit "on any
+     lane"; "top speed" for a coefficient near rest; "B4c is twice the ray ratio"; Schwarzschild's
+     labeling; three faces combining (12 of 20 for both colors at once, not 16); "leaves no length
+     behind" (a published lasting change exists, the memory effect; to verify).
+  5. *Under her name, corrected:* what "I agree w 10 number math" covers (the proposal as it stood; the
+     later corrections are ours); "she thinks" the matter's vibration feeds the field; her "both".
+  6. *Owed:* the mover's whole speed relation at a back-turn of 0.4; the reviewer's counter rule on the
+     box steps, rebuilt; the release's 9 q / (pi r) rederived; three answers to her in the record (the
+     line-by-line breakdown of the comment she asked for; the updated wording for it; a prior-work
+     search for "dark light carries length" as a mechanism); five sources the reviewer names, to open
+     (Hamber, arXiv:0901.0964, first: lattice lengths in weak gravity); a published number from the
+     delay-network paper matched (rule 2); her word on "takes no energy away" beside "is gravity's
+     wave" (not yet asked).
+  Committed and pushed at her word ("commit and push", 24 December, evening). The full suite, rerun for the change under `src/`: 1,539 passed
+  (the two new tests added), 74 skipped, 1 expected failure. The evening's work is unaudited.
 - **The preprint of paper 1, with its link** (hers, 24 December): https://zenodo.org/records/24310341,
   doi:10.5281/zenodo.24310341, published 17 November 2026, three files. On 24 December: 36 views, 32
   downloads, robots already left out by Zenodo's rule. Her questions on the counts are answered in the
@@ -440,7 +495,7 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   `sandbox/speed_by_length_look.py`; LOG). Exact, a two-line derivation of ours checked on four rules: a
   lossless one-speed rule whose steps all have one length L, and which leaves a wave of no wave number alone,
   travels at L over root 3; without that condition at most L over root 3 (corrected the same day; the
-  condition had been left out here). With one tick a hop
+  condition had been left out here). *(The blind review of 24 December, 1.5: "one-speed" carries weight here: one speed in every direction, for a rule the same everywhere. Without it a plain shift along one axis is lossless and travels at the full step. And "cannot arrive together" below holds for rules of this kind, not for every lossless rule: the reviewer reports a lossless six-number counter rule on the box steps that matches the face candidate's 0.8165 by a chosen turn; not rebuilt by us.)* With one tick a hop
   the face, body and box lanes therefore run at 0.8165, 1 and 1.4142 edges a tick, and gravity and light
   cannot arrive together unless their steps are of one length (her instinct, exact; no face of the web has
   a diagonal of root 6). With a hop's time in proportion to its length every lane runs at 1 over root 3

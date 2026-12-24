@@ -55,7 +55,7 @@ ROOT6 = float(np.sqrt(6.0))
 def box_lengths(delta):
     """(3, L, L, L): for each long axis a and each box (by lower corner c), the length of the box's diagonals."""
     l = cube_edge_lengths(delta)
-    out = np.empty_like(l)
+    out = np.empty(l.shape, dtype=float)
     for a in range(3):
         b, c = [x for x in range(3) if x != a]
         long_side = l[a] + np.roll(l[a], -1, a)
