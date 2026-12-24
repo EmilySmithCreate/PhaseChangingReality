@@ -1,6 +1,7 @@
-# Where the programme stands (11 November 2026)
+# Where the programme stands (24 December 2026)
 
-Brought to this date from the archive's programme page and `docs/HANDOFF_2026-11-04.md`. Update this page when
+Brought to 11 November from the archive's programme page and `docs/HANDOFF_2026-11-04.md`, and kept up to date
+here since (the archive's last commit is of 17 November). Update this page when
 something changes; keep it to where we are and what is next, no play-by-play. Dates, not clock times.
 
 ## Not lining up (11 November; ours, for her read-through; the one home of this list)
@@ -25,17 +26,102 @@ names its kind; only a measurement can stop an idea. The status page carries the
    black hole of 18 to 36 kg (arithmetic from the two numbers, ours, to verify).
 6. **Curve-first, in the build** (claim against toy). In `graphity.lengths` a link's length is set by its curl:
    matter setting the curve. The earlier drive of space's own was set aside (`WITHDRAWN.md`, section 5).
-7. **The speed of gravity** (measurement). Light moves one link per tick on the body diagonals; the lengths
+7. **The speed of gravity** (measurement). Light moves one link per tick on the body diagonals (from 23 December, by her decision, on the box
+   diagonals); the lengths
    settle at once in the build. Gravity's waves and light are measured to arrive together to about one part in
    10¹⁵ (GW170817; general knowledge, to verify). The picture does not say how fast a change in the lengths
-   travels.
+   travels. *22 December: a candidate. Her dark photon is massless and as fast as light, a hop taking time in
+   proportion to the diagonal's length (the timing rule dropped by her on 23 December). Not built; and no lossless rule on the 12 face diagonals with one speed
+   in every direction has been found yet (the handoff's `face4c.py`, not re-run here).*
 8. **Time in the doughnut** (inside the claim). Time exists because matter moves; dark matter and gravity move
    in the doughnut, and option B's clock ticks on every point.
 9. **The billionth is a size put in** (rule 13). T108's share reaches a billionth only near 10⁹ links; masses in
    diagonals are the measured mass divided by the unit.
 10. **Dark energy has two candidates** (hers to choose). Step 6's thermal flaws cannot be held by the stiff toy;
     the coupled-black-hole look of 7 November fits the supernovae as well as a constant.
-11. **Two costs as one, against half each** (inside the claim; owed 8).
+11. **Two costs as one, against half each** (inside the claim; owed 8). *20 November: a curl glued one-sidedly
+    reads as two curled directions with fewer surplus squares than one straight curl (a look); bears on this
+    from the other side.*
+12. **What the electron is** (added 20 November; a measurement, and inside the claim). The standing unit is a
+    triangle of three thirds; the published ruler reads the electron as one whole charge with no color and no
+    parts. At the triangle's likely size the published electric and squeezing energies are thousands of times
+    0.511 MeV. And the count that tells a proton from a positron exists only if the electron counts as no thirds.
+13. **"Doughnut" against the one-sided skin** (added 20 November; inside the claim). Steps 1, 2 and 8 still speak
+    of a doughnut, its hole, the rod through it and two halves of opposite hand; a one-sided sheet has no hole of
+    that kind and joins its two sides. Where the rod runs is hers to say.
+14. **A spinning hole's turning** (added 20 November; a measurement). Black holes are measured to spin; the
+    picture does not say where the infall's turning is kept once nothing moves.
+15. **The cost for volume** (added 20 November; claim against a published model). The bag model needs a cost
+    for every bit of volume a third keeps open; her open space has the curling cost at zero or below. The brief
+    `docs/design/bag_in_the_toy_2026-11-20.md` prices two candidates; her prediction: both points and edge.
+16. **The release under a one-sided curl** (added 20 November; claim against toy). Glued one-sidedly, the surplus
+    squares sit on lines, so the curling cost for each point falls with size; paper 1's fixed release for each
+    point belongs to the straight gluing (bears on item 2).
+
+17. **Gravity on the edges against "only the diagonals count"** (added 22 December; claim against toy). Her
+    decision of 22 December puts gravity on the face diagonals. Steps 2, 5 and 8 still say edges, and
+    `graphity.lengths`, option B's clock, T84 and T100 are built on edges. Nothing is built on the diagonals.
+18. **The working model's wave against a withdrawn line** (added 22 December; inside the record). The model
+    drafted from her decisions is one number on each point of one color's web; "a quantity on the points of
+    space as the carrier of a pull" is on the withdrawn list. Asked of her once.
+    *The same day, a look (`sandbox/carrier_kind_look.py`): the question may fall away. One number on a point
+    cannot be the measured kind of wave (item 20); the face diagonals' own six lengths at a point can. Asked of
+    her as: may the carrier be those lengths.*
+19. **Falling alike** (added 22 December; a measurement). The chat's look has movers of mass 0.1, 0.2 and 0.4
+    falling at 0.993, 0.986 and 0.946 of Einstein's rate; different materials are measured to fall alike to
+    about 1 part in 10¹⁵ (general knowledge, to verify). The test must say how the gap closes with mass.
+    *The same day, a look (`sandbox/hop_formula_look.py`): the rate is θ / tan θ of Einstein's, θ being the
+    mass times one hop's time, so the gap is θ²/3 and closes as the hop gets short. It held from 0.1 to 0.8
+    (0.8 was not in the chat's run) and is not settled at 0.05. So this is a ceiling on the hop's length, not a
+    stop: about 10⁻²³ m for a mover of a proton's mass (arithmetic, ours, unverified); at a hop of Planck's
+    length the gap is 10⁻³⁹ to 10⁻⁴⁶.*
+20. **The kind of carrier** (added 22 December; a measurement). One number on a point stretches everything
+    alike; gravity's measured waves stretch one way and squeeze the other (general knowledge, to verify).
+    *The same day, a look (`sandbox/carrier_kind_look.py`, exact, four expectations held): one number on each
+    point holds none of the stretch-and-squeeze kind (10⁻¹⁶), so it is stopped as the only carrier. The six
+    face-diagonal lengths at a point hold all six numbers of a change of lengths and read every such wave back
+    whole; the cube's edges hold three and the body diagonals four. The count favors her "only the diagonals
+    count for anything".*
+21. **Lattice directions** (added 22 December; a measurement; joins the first wall of 9 December). The web is a
+    regular lattice. The steady level from one spot is the same in every direction to about 0.5 % (a look; *corrected 23 December: 0.15 % was the largest of four chosen pairs; over all 201 equal-distance groups nine exceed it and the worst is 0.53 %*); a
+    travelling massless rule with one speed in every direction on the face web is not found. *23 December, later: the overnight search found one with 8 numbers a point (two rules of 4 with unequal weight on the three planes), lossless, one speed for long waves, hand-checked; a candidate, not a result (LOG). Its speed is 0.8165 of light's with one tick a hop and equal to light's with time by length.*
+    *The same day, a wider search (`sandbox/face_rule_search_look.py`): the tool finds the published
+    body-diagonal rule at once; on the face web none with 4 numbers a point (9 starts), 6 (2 starts) or 8
+    (1 start). Too few starts at 6 and 8 to weigh; not a proof.*
+22. **The space half and the clock half** (added 22 December; a theory's structure). The angles on the web are
+    the bend of space; for slow things the ordinary pull is the clock's (general knowledge, to verify). On the
+    diagonals the clock is not built, so nothing yet falls by the picture's own rule.
+    *The same day, three looks (notebook, 22 December, later; LOG).* (a) Her collapse built literally: links
+    come out longer near the mass (clocks slow, the measured sign), in the shape of the share put in. The
+    reader used for the space half (counting points at n hops) is **unsound**: it read the same for a mass and
+    for no mass, and the expectation that the opposite move flips the sign failed. The space half is unscored.
+    (b) Reasoning, ours, unverified: if long links are both the slow clocks and the rulers on a web lying in
+    flat space, light is not bent at all (a measurement, 1.75 arcseconds; Nordström 1913; to verify).
+    (c) Exact algebra on a published form (`sandbox/flat_space_flow_look.py`): space can stay flat with all of
+    Einstein's numbers if space itself flows into the mass; the share of space taken away each moment then
+    falls as 1/d^1.5, and with 1/d there is no inverse-square pull for any setting (*corrected 23 December: "no pull at all" holds only for the simplest setting*). Her 1/d fits the clock's slowing and not the rate
+    of collapse. Asked of her which it names.
+    *23 December: she answered. Nothing flows inward; the links lengthen and kink; 1/d is the standing level a
+    steady release keeps (the 23 December section below).*
+23. **Energy created by the pull** (added 23 December; a measurement near a mass, a theory's structure for
+    whole universes). Hers: "energy is created from the existance of mass, more than was initially released
+    from the stores". Near a mass energy is measured to balance (general knowledge, to verify). The published
+    books for whole universes count gravity's own energy as negative, which gives "more than was first
+    released" with the total kept. Her page also says "Energy is conserved across the change". Asked of her
+    which she means.
+24. **The cube move's own mark** (added 23 December after the outside review; a theory's structure plus exact
+    arithmetic). One cube removed and the hole closed with colors matched, every length kept: 450° of extra
+    angle round each of four black-to-white link classes (1,800° in all, for every one of the 106 closures that
+    fit), 360° still round every face diagonal, nothing changed on the outside. A mass, in Regge's bookkeeping,
+    leaves missing angle: the opposite sign. With lengths free the answer depends on a rule the picture does
+    not have; two stand-ins of ours disagree and one changes sign with the size of the block
+    (`sandbox/one_cube_closure_look.py`; LOG). Asked of her once, 23 December (chat): when the hole has closed,
+    do the links round the join keep their lengths or change, and what decides how far? Her answer the same
+    day: "the links change length, they stretch to fill the gap". With that rule the closure is definite and
+    keeps about 424° of the 450° extra round each joined link; stretching past the gap does not turn it
+    to missing angle (LOG).
+
+*Item 8 answered by her on 20 November: no time inside the black hole, at least in the inner layers, only sweeps.*
 
 **Her answers, 11 November** (in full in the notebook, with our reaction): item 1, one daughter is one foot and
 successive burps alternate (the twins sentences not yet struck; one question asked); item 2, the curling cost is
@@ -52,6 +138,808 @@ moves along a single edge (one degree of freedom by count; her second one asked)
 5.36 the first sky number the toy could miss; (2) the drift build on the sheet; (3) a move in which the burp
 releases the stores' bonds at the rim; (4) gravity's numbers: the clock's slowing shape on her prediction, one α,
 the speed of a change in the lengths; (5) a reader for paper 1.
+
+## 24 December
+
+- **The public story version is brought up to her decisions of 23 December**, at her word ("yes update to
+  12/23 insights and hypothesis"); edited directly, its revision 5105 to 5114. Changed: light's lane (box
+  diagonals, three steps winding once round a cube's long diagonal; one turn about 6.9 link lengths against
+  dark light's 5.7; *both figures are the advance along the axis in one full turn, in cube edges, 4 root 3 against 4 root 2; light's three steps travel 3 root 6 = 7.35 to make it. Stated after the blind review, 1.8*); a step's length changes nothing about the speed; dark light is gravity's wave; her
+  correction of the day (below); a note that published physics uses "dark photon", and one paper "dark
+  light", for a different, proposed particle; its date. Not changed: anything from the branch's sandbox
+  work (candidates of ours, not decisions of hers). The status page (the private web page) was not touched.
+- **Her correction and her proposal of the day** (notebook, with the answer; `HYPOTHESIS.md`). What is taken
+  back as fast as it is made is the dark matter; the dark light is what moves, "carrying the length from the
+  compacted diagonals outward along the wave". Proposed by her, not yet decided: "gravity is the effect of
+  the shortening and the reason for 1/d^2 is the spreading outward". A look the same day
+  (`sandbox/network_release_look.py run3`; LOG): in the plain rule nothing released is lost, what passes
+  through thins as 1 over the distance squared and the standing total falls as 1 over the distance, all at
+  once. Not shown: that it is a length that is carried, or that the thinning is a pull.
+- **"what is the diff?" and "please verify"** (hers, 24 December, later; notebook, with the answers). The
+  look shows the shape her sentence needs and not the cause: its links never change and nothing in it can
+  fall. The chain in one piece (release, standing total, link, a mover that falls) has not been run; it
+  waits on one answer of hers: whether a link reads what passes through it or the total that stands.
+  Verified from a review read in full (arXiv:0903.0338): a gravitational wave is a traveling change of
+  lengths, its size falls as 1 over the distance and its energy through a unit of area as 1 over the
+  distance squared. Corrected: it stretches one way and squeezes the other with the area kept, so it
+  carries no length in net; our "published physics" for "a wave that carries space length" said too much.
+- **Wave said, field meant** (hers, 24 December, later still; notebook, with the answer; `HYPOTHESIS.md`).
+  What stands round a mass is a field (squeezed at the center, stretched outward in every direction); a
+  wave is the change that travels when the mass changes, "a different stretching". This removes our
+  objection of the morning from the field. Read in full the same day (arXiv:1709.09660): the detected
+  wave GW170814 favors the stretch-and-squeeze kind over the all-directions kind by more than 1000, all
+  of one against all of the other. In the plain rule a change travels as the all-directions kind, so the
+  plain rule is not the wave's rule; what makes the wave's stretching different is not in her picture
+  yet. Our reading, inferred: a link reads the total that stands. Next: the one-piece look on that
+  reading. Two suggestions wait for her in the story version ("wave" to "field"; one new sentence).
+- **The math for the field and the wave** (hers, 24 December, afternoon: "can you use this information to
+  define the math for the cohesive story that fits?"; notebook; the one home is section 7 of
+  `docs/design/numbers_on_links_brief_2026-12-23.md`; `sandbox/field_and_wave_math_look.py`, eight
+  expectations (corrected: this said nine), all held, only our algebra at risk; LOG). Ours, a proposal: Einstein's rule for weak
+  gravity in her objects, ten numbers at a point (her six face-diagonal lengths, one clock, three one-way
+  numbers). Exact: six face-diagonal lengths are one stretch table; with a source that conserves energy
+  and momentum only the two stretch-and-squeeze patterns can be read, and a round swelling gives nothing.
+  Not given: a rule on the web that carries it; any derivation from the collapse. Three questions asked of
+  her once (the brief's 8 to 10); answered the same day (below).
+- **Light on the box diagonals, in `src/`** (hers, 24 December: "can you redo the work using box
+  diagonals?"; notebook). `src/graphity/box_diagonals.py`, `tests/test_box_diagonals.py` (nine tests; ten after the audit, below);
+  the code map in `TOY.md`. The like-for-like redo of `graphity.diagonals`, which is kept. Exact: the
+  reader's flat-space speed is 0.8165 to 1 of a link a tick by direction (the body lane: 0.5774 to 1).
+  A first comparison (`sandbox/box_lane_delay_look.py`; LOG): the box lane's delay share is twice the body
+  lane's for links stretched along the path, equal for links stretched alike, and 3.6 to 6.1 times past
+  the old tests' halo (our guess of 1 to 3 failed). Not done: no registered light result was rerun on
+  the new lane (each needs a registration first); the lengths are still derived from the cube edges.
+- **Her answers to the brief's questions 8 to 10** (hers, 24 December; notebook; `HYPOTHESIS.md`; the end
+  of the brief's section 7). A link longer and a clock slower by the same share: "yes if this matches
+  observations", and it does (Cassini, a thousandth of a percent; arXiv:1403.7377, read). What feeds the
+  field: "the matter's vibration", hers; the flow of energy and the pushes inside matter "if that is what
+  makes sense with the other constraints". One way against the other near a moving mass: she asked what
+  observations say; our "they say yes" said too much and is corrected in the brief (the audit, below).
+- **The ten-number math is hers** (24 December: "I agree w 10 number math"; notebook; `HYPOTHESIS.md`;
+  the brief's D9 and section 7). Published (Einstein's rule for weak gravity), written in her objects,
+  taken, not derived. Run before recording: all ten can be written on the links through a point (a bookkeeping
+  identity; LOG); whether the clock's share is the withdrawn point quantity in a new place is asked of
+  her (the audit, below). Next, in order: a rule on the web that carries the six lengths at one
+  speed in every direction (the squeeze candidate is the nearest thing built); the one-piece look with
+  the release set by a mover's beat (her "the matter's vibration").
+- **Committed and pushed again at her word** ("yes commit and push our decisions"), to the open pull
+  request 6, after the full suite (1536 passed, 74 skipped, 1 xfailed). The day has more than three
+  decisions, so a fresh reader's audit is owed (rule 22); it was started before this commit and its
+  findings are not in it.
+- **The day's audit by a fresh reader, and what was corrected** (rule 22; 24 December). A read-only
+  session of a different model, given the questions and the files and not our conclusions. It read both
+  commits of the day, the looks with their outputs, and the new code; it ran the nine new tests.
+  Nineteen findings. On our check none of them was wrong (1, 2, 9 and 12 re-derived by hand; 5 checked
+  against the review's text; the rest read against the lines). *(Later the same day an outside reviewer
+  showed one inaccurate, finding 6's "four of the ten", which we had taken over; see the bullet on its
+  check, below.)* Each is corrected in place and marked;
+  the brief's section 7 is the home of the corrected statements.
+  1. *Wrong, ours.* The brief's table had the six lengths fed by the pushes inside matter and the clock
+     by the amount of energy. The amount of energy feeds the clock and all six lengths alike.
+  2. *Wrong, ours, a factor of two.* The far wave's length shares are G/(c^4 d) times the source's
+     changing mass moment, not 2 G/(c^4 d).
+  3. *A contradiction.* "All six lengths are longer" beside "which way the net length goes is
+     untouched". The math states the sign; what is open is that her cube move as built gives the
+     opposite (item 24).
+  4. *Ours written as hers.* "This is her 'both'": her "both" answered another question. Her answer on
+     the same share is "yes if this matches observations".
+  5. *Said too much.* "Observations say yes" to a link being quicker one way than the other. Measured:
+     a gyroscope's turning near the spinning Earth (20 percent) and effects in orbits; no timing of a
+     link one way against the other that we have read.
+  6. *A convention not stated.* The ten numbers, "all six longer alike" and "the same share" hold in
+     one labeling of the points. Now stated, with what does not depend on it.
+  7. *Said too much, and a withdrawn line.* Run L1 could not have failed and does not show that
+     `WITHDRAWN.md`, section 5 ("do not propose a point field") stands: the clock's share is one number
+     for a place. Asked of her once, the same day.
+  8. *Said too much.* "Conservation is not a difficulty for her picture." In the math a change in the
+     amount of mass alone gives no readable wave; her "when the mass changes that forms the wave"
+     holds for a change of arrangement or motion (too wide; narrowed after the outside reviewer's
+     check, below). Told to her the same day.
+  9. *Wrong, ours.* "By its length's share and the clock's" is not her working rule; her rule gives the
+     first, half the measured delay.
+  10 to 13 and 15 to 17. *Counts and wording.* Eight expectations in the look's first run, not nine;
+     four of the nine are identities and are not tests passed; "each relation was checked" is now
+     "those marked run"; statements from memory now carry "general knowledge, to verify", and three
+     more passages of arXiv:1403.7377 were read for them; a stale "a proposal of ours" in
+     `HYPOTHESIS.md`; the normalization of P1; "in her words" is now "as we read them".
+  14. *Tests.* No test pinned which box a step crosses. One now lists a box's eight steps from its
+     corners alone (`tests/test_box_diagonals.py`, ten tests).
+  18. *One fact, one home.* This page and `HYPOTHESIS.md` now point to the brief for the corrected
+     statements. The notebook keeps its entries, with a dated correction.
+  19. *No tests workflow on GitHub in this repository* (there is no `.github/workflows`): the suite's
+     count is the laptop's alone.
+  Found sound by the audit: every HELD and FAILED against its output; the box-diagonal geometry, the
+  first-order rule and the flat speeds (by a method of its own); the other relations of section 7,
+  signs included; her quoted words against the notebook. Not checked by it: the papers' text, the
+  Zenodo counts, the story version.
+  The full suite after the corrections: 1537 passed, 74 skipped, 1 xfailed. Open with her after the
+  audit, each asked or told once in chat: whether her agreement takes the clock's share (finding 7);
+  that her story sentence on the wave holds for a mass that moves or changes its arrangement
+  (finding 8; the second suggestion waiting in the story version uses "when the mass changes").
+  The report as received, with our response: `docs/handoffs/AUDIT_2026-12-24.md`.
+- **A handoff for an outside reviewer of another model family** (hers, 24 December: "Create the handoff
+  doc for codex"). `docs/handoffs/REVIEW_HANDOFF_2026-12-24.md`: questions and files without our verdicts
+  (rules 12 and 22), for everything since the first outside review (commit `ab73ea2`): the looks of
+  23 December after that review, the structure of numbers on the links, the ten-number math she agreed
+  to, and the box-diagonal reader. Read-only for the reviewer. Run, the reviewer says (its follow-up, below); its report
+  is not yet in this repository.
+- **An outside reviewer's check of the audit** (pasted by her, 24 December; as received, with our
+  response, in `docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`; it says it is not the blind review
+  the handoff asks for, which is still to run). Four things the audit and our corrections had left
+  wrong. All four hold on our check (`sandbox/shared_link_look.py`, expectations first, six of six
+  held; LOG); the corrected statements are in the brief's section 7.
+  1. *A link has two ends.* Read exactly at both ends, the links force one clock share on the whole
+     web: no pull. Our "a rule must keep the six copies equal" is withdrawn. With a link's numbers
+     taken at its middle the ten come back at a point to (link over distance) squared, and the pull
+     read from the links is the published one to 0.2 % at 8 cube edges. The links hold 18 numbers a
+     point against the math's 10: six links for six lengths (a count of places only; the follow-up,
+     below), crossing times twelve for four.
+  2. *"Relabeling changes four of the ten"* (the audit's wording, taken over by us): four free
+     choices, which can change all ten.
+  3. *"The swell does not cancel when the side condition is broken"*: it need not appear.
+  4. *"A change in how the mass is arranged or moves" makes a wave*: too wide. Steady motion makes
+     none; masses shaken or swinging round each other do.
+  Next, the reviewer's recommendation and ours: a rule on the web that moves the link numbers at one
+  speed, with the middle-of-the-link reading built in. The first thing it must account for is the
+  eight spare crossing-time numbers a point.
+- **The reviewer's follow-up, incorporated** (hers, 24 December: "incorporate this then commit and
+  push"; notebook; as received, with our response, in the second part of
+  `docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`; `sandbox/shared_link_look.py run2`, expectations
+  first, three of three held; LOG).
+  1. *The middle-of-the-link reading is provisional.* A pure relabeling, nothing in the published
+     rule, reads from the links as a false tidal signal: 1.6 % of a real wave's at a wavelength of 16
+     cube edges, smaller by four per doubling. Our construction; the reviewer's has not been seen.
+  2. *"Her six lengths fit the links exactly" was too strong.* Six links for six lengths is a count
+     of places: 192 of 1,536 patterns of link lengths read as nothing at every point.
+  3. *Its relabeling that changes nine of the ten* is reproduced exactly and recorded in the brief.
+  4. *The blind review and the full suite are done, the reviewer says* (the suite: 1,537 passed, 74
+     skipped, 1 expected failure, as ours). The blind review's report was saved by her later the same day as
+     `docs/handoffs/REVIEW_REPORT_2026-12-24.md` and is answered claim by claim in
+     `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md` (the bullet after next).
+  Committed and pushed at her word with everything since the audit's corrections. Records and one
+  sandbox look only; nothing under `src/` or `tests/` changed since the full suite passed (1,537).
+- **Her answers of the evening** (hers, 24 December; notebook first; the brief's new section 8 is their
+  home; `HYPOTHESIS.md`, `WITHDRAWN.md` section 5).
+  1. *Let go by her:* "the diagonal's length does not matter or change anything -> we can let this idea
+     go." Time in proportion to length is not thereby restored as a decision.
+  2. *Her ideas:* "vibration is the clock ... vibration is slower on tighter links ... near mass =
+     tighter links"; "what slows clocks is the length change. it's one directional. light bending is 2
+     directional, the angle."
+  3. *Her answer on where the second effect lives:* "No single link holds it. this is true. it takes at
+     least 2 box diagonals to form an angle." So the brief's D5 (a second number on a link) is not taken
+     by her.
+  4. *The story version:* "part 2 accept", then "Accept reworded". Applied to the public story version
+     (its revision 5121 to 5128): "wave" to "field" in the three places of the gravity paragraph and in
+     "Where that field is higher" after it; the new sentence "When masses are shaken, or swing round each
+     other, the change travels outward as a wave, a different stretching, at the speed of light." One
+     sentence there now states the line she let go ("The length of a step changes nothing"); a
+     suggestion to drop those words waits for her in the document.
+  A look the same evening (`sandbox/clock_and_angle_look.py`, expectations first, six of six held, two
+  of them identities; LOG): her split of light's bending into a clock part and an angle part is the
+  published one; the angles where links of different length meet add up to half the measured turn and
+  the clock's slope gives the other half; no single link holds an angle (exact); with links shorter
+  near a mass at the same count light would not bend at all, so the measured sign needs more room along
+  the way in. Asked of her once: by "tighter", more and shorter links, or the same links pulled taut?
+  **Her answer the same evening: more, shorter links along a stretch near a mass** (notebook;
+  `HYPOTHESIS.md`). That is the telling with the measured sign. Not lining up with it yet: her collapse
+  takes cubes away near a mass and the links left "stretch to fill the gap" (fewer and longer), and
+  the cube move as built leaves less room near a mass (item 24 of "Not lining up"). Owed: a step that
+  says where the extra links near a mass come from.
+  **Her answer, later the same evening: no extra links** (notebook; `HYPOTHESIS.md`): the web near a mass
+  is more compact by contraction, the contraction comes with the change in mass, a growing mass sends
+  the change out as gravity's wave at light's speed along the face diagonals, and behind it the flow of
+  dark light is set at its new value, a field of stable strength. This replaces our reading "more,
+  shorter links", taken from her quoting our question back. So nothing is owed for making links. What a
+  measurement fixes (B3 of the same look): each link shorter at the same count would leave light unbent.
+  Two readings pass with no links made: (a) the mass itself draws in and the links around it are pulled
+  longer (her earlier lines; price, ours and by hand: matter must not stretch with its links); (b) the
+  web is drawn in from farther out, more of the same links along the way in (price: the wiring round a
+  mass is not the regular one). Asked of her once which she means. Owed instead: a rule that does
+  either.
+  *The story version, changed at her word* ("please make these updates"; its revision 5130 to 5135): the
+  Time section takes matter's vibration as the clock, slower on tighter links; the Gravity paragraph
+  says what her picture has (links drawn in tighter, none added) beside what the toy as built does; the
+  paragraph on what a mass keeps going gains her sentence on a mass that grows; our suggestion to cut
+  "The length of a step changes nothing" was accepted. No suggestion waits in it now. It does not say
+  which of (a) and (b) holds.
+  **Her answer, the same night: (a)** (notebook; `HYPOTHESIS.md`): the links around a mass are pulled
+  toward it and are longer; light's bend is the angle between lengths; and the field is fed by the
+  quarks of the mass turning back on their box-diagonal paths, each turn-back releasing dark light, a
+  steady stream in proportion to the mass. Ours: the angles then turn light toward the mass (B1); the
+  proton is 1,836 electron masses, not her 4,500; and if the longer link is the whole cause of the slow
+  clock, with a proton's loop a fixed count of links, light bends by half the measured amount (A1; the
+  reading by hand). Asked of her once: the same number of links in a proton's loop near a mass, or
+  fewer? Two suggestions wait in the story version, bringing our two sentences of earlier tonight
+  ("more compact" said of the links around a mass) to her reading (a).
+  **Her three questions on the half, and her word on "field", later that night** (notebook, answered
+  there). "One share" is the fraction G M / (c^2 d) at the place, largest next to the mass. The angles
+  do come to half, and rightly: published physics has the same half from the same angles. The challenge
+  is the other half, and by hand it is exact what that takes: a link longer by a shares, a crossing
+  slower for its length by b, a proton's loop over fewer links by c; clock a + b - c = 1, light
+  a + b = 2, so c = 1 whatever a and b. The loop runs over fewer links by one share near a mass, or the
+  count of links differs (reading (b)). Her answer to "the same number of links, or fewer?" is awaited.
+  Her word: a field is "a steady stream", a wave "a changing stream" (`GLOSSARY.md`); that settles the
+  steady release beside a field with no upkeep as a matter of words. Stated to her: the changing stream
+  does carry energy off, by a measurement (to verify).
+  **Her swinging ropes, last that night** (notebook; `HYPOTHESIS.md`): a link near a mass bows like a
+  swung rope, so its ends sit closer ("shorter not longer"); a quark goes round the same loop more
+  slowly, "fewer in the same time ... from a distance"; the bowing of the face diagonals is the field.
+  Our reading: (b), not the (a) she had quoted. By hand it passes: the pace slows clock and light alike,
+  the shorter step delays only light, so the clock loses one share and light two (run A2 is that ray).
+  Owed by a rule: the two shares equal (measured to about 2 parts in 100,000; to verify); the wiring
+  round a mass, which cannot be the regular one with nodes closer and no links added; why a bowed rope
+  slows what runs on it. Our two story suggestions of earlier tonight were withdrawn; none waits.
+  **Her three questions after it** (prior work; observations; simulations) are answered in the
+  notebook's last entry of 24 December, with a search note (`docs/reading/notes/2026-12-24_prior_work_swinging_ropes.md`)
+  and a look (`sandbox/swinging_rope_look.py`, four of four held; LOG). In short: the bookkeeping is the
+  published "polarizable vacuum" telling (clock one share, ruler one share, light two; Puthoff, body) and
+  matches the still-mass measurements; a one-number telling does not hold gravity's waves as measured,
+  so the six lengths must come out of the swinging; on one rope the two shares come out equal exactly
+  when the rope's swing runs at light's speed (at half that speed light is late by five times the
+  clock's share, not twice). Owed, cheapest first: the falloff with distance (the share must go as one
+  over the distance, which a spreading ripple's square does not); the six lengths from ropes in several
+  directions; the wiring with nodes closer. The night's work is unaudited. Committed and pushed at her word ("commit and push", 24 December, night); the full suite before it: 1,539 passed, 74 skipped, 1 expected failure.
+- **T113, the falloff on her web, registered, the laptop sizes read, the two largest sizes going to
+  the cloud** (her "proceed with the calculation and a branch to kick off the runs in aws", 24 December,
+  night; `PREREGISTRATION.md` T113, the one home of the numbers; `RESULTS.md`). The first owed item above,
+  as a registered test: a source at one point of the face-diagonal web inside a ball, four simple rules
+  of spreading (`graphity.falloff`, 15 tests). Radii 16 to 48: the plain wave rule fed steadily gives a
+  height that falls as one over the distance and a change that arrives at a fixed speed (by the letter at
+  radius 48; at 24 and 32 there are only three near probes); a walk that turns gets the falloff and is far
+  too slow; the square of the slope of a ripple sent out by a vibration falls as one over the distance
+  *squared*. So, ours and unverified: her stable field with a change at light's speed is what a wave
+  rule's height does, and the swinging-rope share cannot be the square of a ripple the mass sends out
+  (it falls too fast); a reading that might survive, **not yet put to her**: the ropes swing everywhere
+  and a mass changes the size of the swing a little. Our by-hand word for the walks' arrival failed at all
+  eight runs; one look says the ball's edge is most of why (`sandbox/walk_arrival_edge_look.py`, LOG; its
+  third expectation failed, so not closed). **Running in the cloud since 24 December, 21:03 UTC:** radii
+  64 and 96 (96 held out; its numbers were written and pushed first, commit `c628727`), eight jobs
+  submitted from the archive repository's branch `t113-falloff-2026-12-24` (its commit `66ac33df`; the
+  queue file `cloud/queue/2026-12-24_t113.txt`; the submitting workflow run succeeded). The longest (the
+  walk that turns every tick, radius 96) is about seven hours by the laptop's clock and has a 24-hour
+  limit. **Five of the eight are back and read (24 December, later):** both wave
+  rules at 64 and at the held-out 96, and the walk of turn 0.25 at 64. At 96 the steady wave and the
+  vibrating wave landed inside every range written beforehand, with the words as written (ONE OVER DISTANCE
+  and AT A FIXED SPEED; LIKE A LAMP). **Still running:** the walk of turn 1 at 64, and both walks at 96
+  (the cloud ran at about the laptop's speed, so the last is due near 04:00 UTC on 25 December). **To do
+  when they finish:** on that branch push a new line with `t113_*` in `cloud/fetch/request.txt`, accept the
+  inbox (older folders there are not ours and stay), bring the three results here, read them with
+  `scripts/analyse_t113.py`, score the walks at 96 against the written ranges, and write the closing reading
+  and its O entry. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
+  the six lengths, or the wiring near a mass. Unaudited.
+- **The blind outside review, answered** (the report as received:
+  `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
+  `sandbox/review_checks_look.py`, expectations first, four of four held; LOG). Right on every point we
+  could check; one misreading (the two lengths of a turn). What changed:
+  1. *A defect in `src/`, fixed.* A field of whole numbers gave a flat box diagonal of 2, not 2.449 (the
+     output took the input's number type). `diagonals.py`, `box_diagonals.py`; one new test each,
+     failing before the fix.
+  2. *The squeeze weight has an equation.* 0.5766172371 is the positive root of
+     (3 root 2 + 4t)^2 (5 + 2t) = 32 (9/2 + 3t), t the weight squared (the reviewer's; rerun by us on
+     200 new directions: spread 2.7e-7 at the root, 2.4e-4 at 0.001 either side). Why the web would have
+     those steps at that weight is open.
+  3. *The middle-of-the-link reading:* the reviewer's own zero-tide example comes back with its false
+     tidal entry to eight places. The next reading of the web has a test with a known answer of zero.
+  4. *Ours, corrected in place:* the sources' shares (still not on one scale after the audit); "cancels
+     exactly when" the source conserves; "one number on a link can only swell"; the speed limit "on any
+     lane"; "top speed" for a coefficient near rest; "B4c is twice the ray ratio"; Schwarzschild's
+     labeling; three faces combining (12 of 20 for both colors at once, not 16); "leaves no length
+     behind" (a published lasting change exists, the memory effect; to verify).
+  5. *Under her name, corrected:* what "I agree w 10 number math" covers (the proposal as it stood; the
+     later corrections are ours); "she thinks" the matter's vibration feeds the field; her "both".
+  6. *Owed:* the mover's whole speed relation at a back-turn of 0.4; the reviewer's counter rule on the
+     box steps, rebuilt; the release's 9 q / (pi r) rederived; three answers to her in the record (the
+     line-by-line breakdown of the comment she asked for; the updated wording for it; a prior-work
+     search for "dark light carries length" as a mechanism); four sources the reviewer names, to open,
+     and Hamber (arXiv:0901.0964; its weak-field section was read on 23 December) reread for the shared-link
+     problem; a published number from the
+     delay-network paper matched (rule 2); her word on "takes no energy away" beside "is gravity's
+     wave" (given 24 December, night: her "steady stream" is the field; below).
+  **Her four questions of the evening, later** (is the story up to date; what must be resolved; have we
+  read Regge applications; how this compares with the preprints of the author she met on LinkedIn) are
+  answered in the notebook's last entry of 24 December. In short: the story has her wave-to-field
+  correction and not yet the evening's ideas; six things to resolve, first where the extra links near a
+  mass come from (answered by her later: none are made, see above); the Regge reading of 23 December already holds the angle, the clock as a length and
+  the ten numbers from lengths; his slices are her web, his clock is a link through time, his work is
+  static.
+  Committed and pushed at her word ("commit and push", 24 December, evening). The full suite, rerun for the change under `src/`: 1,539 passed
+  (the two new tests added), 74 skipped, 1 expected failure. The evening's work is unaudited.
+- **The preprint of paper 1, with its link** (hers, 24 December): https://zenodo.org/records/24310341,
+  doi:10.5281/zenodo.24310341, published 17 November 2026, three files. On 24 December: 36 views, 32
+  downloads, robots already left out by Zenodo's rule. Her questions on the counts are answered in the
+  notebook. `README.md` names it.
+- **Her plan for paper 1** (hers, 24 December: "i think i should submit as is to the journal that reads it
+  for free even if it takes time i can keep working on finding a reader"). EPJ Plus, confirmed by her the
+  same day; she finds dead links on its pages for authors, and we could not open them either (notebook,
+  with two addresses to try). To verify on the journal's own pages before sending: that the subscription
+  route charges nothing, its rule on a paper already public as a preprint, its rule on declaring AI
+  drafting. Owed by us first if the paper quotes T60: the red-team pass (`RESULTS.md`).
+- **Committed and pushed at her word of the day, and a pull request opened for the branch**
+  `numbers-on-the-links-2026-12-23` (it holds the commit of pull request 5 as well, since the branch was
+  cut from that one).
+
+## 23 December, after the outside review
+
+- **The review came back** (a fresh read-only session of another model; kept as received in
+  `docs/handoffs/REVIEW_REPORT_2026-12-23.md`). Checked claim by claim by this session and three fresh ones;
+  the one home is `docs/handoffs/REVIEW_RESPONSE_2026-12-23.md`. It is right on almost everything that could
+  be checked. Its main charge holds: several looks put in by hand what they were then credited with showing,
+  and the cube move itself had not been built and read.
+- **The cube move, built and read** (`sandbox/one_cube_closure_look.py`; expectations first; LOG; item 24
+  above). Exact: a straight shift does not fit and the color-matched closures do, so her color rule is the
+  condition for the pieces to fit; with lengths kept the closure leaves extra angle (the opposite sign to a
+  mass), none round any face diagonal, and nothing on the outside. With lengths free: no flat inside found;
+  the answer depends on the rule for lengths. Our guess of the sign for the floppy case failed as written.
+- **The D4 table now reproduces** (`sandbox/d4_regge_source_look.py`; LOG): all eight numbers within 0.0004
+  with the mass placed the author's way (his public scripts read, not run). His source leaves part of the
+  equation unmatched (about 6 % in a part his script never reads; 0.15 to 0.2 % in the part it does), and the
+  six off-axis numbers move by up to 0.02 with how that part is thrown away. The long-wave result (Newton's
+  strength, γ = 1) is untouched. The question about writing to him (tabled, 7) no longer rests on a table we
+  could not reproduce.
+- **The wave: one speed for smooth changes only** (`sandbox/sharp_change_wave_look.py`; LOG). The rule's exact
+  relation is checked; short waves run slower by direction (1.7 to 4.4 % at a wavelength of 8 cube edges for
+  k = 0.2), a one-tick change arrives about half a tick late at 24 edges, k = 0.25 sits on the edge of
+  stability. Against the measurement (gravity's waves and light arriving together): the lag falls as the
+  square of link over wavelength (seen in the table), so it stops nothing unless links are near the size of
+  the waves measured; arithmetic ours, the measurement to verify.
+- **A correction of ours that had stopped an idea of hers:** the vibration (see the 23 December section,
+  corrected in place). Her "can it just be vibrating a little bit?" is open.
+- **Corrections made in place**, each marked with its date: this page (nine lines), `HYPOTHESIS.md` (the
+  22 December section: seven places, none a decision of hers), `GLOSSARY.md` (two), `WITHDRAWN.md` (two), the
+  notebook (markers and one entry), both reading notes (a corrections section each). Scripts and outputs of
+  earlier looks are left as they ran; their faults are one LOG line.
+- **The overnight rule search ended and found one** (seed 2; LOG). Lists of 4: none in 105 starts. Lists of
+  6: none in 19. **Lists of 8: found at the fourth start.** Our written expectation (none) failed. Hand check
+  passed (`sandbox/face_rule_candidate_check.py`, run 2): lossless to 5 × 10⁻¹³, one speed for long waves in
+  200 directions to 10⁻⁶, speed root(2/3) cube edges a tick. It splits into two rules of 4 numbers with unequal
+  weight on the three planes of face diagonals; the earlier 4-number searches demanded equal weight, which was
+  never needed. A candidate, not a result: owed a closed form, a second reader, a prior-work search. It moves
+  lists of numbers, not her six lengths.
+- **A fork the candidate sharpens, asked of her once** (notebook): with one tick a hop it travels at 0.8165 of
+  light's speed (stopped by the measured arrival of gravity's waves with light, to verify); with a hop's time
+  in proportion to the link's length the two are exactly equal. `WITHDRAWN.md` has time by length as dropped
+  by her on 23 December; the reviewer showed "one hop, one tick" was our sentence. Her words read either way.
+- **Her loops question** ("Why 6 become three not 6 become 1? Then maybe 0?"; `sandbox/hole_loops_look.py`,
+  exact, LOG): three because faces join in pairs; none shrinks alone, no two together; all three together are
+  nothing, and any one twice is nothing.
+- **Her corkscrew** (notebook, verbatim, with what checks out and what does not): the mutual pull and the
+  drift of a trembling thing toward the source agree with measurement and with the record's hop run; a
+  travelling wave pushes away from its source, and a screw's pull depends on hand while antimatter is measured
+  to fall like matter, so the workable form is a pull along the slope of the standing level, blind to hand.
+  Cheapest look, run at her word ("Makes sense proceed w test"; sandbox, LOG): the hop rule under a ripple
+  that only travels. The standing slope pulls at the accepted rate, both kinds of mover exactly alike; the
+  passing ripple carries a light mover AWAY from its source (0 of 19 runs toward), steadily and without
+  acceleration, and a ripple fading as 1/d accelerates it away as 1/d cubed. Two of our lines failed on one
+  part (a round figure of ours lacked a factor of the rule's own). That factor changes sign: a mover turning
+  back more than 0.6155 of a radian a tick is carried toward the source by an even ripple (second run,
+  expectation written first, held), near the heaviest the rule can hold. Not tested: a ripple with a hand.
+- **The two pages, at her question** (notebook, verbatim, with the answer). The status page (the artifact) is
+  brought to 23 December (its 185th version): her decisions of the day, items 17 and 19 to 24 of "Not lining up" above,
+  the looks as corrected, what is asked of her. The story version is left as it is: nothing in it is
+  contradicted by the corrected record; two of its sentences wait on her (a face step taking "less time in
+  the same proportion", and the dark light "taken back as fast as it is made"). The status page still holds
+  her decisions of 21 December that this copy does not ("Not in this record", below).
+- **Her question on Kulkarni's repository and a public comment** (notebook, verbatim, with the answer): the
+  repository is public (MIT). What there is to share: our rebuild of his static calculation, his Table 2
+  to 0.0004 once his script was read, and one question about the part of his source the equations cannot
+  answer. A comment for his LinkedIn post was drafted in chat for her; nothing was sent or posted by us.
+  Written after the commit below, so not in it.
+- **The three open questions, with their options** (at her word, "explain my different options and their
+  implications"; notebook): a hop's time (one tick a hop; longer for a longer link; leave open), which
+  point is removed first (a corner; the middle of 27 points; no order), and her decisions of 21 December
+  (bring in now, marked; get that chat's record first; only curve-first now; leave). None is chosen yet.
+- **"A longer link takes longer to cross": her direction for looks** (23 December, later; notebook,
+  verbatim; not yet her decision, so `WITHDRAWN.md` is unchanged), and her question what a longer segment
+  does to the wave. A look on one line (`sandbox/longer_segment_look.py`, four runs; LOG): the wave is late
+  by exactly the extra length and otherwise untouched; a mover's clock runs slower in the links' proportion
+  with the same back-turn a hop; a mover falls toward the longer links at the accepted rate for a light
+  mover (within 0.2 % of the by-hand law on a fine line). Two of our lines failed in run 1 through a rough
+  mix of lengths and a faulty measure of ours, and held in run 2; one line of run 2 and the line of run 3
+  failed as written. Found: a mover is partly sent back where the length changes from link to link (2.6 %
+  at a sudden change of 10 %, 17 % through a random mix). Held in run 4, after run 3 failed as written through our measure: with the change spread evenly (one unit longer every 5 links, over 100 links) 0.027 % of the mover does not go on, against 5.2 % for the sudden change, and it comes out ahead by 1.003 of the by-hand distance. So a smooth change of length lets a mover through; a rough one does not.
+  Not shown and against it by general knowledge (to verify): the rule gives light the clock's half of the
+  measured lateness only; the other half needs more links near a mass, and the cube move takes links away.
+- **His work beside hers** (her question; notebook): what matches (the face-centered web, flaws as
+  particles, lengths as gravity, angles between flat pieces), what sits in the same places as different
+  things (his matter where her body diagonals cross; his dark matter on her other color's points), and what
+  has no counterpart either way. Two of his papers read; the rest from his post only.
+- **The prior-work search for the face-diagonal rule**, at her word ("can we do a search?"; a fresh
+  session; the one home is `docs/reading/notes/2026-12-23_prior_work_face_diagonal_hop_rule.md`). Not found,
+  with a published proof beside it: no lossless rule with 2 numbers a point exists on the twelve face
+  diagonals (D'Ariano and Perinotti 2014; D'Ariano, Erba and Perinotti 2017). The candidate has 4 and
+  weighs the three planes unequally, so it is outside those proofs: nothing read contradicts it and nothing
+  confirms it. For more than 2 numbers the published work read gives no classification. What weakens it:
+  it is a rule of the electron's kind and not of light's kind; its copies at short waves ("doublers")
+  have not been looked for; it may be a known rule in disguise (three one-direction steps taken in turn).
+  Still owed: a closed form, a second reader, the doubler look.
+- **Her answer on which point goes first** (23 December, later; notebook, verbatim): none, and no color
+  first. "I'd expect the 6 faces with each pair of same color points combining at once. into a single dot
+  pair at once, at least on average"; or in two steps, "the first twist reduces 6 pairs to 1 pair and the
+  second removes that last one". A counting look (`sandbox/faces_at_once_look.py`; LOG) found each of
+  these exact: all six at once leave one black dot and one white dot, which is what the cube move as built
+  already does; the top onto the bottom by a quarter turn takes six pairs to one pair of each color and the
+  second step ends with the same two dots; face by face one color goes first, two faces each way, so "on
+  average" is exact; five faces cannot combine without the sixth. Not in `HYPOTHESIS.md` yet: she gave two
+  versions. Asked of her once (chat): after the second step, are the last two dots still there or gone?
+- **Her variant with a 1 × 1 × 2 body, and her own objection to it** (23 December, later; notebook,
+  verbatim): the collapse "would need a 2x2x2 cube to eliminate the bodies creating matter but that would
+  create regular photons which does not happen". A counting look (`sandbox/block_contents_look.py`; LOG)
+  agrees, with one correction of ours made the same day: no box diagonal lies wholly inside a single cube
+  (12 face, 4 body, 0 box), though 24 pass through it with one end on a corner each; the 1 × 1 × 2 body holds 4
+  and the 2 × 2 × 2 cube 48, black and white equal; and only the single cube's colors ask for a quarter
+  turn (the body asks for half turns, the larger cube for none). So the option "the middle of 27 points"
+  is ruled out by her. Her "we are still working on a cohesive mechanical drawing": yes; the three things
+  missing are listed in the notebook entry.
+- **Her decision: light's lane is the box diagonals, not the body diagonals** (23 December, later; proposed,
+  then decided the same day, "yes please update and commit"; notebook; in `HYPOTHESIS.md`, `WITHDRAWN.md`
+  section 9 and `TOY.md`; the code still steps on body diagonals). Her reason: collapsing
+  always brings like-colored corners together, into a loop or into a wave. A look
+  (`sandbox/light_on_box_look.py`; LOG; all four lines held): box steps join like colors and reach every
+  point of one color; three of them a third of a turn apart make four body diagonals in a line, so her older
+  "smooth spiral" along a body diagonal, a third of a turn a step, is box steps winding round it; a
+  lossless rule of ours on the 24 box steps has one long-wave speed, 4/3 of an edge a tick. That one rule
+  does not travel with the face candidate (1.633 with one tick a hop, 0.943 with time by length), which
+  stops that pair of rules and not the decision. Owed: a search for a rule fixed from tick to tick; a
+  prior-work search for these steps; the built photon.
+- **Gravity's wave and light travelling together** (her question, 23 December, later; notebook;
+  `sandbox/speed_by_length_look.py`; LOG). Exact, a two-line derivation of ours checked on four rules: a
+  lossless one-speed rule whose steps all have one length L, and which leaves a wave of no wave number alone,
+  travels at L over root 3; without that condition at most L over root 3 (corrected the same day; the
+  condition had been left out here). *(The blind review of 24 December, 1.5: "one-speed" carries weight here: one speed in every direction, for a rule the same everywhere. Without it a plain shift along one axis is lossless and travels at the full step. And "cannot arrive together" below holds for rules of this kind, not for every lossless rule: the reviewer reports a lossless six-number counter rule on the box steps that matches the face candidate's 0.8165 by a chosen turn; not rebuilt by us.)* With one tick a hop
+  the face, body and box lanes therefore run at 0.8165, 1 and 1.4142 edges a tick, and gravity and light
+  cannot arrive together unless their steps are of one length (her instinct, exact; no face of the web has
+  a diagonal of root 6). With a hop's time in proportion to its length every lane runs at 1 over root 3
+  of the link-crossing speed and they arrive together with nothing matched. Asked of her once: whether
+  "a longer link takes longer to cross" is now her decision. Her answer: a working rule for runs ("makes
+  sense to run stuff this way and see if the current issues/conflicts check out better"); in
+  `HYPOTHESIS.md` as that, `WITHDRAWN.md` unchanged but for a note.
+- **The open conflicts under the working rule** (23 December, later; notebook, with a table;
+  `sandbox/time_by_length_checks_look.py`; LOG). Better: the slow clock (now the right sign, exact), the
+  fall (the accepted rate), and the two waves together (exact for rules that leave a wave of no wave number
+  alone; the face candidate does, and the only box rules built so far do not and are 6 % slower). Not met:
+  light's lateness past a mass. On a line it is nothing if links are taken away and the rest stretch to
+  fill, half the measured if as many links are each longer, and all of it only if the links are longer and
+  more of them by the same share; the cube move takes links away. New: a wave that crosses fewer joints
+  arrives with its hand that many quarter turns behind. Next look: a rule on the box diagonals that is the
+  same every tick and leaves a wave of no wave number alone.
+- **A public preprint of paper 1 exists** (hers, 23 December: "i did this"; "paper is at zenodo I think").
+  Not known to this copy before; the link is still owed for this page and `README.md`. Zenodo was not
+  searched (her name would go into the search; hers to ask for). *(24 December: she gave the link; the
+  section of that day.)*
+- **"is ruler shrinking like diagonal lengthening"** (hers, 23 December, later; notebook, with the answer;
+  `sandbox/rulers_and_links_look.py`; LOG). No: a diagonal that is longer to cross is the clock half;
+  "rulers shrink" is the space half, which in her objects is more links along the way in than the way round
+  allows for. A wedge taken out of a sheet gives it (3r points at r links where flat has 4r): the sign a mass
+  needs, and the mark of the piece her cube move takes out. The space the move leaves behind, as built, has
+  the opposite mark (item 24). So: clock half right, space half with the wrong sign; the same conflict.
+- **"they just compact but no individual dots touch"** (hers, 23 December, later; notebook, with the answer;
+  `sandbox/compact_no_touch_look.py`; LOG). Not a decision yet. If no dots touch the wiring stays, and the
+  wrong-signed mark of item 24 never arises. It also corrects our answer just above: a ruler shrinking and a
+  link lengthening are the same statement provided the ruler does not stretch with the link. On a line, with
+  the back-turn as run so far, light is late by once the clock's share (half the measured bending); with a
+  back-turn growing as the square root of the link's length (ours, **chosen to give the two**, no reason
+  behind it yet) light is late by 2.006 times the clock's share, rulers are short by the share, and the fall
+  is unchanged. Asked of her: which links get longer when the corners draw together. Owed: sources (Regge
+  1961, Einstein 1911, Dicke 1957, Kröner); the same in three directions.
+- **"which could get longer? the ones further away from the center of mass?"** (hers, 23 December, later;
+  notebook, with the answer; `sandbox/which_links_longer_look.py`; LOG). Yes: in a flat fit nothing inside a
+  cube whose two colors draw in can lengthen, so it is the links outside, those along the way out (longer)
+  with those running round shorter by half as much. But filling a gap in a flat fit fades as 1 over the
+  distance cubed and cancels for passing light, where the measurements need every link longer by a share
+  fading as 1 over the distance. Her steady release already leaves a standing level of that shape; "a link
+  is longer by the standing level on it" is ours, not a decision. Asked of her: longer because the web
+  moved in, because of the dark photons\* standing on it, or both. Owed: a source for the elastic case.
+- **Her answer: "both"** (23 December, later; notebook; `HYPOTHESIS.md`, 23 December bullets). Read as two
+  numbers on a link: how long it is (the web moving in) and how slow it is to cross for its length (the
+  standing level of dark photons\*). No new run. To face: the moving-in part must not show at a place
+  (light's speed the same in every direction, to verify), which on a line is the back-turn growing as the
+  length (K4, held); the level part must show (the back-turn as the square root of the slowness, K1 to K3,
+  chosen). Next looks: the two together on one line; then a mover in three directions, which does not
+  exist yet.
+- **Committed and pushed at her word, 23 December, later** ("commit and push then continue on another
+  branch"): the records and looks from her working rule to her "both". The runs she asked for next ("proceed
+  with the runs and try to get closer to a toy structure that can describe this and match rules") are on a
+  new branch.
+- **On the branch `numbers-on-the-links-2026-12-23` (ours, sandbox only, while she was away): a structure for
+  her web in three directions.** One home: `docs/design/numbers_on_links_brief_2026-12-23.md`, a brief for
+  her decision, with a current-definitions box; numbers in `sandbox/LOG.md`; the notebook entry of the same
+  day. In short: a number on every link for each direction of travel, one rule at every point with a
+  back-turn for matter, each link crossed in its own time. It is a published construction (de Toro Arias and
+  Vanneste 1997; reading note `docs/reading/notes/2026-12-23_prior_work_network_of_delay_lines.md`).
+  *Holds:* lossless whatever the links' lengths; one relation for wave and matter; the face, body and box
+  webs' long waves at one speed under time by length (her question of the afternoon; it follows from the
+  working rule for any steps of one length, so it is not a test of her picture); slower links make
+  light late by the by-hand amount; a mover falls toward slower links at the line's rate times L²/3; a
+  steady release leaves a standing level of 1 over the distance; and the whole chain (release, level,
+  slowness, fall) run once in three directions, the mover falling toward the release within 4 % of by hand
+  (in that run a place is made slow by a number held at each point, the published way, not by longer links,
+  and the level is frozen before the mover goes in).
+  *Does not:* no hand, curl or twist (the plainest arrow rule fails for light on all three webs); the factor
+  of two is put in; the web's moving-in shows to a wave (a number is owed; in plain lengths, seven times
+  less for a ruler that counts links); the level has no home on the links; most patterns are rings that
+  never move (and with a back-turn a ring on links of unequal time leaks); gravity's wave is a plain number.
+  *After the audit, the same day (read by a second fresh reader the same day, all but the last look):* light passing the release turns toward it as the by-hand
+  rays say (sideways move within 1 %), and by twice the turn of a thing falling as the mover does, which is
+  the chosen back-turn written into the comparison, wholly by construction (`sandbox/network_bending_look.py`, three runs, the
+  first two failed in part). A second arrow rule gives light a hand on the diagonals alone: two crosswise
+  long waves at half a link a tick in every direction on the face, body and box steps
+  (`sandbox/network_hand_look.py`); in place, flat sheets along a cube edge keep their hand exactly on the
+  face and box webs (`sandbox/network_hand_block_look.py`; the box web's speed 1.2 % under the table's,
+  which a second fresh reader computed to be the sheet's spread of wave numbers). That second reader (same
+  file, second part; ten findings, all right or fair, corrected in place) rebuilt both arrow rules with its
+  own code and found them sound for long waves; at shorter waves the speed depends on direction.
+  *Last look of the day (unaudited):* a squeeze across each link in place of the arrow, as a first try at
+  gravity's wave of the measured kind, **fails**: its speed depends on direction by 9 to 22 %
+  (`sandbox/network_squeeze_look.py`). On the way: the arrows' light rule keeps a wave's hand exactly.
+  Her "gravity moves 4 steps x 3 and light 3 steps by 4" (evening; run 3, on our reading): the only small pair
+  that lands light inside the squeeze's range, 3 % off on average, uneven by direction; and by arithmetic no
+  mix of her three kinds of diagonal can even it out (the cube edges would; asked of her once). With the
+  straight like-colored step of two cube edges added at one tuned weight (0.5766) the squeeze has one speed in
+  every direction (runs 4 and 5; a candidate, unaudited; whether that step is a link of her web is asked). A mover comes of the same rule when a share of every arriving arrow is sent straight back
+  (`sandbox/network_hand_mover_look.py`): rest beat θ, one top speed in every direction, light's own for a
+  small back-turn; a flat sheet of that mover falls toward a smaller back-turn at the by-hand rate
+  (`sandbox/network_hand_fall_look.py`). The arrow rule's speed is not the plain rule's: light by the arrow rule on the box diagonals and gravity's wave by the plain rule on the
+  face diagonals do NOT travel together under time by length (0.866), against a measurement.
+  *Asked of her, in the brief, once:* numbers on the links or at the points; what the rings are; where the
+  level is kept; what on a link turns; whether the line on cube edges is open for a rule of light; whether
+  the withdrawn line on a number at each point is open for holding the level; what "wave function" meant
+  in "as you zoom in closely you lose the wave function"; whether what travels is plain numbers, arrows
+  or both.
+  *Audited the same day* (rule 22) by a fresh session of another model: `docs/handoffs/AUDIT_2026-12-23.md`,
+  as received, with a response to each of its 19 findings; all 19 were right or fair, and the record was
+  corrected in place (among them: a sentence of ours on the rings was false for matter; a question of hers
+  had been written into `HYPOTHESIS.md` as a statement; one quotation had been shortened).
+  *Owed:* a second reading of the 1997 paper and its sequel on spin; the published arrow node (Johns 1987)
+  read in its own paper (checked against it as reprinted, the same day: on the cube edges the arrow rule is that
+  node; `docs/reading/notes/2026-12-23_prior_work_arrow_node_on_diagonals.md`), and Vanneste 2001 read; `REFERENCES.bib` entries for the note's sources; sources for
+  every "general knowledge, to verify" above; the loop run live; the arrow rule run in place as a packet and off the cube edge; the fall shown to go
+  as 1 over the distance squared with a mover small against its distance (the chain's third run, with a
+  weak slowness, gave 2.34 where the plain figure is 2.64; likely the packet's width, by arithmetic only).
+  *Committed and pushed on her word of the evening of 23 December* ("commit and push"), on the branch
+  `numbers-on-the-links-2026-12-23`; no pull request opened for it yet (hers to ask for). The repository
+  has no tests workflow of its own to check after a push.
+- **Her spelling instruction** (23 December, later; notebook): quotes of hers are spelled correctly where
+  the word meant is clear, from that entry on and in today's entries; older entries are as typed.
+- **Her question on journals for paper 1** (23 December, later; notebook, with the answer): not yet, and
+  probably not those five first; a reader and the owed red-team pass come before a referee.
+- **Committed at her word, 23 December, later** ("yes please update and commit"), on the same branch; not
+  pushed. The full suite passed first (1527 passed, 74 skipped, 1 xfailed; no file under `src/` or `tests/`
+  was touched). Left out again: `results/ashley-run-outputs-2026-11-07/`.
+- **"what chat do you mean?"** (rule 21; notebook): the conversation of 21 December that the handoff of
+  22 December and the status page point to. Which one it was is not known here; this session is Claude Code
+  and cannot see her other conversations.
+- **Committed and pushed at her word, 23 December**, on the branch `gravity-on-the-diagonals-2026-12-23`: everything
+  uncommitted in this copy since 20 November. The full suite passed first (1527 passed, 74 skipped, 1 xfailed; no file under
+  `src/` or `tests/` was touched). Left out: `results/ashley-run-outputs-2026-11-07/`.
+- **Next, ours, not started:** the rule for the closure's lengths is hers to give, and until then the cube
+  move has no sign as a source. A sound reader for G1 (the published tracer) is still owed. The sources the
+  review cites for measurements are owed a read before any is quoted.
+
+## 23 December
+
+- **Where the day ended** (her "lets table the questions make a handoff fo a review bot and kick off a calc").
+  *Tabled by her:* every open question to her; the list is in the notebook's last entry of the day and is not
+  to be raised again unless she does or a result needs one. *For a reviewer:*
+  `docs/handoffs/REVIEW_HANDOFF_2026-12-23.md`, questions and files without our verdicts (rules 12 and 22);
+  not yet run. *Running overnight:* `sandbox/face_rule_search_look.py 2 5400 10800 10800` (a new seed; about
+  seven and a half hours; expectation in its docstring: none found on the face diagonals), output
+  `sandbox/out/face_rule_search_look_2026-12-23_seed2.txt`; to be read and given its LOG line when it ends.
+  *Nothing of 22 or 23 December is committed*; the full test suite has not been run on these changes (no
+  code under `src/` or `tests/` was touched; sandbox scripts and records only).
+- **Her answers** (notebook, 23 December; `HYPOTHESIS.md` under the decisions of 22 December): the one-number
+  carrier was never hers and is set aside (`WITHDRAWN.md`, section 5; question 18 above is closed); mass
+  collapses some cubes, lengthens the remaining diagonal links and sets them at an angle; light follows the
+  straight pieces and the kinks average to the curve. Nothing flows inward in this picture.
+- **A look on her sentence** (`sandbox/light_on_kinks_look.py`; three expectations first, all held; LOG):
+  kinks alone do add up to a smooth curve. The number to meet (a measurement): with a hop's time following the
+  link's length, longer links bend no light, so all 1.75 arcseconds must come from kinks, which needs rings
+  short by 2m/d on hop-time lengths; the handoff's m/d gives half (0.877). Lengthening does the clocks, kinks
+  do the light. Not tested: that her collapse makes kinks of that size. That is what G1 now has to be. *Corrected 23 December after the outside review: "longer links bend no light" was the look's assumption, not its finding (its first case has the same travel number everywhere), and "the handoff's m/d" is the handoff's working model, ours.*
+- **Her two questions answered in the notebook** (rule 21): what "6 and 8 numbers a point" means (the length
+  of the list a wave keeps at each point; a start is one random first guess); and which reading of 1/d makes
+  more sense (ours: how much longer the links are, a standing amount, not a rate; hers to confirm).
+- **Her answers later the same day** (notebook; `HYPOTHESIS.md`): kinks of twice the size ("seems to align");
+  the carrier is the face diagonals' own six lengths ("yes exactly"), with a half curl moving round the faces
+  of a 1x1x4 section (not yet drawn for us); the collapse is a steady release at a rate set by the mass, and a
+  change in the mass travels at light's speed; yes to the stars (curl\*, dark matter\*, twist\* and charge\*
+  now marked in `GLOSSARY.md`).
+- **A look on the steady release** (`sandbox/steady_release_look.py`; expectations first, all held; LOG): by
+  the plain wave rule on the face web a steady release leaves a standing level of 1/d (to 0.2 % at nine
+  places), and a change in the rate arrives at one speed in three directions (to 0.1 tick), the far point
+  holding its old level until then. Released things that wander reach 1/d only after a time growing as d²;
+  things flying straight out leave 1/d². So her two sentences need a wave rule, and with one they agree with
+  "1/d is a standing amount": a steady rate and a standing level are the same fact. Not shown: that the
+  six lengths obey such a rule (the wave run is one number a point).
+- **Her question on the lists of numbers** is answered in the notebook (rule 21).
+- **Her "this is important read that"**: done; the one home is
+  `docs/reading/notes/regge_light_paths_2026-12-23.md` (bodies read where they could be opened). What it
+  changes: (a) our "turned where they meet" was wrong as a statement about the path: published, a path goes
+  straight on across a face, and the turn sits round the hinges, which on the web are the links; her "kinks"
+  are one of three published, equivalent drawings, so where a kink is drawn is a convention and the total
+  turn is the measurement; (b) the tracing needs blocks of space and time together, and the web is space
+  only so far; (c) the published tracing is not a clean success (Williams and Ellis's best orbit figure about
+  1,800 times too large, as Brewin reports; Brewin's 0.2 % uses smoothed equations), and no published number
+  for light's bending through blocks was found, only a 1984 abstract; (d) the published lattice for weak
+  waves is cubes with all diagonals, 7 lengths a point against 6 numbers; a lattice of face diagonals only
+  was not found in reviewed work (search in the note). Owed: the bodies of Williams and Ellis 1981 and 1984
+  and Regge 1961; `REFERENCES.bib`; the papers citing Williams and Ellis 1984.
+- **Next (proposed, ours):** a tracer that lays the web's own pieces flat and carries a ray straight
+  across them, the published method, as the sound reader G1 lacks; first matched to a known answer (rule 2),
+  then turned on her collapse. It needs her rule for the time part before light's full 1.75 can be asked.
+- **Her answers, the third message of the day** (notebook, 23 December, later; `HYPOTHESIS.md`): the dark
+  photon\* is gravity's wave; it takes no energy from the mass; her drawing of the half curl (described in
+  the notebook, not copied: the sheet shows a person's details); energy is created from the existence of
+  mass, which is how one black hole builds many universes (her claim about reality); she will try the
+  University of Virginia library for Williams and Ellis 1981 and 1984 and Regge 1961.
+- **A look on the drawing** (`sandbox/half_curl_screw_look.py`; exact; four expectations held; LOG): the
+  drawn path is a four-step screw of face diagonals round a column, one color, one full turn in four cubes,
+  with a mirror twin. With one tick a hop it climbs at exactly light's published speed; with her rule of
+  22 December (time by the diagonal's length) at 1.2247 of it, against a measured 1 to 10⁻¹⁵. One of six
+  combinations tried gives 1.
+- **New on the "not lining up" list, as item 23** (a measurement): energy created by the pull. Near a mass
+  energy is measured to balance; for whole universes the published books count gravity's energy as
+  negative, which gives "more than was first released" with the total kept (to verify: Wheeler's bag of
+  gold; Guth's free lunch). Her page's "Energy is conserved across the change" and her new sentence are
+  both kept until she says which she means.
+- **Her answers, the fourth message of the day** (notebook; `HYPOTHESIS.md`; `WITHDRAWN.md`): the diagonal's
+  length changes nothing about the travel, it moves at light's speed (hop time by length is withdrawn); the
+  lane is the face diagonals; the drawing was read right; it moves outward in every direction; the dark
+  photon\* and the graviton may be one thing (glossary); the cubes-back idea is tabled.
+- **A run on "outward in every direction"** (`sandbox/steady_release_look.py` with 0.25; expectation
+  first; held; LOG): at the setting where the plain wave rule's speed is light's, 1.000 cube edge a tick
+  along a link, a cube edge and a body diagonal, standing level 1/d. One hop, one tick. This is one number
+  a point; for six lengths a point an even spread is not automatic (item 21 stays open).
+- **Open again: what slows a clock near a mass.** With hop time by length withdrawn, "lengthening does the
+  clocks" (ours, of the morning) has no support; her sentence of 22 December on length and slow time stays
+  with its date. Asked of her once.
+- **Her two questions answered in the notebook** (rule 21): falling is a real one-way gain of heat and
+  light, and the thing left is lighter by exactly that (the first measured merger: 36 and 29 Suns made 62;
+  to verify); and what Kulkarni's unreviewed series adds: a time part that fits black and white (the
+  published D4 lattice: one color's web at each tick, cube edges joining tick to tick; our count), a target
+  (his claim that Newton's pull and the right bend of space come out for long waves), and a warning (the
+  face web alone is not even in every direction for him). Owed before any use: a full read and one of his
+  numbers reproduced.
+- **Her fifth message of the day** (notebook; `HYPOTHESIS.md`): her explanation of slow clocks near mass
+  (back-turns; kinks; fewer links covering the same space; fast movers alike), asked of us whether it makes
+  sense; the waterfall; whether energy is created only inside a black hole; "lets reproduce" Kulkarni's
+  result, and what is his background. Answered in the notebook (rule 21). In short: the back-turns and the
+  fast mover check out against the hop rule already run (`hop.py`: one link a tick, fewer back-turns a tick
+  toward one side, the mover falls that way at Einstein's rate to θ²/3), so the slow clock in her objects
+  is fewer back-turns a tick near a mass; "fewer links covering the same space" has the sign against the
+  measured late radar echo past the Sun (to verify), which needs more links toward the mass than the ring
+  implies, the handoff's working model (ours; *corrected 23 December: its decision 10 gives no number*); why kinks would cut back-turns is not yet said.
+- **Kulkarni's result reproduced in part** (a fresh session; `sandbox/d4_regge_static_look.py`; the one home
+  is `docs/reading/notes/kulkarni_d4_2026-12-23.md`; LOG). Reproduced: on the D4 lattice (her face web with
+  cube-edge links between ticks) Regge's equations give Newton's strength and γ = 1 for long waves, to
+  9 × 10⁻¹⁰ in four directions, after the machinery matched the published cube lattice. **Not reproduced:**
+  his table of direction-dependent corrections (off by 0.05 to 0.11; tolerance 0.002). Also reproduced: his
+  second preprint's numbers, which say the face web alone is not even in every direction for this kind of
+  wave (2 where 3 is needed) and becomes even only with the links between ticks (item 21). *Corrected 23 December after the outside review: that unevenness is a short-wave correction (long waves on the face web have one speed), and links between ticks are one remedy, not the only one.* γ = 1 comes out
+  on the cube lattice too, so it is Regge's rule and not her web that gives it. Against "only the diagonals
+  count": his clock and pull sit on the cube-edge links (a theory's structure). His stated background: an
+  engineer and company head, no physics training stated, 14 journal papers listed. Owed: a second reader
+  for the script; his table's conventions; `REFERENCES.bib`.
+- **Her sixth message of the day** (notebook; `HYPOTHESIS.md`): the rubber band on the propeller, with her
+  question whether gravity can wind energy up in a space with no escape, set aside by her for now; on
+  clocks she is still working it out and asked for the accepted simple explanation. Given in the notebook:
+  the light clock for speed, and Einstein's elevator for mass (a clock standing near a mass is slow by as
+  much as one moving at the falling-in speed). A look beside it (`sandbox/moving_beat_look.py`; LOG): the
+  hop rule slows a moving thing's beat by the accepted amount for small turn-backs; **the expectation as
+  written failed at 0.9 of light's speed** (off 0.18 % against 0.1 % written); the gap grows with the
+  turn-back, so it is a ceiling on the hop's size (joins item 19), size not worked out.
+- **Owed to her question on the black hole** (rule 21; a pointer from memory is in the notebook): a read of
+  Penrose 1965 and of Poisson and Israel 1990 ("mass inflation") before anything is said beyond the pointer.
+- **Her answer on where the collapse takes links** (notebook; `HYPOTHESIS.md`): through the mass, in a
+  distribution that nets to what is seen. A look (`sandbox/net_removal_look.py`; exact; LOG): this is
+  Einstein's space at a moment of rest. The curvature number R at a place = 16π × the mass density there (*corrected 23 December: calling R "missing angle" or "removal" is ours, with no derivation; Regge's length-weighted sum over a region is half of R added up, 8π × the mass*);
+  outside, zero net at every point, made of +2m/d³ around the mass and −m/d³ in each of the two planes
+  holding the way in. So G1 is now sharp: net removal inside the mass in proportion to the mass there, the
+  web settled, the three numbers outside read against these. Her "share of collapse as 1/d" of 22 December
+  now reads as the wave's standing level, with the net removal inside the mass (hers to confirm).
+- **Her answer to that question** (notebook, 23 December, later): "can it just be vibrating a little bit?".
+  Ours: the proton's own trembling is published and is her back-turns; vibration is measured to slow clocks
+  (warm atoms); an added jiggle through space was written here as stopped by a measurement. **That was wrong** (corrected
+  23 December after the outside review): a fast, bounded vibration does not smear a line by v/c, it shifts it
+  by v²/2c², which at 11.2 km/s is the Earth's own 7 × 10⁻¹⁰ (general knowledge, to verify). Her "can it just
+  be vibrating a little bit?" is open, not stopped. What is left in her objects: longer swings
+  near a mass, the same thing as fewer back-turns a tick. Why mass lengthens the swings is not yet said;
+  kinks in space alone do not, by counting.
+- **Asked of her, newest:** what "momentum is lost super close up" referred to; whether each swing of the
+  proton covers more links near a mass.
+- **Asked of her:** does the proton make fewer back-turns a tick near a mass, and what in the kinks makes
+  it so; does the collapse take links from around the mass and not from the way toward it; and, still
+  open, whether "energy is created" means from nothing or made inside in equal positive and negative parts.
+- **Owed sources added:** light traced through flat pieces (Williams and Ellis 1981, 1984; Brewin 1993);
+  Fermat's and Snell's rules.
+- Not committed.
+
+## 22 December
+
+- **A chat session's handoff carried in: gravity on the diagonals.** The handoff is kept as received in
+  `docs/handoffs/HANDOFF_2026-12-22_gravity_on_the_diagonals.md`; it is the one home of the chat's ten looks
+  (its section 2), of the working model drafted from her decisions (section 3, ours) and of the eight tests
+  proposed (section 4, G1 to G8). Nothing in it is registered.
+- **Her decisions of the day** are in the notebook (her quoted words) and in `HYPOTHESIS.md` under their date:
+  only the diagonals count; the move (one cube out, black meets black and white meets white, dark matter and
+  dark antimatter loops that cancel into dark photons); it happens in every part of space near mass, as a wave;
+  nothing bends, the pieces join at a different angle; mass provides the energy of collapse; the share of
+  collapse falls as 1/d; the dark photon is massless and as fast as light; the beginning is special; the
+  published body-diagonal rule for movers; settle the picture, then register. Steps 2, 5 and 8 are **not**
+  reworded; they carry a dated note. The unquoted wording is the handoff's, hers to confirm.
+- **In `WITHDRAWN.md`, section 5:** gravity carried on the edge lengths (superseded by her decision); the heavy
+  dark photon of 21 December; six lines of ours withdrawn inside the session.
+- **The chat's ten looks re-run here** (the scripts came later the same day; `sandbox/gravity_looks_2026-12-22/`
+  as received; LOG). Every number of the handoff's table that could be re-run came out again (*corrected 23 December: the rule search made fewer starts here, 78, 7, 2 and 14 against 153, 15 and about 38, and the handoff's body-diagonal check was not in the script that came*). They stay looks: no expectation was
+  written before any of them. What the re-run adds (notebook, 22 December, later):
+  the four Einstein looks put Einstein's lengths on the web and read his pattern back, so they show the web
+  reads bend correctly and do not yet test her rule; one setting that ran is not in the handoff's table
+  (`rule.py`'s A2, neither flat nor Einstein's); after one removed square the web is flat but its links are not
+  back to their old lengths (up to 35 % long); the rule search made fewer starts here than in the chat, from
+  the same fixed list, so it adds no evidence, and the handoff's body-diagonal check is not in the script.
+- **Her question on the published dark photon** is answered in the notebook (22 December, later): proposed,
+  searched for, not found; it is a force between dark particles, not gravity's carrier. Two published pieces
+  bear on hers: the cap on extra early radiation, and a worked mechanism for dark matter and dark antimatter
+  cancelling into dark light.
+- **What could be checked without them was** (`sandbox/handoff_checks_look.py`; seven expectations written
+  first, all held; LOG): the hole left by one cube closes with colors matched only by a quarter turn, into 2
+  points and 4 links with 1,800° of excess; 360° round every face diagonal of the web; no triangle of diagonals
+  holds a body diagonal; a steady 1/d level, the same in every direction to about 0.5 % (corrected 23 December; item 21); the sizes and wavelengths.
+  The one difference found, a factor of 2 in the handoff's `rule.py` row, is a convention and not a slip: the
+  scripts put the change on the square of a length, where it is twice the change of the length.
+- **Citations opened** (abstract pages): the three on lattice movers are as given; arXiv:2506.19402 is Mimram
+  and Oleon, "Hypercubical manifolds in homotopy type theory"; arXiv:2409.19303 is Yoshida, on links in the same
+  space under its other name. Kleinert's death (7 March 2025) confirmed. Unread: the body of D'Ariano and
+  Perinotti, for which lattice has twelve neighbors there.
+- **Not in this record:** the session of 21 December, "T111" and "the sheet plan", which the handoff cites.
+  `RESULTS.md` ends at T110. The handoff's line that step 5 still has a heavy dark photon does not apply here:
+  until today this page set had no dark photon at all.
+- **New on the "not lining up" list:** items 17 to 22 above, and a candidate under item 7.
+- **Her decisions later the same day** (notebook; `HYPOTHESIS.md`; `GLOSSARY.md`): "dark photon" stays her
+  word, written dark photon\*, the star marking a word of hers that differs from the published meaning (her
+  rule; curl, dark matter, twist and charge are proposed for a star, not yet starred); and "I don't think
+  length has a cost except time moves slower?".
+- **The runs that could most quickly disprove the rules, at her word** (five looks, expectations first; the one
+  home of the numbers is LOG, of the reading the notebook, 22 December, later). What they stop: one number on
+  each point as gravity's only carrier (ours, the handoff's draft; exact); 1/d read as the share of collapse
+  each moment, in the published flat-space picture (exact; no pull); long links as both clocks and rulers
+  (reasoning, unverified; no light bending). What they do not stop: only the diagonals count (favored by the
+  count of six); nothing bends (exactly true in a published picture, round a still mass); clocks slow near
+  mass (sign held). What they left open: the space half (our reader was unsound, said so in LOG); a massless
+  rule on the face web (not found, not excluded).
+- **Asked of her** (notebook, 22 December and later): is 1/d the collapse happening each moment or the clock's
+  slowing; does space move inward to fill what collapse removes, or do the links around get longer; may the
+  carrier be the face diagonals' own lengths (this replaces the question on the withdrawn point field);
+  yes or no on the four stars; whether the unquoted wording is hers; whether to reword steps 2, 5 and 8 now or
+  once the picture has settled; a handoff for 21 December, if there is one.
+- **Next, in order:** her answers on 1/d and on inward movement, which fix what G1 is; then the first of the
+  handoff's tests written into `PREREGISTRATION.md` with her prediction before it runs and one size held out.
+  G1 needs a sound reader of the space half first: angles round links (the handoff's own reader), not hop
+  counts. G3 is to be worded on the six lengths. G7 is to be worded as "the gap is θ²/3" with one mass held out
+  (item 19). Also owed, from the handoff: paper 1's squares rewritten on diagonals (each square is one black
+  and one white diagonal crossing).
+- **Owed sources (rule 19), all of 22 December:** Regge's calculus; Earth's excess radius; that the slow pull
+  is the clock half; falling alike to 10⁻¹⁵; GW170817; the neutron-star pair's energy loss; the cap on extra
+  early radiation; the stretch-and-squeeze kind of wave; the published "dark photon" (Holdom 1986; Ackerman,
+  Buckley, Carroll and Kamionkowski 2009; Pospelov, Ritz and Voloshin 2008; the two hints that did not hold
+  up); the checkerboard rule's relation between energy and wave number; the lattice in D'Ariano and
+  Perinotti's body text; the detectors' measurement of the kind of wave (2017); Roček and Williams on weak
+  waves in Regge's calculus; Nordström's theory and the measured bending of light; Painlevé, Gullstrand, and
+  Hamilton and Lisle's river model; that a spinning mass has no flat picture of this kind.
+- Not committed.
+
+## 9 December
+
+- **An outside site read** (physics.ndot.io, Ivan Honis; self-published, AI-assisted, unreviewed): no direct
+  connection to the toy; it meets the same taxi distance on a square grid that paper 19 found. Her questions and
+  our answers are in the notebook (9 December, three entries). Nothing of his was run.
+- **Paper 19's plain-language edition brought up to date and rebuilt** (in the archive, the worktree of the
+  branch `claude/particle-sector-2026-10-24`; `docs/papers/carroll_reader/paper_plain_language.tex` and `.pdf`;
+  **not committed, not pushed**). The window with matter is now its own chapter and carries T98, which the
+  edition had left out; the two "what is next" sections are one; her decisions of 4 to 20 November that bear on
+  the state to be read are in, and the stale lines are out ("the dark particle holds the most"; "which options
+  she means is hers to say", now copies); a short answer on the first page; two additions for her to keep or
+  strike: the Wilson-line look of 20 November as a second published reader, and one paragraph on the outside
+  site's taxi norm. The technical edition was not touched and does not hold T98. 16 pages (15 before).
 
 ## 20 November
 
@@ -175,6 +1063,57 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   patch, recorded before any run: "my prediction is both"** (points and edge; in the brief, section 6). Still
   owed by her: the brief's choices 1 to 4; three thirds becoming one whole, never or rarely.
   **Committed 20 November at her word;** pushed as the branch `decisions-2026-11-20` with a pull request.
+- **Merged the same day** (pull request 4; the working copy is on `main`). After it, not yet committed: her
+  "yes defaults please" (the brief's choices 1 to 4 stand as defaults; the brief is complete); the "not lining
+  up" list above brought up to today (items 12 to 16) and mirrored in the artifact; "never or rarely" explained
+  again in the notebook. **The brief's first step is done** (`sandbox/t54_points_edge_look.py`, exact, on T54's
+  registered numbers): a patch's uncurl sits on its seam and goes as the edge (16 k), its curl is its inside
+  (4 k (k + 1)), and at λ = 1 the patch costs its edge alone; so the uncurl partner gives a cost for the inside
+  only if zero total puts uncurl inside, and the test must report where the uncurl sits.
+- **Her prediction "both" is struck** (her word the same day: she had been thinking of flat space, where points
+  and links are free and come in whole rows or rows between two matching flaws; our "edge" meant the patch's
+  rim). Re-asked as inside, rim or both. A look on her statement (`sandbox/rows_between_flaws_look.py`, exact):
+  **all three of our expectations failed**; an opened region r deep and m long makes 4 r + 12 m of uncurl along
+  its whole border and removes 4 m (r + 1) of curl inside; a row opened all the way round still pays. In the toy
+  curl belongs to the bulk of the curled arrangement and uncurl to its border. **Asked of her:** inside, rim or
+  both; where the uncurl matching a third's curl lives; whether "rows between two matching flaws" brings back a
+  withdrawn line. **Next, once she has answered:** the patch test written into `PREREGISTRATION.md`, then built.
+- **Two pairs had been run together in our wording** (her question, 20 November): curl and **anti-curl** (her
+  two kinds, a state on the squares, equal pairs by rule; the feet) against curl and **uncurl** (the wiring's
+  surplus and deficit squares; the zero-total rule; today's "bulk and border"). Her one-to-one rule is built and
+  untouched. Both words are now in `GLOSSARY.md`, kept apart; the brief's candidate (C) is marked for rewording.
+  **Asked of her:** are uncurl and anti-curl one thing or two (step 7 says one pair, step 3 the other)?
+  **Answered by her the same day: two** ("the zero-total rule and the one-to-one rule are separate rules, and
+  the bag question concerns only the first"). In `HYPOTHESIS.md` (her decisions of 20 November, a note under
+  step 7, a note on the definition of curl); the brief's candidate (C) stands as written and the mark for
+  rewording is lifted. *Open, hers:* whether step 7's "appear and disappear in pairs" is meant of curl and
+  uncurl. **The one thing now holding the patch test:** her prediction (inside, surface or both) and where the
+  balancing uncurl sits; re-asked in plainer words in the notebook. **Her reply ("my vision doesnt really have
+  ths particle"): our example was not her object.** A third by itself with a curled region round it is our
+  construction; hers are closed loops. Re-asked in her objects: like twists push her proton's ring open and it
+  stops at 0.84 fm; what holds it in: the ring (length), a skin (surface), the room (volume, the bag), or
+  something else? Exact (ours): the hold is then a half, a third or a quarter of the total. The brief's choices
+  1 and 4 (the patch) are to be read back to her with this. **Her reply:** "I like the idea of using the bag
+  model's known result"; the ring itself "cannot be everything"; step 2's front is in two dimensions and is not
+  to be merged with a proton in spacetime (our line withdrawn; the toy's border finding, made in the curled
+  slab, is not carried over either). *Read back, inferred until she confirms:* the room holds the ring in; the
+  ring may add a part. Exact (ours): the hold is then 1 / (4 − 2 f) of the total, a quarter to a half.
+  Corrected for her with the measurement: the fast rings go to two whole closed things with a new matter and
+  antimatter pair (the Δ to a nucleon and a pion, 99.4 %), not to their components. **Next:** her confirmation;
+  then what in the room is paid for (uncurl under zero total, light's push), so that the bag's constant, 338
+  diagonals for every cubic fermi, comes out and is not put in. **The artifact audited at her word for the two
+  pairs** (every sentence touching curl, pairs, surplus or totals read): no line used one word for the other;
+  fourteen places that left room for it now name the pair (version 165). *One line to confirm with her:* step 1's
+  "the two curls are always made together", read by us as X's own two curls and not curl and anti-curl.
+  **Her answer: our reading was wrong.** "The two curls" are curl and anti-curl, particles and antiparticles
+  (the one-to-one rule); "curling two directions costs the same as curling one" is about curl and uncurl, the
+  change of dimensions as the curls become dark-matter Möbius strips and compact into the one-sided plane. Her
+  gloss is under the sentence in `HYPOTHESIS.md` and in the artifact (version 166). A look
+  (`sandbox/two_directions_cost_look.py`, exact, four sizes, three expectations held): two straight curled
+  directions hold twice the curl of one for each point; glued one-sidedly, more reversal costs less; no curled
+  direction holds any uncurl. So the second half is not what the toy does above λ = 1 (item 8 below, now about
+  the second half only). *Asked:* the same for each point, or in total? **Still owed by her:** three thirds becoming one whole, never or rarely (ours: her twins make "never"
+  natural).
 - **Owed sources (rule 19), all of 20 November:** the Kerr ring; the solid-doughnut statement; the list of flat
   three-dimensional spaces; 't Hooft 1974; no pull between resting masses in two dimensions; the string tension
   and the string's slopes; the Δ⁺⁺ and color; the Ω⁻ prediction; the charge table of the group in Tong's paper;
@@ -280,6 +1219,8 @@ read (MIXED, three of four held everywhere). Steps 1, 2, 3 and 8 reworded to her
    stands in the claim.
 8. **The pair tie against "half each"**: the claim's "curling two directions costs the same as curling one" and
    Update 133's "each curled direction carries its own cost" do not say the same thing; which stands.
+   *20 November 2026:* by her gloss the sentence's first half is the one-to-one rule and only its second half
+   is about cost (curl and uncurl); exact counts for one and two curled directions are in the LOG.
 9. Older and still open: the stability rule for loops; the electron's size; where a photon's energy lives; which
    bound on the electron's size applies; the fair clock's standing; whether piece 10 stays attached to the toy;
    dark energy's drift over a daughter's life.
@@ -315,7 +1256,7 @@ read (MIXED, three of four held everywhere). Steps 1, 2, 3 and 8 reworded to her
 
 | Paper | Pieces | State |
 |---|---|---|
-| 1 The curled torus burps | 1, 2 | Written, two editions; with the model's author; then a reader, then arXiv |
+| 1 The curled torus burps | 1, 2 | Written, two editions; public as a preprint since 17 November 2026 (doi:10.5281/zenodo.24310341); with the model's author; her plan of 24 December: sent as it is to a journal that charges nothing, a reader looked for meanwhile |
 | 2 What the change leaves behind | 7 | Drafted, two editions; waits for her read; needs figures |
 | 3 Links that reach far | 7 | First look; rules to be written before it runs |
 | 4 The order of the transition in three directions | 5 | Needs one answer from the model's author (which Hamiltonian his Fig. 3 code used) |

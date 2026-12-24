@@ -56,6 +56,16 @@ is three-dimensional spacetime, matter still moving but ever more slowly, until 
 
 The two curls are always made together, and curling two directions costs the same as curling one.
 
+*Glossed by her, 20 November 2026 (verbatim):* "The two curls are always made together (curl and anticurl,
+particles and antiparticles), and curling two directions costs the same as curling one (curl and uncurl."
+(changes in dimensions caused by the curls all transforming into dark matter mobuis strips they are compacting
+and become the one sided plane  donut." So the first half is the one-to-one rule (curl and anti-curl) and the
+second half is about curl and uncurl, the change of dimensions. The earlier reading of the whole sentence as the
+pair tie on X's two curled directions (Update 124) is replaced for the first half. *Exact, in the toy as built
+(a look of the same day):* two straight curled directions hold twice the curl of one for each point, and no
+curled direction holds any uncurl; so the second half is not yet what the toy does, except at λ = 1 where curl
+is free.
+
 Underneath, the base has two degrees of freedom, curl and twist; points and links are a way of describing the
 three-dimensional space that emerges from them. Three dimensions are a projection from the two-dimensional
 arrangement, the result of the burp's energy wiring; the toy's flat sheet and its opened tubes are the toy's
@@ -152,7 +162,8 @@ none; it meets gravity and not light. The neutrino is two-sided, two half-twist 
 the toy's scrap is this dark matter is open.
 
 The dark-matter particle holds the most energy and mass of any particle: it can take no more curl or spin, and
-it meets gravity more strongly and light not at all, since light travels the body diagonals and not the edges.
+it meets gravity more strongly and light not at all, since light travels the box diagonals (hers, 23 December
+2026; before that, the body diagonals) and not the edges.
 
 ### 6. Dark energy is the energy of space itself.
 
@@ -169,14 +180,24 @@ Energy is conserved across the change. Curl and uncurl always total zero: a regi
 much uncurl somewhere else; they appear and disappear in pairs, and the total is zero over one joined surface.
 The rules of the two phases are their constants and do not change from one generation to the next.
 
+*Her decision of 20 November 2026:* this zero-total rule, about curl and **uncurl**, is a separate rule from the
+one-to-one rule of step 3, about curl and **anti-curl** (matter and antimatter). They are two things; see her
+decisions of that day below.
+
 ### 8. Black holes curl space back, and each one births many daughters.
 
 Gravity is carried on the edges, which are square edges in the slab and cube edges in open space, so it acts in
-two and three dimensions; light travels the body diagonals, which need a cube, so it exists only in three. Gravity
+two and three dimensions; light travels the box diagonals (hers, 23 December 2026; before that, the body
+diagonals), which need three directions, so it exists only in three. Gravity
 arrives with moving matter: a link's length is set by its own curl, the lengths relax at no cost while twist and
 charge stay fixed, the total length is fixed near matter, and light is delayed passing matter. Space has its own
 drive to curve; matter supplies the energy that starts it. Inside the horizon gravity pays a Klein store's extra
 mass, and no outside cap on that energy applies there.
+
+*22 December 2026 (hers): "Only the diagonals count for anything, links connecting black and white help
+visualize but math should be done using diagonals." Gravity is now read on the face diagonals, not carried on
+the edges; the paragraph above is the earlier picture and is hers to reword (her decisions of 22 December,
+below; the same holds for "along the square edges" in step 2 and "not the edges" in step 5).*
 
 Inside the space that forms, black holes are where surplus dark matter is crushed by gravity: the one-sided
 loops line up with one handedness into the curled slab, a doughnut of squares with the rod through its hole and
@@ -212,6 +233,331 @@ the published one: versions carry amplitudes, and a record in the surroundings k
 
 The inner shell of a black hole is a computer: in place of 0 and 1 its symbols are the allowed sets of curl,
 twist and spin under the rules, and the simulation plays out all the options in probabilities.
+
+### Her decisions of 22 December 2026: gravity on the diagonals (hers; carried from the handoff of a chat session, `docs/handoffs/HANDOFF_2026-12-22_gravity_on_the_diagonals.md`; **not yet folded into steps 2, 5 and 8, which still say "edges"**)
+
+*Only the words in quotation marks are hers verbatim (the notebook, 22 December, has them all); the rest is the
+handoff's wording and is hers to confirm. Nothing here is registered or measured. Where these decisions and an
+earlier line of this page disagree, these are later.*
+
+- **Only the diagonals count.** "Only the diagonals count for anything, links connecting black and white help
+  visualize but math should be done using diagonals. Link may indicate travel or force directions." This replaces
+  the edge lengths as the carrier of gravity (step 8; the definitions of "Light and gravity" and "The carrier").
+- **The move.** One cube taken out of the center of a 3 × 3 × 3 block whose points alternate two colors; the top
+  twisted and shifted "so that black meets black and white meets white": 4 dark matter and 4 dark antimatter
+  loops; the square collapsed the same way: 1 more of each; when they meet, 2 dark photons are released.
+  *Exact (looks of 22 and 23 December; ours):* a straight shift does not fit, because the two faces' diagonals
+  disagree: her color rule is the condition for the pieces to fit. The colors match with a quarter turn either
+  way and also with a mirror flip across either mid-line of the face (*corrected 23 December after the outside
+  review: this page had "only with a quarter turn"*). Closing all three face pairs by the same screw gives
+  2 points and 4 classes of black-to-white link. The published hypercubical manifold (Poincaré 1895) is what
+  that joining makes of the solid cube; the space left round the hole, closed the same way, is a different
+  thing. With every length kept it has 450° of EXTRA angle round each of the four black-to-white link classes
+  (810° where 360° is flat), 360° still round every face diagonal, and an outer surface unchanged in every
+  angle. In Regge's bookkeeping a mass leaves missing angle; extra angle is the opposite sign (a theory's
+  structure, not a measurement). What lengths the closure takes when they are free her picture does not say
+  yet; two stand-in rules of ours give answers that disagree with each other and change with the size of the
+  block (`sandbox/one_cube_closure_look.py`; `sandbox/LOG.md`, 23 December; `docs/handoffs/REVIEW_RESPONSE_2026-12-23.md`).
+- **Where it happens.** "In every part of space near mass", fully or partly, "in same identical version"; a wave,
+  "because many different arrangements of cubes collapsing would not leave a macro dimensional difference".
+- **Nothing bends.** "The links don't bend, they join at a different angle from how they join in flat lattice
+  space." This part uses face diagonals and dark matter only. The three ways a removal can close blend into one
+  state; lengths are flexible and can relax; the variation from place to place is what counts.
+- **Cost, source and carrier.** Matter "pays by existing and doesn't lose anything"; the collapse follows energy,
+  not the number of loops. "Mass provides the energy of collapse and collapse releases dark photons." "Mass does
+  keep making dark matter but it keeps canceling to release the dark photons immediately."
+- **Spreading; near and far.** Diagonal to diagonal with nothing lost; the share of collapse at a distance
+  follows the arrow's length (1/d), not the count of dark photons (1/d²). The cube move happens at the mass and
+  is the source; further out the effect is fewer new lines of space starting.
+- **The dark photon\*** is massless and as fast as light: a hop takes time in proportion to the diagonal's length. *(The second half superseded by her on 23 December: "the diagonal's length does not matter or change anything. it moves at the speed of light."; on 24 December she let that line go in its turn: "The diagonal's length and its travel", below.)*
+  It goes straight ahead along a face diagonal while its hand turns a quarter turn a step (4 steps to a full
+  turn); light on a body diagonal turns a third of a turn a step (3 steps) *(from 23 December, by her decision,
+  light's steps are box diagonals, three of them winding once round a body diagonal; the lane is her decision, the winding is a path of ours that the steps allow and no rule yet makes light follow: the blind review of 24 December, 1.8)*. A heavy, slower dark photon (a chat
+  session of 21 December, not otherwise in this record) is set aside. *\*Differs from published physics, which
+  uses "dark photon" for a different, proposed particle (`GLOSSARY.md`). The word stays, by her decision of the
+  same day: "I think dark photon is still the right word as it is what a pair of is released when a particles
+  of dark and antidark collide."* An asterisk marks every word of hers whose definition differs from published
+  physics (her rule of 22 December; `GLOSSARY.md`).
+- **Length has no cost, except that time moves slower** (hers, 22 December, as a question: "I don't think length
+  has a cost except time moves slower?"). In line with step 8 ("the lengths relax at no cost") and option B of
+  7 November (clocks run slow where links are long).
+- **Light follows straight pieces; the kinks average to the curve** (hers, 23 December: *"light bends as it
+  follows the strait path that has kinks in it that turn to a curve in average"*).
+- **What mass does to space, in one sentence** (hers, 23 December: *"so mass collapses some space cubes,
+  lengthens the remaining diaginal links and setting them at an angle (kinks) that aggregates to the curve."*).
+  Ours, from a look of the same day (`sandbox/LOG.md`), written while a hop's time still followed the link's
+  length (she dropped that later the same day, below): the look TOOK the lengthening to be the clocks' part
+  that bends no light, and then all of light's bending has to come from the kinks. *Corrected 23 December
+  after the outside review: that longer links bend no light was the look's assumption, not its finding, and
+  the look puts the kinks in by hand; it does not get them from the cube move.* Whether 1/d names the
+  lengthening is asked of her.
+- **One number on each point as gravity's carrier is not hers** (23 December: *"I never understood this
+  anyway."*). It was the handoff's draft, ours; set aside (`WITHDRAWN.md`, section 5).
+- **Kinks of twice the size fit, to her** (hers, 23 December, on the look's three cases: *"Kinks of
+  twice that seems to align and make seses."*). Her words say the doubled case lines up and makes sense; the
+  rule itself (a ring's growth for each step short by 2m/d on lengths read as hop time, m/d on rulers) is
+  ours. *Corrected 23 December after the outside review: this line was headed as her decision of a number and
+  said "the handoff's decision 10 had m/d". Decision 10 has no number ("fewer new lines of space starting");
+  the m/d was the handoff's working model, ours.*
+- **The collapse is a steady release** (hers, 23 December: *"it kinda is a rate, like dark photons are created
+  at a rate based on the mass which is constant so its a steady rate of photon release per mass size. mass
+  changes, rate immediately changes and that travels at the speed of light."*). Ours, from a look of the same
+  day: this gives a standing level falling as 1/d, and a change arriving at one speed, if what is released
+  moves by a wave rule; not if it wanders or flies straight out.
+- **The carrier is the face diagonals' own lengths, six at a point** (hers, 23 December: *"yes exactly, the
+  dark photon contains a half curl that moves around the faces of the 1x1x4 space section."*). Her drawing
+  of it (IMG_3433, described in the notebook, 23 December, later): a bowed face diagonal, "½ curl = dark
+  photon", going round a column of cubes one face a cube; *"the thing traveling being a half curl moving
+  along at the speed of light by bending the diagonal that it is riding and it averages out to not be less
+  than a half curl in a wave."* Whether the lane is the column (drawn) or a body diagonal (written) is asked.
+- **The dark photon\* is gravity's wave** (hers, 23 December: *"yes the released dark photon\* moves as a
+  wave, gravitational wave."*). Two with half curls curving opposite ways cancel, *"(to reexpand cubes?)"*,
+  her question mark.
+- **The diagonal's length and its travel** (hers). On 23 December: *"the diagonal's length does not matter or change anything. it moves at the speed of light."*; *"the arrow
+  is the speed of light"*. **Let go by her on 24 December:** *"the diagonal's length does not matter or change anything -> we can let this idea go."* (`WITHDRAWN.md`, section 5). What she gives in its place is "Vibration is the clock", below. She did not say that a hop's time in proportion to its length is restored; that stays a working rule for runs. Still hers: the lane is the face diagonals (*"I did mean 'The face diagonals as the traveling
+  lane"*); the drawing was read right (*"yes drawing read right"*); *"it moves outward in every direction"*.
+  How this stood with "Length has no cost, except that time moves slower" above was asked of her; her letting the line go answers it.
+- **The dark photon\* and the published graviton may be one thing** (hers, 23 December: *"I think these may be
+  the same thing."*).
+- **Why clocks run slow near mass, her explanation** (hers, 23 December, asked of us whether it makes sense:
+  *"matter moves slower than light because it needs to do some backturns at the quark level. so near mass,
+  the proton has to move through space with kinks. there are less links there covering the same space so
+  everything moves one tick per tick (photons/light/gravity) but that tick takes them farther in comparison
+  to how far they would go if there weren't matter or missing squares. and moving really fast also affects
+  things in a similar way."*). Ours, the same day (notebook): the back-turns and the fast mover agree with
+  the hop rule already run; "less links ... takes them farther" has the sign against two measurements (the
+  late radar echo past the Sun; the slow clock itself). Not a decision yet; two questions asked of her.
+- **Lengths in a crystal are not lengths in space** (hers, 23 December: *"it is solid 3d and macro and the
+  length ie edge vs diagonal does matter where it does not in space"*).
+- **The only true speed is light's** (hers, 23 December: *"the only true speed is light speed and light goes
+  that speed everywhere."*). On the slow clock near a mass she is still working it out (*"near a mass it makes
+  the same number of backturns. less ticks? still trying to work it out."*); the accepted explanation she
+  asked for is in the notebook of the same day.
+- **The rubber band on the propeller** (hers, 23 December; set aside by her for now, *"we can pivot"*: *"in the
+  black hole, the ruberband is on the propeller and keeps building intergt into the band until it breaks and
+  releases that energy. so i need to know if gravity can cause that in a space with no escape."*). Her
+  question is owed an answer from read sources (`STATE.md`).
+- **Where the collapse takes links** (hers, 23 December: *"it takes links in a distribution through the mass
+  that nets to what we see in macro/wave reality"*). Ours, from a look of the same day (`sandbox/LOG.md`): in
+  Einstein's space at a moment of rest the curvature number R at a place is 16π times the mass density there,
+  and outside the mass it is zero at every point. *Corrected 23 December after the outside review: reading R as
+  "links taken away" is ours and has no derivation; and Regge's sum of missing angle times length over a
+  region is half of R added up, 8π times the mass inside (general knowledge, to verify).*
+- **After the cube is gone the links stretch to fill the gap** (hers, 23 December, answering whether the links
+  round the join keep their lengths: *"the links change length, they stretch to fill the gap"*). Ours, from
+  looks of the same day (`sandbox/LOG.md`): read as "the room is brought back to what it was with the least
+  stretching", the links round the join stretch by 1.4 to 6 %, the closure is definite and does not depend on
+  the size of the block, and about 424° of the 450° of extra angle round each joined black-to-white link
+  stays. Which links stretch, and whether "fill" means exactly the room that was lost, are not in her words.
+- **Light travels the box diagonals, not the body diagonals** (hers, 23 December: *"my proposal is that
+  light lane is box diagonals not body diagonals. as collapsing always happens black to black white to white
+  corners meeting and becoming a loop or getting closer to meeting then flattening out as a wave moving at the
+  speed of light."*; made a decision the same day: *"yes please update and commit"*; spelling corrected at
+  her word). Ours, from looks of the same day (`sandbox/LOG.md`). *Exact:* a box diagonal always joins like
+  colors and a body diagonal unlike; three box steps a third of a turn apart make four body diagonals in a
+  line, so the body diagonal is the spiral's axis and the box diagonals are its steps; no box diagonal lies
+  wholly inside a single cube, and 24 of them (12 black, 12 white) pass through it, each with one end on a
+  corner of it, so the collapse of one cube removes no whole diagonal of light's and matter's lane and draws
+  one end of each of those 24 into the two dots. *Exact:* a lossless rule whose
+  long waves have one speed exists on the 24 box steps (ours; it changes from tick to tick; one that is the
+  same every tick was built the same day with a three-state counter, 6 numbers a point; no prior-work search
+  has been made for these hop rules; a search of 23 December for the delay-line rule on these steps found
+  none, `docs/reading/notes/2026-12-23_prior_work_network_of_delay_lines.md`). *Exact, by
+  a two-line derivation of ours checked on four rules:* a lossless one-speed rule whose steps all have one
+  length L, and which leaves a wave of no wave number alone, travels at L over root 3; without that last
+  condition, at most L over root 3. *(Corrected by us the same day: the condition had been left out of this
+  line. The counter rule on the box diagonals does not meet it and travels at 4/3, not root 2.)* So with one
+  tick a hop, rules of that kind on the face diagonals and on the box diagonals cannot travel together
+  (0.8165 against 1.4142 cube edges a tick), and with a hop's time in proportion to its length they travel
+  together exactly, each at 1 over root 3 of the link-crossing speed. **A working rule for runs, not yet a
+  decision** (hers, 23 December, on whether "a longer link takes longer to cross" is her decision: *"makes
+  sense to run stuff this way and see if the current issues/conflicts check out better"*). The earlier line, light on the body
+  diagonals, is in `WITHDRAWN.md`, section 9.
+- **Why a link near a mass is longer: both** (hers, 23 December, asked whether a link is longer because the
+  web has moved in to fill a gap or because of the dark photons\* standing on it: *"both"*; and the same
+  day: *"or the links don't actually compact all the way, they just compact but no individual dots touch"*,
+  *"in net they form but not at any individual point"*, and her question of which links could get longer:
+  *"the ones further away from the center of mass?"*). Ours, from looks of the same day (`sandbox/LOG.md`), on a
+  line and by sums only: the moving-in lengthens the links along the way out and shortens those running
+  round, fades as 1 over the distance cubed and cancels for passing light; the standing level, 1 over the
+  distance, is what can carry late light, slow clocks and the fall. Read as two numbers on a link (how long
+  it is; how slow it is to cross for its length). Not shown: either in three directions; why matter would
+  read the two differently, which the measurements need.
+- **Tabled by her, 23 December:** two opposite half curls cancelling to give cubes back (*"table this for now
+  if not helpful"*).
+- **A released dark photon\* takes no energy away** (hers, 23 December: *"it is just the result of mass, a
+  very weak force at distance, but a everpresent source of the stable gravitational force."*). *Ours (the blind review of 24 December, 1.19): beside "the dark photon\* is gravity's wave" above this needs one more word from her. In the ten-number math a standing field takes no energy away and a wave does. Not yet asked.* **Her word, 24 December, night:** *"I think of a field as a steady stream (vs changing stream wave) that is my language terminology confusion."* So the steady stream is the standing field, which takes no energy away in the math either; the changing stream is the wave, which in the published math and by a measurement does (the binary pulsar; general knowledge, to verify). Stated to her, hers to correct.
+- **What is taken back is the dark matter; the dark light is what moves, and it carries the length
+  outward** (hers, 24 December, correcting a sentence of ours in the story version: *"the dark matter is,
+  dark light is outcome that moves, carrying the length from the compacted diagonals outward along the
+  wave."*). A proposal of hers the same day for how to say it, not yet a decision (*"we could say"*):
+  *"gravity is the effect of the shortening and the reason for 1/d^2 is the spreading outward, so that the
+  waves become less concentrated at that rate."* Ours, from a look of the same day (`sandbox/LOG.md`): in
+  the plain rule on the face web nothing released is lost, what passes through a link thins as 1 over the
+  distance squared, and the running total that stands at a place falls as 1 over the distance, all at
+  once; the look does not show that what is carried is a length or that the thinning is a pull.
+  *Clarified by her later the same day:* *"the starting point is the center of mass, so it squeezes there
+  and stretches outward in all directions. so that is the field, but when the mass changes that forms the
+  wave, which is that change/ a different stretching, traveling at light speed. so I was saying wave but
+  meant field."* So what stands round a mass is a field; a wave is the change that travels when the mass
+  changes. Where her lines above say "wave" for what stands, "field" is meant.
+- **Near a still mass a link is longer and a clock is slower by one and the same share** (hers,
+  24 December, asked whether her "both" meant this: *"yes if this matches observations."*). It does, as far
+  as measured and in the labeling of the points stated in the brief's section 7 (the measured fact is
+  that light is late and bent by twice what the clocks alone give): light's delay past the Sun, timed
+  with the Cassini spacecraft, agrees with the equal-shares
+  value to a thousandth of a percent (read 24 December: Will, arXiv:1403.7377, the caption of its figure
+  of the measurements of (1 + gamma)/2).
+- **What feeds the standing field: she thinks the matter's vibration** (hers, 24 December, an idea and not a decision; our headline first dropped her "i think": the blind review, 1.8: *"i think it is the
+  matter's vibration that feeds / maintains the standing field."*). On whether the flow of energy and the
+  pushes inside matter feed the field as well as the amount of energy: *"if that is what makes sense with
+  the other constraints."* Ours: they are needed by the rule of section 7 of
+  `docs/design/numbers_on_links_brief_2026-12-23.md` (a proposal of ours when she answered; taken by her
+  later the same day, the next line). Whether a link near a moving mass is quicker to cross one way than
+  the other she asked of us (*"i don't know what do observations say"*). The answer, corrected after the
+  day's audit, is in the brief's section 7 (her answers, question 10): measured consequences near a
+  spinning mass and in orbits; no timing of a link one way against the other that we have read.
+- **The ten-number math** (hers, 24 December: *"I agree w 10 number math"*). *What she agreed to is the proposal as it stood when she answered; the corrections listed below came after, are ours, were told to her in chat, and are not hers until she says so (the blind review, 1.7).* For weak gravity the math of
+  her picture is the rule of section 7 of `docs/design/numbers_on_links_brief_2026-12-23.md`, its one
+  home. Ten numbers at a point: the shares by which the six face diagonals through it are longer (hers
+  already, "six at a point"); the share by which clocks there are slow; and three numbers for how much
+  quicker a link is to cross one way than the other. All ten obey one wave rule at light's speed, each
+  fed by its source (the amount of energy, its flow, the pushes and pulls inside matter), and the
+  source's energy and momentum are neither made nor lost. *Published:* this is Einstein's rule for weak
+  gravity (1916, 1918; the years to verify), written in her objects; it is taken, not derived from her
+  collapse. *A convention:* the ten are written in one labeling of the points, stated in the brief.
+  *Exact (ours, looks of the same day, `sandbox/LOG.md`; algebra only):* six face-diagonal lengths are
+  exactly one stretch table; the ten can be written as numbers on the links through a point (a
+  bookkeeping identity); when the wave's numbers keep the published side condition that goes with a
+  source that conserves, only the two stretch-and-squeeze patterns across the direction of travel can
+  be read from a passing wave, and a round mass that only swells gives off nothing readable.
+  *Corrected after the day's audit (the list is in `STATE.md`, 24 December), three things:*
+  (1) *Asked of her once.* The clock's share is one number for a place, and a thing falls toward where
+  it is larger. `WITHDRAWN.md`, section 5, has "A quantity on the points of space as the carrier of a
+  pull ... do not propose a point field". For a still mass it equals the common share of her six
+  lengths; in general it is a number of its own. We first wrote that the withdrawn line "stands"; the
+  check behind that could not have failed. Whether her agreement takes the clock's share is hers to say.
+  *After an outside reviewer's check the same day (`docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`):*
+  a link has two ends, so the links through a point cannot all carry exactly that point's clock share,
+  or the clock would be the same everywhere and nothing would fall. With each link's numbers taken at
+  its middle the ten come back at a point closely, and the pull is the difference between opposite
+  links (`sandbox/shared_link_look.py`; the brief, "A link has two ends"). The clock's number is then a
+  number on each link. The links hold 18 numbers a point against the math's 10: six links for her six
+  lengths (a count of places; not shown to be a one-to-one fit), and crossing times twelve for four.
+  The reading is provisional (the reviewer's follow-up, the same day; run 2 of the same look): a pure
+  relabeling, which is nothing in the published rule, reads from the links as a small false tidal
+  signal, 1.6 % of a real wave's at a wavelength of 16 cube edges and smaller by four per doubling.
+  (2) *Her "when the mass changes that forms the wave".* In this math a change in the amount alone
+  gives no wave that can be read. Nor does every motion: a wave needs masses that are shaken or swing
+  round each other (the brief, section 7, item 6; corrected after the outside reviewer's check: this
+  first said any change in how the mass is arranged or moves).
+  (3) *Her earlier lines, ours, hers to confirm.* Seen from far away a longer link takes longer to
+  cross: by its length's share (her working rule of 23 December, half the measured delay) and again by
+  the clock's (the other half). Measured on the spot with the rulers and clocks there, light's speed
+  is the same everywhere, which is her "the only true speed is light speed and light goes that speed
+  everywhere". Both hold. Her "the diagonal's length does not matter or change anything" she let go herself
+  later the same day ("The diagonal's length and its travel", above).
+  *Corrected after the blind outside review the same day (`docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`):* the sources' shares were still
+  not on one scale (the clock: a quarter of the energy plus the pushes; a length: a quarter of the energy
+  less the pushes, plus half the push along it; the brief has them); a source that conserves does not by
+  itself keep the side condition, which must also hold at the start; "shaken" is still wider than the
+  math (a round body pulsing in and out sends nothing); and "one number on a link can only swell" was
+  wrong as written (six links with a number each hold the stretch-and-squeeze patterns; one number
+  shared by all the links at a point cannot).
+  *Not in it:* a rule on the web that carries the ten; why a collapse would feed them so; whether her
+  cube move gives the math's sign for the length near a mass (as built it gives the opposite: the state
+  page's item 24); anything beyond weak gravity.
+- **Vibration is the clock; near a mass the links are tighter** (hers, 24 December: *"what slows clocks?
+  vibration/quarks moving back and forward and around the box diagonals. vibration is slower on tighter
+  links. vibration is the clock. near mass = tighter links"*). An idea of hers; no rule on the web yet makes
+  a link tighter near a mass or a vibration slower on it. **No links are added near a mass: it is more compact by contraction, and the
+  contraction comes with the change in mass** (hers, 24 December, later: *"no extra, more compact by
+  contraction with the change in mass. more mass, contraction releases a wave of change, gravitational wave
+  traveling at the speed of light along the face diagonals, then an updated set flow of dark light, a field
+  of stable strength"*). This replaces our reading of earlier that evening ("more, shorter links along a
+  stretch near a mass"), taken from her quoting our question back. Ours: nothing has to make links, which
+  is the published route (Regge's calculus keeps the wiring and changes the lengths), and the order of
+  events (the change goes out as a wave at light's speed, the still field of the new mass behind it) is
+  what the ten-number math does. What a measurement fixes: "more compact" cannot mean each link near the
+  mass shorter at the same count as far away, since light would then pass a mass unbent
+  (`sandbox/clock_and_angle_look.py`, B3). Two readings pass with no links made, and no measurement tells
+  them apart: (a) the contraction is the mass's own and the links around it are pulled toward it and are
+  longer, which joins "mass collapses some space cubes" and "they stretch to fill the gap" above, at the
+  price that matter does not stretch with its links (ours, by hand, unverified); (b) the web is drawn in
+  from farther out so that more of the same links lie along the way in, at the price that the wiring round
+  a mass is not the regular one. Asked of her once which she means (24 December, chat); the notebook has
+  both in full. Nothing built does either (the state page's item 24).
+  **Her answer, the same night: (a)**, the links around the mass pulled toward it and longer, and what
+  feeds the field (hers: *"i think it's like this: the mass quarks vibrate around the box diagonal paths,
+  including turnbacks based on the mass structure (long loops holding 3 parts of twist and a bunch of gluon
+  lengths adding up to one with + charge and a mass 4500x that of electron, which causes those diagonals to
+  vibrate back, ie release dark light at a steady stream based on mass outward from center of mass."*; and
+  on light: *"the bend is the angle formed between lengths that add up to the bent path light follows near mass"*). Ours: with longer links the
+  angles do turn light toward the mass (run, B1 of the same look). The proton's mass is 1,836 times the
+  electron's, not 4,500 (measured; her ring's 5,508 diagonals at three to an electron's worth is the same
+  number). The angle gives half the measured bend; if the longer link is the whole cause of the slow clock
+  and a proton's loop is a fixed count of links, light is late by that one share and bends by half (run A1,
+  the reading by hand). Asked of her once: near a mass, does a proton's loop run over the same number of
+  links or over fewer? Nearest published for turn-backs as mass: Feynman's checkerboard (general
+  knowledge, to verify). The notebook has it in full.
+  *What the other half needs (ours, by hand, 24 December, night, in answer to her "so is the challenge
+  explain the other half of the arc?": yes).* The angles are right at half, as in published physics. The
+  other half is light late by a second share that the clock does not lose. With a link longer by a shares,
+  a crossing slower for its length by b, and a proton's loop over fewer links by c: the clock gives
+  a + b - c = 1, light gives a + b = 2, so c = 1 whatever a and b are. The loop runs over fewer links by
+  one share near a mass, or the count of links differs (reading (b)). Her answer is awaited.
+  **Her answer, later that night: the nodes are closer, not farther; the swinging ropes** (hers: *"matter
+  vibration tightens the body diagonals, because instead of flat, they are vibrating and that makes the
+  distance between nodes shorter like a double dutch team swinging the ropes. which also tightens the face
+  diagonals. when those bend, that generates a field which can be thought of as a steady stream of dark
+  photon\* particles/dark light traveling on the face diagonals"*; *"it is because the lengths of the box
+  diagonals are shorter not longer"*; *"the clock slowing is from the net difference in length between the
+  nodes. like less space the quark cannot vibrate as quickly like a racecar that needs to slow on a tight
+  curve in the road ... fewer in the same time if we are looking at it from a distance"*; and her question
+  *"can half be from the matter and half from the field it produces?"*). Our reading, hers to correct: this
+  is (b), not (a): a link near a mass bows, its ends sit closer, the rope keeps its length, and a quark
+  goes round the same loop of links more slowly. Ours, by hand: it gives two shares. The pace slows the
+  clock and light alike; the shorter step delays only what has to get somewhere, so light loses both and a
+  clock one, and light's speed told from far away is (1 - u) / (1 + u), the measured value (run A2). Owed
+  by a rule: that the two shares are equal, as measured to about 2 parts in 100,000 (to verify); and the
+  wiring round a mass, which cannot be the regular one if nodes are closer and no links are added (by
+  hand: 7.9 km more way in than the circles allow between the sun's edge and the earth's orbit). The
+  doubling does not need the two dark photons\*. The notebook has it in full.
+- **What slows clocks is the length change, one direction; what bends light is the angle, two directions**
+  (hers, 24 December: *"passing light is bent by the angles formed from the box diagonals shrinking. what
+  slows clocks is the length change. it's one directional. light bending is 2 directional, the angle."*).
+  Ours, from a look of the same day (`sandbox/clock_and_angle_look.py`; the brief's section 8 is its home):
+  her split is the published one, with one correction. Told from clocks that stand still, light's turn
+  past a mass has two equal parts. One needs no angle (ticks slower nearer the mass). The other is all
+  angle: where links of different length meet, the corners round a point stop adding to a full turn, and
+  those missing angles add up to half the measured turn (run). So the angle is half of light's bending
+  and the clock's slope is the other half; and the measured sign needs more room along the way in near a
+  mass, not less.
+- **No single link holds the angle** (hers, 24 December, on where the second effect lives: *"No single link
+  holds it. this is true. it takes at least 2 box diagonals to form an angle."*). Exact (the same look):
+  with every link at a point longer by one share there is no angle; only a difference between the lengths
+  round a point makes one. So "how slow a link is to cross for its length" (the brief's D5) is not taken by
+  her as a second number on a link; it stays ours, a stand-in for runs (our reading of her answer, hers to
+  correct).
+- **Energy from the existence of mass** (hers, 23 December; her claim about reality: *"it is that force that
+  keeps compacting creating enough energy that a black hole can create enough energy to build the stores,
+  many universes of great energy from even a single black hole. that can only happen if energy is created
+  from the existence of mass, more than was initially released from the stores in the black hole."*). How
+  this stands with "Energy is conserved across the change" above is asked of her; ours on it is in the
+  notebook. Her maybe of the same message: *"maybe its longing to meet its missing antimatter, the
+  separation accross universes creating a constant force."*
+- **The beginning is special.** She does not hold that dark light spills into ordinary light. The form of the
+  first release is open: "the amount of energy that is released while space didn't start as big as it is changes
+  form a lot of times".
+- **Movers.** The published body-diagonal rule is used in the toy: "better to handle 3 things than layer 3 diff
+  rules". Dark matter moves only on face diagonals and has mass.
+- **Process.** Settle the picture, then register. Paper 1 (λ > 1) stays as it is.
+- *Open, hers (the handoff, section 7):* the four numbers a dark-matter mover carries; what one "turn back" is
+  for a loop; why a hop's time follows the diagonal's length (no longer open: she dropped that rule on 23 December, above); what happens to a pair pulled apart before it
+  cancels, as at a black hole's edge; the form of the first release.
+- *Ours, not hers, and asked of her once (notebook, 22 December):* the working model drafted from these
+  decisions puts one number on each point of one color's face-diagonal web, travelling as a wave. That is the
+  point field of `WITHDRAWN.md`, section 5, in a new place; she answered on 23 December ("I never understood this anyway"): set aside, above.
 
 ### Her refinements of 4 November 2026 (hers; Update 157 and its addendum; folded into steps 1, 2, 3 and 8 on 6 November; kept here with their dates)
 
@@ -323,6 +669,15 @@ twist and spin under the rules, and the simulation plays out all the options in 
   a single box diagonal's shadow on the cube diagonal is 0, ⅔ or 4/3 and never ⅓, and a closed loop has no
   shadow at all. What the electron is as a thing in space is therefore still the standing unit, measured by the
   ruler as one whole charge with no color. The positron is the electron reversed (hers; exact in the table).
+- **Uncurl and anti-curl are two things, and the two rules are separate** ("two: the zero-total rule and the
+  one-to-one rule are separate rules, and the bag question concerns only the first"). *The zero-total rule*
+  (step 7) is about curl and **uncurl**: a link with a square too many or a square too few, a property of the
+  wiring. *The one-to-one rule* (step 3) is about curl and **anti-curl**: matter and antimatter, a state on the
+  squares, always made as equal pairs. *Exact, in the toy:* the energy prices the first pair (a gap 4, a tight
+  wrap 4(λ − 1)) and cannot tell the second pair apart; the first pair does not come in equal amounts unless the
+  rule is laid on it. The cost for the volume a colored third keeps open is a question about the first pair
+  only. *Open, hers:* whether step 7's "appear and disappear in pairs" is meant of curl and uncurl, or is the
+  one-to-one rule's wording.
 - *Not decided that day, asked of her (notebook):* where a spinning black hole's turning is kept; whether "a
   loop whose hand cannot flip weighs nothing" is a rule she wants; what, in her picture, costs energy for every
   bit of volume a colored third keeps open (the published bag model's one constant).
@@ -378,7 +733,7 @@ twist and spin under the rules, and the simulation plays out all the options in 
   are hers to reconcile with one doughnut (the two halves of the doughnut as the two slabs is our reading).
 - **Gravity acts in two and three dimensions; light only in three** (late 6 November): cube edges are square edges,
   so gravity is carried on the edges of the slab as of open space; light travels the body diagonals, which need a
-  cube. Step 8's and the Gravity definition's "three-dimensional only" are corrected by this. *Exact:* the toy's
+  cube *(23 December 2026: light's lane is the box diagonals, by her decision; they too need three directions)*. Step 8's and the Gravity definition's "three-dimensional only" are corrected by this. *Exact:* the toy's
   lengths have only a six-link form; the four-link form is to be derived before the drift is built.
 
 ---
@@ -423,13 +778,20 @@ twist and spin under the rules, and the simulation plays out all the options in 
   links; two at four links). One extra square is one whole curl, 360°. Curl is continuous from −1 to 1
   (3 November), its two signs matter and antimatter at equal size. Only a full curl, a loop, stores energy
   stably. In the four-link toy curl and anti-curl are the black-to-black and white-to-white diagonals of one
-  square, held as a state c in [−1, 1] on each square (`graphity.curl_pairs`, Update 156).
+  square, held as a state c in [−1, 1] on each square (`graphity.curl_pairs`, Update 156). *Two quantities, by
+  her decision of 20 November 2026:* the count on a link (whole numbers; a square below flat is **uncurl**; the
+  zero-total rule) and the state on a square (from −1 to 1; the negative sign is **anti-curl**; the one-to-one
+  rule). The letter c has been used for both; they are not the same thing.
 - **Twist** (hers): lives on diagonals and only where there is curl: no curl, no twist. Discrete: matter twist
   in signed thirds on the box diagonals (the 1 × 1 × 2 diagonals), dark twist in signed halves on the face
   diagonals. The sign is the colour: black +, white −. In two dimensions twist comes in halves only (the Klein
   bottle is the two-dimensional representation); thirds need three dimensions (Update 156).
 - **Light and gravity** (hers, Update 142): gravity travels through the cube edges; light travels through the
-  body diagonals, whose length is derived from the cube's edges by geometry with no new constant.
+  body diagonals, whose length is derived from the cube's edges by geometry with no new constant. **22 December
+  2026 (hers):** only the diagonals count; gravity is on the face diagonals and its dark photons travel them;
+  light stays on the body diagonals. The edge half of this line is the earlier picture. **23 December 2026
+  (hers):** light's lane is the box diagonals, not the body diagonals; the body diagonal is the axis the box
+  steps wind round.
 
 ### Particles (the standing loop rules; `docs/design/twist_curl_rules_current.md` is the full sheet)
 
@@ -455,7 +817,10 @@ twist and spin under the rules, and the simulation plays out all the options in 
   its length.
 - **The photon** (hers): half a curl with one unit of spin, moving along the body diagonals as a smooth spiral
   at one link per tick, costing nothing to pass; its energy is its curl per link, set by its wavelength
-  (`graphity.twist.Photon`). Excitation is of the electron's orbit, the known science.
+  (`graphity.twist.Photon`). Excitation is of the electron's orbit, the known science. **23 December 2026
+  (hers):** its lane is the box diagonals. *Exact:* three box steps a third of a turn apart make four body
+  diagonals in a straight line, so the "smooth spiral" along a body diagonal is box steps winding round it.
+  The built object still steps on body diagonals; the code is not changed.
 - **Pairs and annihilation** (hers): curl is always made in pairs, curl with anti-curl, twist +θ with −θ; two
   photons closing an open diagonal make a matter and an antimatter loop; a black and a white twist meeting
   cancel, their curl leaving as photons. Pair creation and cancellation conserve net twist (built,
@@ -490,7 +855,11 @@ twist and spin under the rules, and the simulation plays out all the options in 
   `graphity.lengths`; exact: the published curvature's stiffness in the lengths is 4 times the lattice
   Laplacian on each axis family, gapless; measured (T84 at its held-out size): two knots' joint energy falls as
   they approach and light's path past a knot lengthens; (T100): the α that γ = 1 pins drifts between knots whose
-  halos differ, so ONE α is not yet shown.
+  halos differ, so ONE α is not yet shown. **Superseded by her decision of 22 December 2026** ("Only the
+  diagonals count for anything"): the carrier is no longer the edge lengths. What carries gravity on the face
+  diagonals: their own lengths, six at a point (her "yes exactly" of 23 December, above); the rule those
+  lengths follow in the large is the ten-number math she took on 24 December (above); the step-by-step rule on the web that would produce it is not yet defined. `graphity.lengths`,
+  T84 and T100 stand as built and as scored, on edges.
 - **What the lengths lack** (ours, exact and measured): the time half of Einstein's two parts. The toy's own
   clock, each point's count of accepted moves, runs *faster* near a knot (T101), the wrong sign. **Option B**
   (hers, 7 November): a point's tick rate is the inverse of the mean length of its links, so clocks run slow

@@ -24,6 +24,7 @@ SIGNS = [np.array(s) for s in product((1, -1), repeat=3)]
 
 def cube_edge_lengths(delta):
     """(3, L, L, L): for each cube (by lower corner) and axis a, 1 + the mean of delta over its four edges along a."""
+    delta = np.asarray(delta, dtype=float)                # a whole-number field must not cut the means down
     out = np.empty_like(delta)
     for a in range(3):
         b, c = [x for x in range(3) if x != a]

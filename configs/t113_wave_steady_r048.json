@@ -1,0 +1,18 @@
+{
+  "name": "t113_wave_steady_r048",
+  "_purpose": "T113 (PREREGISTRATION.md, registered 24 December 2026 before any run): a steady release at one point of the face-diagonal web; how the height falls with distance and how long a change takes to arrive. Radius 96 is the held-out size.",
+  "rule": "wave",
+  "radius": 48,
+  "kappa": 0.2,
+  "source_kind": "steady",
+  "ticks": 85,
+  "window_start": 49,
+  "probes": [
+    4,
+    6,
+    8,
+    12,
+    16
+  ],
+  "series_every": 1
+}

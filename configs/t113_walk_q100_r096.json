@@ -1,0 +1,20 @@
+{
+  "name": "t113_walk_q100_r096",
+  "_purpose": "T113 (PREREGISTRATION.md, registered 24 December 2026 before any run): a steady release at one point of the face-diagonal web; how the height falls with distance and how long a change takes to arrive. Radius 96 is the held-out size.",
+  "rule": "walk",
+  "radius": 96,
+  "turn": 1.0,
+  "source": 1.0,
+  "ticks": 17162,
+  "probes": [
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "series_every": 42
+}

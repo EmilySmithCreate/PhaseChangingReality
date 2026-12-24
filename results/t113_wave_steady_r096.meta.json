@@ -1,0 +1,32 @@
+{
+  "config": {
+    "name": "t113_wave_steady_r096",
+    "_purpose": "T113 (PREREGISTRATION.md, registered 24 December 2026 before any run): a steady release at one point of the face-diagonal web; how the height falls with distance and how long a change takes to arrive. Radius 96 is the held-out size.",
+    "rule": "wave",
+    "radius": 96,
+    "kappa": 0.2,
+    "source_kind": "steady",
+    "ticks": 171,
+    "window_start": 87,
+    "probes": [
+      4,
+      6,
+      8,
+      12,
+      16,
+      24,
+      32
+    ],
+    "series_every": 1
+  },
+  "package": "0.1.0",
+  "python": "3.12.10",
+  "numpy": "2.0.0",
+  "points_in_ball": 1852501,
+  "wave_speed_by_hand": 0.8944271909999159,
+  "git_commit": "unknown",
+  "git_dirty": null,
+  "git_untracked_count": null,
+  "git_untracked": null,
+  "seconds": 150.9
+}
