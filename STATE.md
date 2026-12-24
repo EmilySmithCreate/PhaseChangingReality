@@ -325,6 +325,60 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   takes cubes away near a mass and the links left "stretch to fill the gap" (fewer and longer), and
   the cube move as built leaves less room near a mass (item 24 of "Not lining up"). Owed: a step that
   says where the extra links near a mass come from.
+  **Her answer, later the same evening: no extra links** (notebook; `HYPOTHESIS.md`): the web near a mass
+  is more compact by contraction, the contraction comes with the change in mass, a growing mass sends
+  the change out as gravity's wave at light's speed along the face diagonals, and behind it the flow of
+  dark light is set at its new value, a field of stable strength. This replaces our reading "more,
+  shorter links", taken from her quoting our question back. So nothing is owed for making links. What a
+  measurement fixes (B3 of the same look): each link shorter at the same count would leave light unbent.
+  Two readings pass with no links made: (a) the mass itself draws in and the links around it are pulled
+  longer (her earlier lines; price, ours and by hand: matter must not stretch with its links); (b) the
+  web is drawn in from farther out, more of the same links along the way in (price: the wiring round a
+  mass is not the regular one). Asked of her once which she means. Owed instead: a rule that does
+  either.
+  *The story version, changed at her word* ("please make these updates"; its revision 5130 to 5135): the
+  Time section takes matter's vibration as the clock, slower on tighter links; the Gravity paragraph
+  says what her picture has (links drawn in tighter, none added) beside what the toy as built does; the
+  paragraph on what a mass keeps going gains her sentence on a mass that grows; our suggestion to cut
+  "The length of a step changes nothing" was accepted. No suggestion waits in it now. It does not say
+  which of (a) and (b) holds.
+  **Her answer, the same night: (a)** (notebook; `HYPOTHESIS.md`): the links around a mass are pulled
+  toward it and are longer; light's bend is the angle between lengths; and the field is fed by the
+  quarks of the mass turning back on their box-diagonal paths, each turn-back releasing dark light, a
+  steady stream in proportion to the mass. Ours: the angles then turn light toward the mass (B1); the
+  proton is 1,836 electron masses, not her 4,500; and if the longer link is the whole cause of the slow
+  clock, with a proton's loop a fixed count of links, light bends by half the measured amount (A1; the
+  reading by hand). Asked of her once: the same number of links in a proton's loop near a mass, or
+  fewer? Two suggestions wait in the story version, bringing our two sentences of earlier tonight
+  ("more compact" said of the links around a mass) to her reading (a).
+  **Her three questions on the half, and her word on "field", later that night** (notebook, answered
+  there). "One share" is the fraction G M / (c^2 d) at the place, largest next to the mass. The angles
+  do come to half, and rightly: published physics has the same half from the same angles. The challenge
+  is the other half, and by hand it is exact what that takes: a link longer by a shares, a crossing
+  slower for its length by b, a proton's loop over fewer links by c; clock a + b - c = 1, light
+  a + b = 2, so c = 1 whatever a and b. The loop runs over fewer links by one share near a mass, or the
+  count of links differs (reading (b)). Her answer to "the same number of links, or fewer?" is awaited.
+  Her word: a field is "a steady stream", a wave "a changing stream" (`GLOSSARY.md`); that settles the
+  steady release beside a field with no upkeep as a matter of words. Stated to her: the changing stream
+  does carry energy off, by a measurement (to verify).
+  **Her swinging ropes, last that night** (notebook; `HYPOTHESIS.md`): a link near a mass bows like a
+  swung rope, so its ends sit closer ("shorter not longer"); a quark goes round the same loop more
+  slowly, "fewer in the same time ... from a distance"; the bowing of the face diagonals is the field.
+  Our reading: (b), not the (a) she had quoted. By hand it passes: the pace slows clock and light alike,
+  the shorter step delays only light, so the clock loses one share and light two (run A2 is that ray).
+  Owed by a rule: the two shares equal (measured to about 2 parts in 100,000; to verify); the wiring
+  round a mass, which cannot be the regular one with nodes closer and no links added; why a bowed rope
+  slows what runs on it. Our two story suggestions of earlier tonight were withdrawn; none waits.
+  **Her three questions after it** (prior work; observations; simulations) are answered in the
+  notebook's last entry of 24 December, with a search note (`docs/reading/notes/2026-12-24_prior_work_swinging_ropes.md`)
+  and a look (`sandbox/swinging_rope_look.py`, four of four held; LOG). In short: the bookkeeping is the
+  published "polarizable vacuum" telling (clock one share, ruler one share, light two; Puthoff, body) and
+  matches the still-mass measurements; a one-number telling does not hold gravity's waves as measured,
+  so the six lengths must come out of the swinging; on one rope the two shares come out equal exactly
+  when the rope's swing runs at light's speed (at half that speed light is late by five times the
+  clock's share, not twice). Owed, cheapest first: the falloff with distance (the share must go as one
+  over the distance, which a spreading ripple's square does not); the six lengths from ropes in several
+  directions; the wiring with nodes closer. The night's work is unaudited. Committed and pushed at her word ("commit and push", 24 December, night); the full suite before it: 1,539 passed, 74 skipped, 1 expected failure.
 - **The blind outside review, answered** (the report as received:
   `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
   `sandbox/review_checks_look.py`, expectations first, four of four held; LOG). Right on every point we
@@ -352,12 +406,12 @@ the speed of a change in the lengths; (5) a reader for paper 1.
      and Hamber (arXiv:0901.0964; its weak-field section was read on 23 December) reread for the shared-link
      problem; a published number from the
      delay-network paper matched (rule 2); her word on "takes no energy away" beside "is gravity's
-     wave" (not yet asked).
+     wave" (given 24 December, night: her "steady stream" is the field; below).
   **Her four questions of the evening, later** (is the story up to date; what must be resolved; have we
   read Regge applications; how this compares with the preprints of the author she met on LinkedIn) are
   answered in the notebook's last entry of 24 December. In short: the story has her wave-to-field
   correction and not yet the evening's ideas; six things to resolve, first where the extra links near a
-  mass come from; the Regge reading of 23 December already holds the angle, the clock as a length and
+  mass come from (answered by her later: none are made, see above); the Regge reading of 23 December already holds the angle, the clock as a length and
   the ten numbers from lengths; his slices are her web, his clock is a link through time, his work is
   static.
   Committed and pushed at her word ("commit and push", 24 December, evening). The full suite, rerun for the change under `src/`: 1,539 passed

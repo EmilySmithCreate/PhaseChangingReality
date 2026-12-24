@@ -386,7 +386,7 @@ earlier line of this page disagree, these are later.*
 - **Tabled by her, 23 December:** two opposite half curls cancelling to give cubes back (*"table this for now
   if not helpful"*).
 - **A released dark photon\* takes no energy away** (hers, 23 December: *"it is just the result of mass, a
-  very weak force at distance, but a everpresent source of the stable gravitational force."*). *Ours (the blind review of 24 December, 1.19): beside "the dark photon\* is gravity's wave" above this needs one more word from her. In the ten-number math a standing field takes no energy away and a wave does. Not yet asked.*
+  very weak force at distance, but a everpresent source of the stable gravitational force."*). *Ours (the blind review of 24 December, 1.19): beside "the dark photon\* is gravity's wave" above this needs one more word from her. In the ten-number math a standing field takes no energy away and a wave does. Not yet asked.* **Her word, 24 December, night:** *"I think of a field as a steady stream (vs changing stream wave) that is my language terminology confusion."* So the steady stream is the standing field, which takes no energy away in the math either; the changing stream is the wave, which in the published math and by a measurement does (the binary pulsar; general knowledge, to verify). Stated to her, hers to correct.
 - **What is taken back is the dark matter; the dark light is what moves, and it carries the length
   outward** (hers, 24 December, correcting a sentence of ours in the story version: *"the dark matter is,
   dark light is outcome that moves, carrying the length from the compacted diagonals outward along the
@@ -470,12 +470,59 @@ earlier line of this page disagree, these are later.*
 - **Vibration is the clock; near a mass the links are tighter** (hers, 24 December: *"what slows clocks?
   vibration/quarks moving back and forward and around the box diagonals. vibration is slower on tighter
   links. vibration is the clock. near mass = tighter links"*). An idea of hers; no rule on the web yet makes
-  a link tighter near a mass or a vibration slower on it. **"Tighter" means more, shorter links along a stretch near a mass** (hers, 24 December, her answer to
-  our question whether she meant that or the same links pulled taut). Ours: that is the telling that gives
-  the measured sign, more room along the way in than the way round allows for. It does not yet line up
-  with "mass collapses some space cubes" and "they stretch to fill the gap" above, which take links
-  away and lengthen the rest: nothing built says where the extra links near a mass come from (the state
-  page's item 24).
+  a link tighter near a mass or a vibration slower on it. **No links are added near a mass: it is more compact by contraction, and the
+  contraction comes with the change in mass** (hers, 24 December, later: *"no extra, more compact by
+  contraction with the change in mass. more mass, contraction releases a wave of change, gravitational wave
+  traveling at the speed of light along the face diagonals, then an updated set flow of dark light, a field
+  of stable strength"*). This replaces our reading of earlier that evening ("more, shorter links along a
+  stretch near a mass"), taken from her quoting our question back. Ours: nothing has to make links, which
+  is the published route (Regge's calculus keeps the wiring and changes the lengths), and the order of
+  events (the change goes out as a wave at light's speed, the still field of the new mass behind it) is
+  what the ten-number math does. What a measurement fixes: "more compact" cannot mean each link near the
+  mass shorter at the same count as far away, since light would then pass a mass unbent
+  (`sandbox/clock_and_angle_look.py`, B3). Two readings pass with no links made, and no measurement tells
+  them apart: (a) the contraction is the mass's own and the links around it are pulled toward it and are
+  longer, which joins "mass collapses some space cubes" and "they stretch to fill the gap" above, at the
+  price that matter does not stretch with its links (ours, by hand, unverified); (b) the web is drawn in
+  from farther out so that more of the same links lie along the way in, at the price that the wiring round
+  a mass is not the regular one. Asked of her once which she means (24 December, chat); the notebook has
+  both in full. Nothing built does either (the state page's item 24).
+  **Her answer, the same night: (a)**, the links around the mass pulled toward it and longer, and what
+  feeds the field (hers: *"i think it's like this: the mass quarks vibrate around the box diagonal paths,
+  including turnbacks based on the mass structure (long loops holding 3 parts of twist and a bunch of gluon
+  lengths adding up to one with + charge and a mass 4500x that of electron, which causes those diagonals to
+  vibrate back, ie release dark light at a steady stream based on mass outward from center of mass."*; and
+  on light: *"the bend is the angle formed between lengths that add up to the bent path light follows near mass"*). Ours: with longer links the
+  angles do turn light toward the mass (run, B1 of the same look). The proton's mass is 1,836 times the
+  electron's, not 4,500 (measured; her ring's 5,508 diagonals at three to an electron's worth is the same
+  number). The angle gives half the measured bend; if the longer link is the whole cause of the slow clock
+  and a proton's loop is a fixed count of links, light is late by that one share and bends by half (run A1,
+  the reading by hand). Asked of her once: near a mass, does a proton's loop run over the same number of
+  links or over fewer? Nearest published for turn-backs as mass: Feynman's checkerboard (general
+  knowledge, to verify). The notebook has it in full.
+  *What the other half needs (ours, by hand, 24 December, night, in answer to her "so is the challenge
+  explain the other half of the arc?": yes).* The angles are right at half, as in published physics. The
+  other half is light late by a second share that the clock does not lose. With a link longer by a shares,
+  a crossing slower for its length by b, and a proton's loop over fewer links by c: the clock gives
+  a + b - c = 1, light gives a + b = 2, so c = 1 whatever a and b are. The loop runs over fewer links by
+  one share near a mass, or the count of links differs (reading (b)). Her answer is awaited.
+  **Her answer, later that night: the nodes are closer, not farther; the swinging ropes** (hers: *"matter
+  vibration tightens the body diagonals, because instead of flat, they are vibrating and that makes the
+  distance between nodes shorter like a double dutch team swinging the ropes. which also tightens the face
+  diagonals. when those bend, that generates a field which can be thought of as a steady stream of dark
+  photon\* particles/dark light traveling on the face diagonals"*; *"it is because the lengths of the box
+  diagonals are shorter not longer"*; *"the clock slowing is from the net difference in length between the
+  nodes. like less space the quark cannot vibrate as quickly like a racecar that needs to slow on a tight
+  curve in the road ... fewer in the same time if we are looking at it from a distance"*; and her question
+  *"can half be from the matter and half from the field it produces?"*). Our reading, hers to correct: this
+  is (b), not (a): a link near a mass bows, its ends sit closer, the rope keeps its length, and a quark
+  goes round the same loop of links more slowly. Ours, by hand: it gives two shares. The pace slows the
+  clock and light alike; the shorter step delays only what has to get somewhere, so light loses both and a
+  clock one, and light's speed told from far away is (1 - u) / (1 + u), the measured value (run A2). Owed
+  by a rule: that the two shares are equal, as measured to about 2 parts in 100,000 (to verify); and the
+  wiring round a mass, which cannot be the regular one if nodes are closer and no links are added (by
+  hand: 7.9 km more way in than the circles allow between the sun's edge and the earth's orbit). The
+  doubling does not need the two dark photons\*. The notebook has it in full.
 - **What slows clocks is the length change, one direction; what bends light is the angle, two directions**
   (hers, 24 December: *"passing light is bent by the angles formed from the box diagonals shrinking. what
   slows clocks is the length change. it's one directional. light bending is 2 directional, the angle."*).

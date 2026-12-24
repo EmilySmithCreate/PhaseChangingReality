@@ -652,6 +652,43 @@ No rule on her web, no collapse.
   the measured sign. What it leaves open, as prominent: her collapse takes cubes of space away near a mass
   and her remaining links "stretch to fill the gap", which is fewer and longer; nothing built says where
   more links near a mass would come from.
+  **Her answer, later the same evening (24 December): no extra links.** *"no extra, more compact by
+  contraction with the change in mass. more mass, contraction releases a wave of change, gravitational wave
+  traveling at the speed of light along the face diagonals, then an updated set flow of dark light, a field
+  of stable strength."* It replaces the reading just above, which we took from her quoting our question
+  back. Run B3 still fixes the sign: "more compact" cannot be each link shorter at the same count. With no
+  links made, two readings pass: (a) the contraction is the mass's own and the links around it are pulled
+  toward it and are longer (her "mass collapses some space cubes" and "they stretch to fill the gap";
+  Regge's route, a fixed wiring with lengths that change); (b) the web is drawn in from farther out, so
+  more of the same links lie along the way in and none is made (the shrinking-rulers telling; the wiring
+  round a mass is then not the regular one). A by-hand point of ours, unverified and not a finding: if
+  matter is a fixed count of links, a link is the yardstick on the spot, so in a regular wiring rulers
+  made of links find space flat and light bends by the clock's half alone; (a) therefore needs matter that
+  does not stretch with its links, and (b) does not. Asked of her once which she means.
+  **Her answer, the same night: (a).** The links around a mass are pulled toward it and are longer, and
+  *"the bend is the angle formed between lengths that add up to the bent path light follows near mass"*. Run B1 agrees:
+  with longer links the angles turn light toward the mass. What is left of the by-hand point above, now
+  with a run under it: if the longer link is the whole cause of the slow clock (her vibration round a loop
+  of a fixed count of links), light crossing that link is late by the same one share, which is run A1,
+  2 k / b, half the measured turn. Twice the clock's share needs light to lose a share the clock does not:
+  a loop that covers fewer links where the links are longer, or reading (b). Asked of her once: the same
+  number of links in a proton's loop near a mass, or fewer? Her account of what feeds the field (turn-backs
+  of the quarks on their box-diagonal paths, each releasing dark light) is in the notebook and
+  `HYPOTHESIS.md`.
+  **What the other half takes (ours, by hand, the same night, after her "so is the challenge explain the
+  other half of the arc?").** Let a link near the mass be longer by a shares, a crossing slower for its
+  length by b shares, and a proton's loop run over fewer links by c shares. The clock, slow by one share:
+  a + b - c = 1. Light, late by two: a + b = 2. So c = 1 for every a and b. With a regular wiring the
+  loop has to run over fewer links by one share near a mass; nothing else in these three numbers can
+  supply the half. Reading (b) puts the same share in the count of links instead.
+  **Her swinging ropes (hers, last that night): reading (b) with a mechanism.** A link near a mass bows
+  like a swung rope: its ends sit closer and the rope keeps its length; what runs on it goes more slowly.
+  By hand (ours): two shares, a pace and a step. A clock, going round a closed loop, loses the pace only.
+  Light, which has to get somewhere, loses both: (1 - u) / (1 + u) told from far away, the ray of run A2,
+  4 k / b. On the spot light still crosses one link a local tick. What a rule owes: the two shares equal
+  (measured to about 2 parts in 100,000; to verify); and a wiring round the mass that is not the regular
+  one, since counted in links the way in is longer than the circles allow by k ln(r2 / r1). Not shown by
+  anything built.
 
 **What this changes in the definitions.** D5's second number, "how slow a link is to cross for its
 length", is not taken by her; it stays ours, a stand-in for runs. In her picture as she now gives it a link

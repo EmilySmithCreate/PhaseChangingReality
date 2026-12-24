@@ -7173,3 +7173,351 @@ read, his Table 2 reproduced by us).
   plain cube lattice, so it is Regge's rule that gives it, not the face-diagonal web.
 - *What it offers her:* a published rule to put on her web for item 4 above, already rebuilt here
   (`sandbox/d4_regge_static_look.py`), with the price that the clock is a link through time.
+
+## 24 December 2026, evening, later still: no extra links; more compact by contraction; the wave, then the steady field (hers, chat)
+
+Her message. It answers our first answer of the evening ("is the story up to date", three places that say
+something else) with an instruction, then quotes our item "where the extra links near a mass come from"
+with her answer put inside it (clear typing slips corrected, wording hers):
+
+> 1. please make these updates.
+>
+> Where the extra links near a mass come from (no extra, more compact by contraction with the change in
+> mass. more mass, contraction releases a wave of change, gravitational wave traveling at the speed of
+> light along the face diagonals, then an updated set flow of dark light, a field of stable strength.
+
+Read by us as two things. An instruction: bring the story version's three places up to the evening's
+ideas. And an answer, hers: no links are added near a mass; the web there is more compact, by contraction,
+and the contraction comes with the change in mass; when a mass grows the contraction sends out a wave of
+change, gravity's wave, at the speed of light along the face diagonals; behind the wave the flow of dark
+light is set at its new value, a field of stable strength. This replaces our reading of earlier the same
+evening ("more, shorter links along a stretch near a mass"), which we had taken from her quoting our
+question back to us.
+
+**Ours.** No new run: the look that decides the sign already ran today
+(`sandbox/clock_and_angle_look.py`, B1 against B3).
+- *What checks out.*
+  (1) Nothing has to make links. That is the published route: Regge's calculus keeps the wiring and changes
+  only the lengths, the preprints she met on LinkedIn do the same, and the ten-number math is numbers on
+  the links that are there. So the first of our six things to resolve is answered as it was asked: none
+  are made.
+  (2) The order of events is what the ten-number math does (general knowledge of its wave rule, to verify
+  against a source): when what feeds the field changes, the change goes out at the speed of light, and
+  behind it the field is the still field of the new mass. Already in the record and still true: a mass does
+  not simply grow, the energy arrives from somewhere; and a round body that swells evenly sends no wave.
+  (3) The face diagonals as the lane of gravity's wave: as `HYPOTHESIS.md` has it.
+- *What does not* (a measurement; the arithmetic is done). "More compact" cannot mean each link near the
+  mass shorter at the same count as far away. With that, every angle between links changes sign, turns
+  light away from the mass, and cancels the clock's half: light would pass a mass unbent (run, B3; by hand,
+  a link shorter by a share u crossed at a clock slower by u gives (1 - u)(1 + u), no change to first
+  order). Light is seen to bend, and to arrive late, by twice the clock's share.
+- *What passes, with no links made: two readings* (ours; no measurement tells them apart).
+  (a) The contraction is the mass's own: its cubes compact, like-colored corners drawing together, and the
+  links around it are pulled toward it and are longer. That joins her earlier lines ("mass collapses some
+  space cubes", "they stretch to fill the gap") and makes "tighter" mean pulled taut. Its price (ours, by
+  hand, unverified; not a finding): matter cannot stretch with its links. If a proton is a fixed count of
+  links, a link is the yardstick on the spot, rulers made of links find space flat in a regular wiring, and
+  light then bends by the clock's half alone.
+  (b) The web is drawn in from farther out, so that more of the same links lie along the way in and none
+  is made. That keeps matter on its links and is "more compact" as she says it. Its price: the wiring round
+  a mass cannot be the regular one (rows of links have to begin partway in), and nothing built does that.
+- *Nearest published* (general knowledge, to verify, except Regge, read 23 December): for (a), Regge's
+  calculus with a fixed wiring; for (b), the "shrinking rulers" telling of weak gravity (Dicke 1957;
+  Puthoff), and the study of a crystal with rows that begin partway in as a curved space (Kleinert;
+  Katanaev and Volovich), neither opened by us.
+- *Asked of her once (24 December, chat), in her objects:* with no links added, is it the same links pulled
+  longer around a mass that has itself drawn in, or the web drawn in from farther out so that more of the
+  same links lie along the way in?
+- *The story version, changed at her word* ("please make these updates"): the Time section now takes
+  matter's vibration as the clock, slower on tighter links; the Gravity paragraph says what her picture
+  has (links drawn in tighter, none added) beside what the toy as built does (stretches them); the
+  paragraph on what a mass keeps going gains her sentence on a mass that grows (the contraction, the wave
+  along the face diagonals, the new steady flow); and our waiting suggestion to cut "The length of a step
+  changes nothing" was accepted. The story does not say which of (a) and (b) holds.
+
+## 24 December 2026, night: the links around a mass are longer; the bend is the angle; what feeds the field (hers, chat)
+
+Her message, two parts. Each begins by quoting our reply back; the words after the arrow, and after "i
+think it's like this", are hers (clear typing slips corrected, wording hers).
+
+On our "more compact cannot mean each link shorter at the same count; light would pass a mass unbent":
+
+> the bend is the angle formed between lengths that add up to the bent path light follows near mass
+
+On our reading (a), "The mass itself draws in, and the links around it are pulled toward it and are
+longer", which she quotes and takes:
+
+> i think it's like this: the mass quarks vibrate around the box diagonal paths, including turnbacks based
+> on the mass structure (long loops holding 3 parts of twist and a bunch of gluon lengths adding up to one
+> with + charge and a mass 4500x that of electron, which causes those diagonals to vibrate back, ie release
+> dark light at a steady stream based on mass outward from center of mass.
+
+Read by us as: she takes reading (a), the links around a mass pulled toward it and longer, none added.
+The bend of light is the angle between lengths. And what feeds the field: the quarks of the mass vibrate
+round their box-diagonal paths and turn back, by the structure of the mass, and each turn-back shakes the
+diagonals back, which releases dark light in a steady stream outward from the center of mass, in
+proportion to the mass.
+
+**Ours.** No new run; the two runs that bear on it are A1 and B1 of `sandbox/clock_and_angle_look.py`.
+- *What checks out.*
+  (1) With the links longer near the mass, the angles between lengths turn light toward the mass (run,
+  B1). So her sentence on the bend and her choice of (a) fit each other; with shorter links the same
+  angles turn light away (run, B3), which was our objection.
+  (2) Turn-backs as what mass is. The nearest published picture (general knowledge, to verify): Feynman's
+  checkerboard, where a particle always moves at light's speed and its mass is the rate at which it turns
+  back; and the trembling of the electron in Dirac's theory. The rate goes as the mass, so a release at each
+  turn-back is "a steady stream based on mass". By hand for the proton: its energy over Planck's constant,
+  938.272 MeV / 4.1357e-15 eV s, is about 2.3e23 a second.
+  (3) The mass of a proton as mostly motion and gluon. Published (general knowledge, to verify): the three
+  quarks' own masses are about a hundredth of the proton's; the rest is the energy of their motion and of
+  the gluon field. Her "a bunch of gluon lengths" has the published weight, and in the ten-number math
+  energy of motion feeds the field like any other energy.
+  (4) Three parts of twist adding up to one plus charge: as `HYPOTHESIS.md` has it (thirds round the loop).
+- *What does not.*
+  (1) A measurement: the proton's mass is 1,836 times the electron's, not 4,500. Her own ring has 5,508
+  diagonals with three to an electron's worth, which is the same 1,836.
+  (2) A measurement, arithmetic run (A1), the reading of it by hand: the angle between lengths gives half
+  of light's measured bend. If the longer link is the whole cause of the slow clock (a vibration round a
+  loop of a fixed count of links takes longer because each link is longer), then light crossing that link
+  is late by the same one share, and the bend is the angle's half alone: 2 k / b, about 0.88 seconds of arc
+  at the sun's edge against the 1.75 measured (4 G M / (c^2 R) by hand; general knowledge, to verify).
+  Twice the clock's share needs light to lose a second share that the clock does not. Two ways within
+  her objects: the proton's loop covers fewer links where the links are longer (its size set by length,
+  not by count), so that its beat slows by one share while light, crossing every link, loses two; or
+  reading (b).
+  (3) Stated before, not asked again: a steady stream outward beside "takes no energy away". In the
+  published math a still mass has a still field and nothing flows; the stream is her picture of how the
+  field is kept, and the nearest published telling is the exchange picture, where the carriers of a still
+  force are not free waves and carry no energy off (general knowledge, to verify).
+- *Asked of her once (24 December, chat), in her objects:* near a mass, where the links are longer, does a
+  proton's loop still run over the same number of links, or over fewer?
+- *The story version:* two sentences we wrote there earlier tonight said "more compact" of the links
+  around a mass. Two suggestions now wait in it, bringing them to her reading (a); not saved directly,
+  since she did not ask for a change to the story in this message.
+
+## 24 December 2026, night, later: what "one share" means; is the challenge the other half; a field is a steady stream (hers, chat)
+
+Her message. She quotes two paragraphs of our reply and writes under each (clear typing slips corrected,
+wording hers).
+
+Under our paragraph on the angle giving half of light's measured bend:
+
+> If that loop is a fixed count of links and each link is longer by one share -> so moving from a center
+> of mass is longer by one share or do you mean something else.
+>
+> so you are saying that the angles would only come together at 1/2 the angle change value it would need
+> to meet observations? or something else.
+>
+> so is the challenge explain the other half of the arc?
+
+Under our paragraph on a steady stream outward beside "takes no energy away":
+
+> I think of a field as a steady stream (vs changing stream wave) that is my language terminology confusion.
+
+**Ours: the answers (rule 21).**
+
+*1. What "longer by one share" means.* Something else than "longer as you move away". A share is a
+fraction, and it is largest next to the mass. A link at a distance d from the center of a mass is longer
+than a link far from any mass by the fraction G M / (c^2 d) (the weak-field value the ten-number math
+gives, in the labeling where every direction is treated alike). By hand: about 2.1 parts in a million at
+the sun's edge (1,476.6 m over 695,700 km), about 7 parts in ten billion at the earth's surface. Twice as
+far out, half the share. "One share" is our word for that fraction at the place in question, used so that
+"the clock is slower by one share" and "the link is longer by one share" can be said to be the same
+number.
+
+*2. Do the angles come to half of what is needed?* Yes, and the angles are not at fault. Summed along
+light's path, the angles between the longer links turn it by 2 k / b, half the measured turn (run, B1 of
+`sandbox/clock_and_angle_look.py`). Published physics has the same half from the same angles. The angles
+do not need doubling.
+
+*3. Is the challenge to explain the other half?* Yes. In the published telling the other half is not an
+angle: it is light itself going slower through each stretch near the mass, as told from far away, because
+all time runs slow there (run, A1, the other 2 k / b). In her picture as she gave it tonight the slow
+clock is caused by the longer link. Then the longer link is used once: the same single share that slows
+the clock is the share by which light is late, and there is no second one.
+By hand, exact as bookkeeping (ours): let a link near the mass be longer by a shares, let anything
+crossing it take longer for its length by b shares, and let a proton's loop run over fewer links by c
+shares. The clock is seen slow by one share: a + b - c = 1. Light, which crosses every link, is seen late
+by two: a + b = 2. So c = 1 whatever a and b are: the loop runs over fewer links by one share. That is the
+published picture in other words (a proton keeps its own size while the links around it grow). The other
+way out is reading (b), where the count of links differs instead. In her picture the proton's 5,500 is
+already "its energy in units, not its length" (20 November), so no rule of hers fixes how many links the
+loop runs over. Her own line of 23 December, "there are less links there covering the same space", is
+close to this; not re-judged here.
+The question asked of her stays the same one, now explained: near a mass, does a proton's loop run over
+the same number of links, or over fewer?
+
+*4. Her word on "field".* A convention, hers to set, and it removes our objection: her "steady stream" is
+what the papers call a still (static) field, and her "changing stream" is the wave. Nothing in the math
+has to flow for the first, and it takes no energy away, as she said on 23 December. For the second the
+published math and a measurement say energy does leave: two stars circling each other lose energy to
+gravity's wave and their orbit shrinks at the predicted rate (the binary pulsar; general knowledge, to
+verify). So "takes no energy away" holds of the steady stream and not of the changing one. Stated to her,
+hers to correct. `GLOSSARY.md` has the two words.
+
+## 24 December 2026, night, last: the swinging ropes; nodes closer, not farther; half and half (hers, chat)
+
+Her message, three parts (clear typing slips corrected, wording hers).
+
+Her own question and picture:
+
+> can half be from the matter and half from the field it produces? so matter vibration tightens the body
+> diagonals, because instead of flat, they are vibrating and that makes the distance between nodes shorter
+> like a double dutch team swinging the ropes. which also tightens the face diagonals. when those bend, that
+> generates a field which can be thought of as a steady stream of dark photon* particles/dark light
+> traveling on the face diagonals. it's like if the diagonals bent so much that they compact into a single
+> point, that would create a particle of dark matter and antimatter, which would combine to release 2 dark
+> photons*. which maybe increases the first impact to net double the angle.
+
+Under our sentence "It is light going slower through each stretch near the mass, as told from far away,
+because all time runs slow there":
+
+> yes but it is because the lengths of the box diagonals are shorter not longer.
+
+Under our question "near a mass, does a proton's loop run over the same number of links, or over fewer?":
+
+> the clock slowing is from the net difference in length between the nodes. like less space the quark
+> cannot vibrate as quickly like a racecar that needs to slow on a tight curve in the road. or the turn
+> takes up some of the energy that is typically in the vibration travel? fewer in the same time if we are
+> looking at it from a distance
+
+Read by us as: a link near a mass is a rope that swings, so it bows and its two ends, the nodes, sit closer
+together; the rope is not shorter, the straight distance between its ends is. That holds for the diagonals
+matter lives on and, with them, for the face diagonals. A quark on a bowed rope goes round more slowly (the
+racecar on the curve, or the turn taking some of the energy of travel), so from a distance it covers fewer
+links in the same time: the same loop of links, travelled more slowly. The bowing of the face diagonals is
+the field, the steady stream of dark light. Pushed to its end the bowing brings two nodes to one point,
+which is the making of a dark pair and its two dark photons*. She writes "body diagonals" where her lanes
+have box diagonals; three box steps wind round a body diagonal, and we read it so.
+This is reading (b) of earlier tonight (nodes closer, the same links), not (a), which she had quoted.
+Hers to correct.
+
+**Ours.** No new run. By hand, with run A2 of `sandbox/clock_and_angle_look.py` under it.
+- *What checks out: her picture gives two shares, and light takes both while a clock takes one.*
+  Share one is the pace: everything on a bowed rope goes round it more slowly. A quark's beat is slower by
+  that share, and so is light crossing the rope. Share two is the step: a rope crossed gets a traveller
+  less far, since its ends are closer. Light passing a mass has to get somewhere and loses this share as
+  well. A quark going round its loop comes back to where it began and loses nothing by it. So the clock is
+  slow by one share and light is late by two: told from far away light's speed is (1 - u) / (1 + u), which
+  is 1 - 2u, and a ray at that speed turns by the measured 4 k / b (run, A2). On the spot light still
+  crosses one link in one local tick, as measured. So "the lengths are shorter, not longer" passes when it
+  is the distance between nodes that is shorter and the rope that keeps its length. Our objection of
+  earlier tonight (shorter at the same count leaves light unbent, B3) was to a different reading, in which
+  a shorter link is also quicker to cross; her rope is not.
+  This also answers her "can half be from the matter and half from the field": there are two halves and
+  they are two different things, though both belong to the web near the mass and not one to the matter and
+  one to the field. Her answer to our question is then "the same number of links, more slowly", and with
+  nodes closer that is enough: the bookkeeping of the entry above (c = 1) was for a regular wiring with
+  far-away distances read off the count of links, which is reading (a).
+- *What does not, or is owed.*
+  (1) A measurement her rule has to reproduce: the two shares are equal. The step's share over the pace's
+  share is 1 to within about 2 parts in 100,000 (the Cassini spacecraft's radio signal past the sun,
+  2003; general knowledge, to verify). In her picture one bowing does both, which is the right start; a
+  rule has to make the racecar's slowing and the ends' drawing together the same fraction.
+  (2) The doubling does not need the two dark photons*. Nothing in the count of photons released makes
+  twice; the twice is light losing the step and the pace together. A theory's structure, hers to keep or
+  drop.
+  (3) The price of nodes closer with no links added (ours, by hand). Counted in links, there is then more
+  way in toward a mass than the circles round it allow: by the integral of the share, k ln(r2 / r1), which
+  between the sun's edge and the earth's orbit is 1.4766 km x ln(215.0) = 7.9 km. A web wired the same way
+  everywhere cannot hold that: every circle of a regular web fixes the count of links to its center. So
+  round a mass the wiring differs (rows of links that begin partway in), and when the mass changes the
+  wiring has to change, outward. That last may be her "wave of change"; the toy's network does rewire;
+  nothing built does this.
+  (4) Why a bowed rope slows what runs on it, and by how much: no rule yet. Her second thought, that the
+  turn takes some of the energy of travel, is the hop rule already run (turn-backs slow the net travel).
+- *Nearest published* (general knowledge, to verify; none opened by us): the "shrinking rulers and slowing
+  clocks" telling of weak gravity, one number doing both (Dicke 1957; Puthoff 2002); and, for (3), a
+  crystal with rows that begin partway in read as a curved space (Kleinert; Katanaev and Volovich 1992).
+- *The story version:* our two waiting suggestions (which moved two sentences to "pulled toward it,
+  stretched tight", reading (a)) were withdrawn by us. The saved sentences say "tighter, more compact, with
+  no links added", which is her wording of tonight.
+
+## 24 December 2026, night, last: prior work, observations, simulations (hers, chat, while the entry above was being written)
+
+> what does prior work say about these ideas? do they map to the observations? do we need to run some
+> simulations to find out?
+
+**Ours: the answers (rule 21).** A look was run first (`sandbox/swinging_rope_look.py`, expectations before
+the run, four of four held, seconds; LOG) and a short search made (`docs/reading/notes/2026-12-24_prior_work_swinging_ropes.md`).
+
+*1. What prior work says.* The bookkeeping of her ropes is published. In the "polarizable vacuum" telling
+of weak gravity (Wilson 1921 and Dicke 1957 by citation; Puthoff, arXiv:gr-qc/9909037, opened and searched
+in the body) a clock near a mass "runs slower" by one share, a measuring rod "shrinks" by the same share,
+and light goes slower by the two together; a ruler laid toward a body and then round it finds the circle
+shorter than the radius allows. That is her "the lengths are shorter, not longer", her slow vibration, and
+light late by twice. Its reason for the shrinking is the size of an atom, not a swinging link. A swinging
+link or a vibrating string as the reason the two shares are equal: not found in the four web searches of
+this evening, which is too little to say more (the note's verdict: unclear).
+
+*2. Do they map to the observations?* For a still, round mass, yes, to the accuracy measured: the redshift
+of clocks; light's bending and the delay of a signal past the sun, which fix the two shares as equal to
+about 2 parts in 100,000 (Cassini, 2003; read in Will's review, arXiv:1403.7377, body); Mercury's orbit
+(worked through in Puthoff's paper). Where a one-share telling stops:
+- *Gravity's waves.* One number at a place can only swell or shrink it. The waves detected fit the
+  stretch-and-squeeze pattern and not that one: for the event GW170814, factors of "more than 200 and 1000"
+  for pure stretch-and-squeeze over the two other pure patterns (LIGO and Virgo, arXiv:1709.09660, body; a
+  first test, mixtures not tried). Her picture has six lengths at a point and the ten-number math, so it is
+  not a one-number telling; but the rope look is one rope, and the six have to come out of the swinging.
+- *A spinning mass dragging space round with it* (measured; general knowledge, to verify): needs the three
+  one-way numbers of the ten.
+- *How the share falls with distance* (ours, by hand; a measurement her rule must reproduce). The share is
+  half the square of the rope's slope, and it has to fall as one over the distance. So the swing itself
+  falls as one over the square root of the distance. A ripple that spreads out from a center falls as one
+  over the distance, and its square as one over the distance squared. So the swinging near a mass cannot
+  simply be the spreading stream's own ripple; something has to set it.
+- *The wiring.* With nodes closer and no links added the web round a mass is not the regular one. Our
+  phrase "rows of links that begin partway in" may name the wrong flaw: in the published reading of a solid
+  with flaws as a curved space, curvature is carried by wedge flaws and rows that end carry something else
+  (Katanaev and Volovich 1992, summary only, not opened).
+
+*3. Do we need simulations?* Not for the still mass: the published arithmetic covers it, and the one
+question open there took seconds. The look, on one rope with three assumptions of ours (the swing is a wave
+running along the rope; what runs on the rope moves at light's speed in total while the rope carries it
+sideways; a standing wave): the step's share and the pace's share come out equal, 2.000e-06 each at the
+size of the sun's edge, and light's lateness is 2.00000 times the clock's. Not built in: with the rope's own
+wave at half of light's speed the pace's share is a quarter of the step's and the ratio is 5, not 2. So in
+this model the measured "twice" is the statement that the rope's swing travels at light's speed, to about
+2 parts in 100,000 (our reading of the Cassini number through the model). At large swings the two shares
+part, by about four times the share (9 % at a share of 0.02): about 1 part in 100,000 at the sun's edge,
+under what is measured today. A first look, not a finding; it can kill, not crown.
+What does need runs, cheapest first: (a) the falloff, a web in three directions fed at a center, to see
+what the swing settles to with distance; (b) the six lengths, whether ropes swinging in different
+directions at one point give the stretch-and-squeeze wave; (c) the wiring with nodes closer.
+
+## 24 December 2026, night: a pasted abstract on copies and amplitudes (hers, chat)
+
+She pasted the abstract of a paper (not copied here; it is the abstract of Aguirre and Tegmark, "Born in an
+Infinite Universe: a Cosmological Interpretation of Quantum Mechanics", arXiv:1008.1066, identified by us
+from its text and confirmed in the arXiv source) and wrote:
+
+> this seems super relevant to the full hypothesis; do they use amplitudes to describe our experience of the
+> collections?
+
+**Ours: the answer (rule 21).** Read in the body (TeX source, searched for the passages below, not read line
+by line).
+- *Yes, and in this order: the amplitudes come first, the counting second.* They keep the ordinary quantum
+  description with its amplitudes. In a space that is endless and alike everywhere in its statistics, every
+  experiment has endlessly many exact copies, and they argue that the share of copies in which an outcome
+  happens is the square of that outcome's amplitude. In their words the rule for chances "emerges directly
+  from the quantum Hilbert space formalism and the equivalence of all members of an infinite collection of
+  exact replicas", once "one identifies probabilities with the relative frequencies of experimental outcomes
+  in three-dimensional space". Our experience of chance is then not knowing which copy we are (the
+  abstract's "inability to self-locate in this collection").
+- *What it needs.* An endless space with the same statistics everywhere (they take it from eternal
+  inflation). For a collection of a finite number N of copies they do not get this: there the usual rule
+  has to be added to by a rule for which copy one is (their account of Page's argument).
+- *Against her record.* It fits what stands: "the published amplitude rule adopted, put in and not derived"
+  and "'the options' are copies" (`STATE.md`, row 9; her position of 18 October, Born weights at the
+  observer level, `GLOSSARY.md`). It is not counting alone: it does not get the amplitudes from counting,
+  it gets the counting from the amplitudes. So it does not bring back the line set aside in `WITHDRAWN.md`
+  ("Counting alone as the quantum rule").
+- *Different from her picture.* Their copies sit side by side in one endless space and never meet. Her
+  collection is the daughters of a loop, each on its own clock, counted once each by her measure, and
+  nothing of hers says there are endlessly many or that they are statistically alike. Whether her loop
+  gives the endless, alike collection their argument needs is open; the toy has no amplitudes at all.
+- *Nearest published, besides this paper* (named in its own text, not opened by us): Page's papers on
+  chances when copies exist; the older "frequency operator" results (Finkelstein; Hartle; Farhi, Goldstone
+  and Gutmann).
+- Owed: a full read of the paper before anything in `HYPOTHESIS.md` or the observer-level writing leans on
+  it; its entry in `REFERENCES.bib`.
