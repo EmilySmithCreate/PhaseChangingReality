@@ -210,7 +210,9 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   session of a different model, given the questions and the files and not our conclusions. It read both
   commits of the day, the looks with their outputs, and the new code; it ran the nine new tests.
   Nineteen findings. On our check none of them was wrong (1, 2, 9 and 12 re-derived by hand; 5 checked
-  against the review's text; the rest read against the lines). Each is corrected in place and marked;
+  against the review's text; the rest read against the lines). *(Later the same day an outside reviewer
+  showed one inaccurate, finding 6's "four of the ten", which we had taken over; see the bullet on its
+  check, below.)* Each is corrected in place and marked;
   the brief's section 7 is the home of the corrected statements.
   1. *Wrong, ours.* The brief's table had the six lengths fed by the pushes inside matter and the clock
      by the amount of energy. The amount of energy feeds the clock and all six lengths alike.
@@ -231,7 +233,8 @@ the speed of a change in the lengths; (5) a reader for paper 1.
      for a place. Asked of her once, the same day.
   8. *Said too much.* "Conservation is not a difficulty for her picture." In the math a change in the
      amount of mass alone gives no readable wave; her "when the mass changes that forms the wave"
-     holds for a change of arrangement or motion. Told to her the same day.
+     holds for a change of arrangement or motion (too wide; narrowed after the outside reviewer's
+     check, below). Told to her the same day.
   9. *Wrong, ours.* "By its length's share and the clock's" is not her working rule; her rule gives the
      first, half the measured delay.
   10 to 13 and 15 to 17. *Counts and wording.* Eight expectations in the look's first run, not nine;
@@ -253,6 +256,49 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   audit, each asked or told once in chat: whether her agreement takes the clock's share (finding 7);
   that her story sentence on the wave holds for a mass that moves or changes its arrangement
   (finding 8; the second suggestion waiting in the story version uses "when the mass changes").
+  The report as received, with our response: `docs/handoffs/AUDIT_2026-12-24.md`.
+- **A handoff for an outside reviewer of another model family** (hers, 24 December: "Create the handoff
+  doc for codex"). `docs/handoffs/REVIEW_HANDOFF_2026-12-24.md`: questions and files without our verdicts
+  (rules 12 and 22), for everything since the first outside review (commit `ab73ea2`): the looks of
+  23 December after that review, the structure of numbers on the links, the ten-number math she agreed
+  to, and the box-diagonal reader. Read-only for the reviewer. Run, the reviewer says (its follow-up, below); its report
+  is not yet in this repository.
+- **An outside reviewer's check of the audit** (pasted by her, 24 December; as received, with our
+  response, in `docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`; it says it is not the blind review
+  the handoff asks for, which is still to run). Four things the audit and our corrections had left
+  wrong. All four hold on our check (`sandbox/shared_link_look.py`, expectations first, six of six
+  held; LOG); the corrected statements are in the brief's section 7.
+  1. *A link has two ends.* Read exactly at both ends, the links force one clock share on the whole
+     web: no pull. Our "a rule must keep the six copies equal" is withdrawn. With a link's numbers
+     taken at its middle the ten come back at a point to (link over distance) squared, and the pull
+     read from the links is the published one to 0.2 % at 8 cube edges. The links hold 18 numbers a
+     point against the math's 10: six links for six lengths (a count of places only; the follow-up,
+     below), crossing times twelve for four.
+  2. *"Relabeling changes four of the ten"* (the audit's wording, taken over by us): four free
+     choices, which can change all ten.
+  3. *"The swell does not cancel when the side condition is broken"*: it need not appear.
+  4. *"A change in how the mass is arranged or moves" makes a wave*: too wide. Steady motion makes
+     none; masses shaken or swinging round each other do.
+  Next, the reviewer's recommendation and ours: a rule on the web that moves the link numbers at one
+  speed, with the middle-of-the-link reading built in. The first thing it must account for is the
+  eight spare crossing-time numbers a point.
+- **The reviewer's follow-up, incorporated** (hers, 24 December: "incorporate this then commit and
+  push"; notebook; as received, with our response, in the second part of
+  `docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`; `sandbox/shared_link_look.py run2`, expectations
+  first, three of three held; LOG).
+  1. *The middle-of-the-link reading is provisional.* A pure relabeling, nothing in the published
+     rule, reads from the links as a false tidal signal: 1.6 % of a real wave's at a wavelength of 16
+     cube edges, smaller by four per doubling. Our construction; the reviewer's has not been seen.
+  2. *"Her six lengths fit the links exactly" was too strong.* Six links for six lengths is a count
+     of places: 192 of 1,536 patterns of link lengths read as nothing at every point.
+  3. *Its relabeling that changes nine of the ten* is reproduced exactly and recorded in the brief.
+  4. *The blind review and the full suite are done, the reviewer says* (the suite: 1,537 passed, 74
+     skipped, 1 expected failure, as ours). **The blind review's report has not been given to this
+     session and is not in the repository.** Owed: to file it as received as
+     `docs/handoffs/REVIEW_REPORT_2026-12-24.md` when she pastes it, and to answer it claim by claim
+     (the convention of 23 December).
+  Committed and pushed at her word with everything since the audit's corrections. Records and one
+  sandbox look only; nothing under `src/` or `tests/` changed since the full suite passed (1,537).
 - **The preprint of paper 1, with its link** (hers, 24 December): https://zenodo.org/records/24310341,
   doi:10.5281/zenodo.24310341, published 17 November 2026, three files. On 24 December: 36 views, 32
   downloads, robots already left out by Zenodo's rule. Her questions on the counts are answered in the

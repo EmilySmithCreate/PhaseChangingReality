@@ -6869,3 +6869,61 @@ today's entries, so that nobody reads them as they first stood:
 *An answer the math gives to a question of hers of 23 December* ("which could get longer? the ones further
 away from the center of mass?"): in this labeling all the links round a mass are longer, the nearest most,
 fading as 1 over the distance.
+
+## 24 December 2026, later: an outside reviewer's check of the audit (her paste; no words of hers)
+
+She pasted a reviewer's report into the session, with no words of her own. It is kept as received, with our
+response, in `docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`. It is a check of the day's audit and of our
+corrections, not the blind review of the handoff, which is still to run.
+
+**Ours.** All four of its findings hold; three were run before anything was changed
+(`sandbox/shared_link_look.py`, expectations first, six of six held; LOG), the fourth read against the review
+it cites. What was wrong in our own lines above, so that nobody reads them as they stood:
+
+- *"That a rule on the web keeps the six copies equal"* (this morning, after her "I agree w 10 number math",
+  and again in the correction after the audit). It asked for the wrong thing. A link has two ends. If each
+  end reads its clock's share exactly from the link, the two ends agree, and so does the whole web: one clock
+  everywhere, no fall. What works as arithmetic: a link's numbers are the rule's values at its middle; the
+  point's numbers are the average of its links; the fall is the difference between the links on opposite
+  sides. Her six lengths fit the links six for six. The crossing times are twelve for four.
+- *"Her sentence holds for a mass that moves or changes its arrangement"* (after the audit). Too wide. A mass
+  moving steadily in a straight line sends no wave. A wave needs masses that are shaken or swing round each
+  other.
+- *"Relabeling changes four of the ten"* and *"the swell does not cancel when the side condition is broken"*
+  (both in the brief after the audit). The first: four free choices, which can change all ten. The second:
+  it can appear and need not.
+
+*For the story version:* the sentence we suggested she consider this morning, "When the mass moves or changes
+shape", is too wide in the same way. Nearer: "When masses are shaken, or swing round each other".
+
+## 24 December 2026, later still: the reviewer's follow-up; "incorporate this then commit and push" (hers, chat)
+
+She pasted a second message from the outside reviewer and wrote, under it:
+
+> incorporate this then commit and push
+
+The pasted message (the reviewer's, not hers; kept as received in
+`docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`, second part) says: the blind review and the full test suite
+are now done; the middle-of-the-link reading is provisional, because the blind review found a false tidal
+signal under a pure relabeling; "her six lengths fit the links exactly" is too strong; and it gives the
+nine-number counterexample it had not given before. It also says the blind review itself "has been
+delivered in this conversation but has not been saved in the repository": that conversation is the
+reviewer's, not this session's, and the blind review's text has not been given to us.
+
+**Ours** (run 2 of `sandbox/shared_link_look.py`, expectations written first and run after the lines above;
+LOG). All of the follow-up that we could check holds.
+
+- *Provisional.* We built our own version of the statement, since the blind review is not with us: a pure
+  relabeling of flat space, which is nothing in the published rule, put on the links at their middles and
+  read back at a point. It shows a small false tidal signal: 1.6 % of a real wave's at a wavelength of 16
+  cube edges, a quarter of that at 32, a quarter again at 64. So the reading agrees with the published rule
+  only for slowly varying fields, and only approximately.
+- *"Her six lengths fit the links exactly"* (ours, told to her earlier today). Too strong, and corrected.
+  Six links a point for six lengths is a count of places. Of 1,536 patterns of link lengths on the test
+  web, 192 read as nothing at every point.
+- *The nine-of-ten example* reproduces exactly and is in the brief.
+- *Not done, and why.* The follow-up asks that the blind review be recorded as
+  `docs/handoffs/REVIEW_REPORT_2026-12-24.md`. Its text was delivered in the reviewer's own conversation and
+  has not been pasted here, so there is nothing to file yet. Owed when she pastes it: filed as received, and
+  answered claim by claim.
+- *Committed and pushed* at her word, with everything since the audit's corrections.

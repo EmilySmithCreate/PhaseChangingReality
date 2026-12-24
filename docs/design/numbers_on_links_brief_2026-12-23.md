@@ -40,7 +40,7 @@ or along it.
 | D6 | Near a mass a mover's beat at rest falls as the square root of light's slowness there. Where a place is slow because its links take longer, that is a back-turn growing as the square root of the slowness (times the link's length, if the link is also longer). Where it is slow because of a number held at the point (the published way, used in the closing run), it is a back-turn falling as the square root of the slowness. | ours, **chosen so that light's lateness is twice the clock's slowness**; no reason behind it yet | K1 to K4 (line), Z2b, Z4, C2b, run |
 | D7 | The level at a point is the running total of everything that has arrived there. A link's slowness follows the level. | ours, a candidate; the first half is run (R2), the second is not built | R2, R3, R4 run; the loop from level to slowness: not run |
 | D8 | A mass adds the same amount to every number leaving its point, every tick. | hers in idea (the steady release); the form is ours | R2, run; "the amount is set by the mass": not built |
-| D9 | For weak gravity, ten numbers at a point, in one stated labeling of the points (section 7), which can all be written on the links through it: the six face-diagonal lengths; the clock's share (the part of a link's crossing time, over its length's, that all six links share); three one-way numbers (the part that differs between a link's two directions). All ten obey one wave rule at light's speed, each fed by its source; the source's energy and momentum are neither made nor lost (section 7). | published (Einstein's rule for weak gravity, 1916 and 1918), written in her objects by us; taken by her on 24 December ("I agree w 10 number math") | the relations: `field_and_wave_math_look.py`, run (nine expectations, algebra only; four of them identities that could not fail); a rule on the web that carries the ten at one speed in every direction: not built |
+| D9 | For weak gravity, ten numbers at a point, in one stated labeling of the points (section 7), which can all be written on the links through it: the six face-diagonal lengths; the clock's share (what a link's crossing time has over its length's, averaged over the links through the point; a link's numbers are taken at its middle: section 7, "A link has two ends"); three one-way numbers (the part that differs between a link's two directions). All ten obey one wave rule at light's speed, each fed by its source; the source's energy and momentum are neither made nor lost (section 7). | published (Einstein's rule for weak gravity, 1916 and 1918), written in her objects by us; taken by her on 24 December ("I agree w 10 number math") | the relations: `field_and_wave_math_look.py`, run (nine expectations, algebra only; four of them identities that could not fail); a rule on the web that carries the ten at one speed in every direction: not built |
 
 ## 1. What was found (all on 23 December 2026; numbers in `sandbox/LOG.md`)
 
@@ -381,8 +381,11 @@ number" and "nine expectations". The audit's list is in `STATE.md`, 24 December.
 **A convention, stated (added after the audit).** The ten numbers are written in one choice of how the
 points are labeled: the published "Lorentz" or "harmonic" choice, and for a still mass the "isotropic"
 form (read: arXiv:1403.7377, its box of the metric, g_00 = -1 + 2U and g_ij = (1 + 2 gamma U) delta_ij,
-with gamma = 1 in Einstein's theory). Labeling the points another way changes four of the ten and nothing
-that can be measured (run, W4: only the tidal table is unchanged). In another common labeling
+with gamma = 1 in Einstein's theory). Labeling the points another way has four free choices. They can change all ten of the numbers (run, R1
+of `sandbox/shared_link_look.py`: all ten in each of 1,000 trials, along four combinations) and nothing
+that can be measured (run, W4: the tidal table is unchanged). *(Corrected again the same day, after an
+outside reviewer's check, `docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`: this said "changes four of the
+ten".)* In another common labeling
 (Schwarzschild's) only the links that point at the mass are longer, and the ones running round it are
 not. What does not depend on the labeling: a clock nearer a mass runs slow against a far one by u; there
 is more length along the way in than the way round allows for; passing light is late and bent by twice
@@ -452,15 +455,24 @@ verify.)
    six diagonals, for a wave along z: plus reads 0, 0, +1/4, +1/4, -1/4, -1/4; cross reads +1/2, -1/2, 0, 0,
    0, 0. No swell can be read, though the swell numbers travel too.
 6. *Why no all-directions wave: conservation.* **Run (W1, W3):** the readable swell cancels exactly when the
-   wave's numbers keep the published side condition, and does not cancel when they break it. The look has
+   wave's numbers keep the published side condition (W1). A wave that breaks it can show a swell (W3 is
+   one) and need not (R2 of `sandbox/shared_link_look.py` breaks it with no swell across the travel, and
+   shows a stretch along the travel in its place). *(Corrected after the outside reviewer's check: this
+   said the swell "does not cancel when they break it".)* The look has
    no source in it; that the side condition goes with a source that conserves energy and momentum is
    published (general knowledge, to verify), not run. *What this means for her line "when the mass changes
    that forms the wave"* (corrected after the audit; this item first said our objection of the morning "is
    not a difficulty for her picture", which said too much): in this math the amount of mass in a place
    changes only by energy going somewhere, and a change of amount alone, like a round swelling (item 7),
    gives no wave that can be read (the published theorem is Birkhoff's; general knowledge, to verify).
-   What gives the readable wave is a change in how the mass is arranged or moves (item 5). Her sentence
-   holds for "the mass moves or changes its arrangement", not for "the amount changes". A theory's
+   What gives the readable wave is narrower than "the mass moves" *(corrected after the outside
+   reviewer's check; this first said "a change in how the mass is arranged or moves")*: at leading order
+   it is set by the second rate of change of the source's mass moment, the part across the line of sight
+   with its sum taken out (item 5), and there is a wave only while that itself changes. A mass moving
+   steadily in a straight line carries its field along and sends no wave; nor does a round body
+   spinning steadily about its axis (both general knowledge, to verify). Two masses swinging round each
+   other do. Her sentence holds for masses that are shaken or swing round each other; not for "the
+   amount changes", and not for every motion. A theory's
    structure, with a measurement behind it (the pattern of GW170814, below).
 7. *A round mass that only swells or shrinks gives off nothing readable.* **Run (W2).**
 8. *A still mass loses nothing.* The energy a wave carries goes as the square of the rate of change of its
@@ -548,8 +560,49 @@ and a thing falls toward where it is larger (item 2). `WITHDRAWN.md`, section 5,
 points of space as the carrier of a pull ... superseded ... do not propose a point field". For a still
 mass the clock's share equals the common share of her six lengths, so nothing beyond her six is needed
 there; in general it is a number of its own. Whether her agreement takes it is asked of her once,
-24 December (chat). What a rule on the web must do if it is kept on the links, and no look has shown:
-keep the six copies equal.
+24 December (chat).
+
+**A link has two ends (added the same day after an outside reviewer's check, `docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`;
+`sandbox/shared_link_look.py`, expectations first, six of six held; LOG).** We had written that a rule on
+the web must "keep the six copies" of the clock's share "equal". That cannot be asked exactly. A link is
+shared by the two points at its ends. If its length and crossing times are one set of numbers, and each
+end reads its clock's share from them exactly, the two ends have the same share, and so has the whole
+web: no slope, no pull (S1: on a torus of 256 points the only clock fields left are the constants).
+What does work, as arithmetic (ours): a link's three numbers are the published rule's values at the
+link's *middle*. Then a point's ten, read from its twelve links, are the published ten to a share that
+shrinks as the square of the link's length over the distance to the mass (lengths 0.77 % at 8 cube edges
+and a quarter of that at 16; the clock to 0.001 %), and the pull read from the links alone, as the
+difference of the clock's number on opposite links, is the published one to 0.2 % at 8 cube edges (S2,
+S3). So the six copies differ, by the slope times half a link, and that difference is the pull. The count
+(S4): a point has six links of its own and three numbers a link, 18 against the math's 10. Her six
+lengths are six links for six numbers, which is a count of places and no more (the limits below). The crossing times are twelve for four, eight to spare, and
+nothing here says what a rule does with the spare eight. In this form the clock's number is a number on
+each link (definition D5's "how slow it is to cross for its length", ours), not on a point, though all
+the links through a point carry nearly the same value. Whether that keeps the line of `WITHDRAWN.md` is
+still hers to say. Not shown: any rule that moves these numbers.
+
+**Limits of the middle-of-the-link reading (added the same day on the reviewer's follow-up, the second
+part of the same file; run 2 of the same look, expectations first, three of three held; LOG).** The
+reading is provisional, and it is not the published mathematics in another dress.
+
+1. *A relabeling leaks.* In the published rule a pure relabeling of flat space is nothing: its tidal table
+   is zero. Put on the links at their middles and read back at a point, it shows a small false tidal
+   signal, because each direction's pair of links averages to the point's value times a factor that
+   differs from direction to direction. Size, against a real wave of the same size: 1.6 % at a
+   wavelength of 16 cube edges, 0.40 % at 32, 0.10 % at 64, smaller by four per doubling (T1). So the
+   reading agrees with the published rule only for fields that vary slowly against a link, to (link over
+   wavelength) squared, and it does not keep the rule's indifference to relabeling. T1 is our own
+   construction of the reviewer's statement; the blind review that found it first has not been given to
+   us.
+2. *Six for six is a count, not a fit.* Of the 1,536 patterns of link lengths on the torus of S1, 192
+   read as nothing at every point (those that alternate along a line of links: T2), so the reading is
+   not one to one. Nothing here shows that the six lengths at a point can be chosen freely, or that
+   every pattern of link lengths is a geometry the math describes. *(Corrected: we first wrote "six for
+   six, none to spare" here and told her that her six lengths "fit the links exactly".)*
+3. *The reviewer's relabeling that changes nine of the ten, for the record* (T0, reproduced exactly): for
+   k = (1, 2, 2), w = 3 and the relabeling (1; 3, 5, 7), the clock's share changes by -3, the one-way
+   numbers by -8, -13, -19, the six length shares by 12, 1, 15, 2, 24, 0, and the tidal table by
+   exactly zero.
 
 **What follows for two of her earlier lines (ours; hers to confirm).** Seen from far away, a longer link
 takes longer to cross: by its length's share, and again by the clock's. Her working rule of 23 December

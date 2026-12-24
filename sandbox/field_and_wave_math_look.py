@@ -91,6 +91,12 @@ NOTES AFTER THE DAY'S AUDIT BY A FRESH READER (24 December 2026; nothing rerun):
   condition goes with a source that conserves energy and momentum is published (to verify), not run.
   P1's ratio takes the plain rule's number to be Newton's standing level arriving late by the travel
   time, with length share u, compared with the plus wave's length share.
+
+NOTE AFTER AN OUTSIDE REVIEWER'S CHECK OF THAT AUDIT (24 December 2026; nothing rerun here):
+  Run 2's "what this cannot show: that a rule on the web keeps the six copies equal" asked for the wrong
+  thing. A link has two ends; six copies kept exactly equal at every point make the clock the same
+  everywhere, and nothing falls. See shared_link_look.py: a link's numbers at its middle, the copies
+  differing by the slope times half a link.
 """
 import sys
 from pathlib import Path

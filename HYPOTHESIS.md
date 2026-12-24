@@ -437,8 +437,20 @@ earlier line of this page disagree, these are later.*
   pull ... do not propose a point field". For a still mass it equals the common share of her six
   lengths; in general it is a number of its own. We first wrote that the withdrawn line "stands"; the
   check behind that could not have failed. Whether her agreement takes the clock's share is hers to say.
+  *After an outside reviewer's check the same day (`docs/handoffs/REVIEW_OF_AUDIT_2026-12-24.md`):*
+  a link has two ends, so the links through a point cannot all carry exactly that point's clock share,
+  or the clock would be the same everywhere and nothing would fall. With each link's numbers taken at
+  its middle the ten come back at a point closely, and the pull is the difference between opposite
+  links (`sandbox/shared_link_look.py`; the brief, "A link has two ends"). The clock's number is then a
+  number on each link. The links hold 18 numbers a point against the math's 10: six links for her six
+  lengths (a count of places; not shown to be a one-to-one fit), and crossing times twelve for four.
+  The reading is provisional (the reviewer's follow-up, the same day; run 2 of the same look): a pure
+  relabeling, which is nothing in the published rule, reads from the links as a small false tidal
+  signal, 1.6 % of a real wave's at a wavelength of 16 cube edges and smaller by four per doubling.
   (2) *Her "when the mass changes that forms the wave".* In this math a change in the amount alone
-  gives no wave that can be read; a change in how the mass is arranged or moves does.
+  gives no wave that can be read. Nor does every motion: a wave needs masses that are shaken or swing
+  round each other (the brief, section 7, item 6; corrected after the outside reviewer's check: this
+  first said any change in how the mass is arranged or moves).
   (3) *Her earlier lines, ours, hers to confirm.* Seen from far away a longer link takes longer to
   cross: by its length's share (her working rule of 23 December, half the measured delay) and again by
   the clock's (the other half). Measured on the spot with the rulers and clocks there, light's speed
