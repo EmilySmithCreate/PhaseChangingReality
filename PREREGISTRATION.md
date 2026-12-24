@@ -349,3 +349,65 @@ that scales with the length" → tested here and held at every length. Read, not
 over the window at 256 (median +22, filling 0.49 of the band), so "the inside foot stops" stays withdrawn; what
 stands is that it is bounded by the band and the outside foot is not. Her kind rule's sign held again beside it, the
 outside foot's sign matching the outward kind in 15 of 18 replicas with a nonzero twist at 256.
+
+## T113. A steady release at one point of the face-diagonal web: how the height falls with distance, and how fast a change arrives (registered 24 December 2026, before any run; her prediction *inferred*, hers to confirm)
+
+**The number.** T111 and T112 are cited by the handoff of 22 December from a session that is not in this
+record (`STATE.md`), so this test takes T113.
+
+**The question.** Her picture has a mass releasing dark light\* steadily on the face diagonals, a height
+that falls as one over the distance, and a change that goes out at light's speed and leaves a stable field
+behind it. On her web, which simple rules of spreading do both? And her swinging ropes (24 December) make
+the share of slowing half the square of a rope's slope: if the slope is the ripple sent out by a vibrating
+mass, how does that square fall with distance?
+
+**What is run.** `graphity.falloff` (new; `tests/test_falloff.py`: brute force against a networkx graph for
+both rules, the count of everything released, the cube's symmetry, bit-for-bit repeats; nothing in it is
+random, so there are no seeds). The web's points inside a ball of radius R cube edges, empty at the start, a
+source at the center switched on at tick 0. Four rules:
+- *walk, turn 1* and *walk, turn 0.25*: amounts that move one link a tick and at each point forget their
+  heading with that chance (the exact expected density of such walkers); what leaves the ball is gone.
+- *wave, steady*: the ordinary wave rule on the web (kappa 0.2, speed root 0.8 = 0.894 cube edges a tick for
+  long waves) with a source of 1 every tick.
+- *wave, vibrating*: the same with a source sin(2 pi t / 12); read for the ropes' slope squared.
+Radii **16, 24, 32, 48** on the laptop, **64** in the cloud, **96 held out** (rule 14). Run lengths, probe
+distances and time windows are fixed in `scripts/make_t113_configs.py` and written into the 24 configs
+(`configs/t113_*.json`) before any run; the runner is `scripts/run_falloff.py`, the reader
+`scripts/analyse_t113.py`.
+
+**What is read, fixed now.**
+- *The falloff.* The slope of the logarithm of the height against the logarithm of the distance d, by least
+  squares over the whole-number distances 4 <= d <= R/2 (walk) or 4 <= d <= R/3 (wave; beyond that the wave
+  has not settled in the time run). Height: the walk's amount on a point at the last tick, divided by
+  (1 - d / Re) with Re = R + 0.71 root 2 / turn, the known effect of an edge that swallows; the steady
+  wave's phi averaged over the window; the vibrating wave's slope squared averaged over the window.
+  **ONE OVER DISTANCE** if the slope is within 0.10 of -1; **LIKE A LAMP** if within 0.20 of -2; else
+  **OTHER**.
+- *The arrival.* For each probe distance, the tick at which the shell's mean first reaches half its final
+  value; the slope of its logarithm against the logarithm of the distance over the probes (not read where
+  there are fewer than two probes, nor for the vibrating wave). **AT A FIXED SPEED** if within 0.15 of 1;
+  **SPREADS SLOWLY** if within 0.30 of 2; else **OTHER**.
+- *Read beside, not scored:* d times the height against the by-hand constants (walk: 3 q / (2 pi (2 - q)),
+  that is 0.477 at turn 1 and 0.0682 at turn 0.25; steady wave: 1 / (2 pi 0.8) = 0.199); the wave's
+  d / t_half against 0.894; the walk's t_half D / d^2 against 1.10 (D = (2 - q) / (3 q)); the spread of the
+  height round a shell.
+
+**Her prediction (*inferred* from her words; hers to confirm).** From the story version, "a steady field of
+dark light, and its height falls off as one over the distance", and from 24 December, "more mass,
+contraction releases a wave of change, gravitational wave traveling at the speed of light along the face
+diagonals, then an updated set flow of dark light, a field of stable strength": the rule that is hers reads
+**ONE OVER DISTANCE** and **AT A FIXED SPEED**. She has not said which rule of spreading is hers.
+
+**Ours, by hand, said so it can fail.** Both walks: ONE OVER DISTANCE and SPREADS SLOWLY (a walk that turns
+spreads like heat). The steady wave: ONE OVER DISTANCE and AT A FIXED SPEED. The vibrating wave's slope
+squared: LIKE A LAMP. So we expect only the steady wave's height to do both, and the rope reading in which
+the share is the square of a sent-out ripple to fall too fast. Where we may be wrong: at turn 0.25 a walker
+goes 5.7 cube edges between turns, so at radii 16 and 24 the walk may read OTHER on both; the wave on a
+lattice rings behind its front, which may push t_half off a fixed speed at the nearest probes.
+
+**The held-out size.** Radius 96, every rule. Its numbers, with ranges, are written below from radii 16 to
+48 before the cloud runs are submitted, and the size claims are scored at 96 alone.
+
+**What this cannot show.** Neither rule is the toy's energy and neither is her rule. A pass says a rule of
+that kind does both on her web; it says nothing about why a mass would feed it, about the six lengths, or
+about the wiring near a mass.

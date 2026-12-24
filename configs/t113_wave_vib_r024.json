@@ -1,0 +1,17 @@
+{
+  "name": "t113_wave_vib_r024",
+  "_purpose": "T113 (PREREGISTRATION.md, registered 24 December 2026 before any run): a steady release at one point of the face-diagonal web; how the height falls with distance and how long a change takes to arrive. Radius 96 is the held-out size.",
+  "rule": "wave",
+  "radius": 24,
+  "kappa": 0.2,
+  "source_kind": "vibrating",
+  "ticks": 42,
+  "window_start": 30,
+  "probes": [
+    4,
+    6,
+    8
+  ],
+  "series_every": 1,
+  "period": 12
+}
