@@ -1,0 +1,44 @@
+{
+  "config": {
+    "name": "t113_walk_q100_r064",
+    "_purpose": "T113 (PREREGISTRATION.md, registered 24 December 2026 before any run): a steady release at one point of the face-diagonal web; how the height falls with distance and how long a change takes to arrive. Radius 96 is the held-out size.",
+    "rule": "walk",
+    "radius": 64,
+    "turn": 1.0,
+    "source": 1.0,
+    "ticks": 7707,
+    "probes": [
+      4,
+      6,
+      8,
+      12,
+      16,
+      24,
+      32
+    ],
+    "series_every": 19
+  },
+  "package": "0.1.0",
+  "python": "3.12.10",
+  "numpy": "2.0.0",
+  "points_in_ball": 549157,
+  "diffusion_constant_by_hand": 0.3333333333333333,
+  "injected": 7707.0,
+  "absorbed": 5636.784134019634,
+  "inside": 2070.2158659798365,
+  "count_residual": -5.293259164318442e-10,
+  "relative_change_over_last_hundredth": {
+    "4": 1.863380592353435e-05,
+    "6": 2.89495561889025e-05,
+    "8": 3.9231650195906675e-05,
+    "12": 6.0423731065482064e-05,
+    "16": 8.36303384439183e-05,
+    "24": 0.00013112523831001845,
+    "32": 0.0001775497948912625
+  },
+  "git_commit": "unknown",
+  "git_dirty": null,
+  "git_untracked_count": null,
+  "git_untracked": null,
+  "seconds": 1612.0
+}

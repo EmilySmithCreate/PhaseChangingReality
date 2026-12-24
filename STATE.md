@@ -400,13 +400,53 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   limit. **Five of the eight are back and read (24 December, later):** both wave
   rules at 64 and at the held-out 96, and the walk of turn 0.25 at 64. At 96 the steady wave and the
   vibrating wave landed inside every range written beforehand, with the words as written (ONE OVER DISTANCE
-  and AT A FIXED SPEED; LIKE A LAMP). **Still running:** the walk of turn 1 at 64, and both walks at 96
-  (the cloud ran at about the laptop's speed, so the last is due near 04:00 UTC on 25 December). **To do
-  when they finish:** on that branch push a new line with `t113_*` in `cloud/fetch/request.txt`, accept the
-  inbox (older folders there are not ours and stay), bring the three results here, read them with
-  `scripts/analyse_t113.py`, score the walks at 96 against the written ranges, and write the closing reading
-  and its O entry. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
+  and AT A FIXED SPEED; LIKE A LAMP). **Seven of the eight (24 December, late night):** the walk of turn 0.25 at the
+  held-out 96 landed inside every written range (falloff -1.024, arrival slope 1.654, no word called, reads
+  OTHER); the walk of turn 1 at 64 read ONE OVER DISTANCE and OTHER like the smaller sizes. **Still
+  running:** the walk of turn 1 at 96, the last (the cloud ran the walks at 0.83 seconds a tick against the
+  laptop's 1.43; due about 01:00 UTC on 25 December). **To do when it finishes:** on that branch push a new
+  line with `t113_walk_*` in `cloud/fetch/request.txt`, accept the inbox (older folders there are not ours
+  and stay), bring the result here, read it with `scripts/analyse_t113.py`, score it against the written
+  ranges, and write the closing reading and its O entry. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
   the six lengths, or the wiring near a mass. Unaudited.
+- **Her feedback on the story version, and what it settles** (24 December, late night; the notebook's
+  last entry of the day has her words whole and ours beside them; `HYPOTHESIS.md` has the decisions). In the
+  story version: the cube diagram redrawn at her word (light and matter on a box diagonal), saved directly;
+  nine text changes laid as suggestions, hers to accept or reject (the doc is at rev 5289 with them).
+  Hers, new: the ropes swing because a mass is near, everywhere except perfectly flat space; the collapse
+  into a pair is told through the versions, seen only in the sum; for the paper the lengths are put in and
+  said so; space grows by a whole free row, two rows at a time; the first form of the burp's energy is not
+  known; "copies and versions" as the two words; time is the result of vibrating matter (as her record
+  already held). Her three questions answered in the notebook (how Einstein got the lengths and whether a
+  web has its own derivation: yes, Regge's; what "statistically alike" means; whether published ideas make
+  time come from matter: yes, a search note). **Not holding as worded, each a measurement:** the electron's
+  cloud as a blur from speed; growing space as "beyond the reach" of gravity; a flaw that blocks a
+  gravitational wave; and, from T113, a swing that is the mass's own ripple (its square falls too fast).
+  **Owed:** the rule that ties the size of the swing to the field's height; the lengths got out of the web
+  by Regge's rule with a mass at the center; step 3's wording; a search note on the zig-zag electron; the
+  full read of the paper on copies; `REFERENCES.bib` entries for the night's sources. Asked of her once: whether the swing's size is set by the dark light
+  passing; what a flaw must do if it does not block; whether time stops when nothing with mass is left.
+  Nothing of this late-night work is committed. Unaudited (rule 22: the day has far more than three
+  decisions; a fresh reader's audit is owed).
+- **Her second message on the story version** (24 December, late night; the notebook's last entry has her
+  words whole and ours beside them). In the story version: seventeen more suggestions (the quantum part
+  re-ordered so that each idea is said once, starting from the endless chain and the copies that began
+  alike; "reality is the stack, not any one photo"; the toy's status out of the Time sketch; repeats cut),
+  one earlier suggestion of ours withdrawn, eight earlier ones still waiting; all hers to accept or reject.
+  Hers, new (in `HYPOTHESIS.md`): reality is the set of versions; the versions come from endlessly many
+  statistically alike copies; reality as a simulation with fixed rules; possible arrangements, not random
+  ones, and observers who evolve. The published proposal nearest to this was read in its own text
+  (`docs/reading/notes/2026-12-24_aguirre_tegmark_reading.md`; its calculations not read): it gives the
+  odds from the copies and not the amplitudes. A look on her flaw question
+  (`sandbox/wave_past_row_ends_look.py`, LOG; three expectations held): a row end does not block a wave,
+  it puts the two sides out of step by the number of extra rows. **Not following as worded:** "no
+  Boltzmann brains" from "possible, not random" (a theory's structure). **Asked of her once:** whether
+  time stops when nothing with mass is left, and what then keeps step 6's "steady clock"; whether "the
+  set of versions" brings back a withdrawn line; the word "simulation". **Hers to say on the story:**
+  moving "The family tree" ahead of the quantum part; splitting six long paragraphs; which pictures to
+  draw first. **Owed:** the paper's calculation sections; `REFERENCES.bib` entries; a search behind the
+  published names for a universe that computes itself; a particle meeting a row end. Pull request 7 holds
+  the branch. Unaudited.
 - **The blind outside review, answered** (the report as received:
   `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
   `sandbox/review_checks_look.py`, expectations first, four of four held; LOG). Right on every point we

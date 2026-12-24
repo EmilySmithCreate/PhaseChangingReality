@@ -508,3 +508,29 @@ that number stands as written and may miss low.
 What this does and does not show is unchanged from the registration: the wave rule is neither the toy's
 energy nor her rule; nothing here says why a mass would feed it, gives the six lengths, or wires the web
 near a mass.
+
+**Reading of the sixth and seventh cloud runs** (24 December 2026, late night; a second fetch on the archive
+branch, its commits `5e5d4312` and `73d2f231`; checked against their configs by `scripts/accept_inbox.py`,
+2 of 2 pass, and copied here unchanged: `results/t113_walk_q100_r064`, `results/t113_walk_q025_r096`).
+**Still running:** the walk of turn 1 at the held-out 96, the last of the eight.
+
+| rule, radius | falloff slope | word | arrival slope | word | beside |
+|---|---|---|---|---|---|
+| walk, turn 1, 64 | -0.996 | ONE OVER DISTANCE | 1.550 | OTHER | d times height 0.4722; t_half D / d^2 0.713 |
+| **walk, turn 0.25, 96 (held out)** | **-1.024** | ONE OVER DISTANCE | **1.654** | OTHER | d times height 0.0684; t_half D / d^2 0.767 |
+
+**The held-out size, scored for the walk of turn 0.25** (rule 14). Falloff -1.024, written -1.026 with range
+-1.040 to -1.015: **inside**, word as written. Arrival 1.654, written 1.69 with range 1.62 to 1.76:
+**inside**, in the lower half as warned in the reading above (the +0.05 gap did not continue); no word was
+called for it, and it reads OTHER. d times the height 0.0684, written 0.0684 with range 0.0679 to 0.0689:
+**inside**. Said beside, not a size claim: the look's closed form for heat in a ball with a swallowing edge
+(`sandbox/walk_arrival_edge_look.py`) gave arrival slopes of 1.573 (turn 1, radius 64) and 1.645 (turn 0.25,
+radius 96) for sizes not then run; the runs read 1.550 and 1.654, both within 0.05. That is two more sizes
+on the side of "the ball's edge is most of why the walks' arrival reads OTHER"; the look's third expectation
+failed at the small sizes and this does not undo that. The walks' word SPREADS SLOWLY, ours by hand,
+**failed** at these two runs as at the nine before them: eleven of eleven so far.
+
+The cloud took 1,612 seconds for the walk of turn 1 at 64 and 2,161 for the walk of turn 0.25 at 96: 0.83
+seconds a tick at radius 96, against the laptop's 1.43 on which "about seven hours" for the last run was
+written. At 0.83 seconds a tick its 17,162 ticks are about four hours, so it is due about 01:00 UTC on 25
+December. The closing reading and the O entry wait for it.
