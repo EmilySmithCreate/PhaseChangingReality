@@ -397,9 +397,15 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   submitted from the archive repository's branch `t113-falloff-2026-12-24` (its commit `66ac33df`; the
   queue file `cloud/queue/2026-12-24_t113.txt`; the submitting workflow run succeeded). The longest (the
   walk that turns every tick, radius 96) is about seven hours by the laptop's clock and has a 24-hour
-  limit. **To do when they finish:** on that branch push `t113_*` in `cloud/fetch/request.txt`, accept the
-  inbox, bring the eight results here, read them with `scripts/analyse_t113.py`, score radius 96 against
-  the written ranges, and write the reading and its O entry. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
+  limit. **Five of the eight are back and read (24 December, later):** both wave
+  rules at 64 and at the held-out 96, and the walk of turn 0.25 at 64. At 96 the steady wave and the
+  vibrating wave landed inside every range written beforehand, with the words as written (ONE OVER DISTANCE
+  and AT A FIXED SPEED; LIKE A LAMP). **Still running:** the walk of turn 1 at 64, and both walks at 96
+  (the cloud ran at about the laptop's speed, so the last is due near 04:00 UTC on 25 December). **To do
+  when they finish:** on that branch push a new line with `t113_*` in `cloud/fetch/request.txt`, accept the
+  inbox (older folders there are not ours and stay), bring the three results here, read them with
+  `scripts/analyse_t113.py`, score the walks at 96 against the written ranges, and write the closing reading
+  and its O entry. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
   the six lengths, or the wiring near a mass. Unaudited.
 - **The blind outside review, answered** (the report as received:
   `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;

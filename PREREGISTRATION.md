@@ -476,3 +476,35 @@ from -2 has more than halved from 24 to 48). Walks' arrival: the look's formula 
 probes (27 at distance 24, 36 at distance 32), with one tick either way on those two; its d / t_half 0.867
 (0.859 to 0.876). The formula's radius-64 numbers, for the record and not scored as a size claim: walks'
 arrival slopes 1.573 and 1.591.
+
+**Reading of the first five cloud runs** (24 December 2026, later; submitted 21:03 UTC from the archive
+repository's commit `66ac33df`, after the numbers above were pushed in `c628727`; fetched, checked against
+their configs by the archive's `scripts/accept_inbox.py`, 5 of 5 pass, and copied here unchanged:
+`results/t113_wave_steady_r064`, `_r096`, `t113_wave_vib_r064`, `_r096`, `t113_walk_q025_r064`; their
+`.meta.json` says commit "unknown" because the cloud's image has no git, the job names carry the hash).
+**Still running:** the walk of turn 1 at 64 and both walks at 96; nothing is scored for the walks yet.
+
+| rule, radius | falloff slope | word | arrival slope | word | beside |
+|---|---|---|---|---|---|
+| wave, steady, 64 | -0.988 | ONE OVER DISTANCE | 0.940 | AT A FIXED SPEED | d times height 0.1976; d / t_half 0.858 |
+| **wave, steady, 96 (held out)** | **-0.991** | ONE OVER DISTANCE | **0.960** | AT A FIXED SPEED | d times height 0.1980; d / t_half 0.867 |
+| wave, vibrating, 64 | -2.052 | LIKE A LAMP | not read | | |
+| **wave, vibrating, 96 (held out)** | **-2.035** | LIKE A LAMP | not read | | |
+| walk, turn 0.25, 64 | -1.038 | ONE OVER DISTANCE | 1.585 | OTHER | d times height 0.0686; t_half D / d^2 0.740 |
+
+**The held-out size, scored for the two wave rules** (rule 14). Steady wave at 96: falloff -0.991, written
+-0.985 with range -1.000 to -0.965: **inside**, word as written. Arrival 0.960, written 0.960 with range 0.94
+to 0.98: **inside**, word as written; the half-way ticks at distances 24 and 32 are 27 and 36, the pattern
+continued exactly. d times the height 0.1980 (written 0.198, 0.196 to 0.200) and d / t_half 0.867 (written
+0.867, 0.859 to 0.876): inside. Vibrating wave at 96: -2.035, written -2.03 with range -2.07 to -1.99:
+**inside**, word as written. So at the held-out size: on her web the plain wave rule fed steadily gives a
+height that falls as one over the distance (by-hand constant 0.199, read 0.198) and a change that arrives at
+a fixed speed (half-way at 0.87 cube edges a tick against the long-wave 0.894), which are the two words
+inferred as hers; and the square of the slope of a ripple sent out by a vibration falls as one over the
+distance squared. Said beside, not a size claim: at radius 64 the walk of turn 0.25 read arrival 1.585 where
+the look's formula gave 1.591, so the +0.05 gap on which its radius-96 number (1.69) leans did not continue;
+that number stands as written and may miss low.
+
+What this does and does not show is unchanged from the registration: the wave rule is neither the toy's
+energy nor her rule; nothing here says why a mass would feed it, gives the six lengths, or wires the web
+near a mass.
