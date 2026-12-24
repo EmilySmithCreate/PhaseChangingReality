@@ -33,7 +33,9 @@ def test_the_24_steps_join_one_color_and_reach_all_of_it():
 
 
 def test_three_steps_wind_once_round_a_body_diagonal():
-    assert tuple(np.add(np.add((1, 1, 2), (2, 1, 1)), (1, 2, 1))) == (4, 4, 4)
+    winding = [(1, 1, 2), (2, 1, 1), (1, 2, 1)]
+    assert all(s in bd.STEPS for s in winding)
+    assert tuple(np.sum(winding, axis=0)) == (4, 4, 4)
 
 
 def test_flat_box_diagonals_are_root_six_and_the_flat_travel_times():
@@ -56,6 +58,24 @@ def test_a_step_and_its_reverse_cross_the_same_box():
         p = rng.integers(0, 8, size=3)
         s = np.array(bd.STEPS[int(rng.integers(24))])
         assert bd.step_box(p, s, dims) == bd.step_box(p + s, -s, dims)
+
+
+def test_a_box_is_crossed_by_exactly_its_own_eight_steps():
+    """Pins `step_box` from a box's corners alone (added 24 December 2026 after the day's audit: no test did)."""
+    dims = np.array(DIMS)
+    e = np.eye(3, dtype=int)
+    for a, c in [(0, (2, 3, 4)), (1, (7, 0, 5)), (2, (1, 6, 7))]:     # the last two wrap round the torus
+        b1, b2 = [x for x in range(3) if x != a]
+        own = set()
+        for i in (0, 1):
+            for j in (0, 1):
+                low = np.array(c) + i * e[b1] + j * e[b2]                             # a corner at the box's lower end
+                high = np.array(c) + (1 - i) * e[b1] + (1 - j) * e[b2] + 2 * e[a]     # the corner opposite it
+                own.add((tuple(int(x) for x in np.mod(low, dims)), tuple(int(x) for x in high - low)))
+                own.add((tuple(int(x) for x in np.mod(high, dims)), tuple(int(x) for x in low - high)))
+        assert len(own) == 8
+        found = {(p, s) for p in np.ndindex(*DIMS) for s in bd.STEPS if bd.step_box(p, s, dims) == (a, c)}
+        assert found == own
 
 
 def test_one_edge_lengthens_the_boxes_round_it_by_the_first_order_rule():

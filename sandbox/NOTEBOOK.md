@@ -6694,7 +6694,8 @@ stretch-one-way, squeeze-the-other kind and no all-directions wave; nothing give
 only swells; a still mass that loses nothing.
 
 **Ours** (the look was written with its expectations and run after the lines above:
-`sandbox/field_and_wave_math_look.py`, nine expectations, all held, only our algebra at risk; the full
+`sandbox/field_and_wave_math_look.py`, eight expectations *(corrected: this said nine)*, all held, only our
+algebra at risk; the full
 statement is section 7 of `docs/design/numbers_on_links_brief_2026-12-23.md`, its one home).
 
 *The answer.* Yes. One published rule gives every item on the list at once: Einstein's rule for weak
@@ -6829,3 +6830,42 @@ collapse. The brief's section 7 is its one home, and the brief's definitions box
 - *What stays open, unchanged by her agreement:* a rule on the web that carries the ten at one speed in
   every direction; why a collapse feeds them; which way the net length goes near a mass (the state page's
   item 24); her steady release beside a field that, in this math, stands without upkeep.
+
+## 24 December 2026, after the day's audit: corrections to our own lines (ours)
+
+No new words of hers. The day had more than three decisions, so a fresh reader audited it (rule 22): a
+read-only session of a different model, given the questions and the files and not our conclusions. Nineteen
+findings, none wrong on our check; the list is in `STATE.md`, 24 December, and the corrected statements are
+in section 7 of the brief. Her words above are untouched. What was wrong in the paragraphs marked "Ours" in
+today's entries, so that nobody reads them as they first stood:
+
+- *"Her field, her 'both' ... all follow"* (the entry on the math). Her "both" of 23 December answered why a
+  link is longer, not whether a link and a clock change by the same share. Her answer on the same share is
+  her own, later: "yes if this matches observations."
+- *"The condition that energy is not made or lost ... is what removes the all-directions wave"*, offered as
+  good news for her picture. It said too much. In this math a change in the *amount* of mass alone gives no
+  wave that can be read, so her "when the mass changes that forms the wave" holds for a mass that moves or
+  changes its arrangement, not for an amount that changes. And the look has no source in it: it keeps or
+  breaks a side condition on a free wave.
+- *"On a link quicker one way than the other near a moving mass: yes ... Measured, and small."* Said too
+  much. Measured: a gyroscope's slow turning near the spinning Earth (Gravity Probe B, 20 percent), and
+  effects of moving masses in the orbits of the Moon and of pulsars. No timing of a link one way against the
+  other that we have read.
+- *"The clock's number needs no home at a point"* and, in `HYPOTHESIS.md`, "`WITHDRAWN.md`, section 5,
+  stands". The check behind them could not have failed: it shows the number can be written six times on the
+  links, and that is all. The clock's share is one number for a place, and a thing falls toward where it is
+  larger. Asked of her once, quoting the line: "A quantity on the points of space as the carrier of a pull
+  ... do not propose a point field."
+- *"A longer link takes longer to cross (her working rule of 23 December; the measured delay)."* Her working
+  rule gives the length's share, half the measured delay; the clock's share is the other half.
+- *"Which way the net length goes near a mass"* listed as open. The math states it (more length along the
+  way in than the way round allows for). What is open is that her cube move as built gives the opposite.
+- The brief's table had the lengths fed by the pushes inside matter alone, and its item 5 a factor of 2
+  where the length shares take 1. Both ours, both corrected there.
+- A convention we had not stated: "all six longer alike" and "the same share" are how the measured facts
+  read in one labeling of the points. The measured fact is that light is late and bent by twice what the
+  clocks alone give.
+
+*An answer the math gives to a question of hers of 23 December* ("which could get longer? the ones further
+away from the center of mass?"): in this labeling all the links round a mass are longer, the nearest most,
+fading as 1 over the distance.

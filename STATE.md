@@ -174,15 +174,15 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   reading. Two suggestions wait for her in the story version ("wave" to "field"; one new sentence).
 - **The math for the field and the wave** (hers, 24 December, afternoon: "can you use this information to
   define the math for the cohesive story that fits?"; notebook; the one home is section 7 of
-  `docs/design/numbers_on_links_brief_2026-12-23.md`; `sandbox/field_and_wave_math_look.py`, nine
-  expectations, all held, only our algebra at risk; LOG). Ours, a proposal: Einstein's rule for weak
+  `docs/design/numbers_on_links_brief_2026-12-23.md`; `sandbox/field_and_wave_math_look.py`, eight
+  expectations (corrected: this said nine), all held, only our algebra at risk; LOG). Ours, a proposal: Einstein's rule for weak
   gravity in her objects, ten numbers at a point (her six face-diagonal lengths, one clock, three one-way
   numbers). Exact: six face-diagonal lengths are one stretch table; with a source that conserves energy
   and momentum only the two stretch-and-squeeze patterns can be read, and a round swelling gives nothing.
   Not given: a rule on the web that carries it; any derivation from the collapse. Three questions asked of
   her once (the brief's 8 to 10); answered the same day (below).
 - **Light on the box diagonals, in `src/`** (hers, 24 December: "can you redo the work using box
-  diagonals?"; notebook). `src/graphity/box_diagonals.py`, `tests/test_box_diagonals.py` (nine tests);
+  diagonals?"; notebook). `src/graphity/box_diagonals.py`, `tests/test_box_diagonals.py` (nine tests; ten after the audit, below);
   the code map in `TOY.md`. The like-for-like redo of `graphity.diagonals`, which is kept. Exact: the
   reader's flat-space speed is 0.8165 to 1 of a link a tick by direction (the body lane: 0.5774 to 1).
   A first comparison (`sandbox/box_lane_delay_look.py`; LOG): the box lane's delay share is twice the body
@@ -194,17 +194,65 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   observations", and it does (Cassini, a thousandth of a percent; arXiv:1403.7377, read). What feeds the
   field: "the matter's vibration", hers; the flow of energy and the pushes inside matter "if that is what
   makes sense with the other constraints". One way against the other near a moving mass: she asked what
-  observations say; they say yes (Gravity Probe B, 20 percent; the same review).
+  observations say; our "they say yes" said too much and is corrected in the brief (the audit, below).
 - **The ten-number math is hers** (24 December: "I agree w 10 number math"; notebook; `HYPOTHESIS.md`;
   the brief's D9 and section 7). Published (Einstein's rule for weak gravity), written in her objects,
-  taken, not derived. Run before recording: all ten are read from the links through a point, so no
-  number is kept at a point (LOG). Next, in order: a rule on the web that carries the six lengths at one
+  taken, not derived. Run before recording: all ten can be written on the links through a point (a bookkeeping
+  identity; LOG); whether the clock's share is the withdrawn point quantity in a new place is asked of
+  her (the audit, below). Next, in order: a rule on the web that carries the six lengths at one
   speed in every direction (the squeeze candidate is the nearest thing built); the one-piece look with
   the release set by a mover's beat (her "the matter's vibration").
 - **Committed and pushed again at her word** ("yes commit and push our decisions"), to the open pull
   request 6, after the full suite (1536 passed, 74 skipped, 1 xfailed). The day has more than three
   decisions, so a fresh reader's audit is owed (rule 22); it was started before this commit and its
   findings are not in it.
+- **The day's audit by a fresh reader, and what was corrected** (rule 22; 24 December). A read-only
+  session of a different model, given the questions and the files and not our conclusions. It read both
+  commits of the day, the looks with their outputs, and the new code; it ran the nine new tests.
+  Nineteen findings. On our check none of them was wrong (1, 2, 9 and 12 re-derived by hand; 5 checked
+  against the review's text; the rest read against the lines). Each is corrected in place and marked;
+  the brief's section 7 is the home of the corrected statements.
+  1. *Wrong, ours.* The brief's table had the six lengths fed by the pushes inside matter and the clock
+     by the amount of energy. The amount of energy feeds the clock and all six lengths alike.
+  2. *Wrong, ours, a factor of two.* The far wave's length shares are G/(c^4 d) times the source's
+     changing mass moment, not 2 G/(c^4 d).
+  3. *A contradiction.* "All six lengths are longer" beside "which way the net length goes is
+     untouched". The math states the sign; what is open is that her cube move as built gives the
+     opposite (item 24).
+  4. *Ours written as hers.* "This is her 'both'": her "both" answered another question. Her answer on
+     the same share is "yes if this matches observations".
+  5. *Said too much.* "Observations say yes" to a link being quicker one way than the other. Measured:
+     a gyroscope's turning near the spinning Earth (20 percent) and effects in orbits; no timing of a
+     link one way against the other that we have read.
+  6. *A convention not stated.* The ten numbers, "all six longer alike" and "the same share" hold in
+     one labeling of the points. Now stated, with what does not depend on it.
+  7. *Said too much, and a withdrawn line.* Run L1 could not have failed and does not show that
+     `WITHDRAWN.md`, section 5 ("do not propose a point field") stands: the clock's share is one number
+     for a place. Asked of her once, the same day.
+  8. *Said too much.* "Conservation is not a difficulty for her picture." In the math a change in the
+     amount of mass alone gives no readable wave; her "when the mass changes that forms the wave"
+     holds for a change of arrangement or motion. Told to her the same day.
+  9. *Wrong, ours.* "By its length's share and the clock's" is not her working rule; her rule gives the
+     first, half the measured delay.
+  10 to 13 and 15 to 17. *Counts and wording.* Eight expectations in the look's first run, not nine;
+     four of the nine are identities and are not tests passed; "each relation was checked" is now
+     "those marked run"; statements from memory now carry "general knowledge, to verify", and three
+     more passages of arXiv:1403.7377 were read for them; a stale "a proposal of ours" in
+     `HYPOTHESIS.md`; the normalization of P1; "in her words" is now "as we read them".
+  14. *Tests.* No test pinned which box a step crosses. One now lists a box's eight steps from its
+     corners alone (`tests/test_box_diagonals.py`, ten tests).
+  18. *One fact, one home.* This page and `HYPOTHESIS.md` now point to the brief for the corrected
+     statements. The notebook keeps its entries, with a dated correction.
+  19. *No tests workflow on GitHub in this repository* (there is no `.github/workflows`): the suite's
+     count is the laptop's alone.
+  Found sound by the audit: every HELD and FAILED against its output; the box-diagonal geometry, the
+  first-order rule and the flat speeds (by a method of its own); the other relations of section 7,
+  signs included; her quoted words against the notebook. Not checked by it: the papers' text, the
+  Zenodo counts, the story version.
+  The full suite after the corrections: 1537 passed, 74 skipped, 1 xfailed. Open with her after the
+  audit, each asked or told once in chat: whether her agreement takes the clock's share (finding 7);
+  that her story sentence on the wave holds for a mass that moves or changes its arrangement
+  (finding 8; the second suggestion waiting in the story version uses "when the mass changes").
 - **The preprint of paper 1, with its link** (hers, 24 December): https://zenodo.org/records/24310341,
   doi:10.5281/zenodo.24310341, published 17 November 2026, three files. On 24 December: 36 views, 32
   downloads, robots already left out by Zenodo's rule. Her questions on the counts are answered in the

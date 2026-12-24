@@ -403,34 +403,51 @@ earlier line of this page disagree, these are later.*
   changes. Where her lines above say "wave" for what stands, "field" is meant.
 - **Near a still mass a link is longer and a clock is slower by one and the same share** (hers,
   24 December, asked whether her "both" meant this: *"yes if this matches observations."*). It does, as far
-  as measured: light's delay past the Sun, timed with the Cassini spacecraft, agrees with the equal-shares
+  as measured and in the labeling of the points stated in the brief's section 7 (the measured fact is
+  that light is late and bent by twice what the clocks alone give): light's delay past the Sun, timed
+  with the Cassini spacecraft, agrees with the equal-shares
   value to a thousandth of a percent (read 24 December: Will, arXiv:1403.7377, the caption of its figure
   of the measurements of (1 + gamma)/2).
 - **What feeds the standing field is the matter's vibration** (hers, 24 December: *"i think it is the
   matter's vibration that feeds / maintains the standing field."*). On whether the flow of energy and the
   pushes inside matter feed the field as well as the amount of energy: *"if that is what makes sense with
-  the other constraints."* Ours: they are needed by the rule proposed in section 7 of
-  `docs/design/numbers_on_links_brief_2026-12-23.md`, which is a proposal of ours and not her decision.
-  Whether a link near a moving mass is quicker to cross one way than the other she asked of us (*"i don't
-  know what do observations say"*): observations say yes (the notebook, 24 December).
+  the other constraints."* Ours: they are needed by the rule of section 7 of
+  `docs/design/numbers_on_links_brief_2026-12-23.md` (a proposal of ours when she answered; taken by her
+  later the same day, the next line). Whether a link near a moving mass is quicker to cross one way than
+  the other she asked of us (*"i don't know what do observations say"*). The answer, corrected after the
+  day's audit, is in the brief's section 7 (her answers, question 10): measured consequences near a
+  spinning mass and in orbits; no timing of a link one way against the other that we have read.
 - **The ten-number math** (hers, 24 December: *"I agree w 10 number math"*). For weak gravity the math of
-  her picture is the rule of section 7 of `docs/design/numbers_on_links_brief_2026-12-23.md`. Ten numbers
-  at a point: the shares by which the six face diagonals through it are longer (hers already, "six at a
-  point"); the share by which clocks there are slow; and three numbers for how much quicker a link is to
-  cross one way than the other. All ten obey one wave rule at light's speed, each fed by its source (the
-  amount of energy, its flow, the pushes and pulls inside matter), and the source's energy and momentum
-  are neither made nor lost. *Published:* this is Einstein's rule for weak gravity (1916, 1918), written
-  in her objects; it is taken, not derived from her collapse. *Exact (ours, looks of the same day,
-  `sandbox/LOG.md`):* six face-diagonal lengths are exactly one stretch table; the ten can all be read
-  from the links through a point (a link's length and its two crossing times), so no number is kept at a
-  point (`WITHDRAWN.md`, section 5, stands); with a source that conserves, only the two
-  stretch-and-squeeze patterns across the direction of travel can be read from a passing wave, and a
-  round mass that only swells gives off nothing readable. *What follows for her earlier lines, ours, hers
-  to confirm:* seen from far away a longer link takes longer to cross (by its length's share and the
-  clock's), which is her working rule of 23 December; measured on the spot with the rulers and clocks
-  there, light's speed is the same everywhere, which is her "the only true speed is light speed and light
-  goes that speed everywhere". Both hold. *Not in it:* a rule on the web that carries the ten; why a
-  collapse would feed them so; which way the net length goes near a mass; anything beyond weak gravity.
+  her picture is the rule of section 7 of `docs/design/numbers_on_links_brief_2026-12-23.md`, its one
+  home. Ten numbers at a point: the shares by which the six face diagonals through it are longer (hers
+  already, "six at a point"); the share by which clocks there are slow; and three numbers for how much
+  quicker a link is to cross one way than the other. All ten obey one wave rule at light's speed, each
+  fed by its source (the amount of energy, its flow, the pushes and pulls inside matter), and the
+  source's energy and momentum are neither made nor lost. *Published:* this is Einstein's rule for weak
+  gravity (1916, 1918; the years to verify), written in her objects; it is taken, not derived from her
+  collapse. *A convention:* the ten are written in one labeling of the points, stated in the brief.
+  *Exact (ours, looks of the same day, `sandbox/LOG.md`; algebra only):* six face-diagonal lengths are
+  exactly one stretch table; the ten can be written as numbers on the links through a point (a
+  bookkeeping identity); when the wave's numbers keep the published side condition that goes with a
+  source that conserves, only the two stretch-and-squeeze patterns across the direction of travel can
+  be read from a passing wave, and a round mass that only swells gives off nothing readable.
+  *Corrected after the day's audit (the list is in `STATE.md`, 24 December), three things:*
+  (1) *Asked of her once.* The clock's share is one number for a place, and a thing falls toward where
+  it is larger. `WITHDRAWN.md`, section 5, has "A quantity on the points of space as the carrier of a
+  pull ... do not propose a point field". For a still mass it equals the common share of her six
+  lengths; in general it is a number of its own. We first wrote that the withdrawn line "stands"; the
+  check behind that could not have failed. Whether her agreement takes the clock's share is hers to say.
+  (2) *Her "when the mass changes that forms the wave".* In this math a change in the amount alone
+  gives no wave that can be read; a change in how the mass is arranged or moves does.
+  (3) *Her earlier lines, ours, hers to confirm.* Seen from far away a longer link takes longer to
+  cross: by its length's share (her working rule of 23 December, half the measured delay) and again by
+  the clock's (the other half). Measured on the spot with the rulers and clocks there, light's speed
+  is the same everywhere, which is her "the only true speed is light speed and light goes that speed
+  everywhere". Both hold. Her "the diagonal's length does not matter or change anything" is not
+  marked as changed.
+  *Not in it:* a rule on the web that carries the ten; why a collapse would feed them so; whether her
+  cube move gives the math's sign for the length near a mass (as built it gives the opposite: the state
+  page's item 24); anything beyond weak gravity.
 - **Energy from the existence of mass** (hers, 23 December; her claim about reality: *"it is that force that
   keeps compacting creating enough energy that a black hole can create enough energy to build the stores,
   many universes of great energy from even a single black hole. that can only happen if energy is created

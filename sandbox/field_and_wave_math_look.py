@@ -55,7 +55,7 @@ relations it must keep. No lattice rule is known to us that carries all ten at o
 on her diagonals (the squeeze candidate of 23 December carries five of the six space numbers and is
 unaudited). Weak gravity only. Nothing here says why a collapse would feed the numbers this way.
 
-OUTCOME (under a second; out/field_and_wave_math_look_2026-12-24.txt). All nine HELD.
+OUTCOME (under a second; out/field_and_wave_math_look_2026-12-24.txt). All eight HELD (corrected after the audit: this said nine).
   G1: ranks 3, 6, 4, 6. G2: to 9e-16, and by the hand formulas. G3: to 2e-15; the plus pattern along z reads
   0, 0, +1/4, +1/4, -1/4, -1/4 on the six diagonals and the cross pattern +1/2, -1/2, 0, 0, 0, 0.
   W1: to 8e-16 (trace 9e-16, along the travel 8e-16). W2: 2e-16. W3: to 6e-17. W4: 5e-15.
@@ -81,6 +81,16 @@ home at a point. EXPECTATION written before computing:
 OUTCOME, run 2 (under a second; out/field_and_wave_math_look_2026-12-24_run2.txt):
   L1 HELD: the ten come back from the 18 link numbers to 1.3e-15, and the six copies of the clock's share
   agree to 5.6e-16. Plain algebra; only our bookkeeping was at risk.
+
+NOTES AFTER THE DAY'S AUDIT BY A FRESH READER (24 December 2026; nothing rerun):
+  G1 to G3 and L1 are identities that could not have failed; they are not tests passed.
+  L1 builds the 18 link numbers from the ten and inverts them. It shows the ten CAN be written on the
+  links; it shows nothing about WITHDRAWN.md, section 5 ("do not propose a point field"): the clock's
+  share is still one number for a place, written six times.
+  W1 and W3 have no source in them: they keep or break the side condition on a free wave. That the
+  condition goes with a source that conserves energy and momentum is published (to verify), not run.
+  P1's ratio takes the plain rule's number to be Newton's standing level arriving late by the travel
+  time, with length share u, compared with the plus wave's length share.
 """
 import sys
 from pathlib import Path
