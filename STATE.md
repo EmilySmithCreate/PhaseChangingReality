@@ -392,9 +392,14 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   (it falls too fast); a reading that might survive, **not yet put to her**: the ropes swing everywhere
   and a mass changes the size of the swing a little. Our by-hand word for the walks' arrival failed at all
   eight runs; one look says the ball's edge is most of why (`sandbox/walk_arrival_edge_look.py`, LOG; its
-  third expectation failed, so not closed). **Next, after the commit that holds the held-out numbers:**
-  radii 64 and 96 (96 held out), eight jobs from the archive repository's branch
-  `t113-falloff-2026-12-24`; then fetch and read. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
+  third expectation failed, so not closed). **Running in the cloud since 24 December, 21:03 UTC:** radii
+  64 and 96 (96 held out; its numbers were written and pushed first, commit `c628727`), eight jobs
+  submitted from the archive repository's branch `t113-falloff-2026-12-24` (its commit `66ac33df`; the
+  queue file `cloud/queue/2026-12-24_t113.txt`; the submitting workflow run succeeded). The longest (the
+  walk that turns every tick, radius 96) is about seven hours by the laptop's clock and has a 24-hour
+  limit. **To do when they finish:** on that branch push `t113_*` in `cloud/fetch/request.txt`, accept the
+  inbox, bring the eight results here, read them with `scripts/analyse_t113.py`, score radius 96 against
+  the written ranges, and write the reading and its O entry. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
   the six lengths, or the wiring near a mass. Unaudited.
 - **The blind outside review, answered** (the report as received:
   `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
