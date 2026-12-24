@@ -348,10 +348,18 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   6. *Owed:* the mover's whole speed relation at a back-turn of 0.4; the reviewer's counter rule on the
      box steps, rebuilt; the release's 9 q / (pi r) rederived; three answers to her in the record (the
      line-by-line breakdown of the comment she asked for; the updated wording for it; a prior-work
-     search for "dark light carries length" as a mechanism); five sources the reviewer names, to open
-     (Hamber, arXiv:0901.0964, first: lattice lengths in weak gravity); a published number from the
+     search for "dark light carries length" as a mechanism); four sources the reviewer names, to open,
+     and Hamber (arXiv:0901.0964; its weak-field section was read on 23 December) reread for the shared-link
+     problem; a published number from the
      delay-network paper matched (rule 2); her word on "takes no energy away" beside "is gravity's
      wave" (not yet asked).
+  **Her four questions of the evening, later** (is the story up to date; what must be resolved; have we
+  read Regge applications; how this compares with the preprints of the author she met on LinkedIn) are
+  answered in the notebook's last entry of 24 December. In short: the story has her wave-to-field
+  correction and not yet the evening's ideas; six things to resolve, first where the extra links near a
+  mass come from; the Regge reading of 23 December already holds the angle, the clock as a length and
+  the ten numbers from lengths; his slices are her web, his clock is a link through time, his work is
+  static.
   Committed and pushed at her word ("commit and push", 24 December, evening). The full suite, rerun for the change under `src/`: 1,539 passed
   (the two new tests added), 74 skipped, 1 expected failure. The evening's work is unaudited.
 - **The preprint of paper 1, with its link** (hers, 24 December): https://zenodo.org/records/24310341,

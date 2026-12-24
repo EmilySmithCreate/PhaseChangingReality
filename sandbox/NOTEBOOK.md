@@ -7092,3 +7092,84 @@ everything since the last commit, on the branch `numbers-on-the-links-2026-12-23
 - *Nearest published* (general knowledge, to verify): the shrinking-rulers telling of weak gravity, where
   near a mass every ruler is shorter and every clock slower by one share, so more rulers fit along the
   way in.
+
+## 24 December 2026, evening, later: four questions (hers, chat)
+
+Her message, after the commit (clear typing slips corrected, wording hers):
+
+> is a phase changing reality a story updated? what do we need to resolve before we can fit this into the
+> cohesive story? have you read a bunch of applications with Regge calculus that may relate? how does this
+> compare the self published linkedin guy's work?
+
+Her next message, while this was being answered: "y commit and push".
+
+**Ours: the answers (rule 21).**
+
+*1. Is the story version up to date?* In part. It has her wave-to-field correction and her chosen sentence
+(its revision 5128), and one suggestion of ours waits in it (cutting "The length of a step changes
+nothing"). It does not have the evening's ideas. Three places now say something else: the Time section
+("tie each point's tick to the length of the links around it. Near matter the links are stretched, so every
+tick takes longer"), the Gravity paragraph ("a knot of matter stretches the links around it", which is true
+of the toy as built, on cube edges), and the same paragraph's "The clock side is not shown yet", which is
+still true. Not changed by us: these are her sentences on a public page, and what they should say waits on
+item 1 of the next answer.
+
+*2. What must be resolved before this fits the cohesive story* (ours; in the order we would take them):
+1. *Where the extra links near a mass come from.* Hers tonight: more, shorter links near a mass, the
+   measured sign. Hers earlier: a mass collapses cubes of space and the links left stretch to fill the gap,
+   which is fewer and longer, the other sign; the cube move as built agrees with the earlier lines (the
+   state page's item 24). One of the two has to give, or a step has to join them. A measurement decides the
+   sign; nothing else here is stopped by one.
+2. *Why a vibration is slower on a tighter link, and by the same share.* A theory's structure, not a
+   measurement: on an ordinary string, shorter and tighter means faster. What the measurements need is a
+   link shorter by a share u (seen from far away) on which a beat takes longer by the same u. That has to
+   come out of a rule, or be stated as one.
+3. *Which links.* Her clock is on the box diagonals (matter's lane); gravity's lengths are the six face
+   diagonals at a point. In one geometry the two go together (a box diagonal's length follows from the six).
+   The story needs one sentence saying so, or saying they differ.
+4. *A rule on the web.* The ten-number math is taken, not produced. The middle-of-the-link reading leaks
+   under a relabeling. The published rule that does produce Einstein's weak field from lengths alone is
+   Regge's (next answer); it is the nearest thing to try.
+5. *One speed.* Gravity's wave and light on different lanes at the same speed: the squeeze candidate runs at
+   0.9986 cube edges a tick, and no light rule is matched to it.
+6. *Her lines that pull against each other* (noted before, not asked again): a released dark photon "takes
+   no energy away" beside "is gravity's wave"; the steady release beside a field that stands with no upkeep.
+
+*3. Have we read applications of Regge's calculus that relate?* Yes: `docs/reading/notes/
+regge_light_paths_2026-12-23.md`, a reading of 23 December at her word ("this is important read that"), 17
+sources, most in the body. A correction of ours: earlier today we wrote that Hamber's review
+(arXiv:0901.0964) had not been opened; its weak-field section was read on 23 December and is in that note.
+What bears on tonight's ideas, all from that note:
+- *The angle* (its answers 1 and 2): the curving sits where the flat pieces meet round an edge, as the angle
+  left over; a straight path is turned only by going round such an edge, and two paths passing on either
+  side of it come out tilted toward each other by exactly that angle. That is her "it takes at least 2 box
+  diagonals to form an angle", and what `sandbox/clock_and_angle_look.py` summed.
+- *The clock as a length* (its answer 5): in the blocks built for a still mass the edge that points along
+  time is shorter nearer the mass, "the whole of how slow clocks enter", and the fall comes from that edge
+  being shorter on the inner side. That is her "what slows clocks is the length change", with this
+  difference: the published edge is a link from one moment to the next, not a link in space.
+- *Weak waves* (its answer 4; Rocek and Williams, Hamber): a cube lattice with all its diagonals has 15
+  lengths a point in space and time; 5 are free choices, 4 are forced to zero, and the 10 left behave
+  exactly as Einstein's weak-field theory. So the ten-number math out of lengths alone is published, and it
+  needs links through time as well as the diagonals in space. Face diagonals alone: not found in any
+  reviewed source.
+- *Around a mass* (its answer 3): fall, orbits, redshift and the bending of light have been computed in
+  flat blocks; the bending's number and the delay of a passing signal were not found in anything we could
+  open.
+
+*4. Against the preprints of the author she met on LinkedIn* (`docs/reading/notes/kulkarni_d4_2026-12-23.md`;
+two self-published preprints, unreviewed; read in full; his first-order result and, after his code was
+read, his Table 2 reproduced by us).
+- *The same:* his slices of space are her face-diagonal web, six lengths a point as the shape of space;
+  lengths are the whole content of the field; and bending twice the clocks' share comes out, from Regge's
+  rule. Her split of tonight is the same split his calculation has: a length for the clock, angles for the
+  rest.
+- *Different:* (a) his clock is a link to the next moment (a step in time with a cube edge), six more links
+  a point; hers is matter's vibration on a link in space. He finds a slice alone is not enough. (b) His
+  lattice keeps its count of links and changes their lengths a little; hers, tonight, has more links near a
+  mass. (c) His work is static: nothing travels, no wave, no light, no matter; hers has lanes for light and
+  matter and a wave. (d) He has a rule (Regge's) and solves it; she has the answer the rule should give (the
+  ten-number math) and no rule on the web yet. (e) Our own check: the factor of twice also comes out on a
+  plain cube lattice, so it is Regge's rule that gives it, not the face-diagonal web.
+- *What it offers her:* a published rule to put on her web for item 4 above, already rebuilt here
+  (`sandbox/d4_regge_static_look.py`), with the price that the clock is a link through time.

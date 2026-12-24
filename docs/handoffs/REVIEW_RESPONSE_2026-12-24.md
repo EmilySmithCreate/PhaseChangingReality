@@ -66,9 +66,9 @@ they are, and are now marked (1.7, 1.8, 1.9); and two things we had used to dism
   comment she asked for (given in chat, not written down); the updated wording for that comment (a local
   draft, hers to post); and a prior-work search for "dark light carries length" as a mechanism (our answer
   covered the phrase and ordinary strain only). Listed in `STATE.md`.
-- *2.5, prior work.* Five sources named by the reviewer, none opened by us yet: Hamber on lattice lengths
+- *2.5, prior work.* Five sources named by the reviewer. *(Corrected the same evening: we first wrote "none opened by us yet". Hamber's weak-field section was read on 23 December, `docs/reading/notes/regge_light_paths_2026-12-23.md`; the other four are unopened.)* Hamber on lattice lengths
   in weak gravity (arXiv:0901.0964), the quantum-walk papers (arXiv:2110.00716, 1306.1934, 1708.00826),
-  Carroll's chapter 6. Hamber is the one that bears on the shared-link problem. Owed reading.
+  Carroll's chapter 6. Hamber is the one that bears on the shared-link problem. Owed: the other four, and Hamber's section reread for that problem.
 - *2.6, rules 2, 13, 17, 19.* Accepted. Rule 2 in particular: no published number from the delay-network
   paper was matched before the looks on that code were read.
 - *2.7, the earlier audits.* It agrees in the main with all 52 findings and disagrees with one statement inside three of them: the
@@ -93,5 +93,5 @@ they are, and are now marked (1.7, 1.8, 1.9); and two things we had used to dism
 
 A check of the mover's whole speed relation at a back-turn of 0.4 (1.14); the reviewer's counter rule on
 the box steps, rebuilt (1.5); the release derivation redone (1.17); the three answers of 2.4 in the record;
-the five sources of 2.5 opened; the review's items 5 to 7. The next version of the web's reading has a test
+four of the five sources of 2.5 opened; the review's items 5 to 7. The next version of the web's reading has a test
 with a known answer of zero (V1).

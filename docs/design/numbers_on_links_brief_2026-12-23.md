@@ -660,7 +660,9 @@ of light's lateness is in how links of different length meet. Nearest published 
 verify, except Regge, read 23 December, `docs/reading/notes/regge_light_paths_2026-12-23.md`): Regge's
 calculus, where space's curving is exactly the angle missing where pieces of given lengths meet; and the
 "shrinking rulers and slowing clocks" telling of weak gravity (Dicke 1957; Puthoff's "polarizable vacuum"),
-one number doing both.
+one number doing both. And in the flat blocks built for a still mass the clock is itself a length: the edge that
+points along time is shorter nearer the mass, and that is the whole of how slow clocks enter (the same
+Regge note, its answer 5; read in Brewin 1993). That edge joins one moment to the next; hers is a link in space.
 
 **Not shown.** That her collapse makes links tighter near a mass by the share u; that a vibration on a
 tighter link is slower by the same share; any of this on the box diagonals in three directions (the web
