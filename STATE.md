@@ -1,4 +1,4 @@
-# Where the programme stands (23 December 2026)
+# Where the programme stands (24 December 2026)
 
 Brought to 11 November from the archive's programme page and `docs/HANDOFF_2026-11-04.md`, and kept up to date
 here since (the archive's last commit is of 17 November). Update this page when
@@ -138,6 +138,43 @@ moves along a single edge (one degree of freedom by count; her second one asked)
 5.36 the first sky number the toy could miss; (2) the drift build on the sheet; (3) a move in which the burp
 releases the stores' bonds at the rim; (4) gravity's numbers: the clock's slowing shape on her prediction, one α,
 the speed of a change in the lengths; (5) a reader for paper 1.
+
+## 24 December
+
+- **The public story version is brought up to her decisions of 23 December**, at her word ("yes update to
+  12/23 insights and hypothesis"); edited directly, its revision 5105 to 5114. Changed: light's lane (box
+  diagonals, three steps winding once round a cube's long diagonal; one turn about 6.9 link lengths against
+  dark light's 5.7); a step's length changes nothing about the speed; dark light is gravity's wave; her
+  correction of the day (below); a note that published physics uses "dark photon", and one paper "dark
+  light", for a different, proposed particle; its date. Not changed: anything from the branch's sandbox
+  work (candidates of ours, not decisions of hers). The status page (the private web page) was not touched.
+- **Her correction and her proposal of the day** (notebook, with the answer; `HYPOTHESIS.md`). What is taken
+  back as fast as it is made is the dark matter; the dark light is what moves, "carrying the length from the
+  compacted diagonals outward along the wave". Proposed by her, not yet decided: "gravity is the effect of
+  the shortening and the reason for 1/d^2 is the spreading outward". A look the same day
+  (`sandbox/network_release_look.py run3`; LOG): in the plain rule nothing released is lost, what passes
+  through thins as 1 over the distance squared and the standing total falls as 1 over the distance, all at
+  once. Not shown: that it is a length that is carried, or that the thinning is a pull.
+- **"what is the diff?" and "please verify"** (hers, 24 December, later; notebook, with the answers). The
+  look shows the shape her sentence needs and not the cause: its links never change and nothing in it can
+  fall. The chain in one piece (release, standing total, link, a mover that falls) has not been run; it
+  waits on one answer of hers: whether a link reads what passes through it or the total that stands.
+  Verified from a review read in full (arXiv:0903.0338): a gravitational wave is a traveling change of
+  lengths, its size falls as 1 over the distance and its energy through a unit of area as 1 over the
+  distance squared. Corrected: it stretches one way and squeezes the other with the area kept, so it
+  carries no length in net; our "published physics" for "a wave that carries space length" said too much.
+- **The preprint of paper 1, with its link** (hers, 24 December): https://zenodo.org/records/24310341,
+  doi:10.5281/zenodo.24310341, published 17 November 2026, three files. On 24 December: 36 views, 32
+  downloads, robots already left out by Zenodo's rule. Her questions on the counts are answered in the
+  notebook. `README.md` names it.
+- **Her plan for paper 1** (hers, 24 December: "i think i should submit as is to the journal that reads it
+  for free even if it takes time i can keep working on finding a reader"). Read by us as EPJ Plus; which
+  journal is asked of her once. To verify on the journal's own pages before sending: that the subscription
+  route charges nothing, its rule on a paper already public as a preprint, its rule on declaring AI
+  drafting. Owed by us first if the paper quotes T60: the red-team pass (`RESULTS.md`).
+- **Committed and pushed at her word of the day, and a pull request opened for the branch**
+  `numbers-on-the-links-2026-12-23` (it holds the commit of pull request 5 as well, since the branch was
+  cut from that one).
 
 ## 23 December, after the outside review
 
@@ -285,7 +322,8 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   same every tick and leaves a wave of no wave number alone.
 - **A public preprint of paper 1 exists** (hers, 23 December: "i did this"; "paper is at zenodo I think").
   Not known to this copy before; the link is still owed for this page and `README.md`. Zenodo was not
-  searched (her name would go into the search; hers to ask for).
+  searched (her name would go into the search; hers to ask for). *(24 December: she gave the link; the
+  section of that day.)*
 - **"is ruler shrinking like diagonal lengthening"** (hers, 23 December, later; notebook, with the answer;
   `sandbox/rulers_and_links_look.py`; LOG). No: a diagonal that is longer to cross is the clock half;
   "rulers shrink" is the space half, which in her objects is more links along the way in than the way round
@@ -936,7 +974,7 @@ read (MIXED, three of four held everywhere). Steps 1, 2, 3 and 8 reworded to her
 
 | Paper | Pieces | State |
 |---|---|---|
-| 1 The curled torus burps | 1, 2 | Written, two editions; with the model's author; then a reader, then arXiv |
+| 1 The curled torus burps | 1, 2 | Written, two editions; public as a preprint since 17 November 2026 (doi:10.5281/zenodo.24310341); with the model's author; her plan of 24 December: sent as it is to a journal that charges nothing, a reader looked for meanwhile |
 | 2 What the change leaves behind | 7 | Drafted, two editions; waits for her read; needs figures |
 | 3 Links that reach far | 7 | First look; rules to be written before it runs |
 | 4 The order of the transition in three directions | 5 | Needs one answer from the model's author (which Hamiltonian his Fig. 3 code used) |

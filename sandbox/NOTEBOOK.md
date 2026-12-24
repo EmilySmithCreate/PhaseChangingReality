@@ -6370,3 +6370,230 @@ a box step 4, so both use 12 parts.
   its length; long waves only; nothing run in place; the slower waves of an unmeasured kind are still there;
   and the speed is not the arrows' light's on any of her diagonals. A candidate set of steps, no more.
 - **Asked of her:** is the long edge of the 1 × 1 × 2 box one of her web's like-colored links?
+
+## 23 December 2026, evening: "Is a phase changing reality story version up to date?" (hers, verbatim, chat)
+
+> Is a phase changing reality story version up to date?
+
+Ours, the answer (the public story version read in full the same evening, at its revision 5105, against
+`HYPOTHESIS.md`; nothing in it was changed by us):
+- **Not fully. Three passages are behind her decisions of 23 December.**
+  1. *Light's lane.* "Dark light" says ordinary light "runs along the cubes' long diagonals, through their
+     bodies, and its turning comes back round in three steps", and the corkscrew paragraph has a wave "going
+     straight along one of the cubes' long diagonals", back to its starting angle "after three cubes". Her
+     decision of 23 December: light travels the box diagonals, three of them winding once round a body
+     diagonal (four cubes along it for one turn, by our count). The figure "5.7 link lengths against light's
+     5.2" was worked for body diagonals and changes with it.
+  2. *A hop's time.* "Each face step is shorter, and it takes less time in the same proportion". Her decision
+     of 23 December: "the diagonal's length does not matter or change anything. it moves at the speed of
+     light." A longer link taking longer is her working rule for runs, not a decision.
+  3. *Dark light and gravity's ripples.* "about as weakly as anything gives off ripples of gravity" treats them
+     as two things. Her decision of 23 December: the dark photon* is gravity's wave.
+- **Two wordings are not hers and still wait on her** (flagged earlier the same day): "the dark light is taken
+  back as fast as it is made" (hers: a steady release that "moves outward in every direction" and takes no
+  energy away); and the story's word "dark light" where her chosen word is "dark photon*" with its asterisk.
+- **In step with her decisions:** only the diagonals are real; nothing bends, the curve is in the joints; a
+  mass keeps collapsing a cube's worth of space into matched pairs that cancel; the standing level falls as
+  one over the distance; the links stretch near matter and clocks run slow there; "matter tells space how to
+  curve".
+- **Rightly not in it:** everything of today's branch (numbers and arrows on the links, the squeeze). Those
+  are sandbox candidates of ours, not decisions of hers.
+- Not mentioned in it: her public preprint (she said on 23 December that paper one is on Zenodo; we do not
+  have the link).
+No edit was made: the page is public and the wording is hers to choose.
+
+## 24 December 2026: dark light carries the length outward; the spreading as the reason for one over the distance squared; the preprint's link; the journal (hers, chat)
+
+Three messages of hers, in order (clear typing slips corrected, wording kept; in the first, the words in
+double quotes and the two sentences about the story's word are ours, quoted back):
+
+> "The dark light is taken back as fast as it is made." the dark matter is, dark light is outcome that moves,
+> carrying the length from the compacted diagonals outward along the wave.
+>
+> The story says "dark light" throughout. Your chosen word is "dark photon*" with its asterisk. "Dark light"
+> may be the plainer word for that audience; it is your call. yes we are saying dark light is a wave and can
+> carry space length is anyone using that? we could say gravity is the effect of the shortening and the
+> reason for 1/d^2 is the spreading outward, so that the waves become less concentrated at that rate.
+>
+> https://zenodo.org/records/24310341 it has 30 downloads is that good? how can i see bots or humans?
+>
+> yes update to 12/23 insights and hypothesis
+
+> commit and push the other updates to github and create a pr link for me
+
+> (a passage pasted from Zenodo's page on its statistics: it tracks visits to a record page and downloads of
+> a file, and for each an anonymized visitor, a visitor type of human, machine or robot, a country and a
+> referrer)
+>
+> how do i find the locations and visitor types?
+> i think i should submit as is to the journal that reads it for free even if it takes time i can keep
+> working on finding a reader
+
+Read by us as: (1) a correction of the story's sentence: what is taken back as fast as it is made is the
+dark matter; the dark light is what comes out and moves, and it carries the length of the compacted
+diagonals outward along its wave; (2) "dark light" stays the story's word; (3) a proposal for how to say
+it ("we could say"), not yet a decision: gravity is the effect of the shortening, and the one over the
+distance squared comes from the wave spreading as it goes; (4) her word to update the public story version
+to her decisions of 23 December; (5) her word to commit, push and open a pull request; (6) a plan for paper
+1: send it as it is to the journal that charges nothing, and keep looking for a reader meanwhile.
+
+**Ours** (the look was run after the lines above were written; `sandbox/network_release_look.py run3`,
+`sandbox/LOG.md`).
+
+*What checks out.*
+- *The correction.* "the dark matter is" taken back as fast as it is made; the dark light "is outcome that
+  moves". In step with her words of 22 December ("Mass does keep making dark matter but it keeps canceling
+  to release the dark photons immediately"). The story's sentence was ours and wrong; corrected there today.
+- *"dark light is a wave and can carry space length is anyone using that?"* Yes, and it is the published
+  picture: in Einstein's theory a gravitational wave is a traveling change of lengths. Its size is the share
+  by which a length changes; that share falls as 1 over the distance from the source, and the energy the
+  wave carries through a unit of area as 1 over the distance squared (general knowledge, to verify). The
+  measured waves from merging black holes are of this kind. *(Verified the same day from a source read in
+  full, and corrected: the published wave changes lengths but carries no length in net; the next entry.)*
+- *"the reason for 1/d^2 is the spreading outward".* Exact, by geometry: anything released at a steady rate
+  and carried outward with none lost passes through ever larger spheres, of area 4 pi d^2, so what passes
+  through a unit of area falls as 1 over the distance squared. Published: this is the textbook reason for
+  the inverse square in Newton's gravity and in the electric force (Gauss's law; general knowledge, to
+  verify). In the plain rule on the face web, run 3 today, all three expectations held: nothing released is
+  lost (the sum of all the numbers is 12 times everything added, to 6e-15); what crosses a closed surface
+  round the source in a tick is the release (12.0000 q averaged over 20 ticks; 11.92 to 12.08 tick to
+  tick); what is carried out along a link thins as 1 over the distance squared (0.998 to 1.010 of the
+  by-hand size at seven distances).
+- *With her line of 22 December* ("the share of collapse at a distance follows the arrow's length (1/d), not
+  the count of dark photons (1/d^2)"): the two are not rivals. In the same rule the running total that
+  stands at a place falls as 1 over the distance (23 December, R2b) while what passes through falls as 1
+  over the distance squared (today, C3). The measurements ask for both: a clock's slowing goes as 1 over the
+  distance and the pull as 1 over the distance squared (general knowledge, to verify).
+
+*What does not, or is not shown.*
+- *A theory's structure, not a measurement:* in Einstein's theory a mass at rest gives off no wave; what
+  stands round it is not a flow. Her steady flow gives the same two numbers in the rule, so this cannot
+  stop the idea.
+- *A measurement to face, not new today:* what is carried outward keeps going. In run 3 the total on the web
+  grows by 12 q every tick, for ever. If it is length, the web gains length far away at the rate the mass
+  takes it up; where it ends is not in her words. If it carried energy the mass would run down, which is not
+  seen; she decided on 23 December that it takes no energy away.
+- *"gravity is the effect of the shortening"* is not shown: nothing in the look makes a link shorter or
+  longer, or pulls on anything. In this rule the thinning of what passes and the slope of the standing level
+  are one number (the identity R3), so the rule cannot say which of the two a falling thing would feel.
+
+*Nearest published.* Gauss's law for the inverse square; the standing level left by a steady source in a
+wave rule, with a change arriving at the wave's speed (the "retarded potential" of textbooks); the
+gravitational wave as a traveling change of length. All three general knowledge, to verify.
+
+*The word "dark light".* One search today found no settled use of the words. One paper carries them in its
+title for a very light dark photon of the published kind (Nelson and Scholtz, "Dark Light, Dark Matter and
+the Misalignment Mechanism", arXiv:1105.2812; title and summary seen in a search result, not read). So the
+story's word needs the same note as dark photon*: a sentence saying so was added to the story. This was one
+search, not a prior-work search under rule 15; nothing is claimed about who has or has not used the idea.
+
+*"it has 30 downloads is that good? how can i see bots or humans?"; "how do i find the locations and visitor
+types?"* (rule 21). The record (read by an assistant agent and through Zenodo's public interface on
+24 December): "The curled torus burps: activated escape and conversion in a graph model of emergent
+geometry", a preprint, version 1, published 17 November 2026, doi:10.5281/zenodo.24310341, license CC BY
+4.0, three files (the paper, a plain-language edition, a reproduction note). Counts on 24 December: 36 views
+and 32 downloads; the "unique" counts are the same, 36 and 32, so each download was a visit of its own (by
+Zenodo's definition a unique download is one or more downloads from a record by one visitor inside an
+hour); 7.0 MB in all, about 219 kB a download, so nearly all were one of the two PDFs.
+- *Bots or humans.* Zenodo's statistics page (zenodo.org/help/statistics) says robots are already left out
+  of both numbers, by the list of the COUNTER and Making Data Count projects. What stays in is "human or
+  machine", a machine being a script that a person started. The page says each event is stored with a
+  visitor type, a country and a referrer, but it does not say that an owner can see them, and neither the
+  record page nor the public interface gives more than the totals (checked: eight numbers, no country, no
+  type). So: not robots on the standard list; humans against scripts cannot be told apart from what is
+  shown. Whether a signed-in owner sees more was not checked by us (it needs her login); the only thing to
+  try is "Show more details" in the record's statistics box, which gives this version against all versions.
+- *Is it good?* No sourced yardstick was looked for. Ours, an impression: for a five-week-old preprint with
+  no journal and no arXiv listing, a few dozen downloads is ordinary and real. It is not evidence that the
+  physics was read closely; a reply, a citation or an issue on the repository would be.
+- *Where else visitors show.* GitHub gives an owner the last 14 days of a repository's traffic. Read today
+  with her own login: the archive had 0 page views and no referring sites in those 14 days, and 326 copies
+  taken by 108 distinct takers; this repository 0 page views and 20 copies by 15. Copies of that number
+  with no page views are most likely automated (ours, a guess).
+
+*"i think i should submit as is to the journal that reads it for free even if it takes time i can keep
+working on finding a reader"* (rule 21). Her plan for paper 1; recorded on the state page. Read by us as
+EPJ Plus, the one of the five journals of 23 December that we said can be published in without a fee;
+which journal she means is asked of her once. What checks out: EPJ Plus is a hybrid journal, and an author
+may choose the subscription option "without any publication charges" (the publisher's open-access page, as
+quoted in a search result today; the page itself not opened; to verify on the journal's own page at the
+time of sending). A reader can be looked for while a referee reads. Not checked: the journal's rule on a
+paper already public as a preprint (to verify before sending; general knowledge says its publisher allows
+it), and its rule on declaring AI drafting (the paper must say it). Owed by us before "as is" if the paper
+quotes T60: the red-team pass that `RESULTS.md` marks as owed. One journal at a time (general knowledge).
+What we said on 23 December still stands as our view, and the choice is hers: a referee is a slow
+substitute for a reader.
+
+*Done at her word today.* The public story version was edited directly (its revision 5105 to 5114): the
+four passages named on 23 December and above, her two sentences of today, the note on the word, and its
+date. `HYPOTHESIS.md` gained one line for her statement of today, with her proposal marked as a proposal.
+
+## 24 December 2026, later: "what is the diff?"; "please verify" (hers, chat)
+
+> "Gravity is the effect of the shortening" is not shown. Nothing in the look shortens a link or pulls on
+> anything.
+>
+> what is the diff?
+>
+> "A wave that carries space length." This is published physics: in Einstein's theory a gravitational wave
+> is a traveling change of lengths (general knowledge, to verify). please verify
+
+(The quoted lines are ours, quoted back; "what is the diff?" and "please verify" are hers.)
+
+**Ours.**
+
+*"what is the diff?"* Read as: what is the difference between what the look showed and her sentence. The
+look has one kind of thing in it: numbers that hop along the links. It shows where they go. All of what is
+released is carried outward; what passes through a link thins as 1 over the distance squared; the running
+total at a place stands at 1 over the distance. Her sentence, "gravity is the effect of the shortening", has
+two further steps, and the look has neither:
+1. *The numbers do something to the web.* In the look every link stays exactly as it was, the same length
+   and one tick to cross, whatever passes along it. No rule says "a link with this much on it is this much
+   shorter, or longer, or slower".
+2. *Something feels it and moves.* There is nothing in the look that could fall: no particle, no second mass.
+   So no pull was measured, only a number with the right shape for one.
+So the look shows the shape her sentence needs (1 over the distance squared) and not the cause. The two
+steps exist separately in looks of 23 December, each with the other put in by hand: links made slower to
+cross by a share, set by us, make light late and make a mover fall at the accepted rate
+(`network_slowness_look.py`, run 'fall2'); a slope in the back-turn, set by us, makes the arrows' mover fall
+at the by-hand rate (`network_hand_fall_look.py`). What has never been run is the chain in one piece: the
+release sets the standing total, the standing total sets each link, and a mover dropped in it falls or does
+not, with nothing set by us along the way. That is the look that would show her sentence or kill it. It
+needs one thing from her first, asked once: which of the two does a link read, the amount passing through
+it (1 over the distance squared) or the total that has passed and stands (1 over the distance).
+
+*"please verify".* Source read in full text (the TeX of arXiv:0903.0338): B. S. Sathyaprakash and
+B. F. Schutz, "Physics, Astrophysics and Cosmology with Gravitational Waves", a review (Living Reviews in
+Relativity, 2009; the journal's volume and number to verify), section "Gravitational Wave Observables".
+- *A traveling change of lengths: verified.* In the coordinates used for the wave "free particles remain at
+  constant coordinate locations, even as their proper separations change" (subsection "Wave amplitudes and
+  polarization in TT-gauge"). A detector reads it as "the stretching of the arms of the interferometer"; "the
+  differential return time is twice the differential length change of the arms" (its equation
+  `interferometerstretch`).
+- *Its size falls as 1 over the distance: verified.* The wave's amplitude is h = (2/r) times the second rate
+  of change of the source's mass moment (its equation `hjk`).
+- *The energy it carries through a unit of area falls as 1 over the distance squared: verified.* The flux is
+  about (rate of change of h) squared over 16 pi, and "F ~ E/(4 pi r^2 T)" for energy E given off in a time T
+  (its equation `flux` and the lines after).
+- *Corrected: it does not carry length in net.* Our "a wave that carries space length is published physics"
+  said too much. The published wave acts only across its direction of travel, and it stretches one way while
+  it squeezes the other: a ring of free particles is deformed "into an elliptical ring with the same area"
+  (subsection "Gravitational wave polarizations"); the wave is "a second rank, symmetric trace-free tensor".
+  So it changes lengths as it passes and leaves no length behind, and it brings none with it. What it
+  carries is energy.
+- *Two more things the same pages say, bearing on her picture.* The wave is given off only when the source's
+  mass moment changes (the second rate of change in `hjk`): a mass at rest gives off none. And the standing
+  field of a mass and its waves are kept apart: "the stationary tidal force ... falls off as" r to the minus
+  3 while the wave's "decreases as" r to the minus 1 (subsection "Gravitational field vs gravitational
+  waves").
+What this means for her words of today, each objection with its kind:
+- *A measurement, to verify, not yet a stop:* the waves that detectors have read are reported to be of the
+  stretch-one-way, squeeze-the-other kind. A wave that brought length with it would swell a ring in every
+  direction at once, which is a different pattern. The record already aims at the measured kind (the squeeze
+  look of 23 December). The arithmetic of how much of the other pattern the measurements allow has not been
+  done by us, so this stops nothing yet.
+- *A theory's structure, not a measurement:* in the published picture the part of gravity that stands round
+  a still mass and the part that travels as a wave are two things. In that picture the standing part is
+  where lengths and clocks are changed in net (the 1 over the distance), and it is the nearer home for her
+  "carrying the length outward" than the traveling wave is. Her picture has one thing doing both; nothing
+  measured forbids that as far as we have checked.

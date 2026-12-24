@@ -37,7 +37,8 @@ family around it, never combinatorial quantum gravity.
 ## Status
 
 A hobby project by a software engineer, not a physicist. No physicist has reviewed any of it; paper 1 is with
-the published model's author. Nothing here is a claim about the real universe except where it is marked as the
+the published model's author and is public as a preprint (Zenodo, 17 November 2026,
+[doi:10.5281/zenodo.24310341](https://doi.org/10.5281/zenodo.24310341)). Nothing here is a claim about the real universe except where it is marked as the
 author's hypothesis, stated to be argued with. Code, analysis and text were drafted with Claude (Anthropic),
 directed and checked by the author.
 

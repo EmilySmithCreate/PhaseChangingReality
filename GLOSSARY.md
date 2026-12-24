@@ -53,7 +53,10 @@ learned as accepted science, but i think mine are right or can be refined into t
 
 Marked, with the published meaning beside hers:
 
-- **dark photon\*** (its line above).
+- **dark photon\*** (its line above). The story version says "dark light" for the same thing. One
+  published paper uses "dark light" in its title for a very light dark photon of the published kind
+  (Nelson and Scholtz 2011, arXiv:1105.2812; title and summary seen 24 December 2026, not read), so the
+  story carries a sentence saying hers is not that one.
 - **curl\***. Published: an operation in mathematics that says how much a field of arrows circulates round a
   point. Hers: what a square's diagonal carries (the two lines above), in two opposite kinds, matter and
   antimatter.

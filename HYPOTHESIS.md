@@ -387,6 +387,15 @@ earlier line of this page disagree, these are later.*
   if not helpful"*).
 - **A released dark photon\* takes no energy away** (hers, 23 December: *"it is just the result of mass, a
   very weak force at distance, but a everpresent source of the stable gravitational force."*).
+- **What is taken back is the dark matter; the dark light is what moves, and it carries the length
+  outward** (hers, 24 December, correcting a sentence of ours in the story version: *"the dark matter is,
+  dark light is outcome that moves, carrying the length from the compacted diagonals outward along the
+  wave."*). A proposal of hers the same day for how to say it, not yet a decision (*"we could say"*):
+  *"gravity is the effect of the shortening and the reason for 1/d^2 is the spreading outward, so that the
+  waves become less concentrated at that rate."* Ours, from a look of the same day (`sandbox/LOG.md`): in
+  the plain rule on the face web nothing released is lost, what passes through a link thins as 1 over the
+  distance squared, and the running total that stands at a place falls as 1 over the distance, all at
+  once; the look does not show that what is carried is a length or that the thinning is a pull.
 - **Energy from the existence of mass** (hers, 23 December; her claim about reality: *"it is that force that
   keeps compacting creating enough energy that a black hole can create enough energy to build the stores,
   many universes of great energy from even a single black hole. that can only happen if energy is created

@@ -63,6 +63,37 @@ OUTCOME, run 2 (30 s; out/network_release_look_2026-12-23_run2.txt):
   what keeps ringing was not found (a guess, not checked: the shortest waves, which have almost no speed).
   R2b HELD: level * r / q is 2.8465 to 2.8810 at the 16 points (9/pi = 2.8648; within 0.7 %).
   R3 HELD (2.6e-17). R4b HELD: half-value at ticks 29.00, 28.82, 30.07 (by hand 29.49, 29.25, 30.46).
+
+RUN 3 (mode 'run3'), 24 December 2026, for her words of that day (notebook first): the dark light "is outcome
+that moves, carrying the length from the compacted diagonals outward along the wave", and "the reason for
+1/d^2 is the spreading outward, so that the waves become less concentrated at that rate". Read here, ours:
+what is released is the numbers put on the source's 12 links each tick; "what is carried outward" through a
+link is the number going out along it less the number coming in along it in the same tick. The same rule,
+block and source as run 2; nothing new is built. EXPECTATIONS written before it:
+  C1. Nothing released is lost or made on the way: after every tick the sum of all the numbers on the web
+      is 12 times everything added so far, to 1e-9 of it. (By hand, exact: at a point the numbers leaving
+      add up to the numbers arriving.)
+  C2. What crosses a closed surface is the release: the amount carried outward in a tick through the surface
+      of a box of half-side 8 round the source, averaged over the last 20 ticks, is 12 q within 2 %.
+      (Averaged because run 2 found the passing numbers still ringing.)
+  C3. It thins as 1 over the distance squared: on a link pointing straight away from the source along a face
+      diagonal, from r = j * root 2 to (j + 1) * root 2 for j = 3 to 9, the amount carried outward in a tick,
+      averaged over the last 20 ticks, times r * (r + root 2), is (1/6) * (9/pi) * root 2 * q = 0.6752 q
+      within 5 % at each of the seven. (This is R3's identity with R2's level; the 5 % is a guess at what
+      the ringing leaves.)
+What this cannot show: that the amount carried is a length, or that the thinning is a pull. One source at
+rest, one rule (the plain one), one block.
+
+OUTCOME, run 3 (29 s; out/network_release_look_2026-12-24_run3.txt):
+  C1 HELD: the sum of all the numbers is 12 times everything added, to 6.4e-15, at every tick.
+  C2 HELD: through the box's surface (3,372 links) the amount carried outward in a tick averages 12.0000
+  over the last 20 ticks (11.92 to 12.08 from tick to tick: the ringing of run 2).
+  C3 HELD: times r (r + root 2) the amount carried on a link pointing straight out is 0.6740 to 0.6823 at
+  the seven distances (0.998 to 1.010 of the by-hand 0.6752); tick to tick it moves by up to 8 %.
+  So in this rule both of her statements hold at once, and the 23 December level with them: what is
+  released is all carried outward (C1, C2), what passes through a link thins as 1 over the distance squared
+  (C3), and the running total that stands at a place falls as 1 over the distance (R2b). All three follow
+  from identities checked before; nothing here was at risk beyond the sizes of the ringing.
 """
 import sys
 import time
@@ -203,5 +234,93 @@ def main():
     print("written:", out)
 
 
+def run3():
+    start = time.time()
+    say("A look, 24 December 2026: what a steady release carries outward (the face web), run 3")
+    say()
+    N, T, ramp, q, last_n = 128, 72, 10, 1.0, 20
+    H, opp = steps("face")
+    web = Web(N, H, opp)
+    d, P = web.d, web.P
+    c = N // 2
+    pts = np.asarray(web.pts)
+    index = {tuple(p): i for i, p in enumerate(web.pts)}
+    p0 = index[(c, c, c)]
+    Hn = np.asarray(H)
+    h_out = int(np.where((Hn == np.array([1, 1, 0])).all(axis=1))[0][0])
+    say("    block %d, points %d; source at the middle; %d ticks; averages over the last %d ticks" % (N, P, T, last_n))
+
+    # the box of half-side 8 round the source: every link from a point inside to a point outside
+    b = 8
+    inside = (np.abs(pts - c).max(axis=1) <= b)
+    xs, hs = np.nonzero(inside[:, None] & ~inside[web.dest])
+    ys = web.dest[xs, hs]
+    say("    box of half-side %d: %d points inside, %d links crossing its surface" % (b, int(inside.sum()), len(xs)))
+
+    # the seven links pointing straight out along a face diagonal
+    lx = np.array([index[(c + j, c + j, c)] for j in range(3, 10)])
+    ly = web.dest[lx, h_out]
+    assert all(tuple(pts[y]) == (c + j + 1, c + j + 1, c) for j, y in zip(range(3, 10), ly))
+
+    def turn_on(t):
+        x = min(1.0, t / ramp)
+        return q * x * x * (3 - 2 * x)
+
+    cells = np.zeros(P * d)
+    src = web.src
+    added = 0.0
+    worst1 = 0.0
+    box_flow = np.zeros(T)
+    link_flow = np.zeros((T, len(lx)))
+    for t in range(T):
+        arriving = cells[src]
+        box_flow[t] = (arriving[ys, hs] - arriving[xs, opp[hs]]).sum()
+        link_flow[t] = arriving[ly, h_out] - arriving[lx, opp[h_out]]
+        s = arriving.sum(axis=1)
+        leaving = (2.0 / d) * s[:, None] - arriving[:, opp]
+        leaving[p0] += turn_on(t + 1)
+        added += d * turn_on(t + 1)
+        cells = leaving.ravel()
+        worst1 = max(worst1, abs(cells.sum() - added) / added)
+
+    say("C1. The sum of all the numbers against 12 times everything added: within %.1e of it at every tick" % worst1)
+    ok1 = worst1 < 1e-9
+    say("C1 %s" % ("HELD" if ok1 else "FAILED"))
+    say()
+
+    mean_box = box_flow[-last_n:].mean()
+    say("C2. Carried outward through the box's surface in a tick, last %d ticks: mean %.4f (12 q = %.4f), "
+        "smallest %.4f, largest %.4f" % (last_n, mean_box, d * q, box_flow[-last_n:].min(), box_flow[-last_n:].max()))
+    ok2 = abs(mean_box / (d * q) - 1) < 0.02
+    say("C2 %s" % ("HELD" if ok2 else "FAILED"))
+    say()
+
+    want = (2.0 / d) * (9 / np.pi) * np.sqrt(2) * q
+    say("C3. Carried outward on a link pointing straight out, times r (r + root 2) (by hand %.4f)" % want)
+    ok3 = True
+    for jx, j in enumerate(range(3, 10)):
+        r = j * np.sqrt(2)
+        f = link_flow[-last_n:, jx]
+        v = f.mean() * r * (r + np.sqrt(2))
+        say("    r %6.3f: carried in a tick %.6f (smallest %.6f, largest %.6f); times r (r + root 2): %.4f, %.4f of by hand"
+            % (r, f.mean(), f.min(), f.max(), v, v / want))
+        ok3 &= abs(v / want - 1) < 0.05
+    say("C3 %s" % ("HELD" if ok3 else "FAILED"))
+    say()
+    say("seconds: %.0f" % (time.time() - start))
+
+    out = Path(str(BASE).replace("2026-12-23", "2026-12-24") + "_run3.txt")
+    kk = 2
+    while out.exists():
+        out = Path(str(BASE).replace("2026-12-23", "2026-12-24") + "_run3_%d.txt" % kk)
+        kk += 1
+    out.parent.mkdir(exist_ok=True)
+    out.write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
+    print("written:", out)
+
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "run3":
+        run3()
+    else:
+        main()
