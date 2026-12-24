@@ -523,6 +523,55 @@ earlier line of this page disagree, these are later.*
   wiring round a mass, which cannot be the regular one if nodes are closer and no links are added (by
   hand: 7.9 km more way in than the circles allow between the sun's edge and the earth's orbit). The
   doubling does not need the two dark photons\*. The notebook has it in full.
+- **Where the ropes swing, and why** (hers, 24 December, late night: *"they swing everywhere except
+  perfectly flat space"*; *"they swing because mass is nearby, mass vibrates the fabric of space and sets
+  the clock which is why it can run different speeds"*; *"the link is straight in effect, but it is
+  shorter because it is vibrating, swinging around like a jump rope and the nodes are the spinner rope
+  turners"*). Ours, from T113 of the same night: a swing that is itself the ripple a vibrating mass sends
+  out has a square that falls as one over the distance squared, against the measured one over the
+  distance; a swing whose square is set by the height of the steady field the mass feeds has the measured
+  falloff. That middle rule is not written; ours to propose, hers to accept or replace.
+- **The collapse of a cube into a pair is told through the versions** (hers, 24 December, late night: *"in
+  aggregate, combining amplitudes, these flashes may need a bunch of versions combining to compact a space
+  and actually remove and return dark matter and antimatter. so it could be observable only at the macro
+  scale in the form of dark light. if it did happen the whole way, the cube does disappear and reappear so
+  fast, but in aggregate we just get the compaction between nodes that is tighter closer to the center of
+  mass."*). It carries on her line of 23 December (in net, not at any individual point). Nothing computed;
+  the toy has no amplitudes.
+- **For the paper the lengths are put in, and said to be put in** (hers, 24 December, late night: *"let's go
+  ahead and do this. for the purposes of this paper, we should put the lengths in and say we put it
+  in."*). The lengths are Einstein's for a round, still mass. Getting them out of the web instead is
+  published mathematics (Regge's rule), and a rule for the swing that settles to the same lengths is owed.
+- **Space grows by a whole free row, two rows at a time** (hers, 24 December, late night: *"there needs to
+  be a whole free row then space can expand adding 2 rows at a time (a black node and a white node)"*).
+  *Exact, by hand:* one inserted row that ends partway leaves a closed walk of odd length round its end,
+  so black and white cannot be kept apart there; two rows keep the coloring. Also hers the same night, and
+  **not holding as worded** (the notebook has the measurements): that the growing stretches are *"beyond
+  the reach of the matter's gravity field"*, and that a flaw *"blocks a gravitational wave"*; what is
+  measured fits "where the field is weak".
+- **The first form of the burp's energy is not known** (hers, 24 December, late night: *"we decided we
+  don't know how the energy is initially released but it changes a bunch so it doesn't matter that much.
+  we can start with the phases we know about."*). Step 3 above still opens with the hot lump as light,
+  matter and antimatter; hers to reword.
+- **Copies and versions** (hers, 24 December, late night: *"we should consistently call it copies and
+  versions and introduce that with a discussion of what sort of things get counts vs amplitudes to
+  combine them"*; and of the published argument that needs endlessly many copies alike in their
+  statistics: *"I am saying this I think"*; *"side by side in one space is in the end the same as they are
+  each in their own spacetime with exactly the same beginning setup"*; *"there are periods in the period
+  of that universe's existence where there is the most options that is the diamond image"*). A wording is
+  proposed in the story version and is hers to accept: a copy is a whole daughter from the same setup;
+  versions are copies not yet told apart; versions combine as arrows, and what has left a record combines
+  as counts. "Amplitudes against probabilities on the copies" (below, "The quantum world") stays hers to
+  say until she accepts or rewords it.
+- **Time is the result of vibrating matter** (hers, 24 December, late night: *"I think of it more a result
+  of vibrating matter. no matter vibrating, is there time? if everything is flat and empty and still and
+  infinitely expanding, what can be the clock?"*). "Time" below already holds it (20 November: "when matter
+  is not moving through space, no time"); the story version said otherwise and a suggestion there corrects
+  it. Published neighbors are in
+  `docs/reading/notes/2026-12-24_prior_work_time_from_matter.md`.
+- **What the toy is for** (hers, 24 December, late night: *"the toy is a work in progress, it will be the
+  mathematical representations of the mechanical rules we develop here as they match to Einstein and
+  published / accepted physics."*).
 - **What slows clocks is the length change, one direction; what bends light is the angle, two directions**
   (hers, 24 December: *"passing light is bent by the angles formed from the box diagonals shrinking. what
   slows clocks is the length change. it's one directional. light bending is 2 directional, the angle."*).

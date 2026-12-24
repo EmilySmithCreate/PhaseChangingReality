@@ -7521,3 +7521,328 @@ by line).
   and Gutmann).
 - Owed: a full read of the paper before anything in `HYPOTHESIS.md` or the observer-level writing leans on
   it; its entry in `REFERENCES.bib`.
+## 24 December 2026, late night: feedback on the story version; ropes, versions, time from vibrating matter (hers, chat)
+
+Her message, whole, in the order she wrote it (each "->" is hers: the story's line first, then her note).
+Clear typos fixed; wording kept.
+
+> feedback on the story version that may factor in elsewhere.
+>
+> Dark matter keeps to the faces of the cube; we live in its body -> update this diagram to put light and
+> matter on a box diagonal not a body diagonal.
+>
+> The daughter starts as a hot flash of light, packed with matter and antimatter. we decided we don't know
+> how the energy is initially released but it changes a bunch so it doesn't matter that much. we can start
+> with the phases we know about.
+>
+> Particles are loops. Ordinary particles are the two-sided loops of tape from earlier, and their twists,
+> counted in thirds, give them electric charge. Three thirds make one whole charge, like the electron's. A
+> proton is three quarks, two twisting one way and one the other, and their thirds add up to one. -> I think
+> we should mention the gluons and the coils and twists in protons. the charge and spin what they are, in
+> this view. the vibration of the particles in space and the complexity and charges affecting matter's
+> speed, how an electron is so much faster it is represented in a cloud. its vibrations move it so fast that
+> we cannot know what version of reality we are in, where exactly the electron is, and we lose information
+> when we measure it. like our other fields and waves.
+>
+> My toy as built does not show that: in it a knot of matter stretches the links around it, and two knots
+> pull toward each other. The clock side is not shown yet. My prediction is Einstein's: the slowing fades as
+> one over the distance from the mass. -> no need to talk about the toy here. the toy is a work in progress,
+> it will be the mathematical representations of the mechanical rules we develop here as they match to
+> Einstein and published / accepted physics.
+>
+> Gravity up close. People often say relativity fails in the quantum world, but that is only half true.
+> [the story's paragraph, to its end: "The thing it describes has not fully shown up yet."] this is too
+> mainstream an explanation. no need to discuss what people say. we are using the analogies and
+> explanations as we have been discussing, those which are not in conflict with the cohesive story and / or
+> accepted physics. so we should talk about the angles, the vibrations, the vibration slowing where links
+> are shorter. we have been talking the whole essay about spacetime being a phase, it's silly to introduce
+> dramatically here. we have already settled that and are now describing spacetime, including discussion of
+> how this geometry and calculus and amplitudes can be reduced to curl and anticurl and surplus curl being
+> trapped in each universe. and how they can explain things that I think have convoluted or unclear
+> explanations like how gravity is discussed. bend space. but how? why decrease force at 1/d^2. how
+> something can be a wave and particle and observation changes that. I've never had it explained in a way
+> that makes sense, but this is coming together to make sense. And I think it can for others. even if it is
+> not 100% accurate, it gives us a framework to follow the story of reality in terms everyone can understand
+> when it is presented visually and visualize. we could work toward building a video graphic following
+> energy, showing a particle forming/collapsing, etc etc. we could show people how gravity works then show
+> them the equations that represent that graphic.
+>
+> each link is perfectly straight. The only bend is the angle where two links meet -> so now we are saying
+> the link is straight in effect, but it is shorter because it is vibrating, swinging around like a
+> jump rope and the nodes are the spinner rope turners.
+>
+> Its energy keeps collapsing a cube's worth of space into matched pairs of dark matter and dark antimatter
+> loops, and each pair cancels at once into two flashes of dark light -> but this should be explained
+> through the multiple versions. in aggregate, combining amplitudes, these flashes may need a bunch of
+> versions combining to compact a space and actually remove and return dark matter and antimatter. so it
+> could be observable only at the macro scale in the form of dark light. if it did happen the whole way,
+> the cube does disappear and reappear so fast, but in aggregate we just get the compaction between nodes
+> that is tighter closer to the center of mass. that's also why the center of mass matters more.
+>
+> the paragraph above should be more concise and separate different explanations or points into separate
+> paragraphs and remove anything that is different from this mechanical discussion. like I don't want to
+> even assume people know what a field or wave is, I want to define those against our mechanism that I
+> think can (with some refinement) offer a mathematical explanation based on the geometry and Regge
+> calculus discussed.
+>
+> Where that field is higher, fewer new lines of space start. So each ring around a mass comes out a little
+> shorter than its distance from the center says it should. [the story's paragraph, to "That is the next
+> test."] -> let's go ahead and do this. for the purposes of this paper, we should put the lengths in and
+> say we put it in. How did Einstein calculate the link length? can we just incorporate that or see if his
+> derivation could have an analogous one with this mechanism.
+>
+> Do the ropes swing everywhere, also far from any mass. they swing everywhere except perfectly flat space.
+> there needs to be a whole free row then space can expand adding 2 rows at a time (a black node and a
+> white node)
+>
+> the options are copies we should consistently call it copies and versions and introduce that with a
+> discussion of what sort of things get counts vs amplitudes to combine them.
+>
+> it needs endlessly many copies that are statistically alike. -> I am saying this I think. what do you mean
+> by statistically alike. I think that is what we need. side by side in one space is in the end the same as
+> they are each in their own spacetime with exactly the same beginning setup. there are periods in the
+> period of that universe's existence where there is the most options that is the diamond image.
+>
+> they swing because mass is nearby, mass vibrates the fabric of space and sets the clock which is why it
+> can run different speeds. there are areas in space that are expanding because they are beyond the reach
+> of the matter's gravity field which travels at the speed of light. space between galaxies expanding
+> between flaws. flaws that form at random can create a bit of space that blocks a gravitational wave and
+> enables a new row of paving stones to spontaneously come into existence.
+>
+> Time is one of the four dimensions of spacetime -> so I think of it more a result of vibrating matter. no
+> matter vibrating, is there time? if everything is flat and empty and still and infinitely expanding, what
+> can be the clock? is there any physics ideas that think like this, time is emergent from space + matter,
+> not space alone?
+
+**Ours, the same night (what checks out, what does not, the nearest published; rule 21 for her questions).**
+Every physics statement from memory is marked "general knowledge, to verify"; what a search of this night
+backs is marked "searched" (abstracts and summaries, not bodies). AI reasoning: ours, unverified.
+
+*Done in the story version (a public doc; created or updated, not published by us).* The cube diagram was
+redrawn at her word and saved directly: light and ordinary matter now cross a box two cubes long, corner to
+far corner. Nine text changes were laid as suggestions for her to accept or reject one by one (the first
+form of the energy; charge, spin, gluons, vibration and the electron's cloud; the toy's sentences out of the
+Gravity paragraph; "Gravity up close" rewritten; the link as a swinging rope; the long paragraph on a mass
+split into five, with the collapse told through versions and with "field" and "wave" defined; the lengths
+put in and said so; time as what vibrating matter makes; "copies and versions"). Not changed, and said to
+her: the diagram's left half still shows dark matter "along an edge", against "only the diagonals are
+real"; the story's "time itself does not stop" at 10^100 years, against time as vibrating matter.
+
+*1. The first form of the energy.* Hers, restated: not known, and it changes form many times. That is what
+the story already says lower down; step 3 of `HYPOTHESIS.md` still opens "the release is the hot lump:
+light, with matter and antimatter", hers to reword.
+
+*2. Particles: gluons, coils, charge, spin, vibration, the electron's cloud.* The record's standing rules
+were used as they are (charge is net twist in thirds; half spin on a full curl, full spin on half a curl;
+the proton one closed ring whose count is energy; stretches with curl and no net twist are the gluons; the
+coil is a shape). On the cloud:
+- *Checks out.* A lighter loop is harder to hold in a small place, and the tighter it is held the faster it
+  moves; the electron in an atom is spread over a region about 60,000 times wider than the proton (52.9
+  trillionths of a meter against 0.84 millionths of a billionth; general knowledge, to verify) and moves at
+  about 1/137 of light's speed there (general knowledge, to verify). "We cannot know what version of
+  reality we are in, where exactly the electron is, and we lose information when we measure it" is the
+  story's own telling of a wave and a measurement.
+- *Does not.* The cloud is not a blur from speed. Kind: **a measurement**. A charged dot circling fast would
+  give off light and fall in within about a hundred-billionth of a second, and atoms last (general
+  knowledge, to verify); in the published account the lowest state does not go round at all. In her own
+  words the cloud is the versions not yet told apart, which keeps everything she wants from it.
+- *Nearest published.* The uncertainty relation (Heisenberg); and, closest to her back-turns, the
+  "trembling motion" of the electron (Schrodinger 1930) and the zig-zag picture in which a particle always
+  moves at light's speed and its mass is how often it turns back (Feynman's checkerboard; Penrose): general
+  knowledge, to verify, and worth a search note of its own.
+- *The proton's energy.* Searched: the quarks' own masses add up to about 1 % of the proton's mass, or 9 %
+  by a lattice calculation's accounting; the rest is the energy of the quarks' motion and of the gluon
+  field (Yang and others, Phys. Rev. Lett. 121, 212001, 2018, arXiv:1808.08677; the summary only). That sits
+  well with "the count is energy, not length" and a ring that is mostly gluon.
+
+*3. "No need to talk about the toy here."* Done as a suggestion. Hers, for the record: "the toy is a work
+in progress, it will be the mathematical representations of the mechanical rules we develop here as they
+match to Einstein and published / accepted physics."
+
+*4. The link is straight in effect, shorter because it swings; the nodes are the rope turners.* This is her
+picture of the night before, now with the turners named. Exact (the rope look, R1): a rope of fixed length
+that swings has its ends closer by a share that goes as the square of its slope (an eighth of the largest
+slope squared, for the standing swing of that look).
+
+*5. The collapse told through versions.*
+- *Checks out.* In published quantum physics the sum of arrows includes pairs that appear and cancel, never
+  caught one at a time, and what is measured is the total (general knowledge, to verify: "virtual pairs";
+  their summed effect on an atom's levels is measured). Her "observable only at the macro scale" is that.
+- *Not there yet.* Nothing is computed: the toy has no arrows. "That's also why the center of mass matters
+  more": outside a round mass the pull is exactly as if all of it sat at the center (a theorem of Newton's
+  for anything that thins as one over the distance squared; general knowledge, to verify), which agrees
+  with her; inside a mass what counts is the mass nearer the center than you are, not the center itself.
+  Kind: a measurement, and an exact theorem.
+- *Nearest published.* Gravity as the summed effect of such pairs in empty space: Sakharov 1967, "induced
+  gravity" (searched: Visser's review, arXiv:gr-qc/0204062, abstract only). Puthoff's telling, already in
+  the search note of this evening, builds on it.
+
+*6. Her question: "How did Einstein calculate the link length? can we just incorporate that or see if his
+derivation could have an analogous one with this mechanism."* (rule 21)
+- He had no links. In 1915 he wrote one equation that ties how space and time are curved at a place to the
+  energy there. Schwarzschild solved it in 1916 for a round, still mass. The answer says how much slower a
+  clock runs and how much longer a ruler laid toward the mass reads at each distance; near the Earth both
+  are a share of GM / (c^2 d), under one part in a billion (general knowledge, to verify; Will's review,
+  already read for Cassini, has the forms). The lengths "Einstein predicts" that the toy was given are
+  read off that answer along each link; with them the joints matched his pattern to a fifth of a percent
+  (the record's result; nothing new run tonight).
+- *Can we just incorporate it?* Yes, and for the paper that is now her decision: "we should put the lengths
+  in and say we put it in."
+- *Is there an analogous derivation on a web?* Yes, published: Regge 1961. For a web of straight links, add
+  up over every hinge its size times the angle that is missing around it, and require that the total does
+  not change when any one link's length is nudged. That is one equation per link, and it becomes
+  Einstein's equation as the links get small (`docs/reading/notes/regge_light_paths_2026-12-23.md`). So the
+  lengths can be *got out* of her web by published mathematics, with a mass at the center, instead of put
+  in. What that would not give is her *reason*: Regge's rule is a "least total" rule (kind: a theory's
+  structure, replaceable by anything that gives the same lengths). Her swinging ropes are a candidate
+  reason; what is owed is a rule for the swing that settles to the same lengths.
+
+*7. Where the ropes swing, and why.* Hers: "they swing everywhere except perfectly flat space"; "they swing
+because mass is nearby, mass vibrates the fabric of space and sets the clock which is why it can run
+different speeds."
+- *Checks out, with one step added.* T113 (this night): on her web a plain wave rule fed steadily by a
+  source gives a *height* that falls as one over the distance and resets at a fixed speed. If the square
+  of a rope's swing at a place is set by that height, the slowing falls as one over the distance, as
+  measured, and far from all mass the swing goes to nothing, which is her "except perfectly flat space".
+- *Does not, without that step.* If the swing at a place is itself the ripple the vibrating mass sends out,
+  its square falls as one over the distance *squared* (T113, the held-out radius 96: -2.035). Kind: **a
+  measurement** (the slowing is measured to fall as one over the distance; the arithmetic is T113's).
+  So the chain that fits is: matter's vibration feeds a steady field; the field's height sets how big the
+  ropes' swing is; the swing shortens the links and slows the clocks. The middle link is a rule nobody has
+  written yet. Ours to propose, hers to accept or replace; not shown by anything.
+- *Nearest published.* Puthoff's telling (a property of empty space, changed by a mass in proportion to
+  the potential, sets rulers and clocks): the search note of this evening.
+
+*8. Space grows by a whole free row, two rows at a time, a black node and a white node.*
+- *Checks out, exactly.* With every link joining black to white, any closed walk has an even number of
+  links. Slip one extra row in that ends partway, and the walk round its end has an odd number (by hand,
+  on the square web: 5 links round the end of one inserted row, 6 round the end of two), so black and white
+  can no longer be kept apart there. Two rows together keep the coloring everywhere. Whole rows are what
+  stands already (`WITHDRAWN.md`, section 8: single point pairs → whole rows only); "two at a time" is new
+  and follows from her colors.
+- *Nearest published.* In metals whose atoms sit in two alternating kinds, a row-end flaw that would break
+  the alternation travels as a pair, the second restoring the order the first broke ("superdislocations";
+  searched, summaries only).
+
+*9. "Expanding because they are beyond the reach of the matter's gravity field"; flaws that block a
+gravitational wave.*
+- *Checks out.* Space is measured to grow between groups of galaxies and not inside what gravity holds
+  together (general knowledge, to verify). "Empty stretches grow, crowded ones do not" is hers already.
+- *Does not.* "Beyond the reach": kind **a measurement**. Gravity has no edge, and its changes travel at
+  light's speed; the empty stretches are tens to hundreds of millions of light-years across and the
+  universe is 13.8 billion years old, so every galaxy's field crossed them long ago (general knowledge, to
+  verify). "Where the field is weak" fits what is seen; "where it has not arrived" does not.
+- *Does not, as far as is measured.* "A flaw ... blocks a gravitational wave": kind **a measurement**.
+  Nothing has been seen to block or shadow gravity; the gravitational wave and the light of the 2017
+  merger of two neutron stars arrived within about two seconds of each other after about 130 million
+  years (general knowledge, to verify). What her picture needs from a flaw may be less than blocking: a
+  place where a row can begin and end. Hers to say.
+
+*10. Copies and versions; her question "what do you mean by statistically alike."* (rule 21)
+- *Statistically alike* means alike in the odds, not in the contents. Lay out an endless floor of coin
+  flips. No two patches are the same, yet every pattern turns up equally often wherever you look, and no
+  place is special. That is the sense: the same rules and the same chances everywhere, with the outcomes
+  free to differ. It does *not* mean every copy is the same; if they all were, there would be nothing to
+  count.
+- *"Side by side in one space is in the end the same as they are each in their own spacetime with exactly
+  the same beginning setup."* Checks out as far as the published mathematics goes: the results the paper
+  leans on are about endlessly many systems prepared the same way, and nothing in them uses where the
+  systems sit (ours, from the passages read this evening; the full read is owed). What her picture has to
+  supply: endlessly many (her chain has no first and no last daughter), and no drift along the chain in
+  how daughters start (they alternate in kind and may differ in depth; "alike" then means the mix is the
+  same throughout).
+- *Counts against arrows.* The published rule, offered as the discussion she asks for: ways that nothing has
+  told apart combine as arrows and can cancel; ways that have left a record combine as plain counts
+  (general knowledge, to verify: Feynman's statement of it). `HYPOTHESIS.md` says "amplitudes against
+  probabilities on the copies is still hers to say"; the suggested story paragraph says it this way, and
+  accepting it there is her saying it. Not "counting alone" (`WITHDRAWN.md`, section 7): the counts come
+  from the arrows.
+- *"The period where there is the most options, that is the diamond image."* Recorded as hers. The story's
+  diamond is largest about 4 billion years in. Nearest published (general knowledge, to verify): Bousso's
+  weighting by the causal diamond, and the "causal entropic principle", which weights by what happens
+  inside the diamond.
+
+*11. Her question: "is there any physics ideas that think like this, time is emergent from space + matter,
+not space alone?"* (rule 21) Yes, several, and this is what her record already holds ("Time exists because
+matter moves through open space"; "when matter is not moving through space, no time"). The story's Time
+paragraph said the other thing and a suggestion now corrects it. Search note:
+`docs/reading/notes/2026-12-24_prior_work_time_from_matter.md`. In short (searched, summaries only):
+- Penrose: where only particles without mass are left, nothing can serve as a clock and the universe
+  "loses track" of scale; it is the base of his cyclic cosmology. The nearest to her "if everything is
+  flat and empty ... what can be the clock?".
+- Page and Wootters 1983: the whole has no time; time is what one part reads off another part used as a
+  clock.
+- Lan and others, Science 2013: a clock built on one particle's mass alone, ticking at mass times c
+  squared over Planck's constant. A measurement that a mass is a clock.
+- Barbour, and Rovelli: time as a bookkeeping of change (general knowledge, to verify).
+- One point of wording, kind *a convention*: in the published accounts the dividing line is mass, not
+  "matter" in the everyday sense. Light running free keeps no time; light held in a box gives the box mass
+  and can serve as a clock (general knowledge, to verify). That sits well with her particles, which are
+  curl closed into a loop.
+- Whether the one atom of Lan's clock is "really" ticking at that rate was disputed in print (general
+  knowledge, to verify).
+
+*12. Her aim for the telling.* Recorded: a framework people can follow visually, a video graphic following
+the energy and showing a particle forming and collapsing, "show people how gravity works then show them the
+equations that represent that graphic." Not started.
+
+## 24 December 2026, late night: more feedback on the story version; reality as the set of versions; a simulation (hers, chat)
+
+Her message, whole, in the order she wrote it (each "->" is hers: the story's line first, then her note; where
+she gave no arrow her note follows the story's text directly). Clear typos fixed; wording kept ("bozeman
+brains" as typed is read as Boltzmann brains).
+
+> My toy does not have time yet. It has steps: the computer sweeps through the network making one change
+> after another, and a sweep is not a second. To picture how a clock could come out of it, tie each point's
+> tick to the vibration of the matter there: quarks moving back and forth, and around, on the links they
+> live on. That vibration is the clock. Near a mass the links are tighter, the vibration on them is slower,
+> and the clock runs slow. For now that is a picture I put in by hand, not something the toy produced. no
+> need to discuss where the toy is currently and what has been derived vs accepted.
+>
+> The quantum world. Before you open a sealed letter, the different things it might say stand side by side,
+> as far as you are concerned. In quantum physics, a thing's possible versions all stand together until an
+> interaction makes them tell-apart-able. For this part I use the standard published rules and do not
+> derive them. -> we should be introducing this with the versions idea coming from there being infinite
+> statistically same versions because the quality of loop is no beginning no end and no way to tell which
+> we are in and they all run in identical spaces from a 0d space.
+>
+> I haven't included this in the story, but I think that reality is a simulation, a self referential loop
+> projected as a 3d pattern. hugely complex from simple rules. reality is the set not the one thing, it is
+> the amplitudes of the versions.
+>
+> Something like 10^100 years on, everything is so far apart that almost nothing happens -> have we factored
+> the flaws into this equation? do we discuss that in the story version yet? the pair type and other types
+> mechanically would handle an incoming wave or particle? could this be connected to dark energy?
+>
+> Physicists count four dimensions, three of space and one of time, and I use the same count. My claim is
+> about where they come from. Spacetime is a phase, so all four begin together at a daughter's Big Bang, and
+> where there is no spacetime there is an order of events but no time. Take every daughter and stack them,
+> each lined up at its own Big Bang. Some have no difference between them at all, not even in principle. I
+> count those as one universe described twice, not as two. -> tighten this up so each point is stated in
+> separate paragraph and not repeated, although a new idea's description can be enriched with how it relates
+> to our running story or accepted physics or arithmetic or measurement.
+>
+> Being one universe is what lets two versions meet. -> reality and the universe we experience is the set of
+> versions, not a single version. there are some amount of versions for every possible arrangement of
+> matter, waves, etc that could come while meeting the rules (no Boltzmann brains, it's not random
+> arrangements it is possible arrangements. observers evolve they do not spontaneously appear. it's a
+> simulation with constraints ie the laws of physics. the underlying twist and curl parameters.
+>
+> is close to a published proposal by Anthony Aguirre and Max Tegmark. do they have descriptions or
+> explanations for this that help communicate this difficult to comprehend this idea especially if the
+> reader doesn't even accept any multiverse type idea yet or hasn't learned about one.
+>
+> Copies and versions. I use two words, the same way throughout. A copy is a whole daughter universe that
+> began from the same setup as ours; the chain of daughters has no end, so there are endlessly many.
+> Versions a -> why is this explanation here. make sure that ideas are being layered in the most clear
+> simple helpful order and are not repeated. they should be related to later ideas but it should be clear
+> we are connecting an idea we have already established with a new concept. that helps a human understand
+> both.
+>
+> incorporate this feedback to the story, then review it fully for the cohesive logical narrative,
+> simplification and separation of ideas, tightness of analogies, any places we can incorporate more
+> diagrams graphics or short videos to explain the ideas.
+>
+> what time due in EST?
+>
+> yes commit and push and provide me the pr building link
