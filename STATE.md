@@ -428,6 +428,25 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   passing; what a flaw must do if it does not block; whether time stops when nothing with mass is left.
   Nothing of this late-night work is committed. Unaudited (rule 22: the day has far more than three
   decisions; a fresh reader's audit is owed).
+- **Her second message on the story version** (24 December, late night; the notebook's last entry has her
+  words whole and ours beside them). In the story version: seventeen more suggestions (the quantum part
+  re-ordered so that each idea is said once, starting from the endless chain and the copies that began
+  alike; "reality is the stack, not any one photo"; the toy's status out of the Time sketch; repeats cut),
+  one earlier suggestion of ours withdrawn, eight earlier ones still waiting; all hers to accept or reject.
+  Hers, new (in `HYPOTHESIS.md`): reality is the set of versions; the versions come from endlessly many
+  statistically alike copies; reality as a simulation with fixed rules; possible arrangements, not random
+  ones, and observers who evolve. The published proposal nearest to this was read in its own text
+  (`docs/reading/notes/2026-12-24_aguirre_tegmark_reading.md`; its calculations not read): it gives the
+  odds from the copies and not the amplitudes. A look on her flaw question
+  (`sandbox/wave_past_row_ends_look.py`, LOG; three expectations held): a row end does not block a wave,
+  it puts the two sides out of step by the number of extra rows. **Not following as worded:** "no
+  Boltzmann brains" from "possible, not random" (a theory's structure). **Asked of her once:** whether
+  time stops when nothing with mass is left, and what then keeps step 6's "steady clock"; whether "the
+  set of versions" brings back a withdrawn line; the word "simulation". **Hers to say on the story:**
+  moving "The family tree" ahead of the quantum part; splitting six long paragraphs; which pictures to
+  draw first. **Owed:** the paper's calculation sections; `REFERENCES.bib` entries; a search behind the
+  published names for a universe that computes itself; a particle meeting a row end. Pull request 7 holds
+  the branch. Unaudited.
 - **The blind outside review, answered** (the report as received:
   `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
   `sandbox/review_checks_look.py`, expectations first, four of four held; LOG). Right on every point we

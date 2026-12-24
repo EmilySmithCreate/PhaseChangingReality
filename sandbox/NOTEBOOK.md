@@ -7846,3 +7846,157 @@ brains" as typed is read as Boltzmann brains).
 > what time due in EST?
 >
 > yes commit and push and provide me the pr building link
+
+**Ours, the same night, on her second message (what checks out, what does not, the nearest published; rule 21).**
+Physics from memory is marked "general knowledge, to verify"; "body" means read in the paper's own text
+tonight. AI reasoning: ours, unverified.
+
+*Done in the story version (a public doc; created or updated, not published by us).* Seventeen new changes
+laid as suggestions, hers to accept or reject one by one; the earlier "Copies and versions" paragraph of
+ours withdrawn, its content moved to where each idea is first needed; eight earlier suggestions still wait.
+The new ones: the toy's status out of the Time sketch, the count of four dimensions put there in its place;
+the quantum part re-ordered (the endless chain; copies that began alike; alike in the odds, the floor of
+coin flips; the stack of photos brought forward as the one picture; versions as copies not yet told apart;
+measurement as pulling one photo out; "reality is the stack, not any one photo"; what the set holds; what a
+stack of photos cannot do, which is cancel; counts and arrows; Aguirre and Tegmark's telling); and from the
+review: two repeats cut (the two directions of curl; "I cannot yet say what form"), the polygon and the dome
+made one picture, one more line under "what has not been shown" (the lengths near a mass are put in), "two
+at a time" in the dark-energy sketch. **Dropped by those suggestions and said to her:** the story's "time
+itself does not stop" at 10^100 years (it waits on her answer below); the link on that number is kept by
+moving it to the story's other mention of it.
+**Not done, hers to say:** moving "The family tree" ahead of the quantum part and giving the quantum part a
+heading of its own (a diagram cannot be moved by a suggestion); splitting six long paragraphs with no change
+of wording.
+
+*1. "No need to discuss where the toy is currently and what has been derived vs accepted"* (of the Time
+sketch). Done as a suggestion. The last section of the story still says what has and has not been checked.
+
+*2. The versions introduced from endlessly many statistically alike copies* ("because the quality of loop is
+no beginning no end and no way to tell which we are in and they all run in identical spaces from a 0d
+space").
+- *Checks out.* This is the published proposal's own telling (Aguirre and Tegmark, arXiv:1008.1066, body:
+  `docs/reading/notes/2026-12-24_aguirre_tegmark_reading.md`): "any given finite system is replicated an
+  infinite number of times", and "quantum uncertainty ultimately derives from uncertainty as to which of
+  many identical systems the observer actually is". Her "no way to tell which we are in" is that sentence.
+- *Does not, as worded.* The copies give the odds. They do not give the arrows. The paper starts from the
+  standard quantum state for each copy and gets out only the rule that turns an arrow into a share of
+  copies. Kind: **a measurement** (two versions are seen to cancel in the two-slit experiment, and counts
+  of copies can only add; `WITHDRAWN.md`, section 7: "Counting alone as the quantum rule → the published
+  amplitude rule adopted"). So the suggested text still says the arrows are borrowed, at the one place
+  where they are needed.
+- *One step her picture has to supply.* Copies that begin exactly alike and follow fixed rules stay exactly
+  alike, unless something in the rules is not fixed by the start. The published accounts put that in (the
+  quantum state); step 10 of `HYPOTHESIS.md` has "the simulation plays out all the options in
+  probabilities". The suggested text states it as the measured fact it is: identical atoms do not break up
+  at the same moment (general knowledge, to verify).
+- *"Identical spaces from a 0d space."* The story's own point start. Her daughters open from sheets of
+  different depths, so "alike" needs each kind of start to come round again without end; the paper assumes
+  the same thing in its own terms (finitely many possible starts, its section II.D).
+
+*3. "I think that reality is a simulation, a self referential loop projected as a 3d pattern. hugely complex
+from simple rules. reality is the set not the one thing, it is the amplitudes of the versions."*
+- *Already hers in the record.* Step 10: "The inner shell of a black hole is a computer ... and the
+  simulation plays out all the options in probabilities." The story has the inner layer "as a kind of
+  computer" and the strange loop.
+- *Checks out.* Hugely complex from simple rules: exact examples exist (the "Game of Life" and other
+  cellular automata; general knowledge). "Reality is the set, the amplitudes of the versions" is the
+  many-worlds reading that step 10 names, and the paper's "this quantum state describes not a particular
+  system 'here', but rather the spatial collection of identically prepared systems that already exist"
+  (body).
+- *The word.* In published use "simulation" (Bostrom 2003) means run by someone, on a machine, from
+  outside. Her chain has no outside and no clock outside a daughter. Kind: *a convention*. The suggested
+  story line says "like a simulation that runs itself, with nobody outside it". Published names for that:
+  Wheeler's "it from bit" and his "self-excited circuit"; the cellular-automaton readings of Zuse, Fredkin,
+  Wolfram and 't Hooft; and for "projected as a 3d pattern", the holographic principle of 't Hooft and
+  Susskind, in which what happens in a region can be written on its surface (all general knowledge, to
+  verify; not searched tonight).
+- *What it must face.* Kind: **a measurement**. A rule-following machine in which every point holds one
+  definite value cannot give the correlations measured in quantum experiments (Bell's tests; in this
+  record, Update 20: "no positive count can beat Bell"). Her last sentence is what answers it: the real
+  thing is the set with its arrows, not one run of the machine.
+- *Asked once, with its line* (`WITHDRAWN.md`, section 7): "Superposition as the set of undetectably
+  different versions of the whole world (U17) → survives only at the object level — U19." Is tonight's
+  "reality is the set of versions" that line coming back? Our reading is no: U17's versions were renamings
+  of one arrangement, and a world with three different things in it has only one; tonight's versions are
+  whole daughters that began alike. Hers to say.
+
+*4. Her questions on 10^100 years and the flaws* (rule 21): "have we factored the flaws into this equation?
+do we discuss that in the story version yet? the pair type and other types mechanically would handle an
+incoming wave or particle? could this be connected to dark energy?"
+- *Factored in?* No. The story's far future is the published one (everything carried out of reach); the
+  flaws are not in it.
+- *In the story yet?* Only in the dark-energy sketch: flaws "at fairly regular intervals", a whole line
+  growing from one flaw to the next.
+- *A wave meeting a row end: a look* (`sandbox/wave_past_row_ends_look.py`, run 1, 44 seconds; expectations
+  written first; `sandbox/LOG.md`). The wiring alone, a flat square web, one extra row that ends partway
+  (which breaks the two colors) and her pair (which keeps them), the ordinary wave rule, a flat front sent
+  in. All three expectations held. Along the rows the front passes all but untouched (at least 0.986 of it
+  still in step, at every wavelength from 4 to 32 links). Across the rows nothing is blocked either, but
+  the part of the front that crosses the extra rows falls behind the rest by exactly that many links: the
+  share still in step is cos^2(pi k / wavelength) for k extra rows, by hand and in the run to 0.02 (pair:
+  0.02 at a wavelength of 4 links, 0.50 at 8, 0.85 at 16, 0.96 at 32; single: 0.50, 0.85, 0.96, 0.99).
+  So, ours and from a look only: a row end does not block or swallow a wave; it puts the two sides out of
+  step by the number of rows, which matters only for waves a few links long. For her shortest wave (four
+  cubes long) the pair puts the two sides exactly opposite. Not looked at: lengths, a pull, the web of face
+  diagonals in three dimensions, many flaws in a row, and a particle (a loop) meeting a row end.
+- *Nearest published* (general knowledge, to verify): in crystals a wave passing a row end comes out with
+  its two sides out of step by the row's width ("wavefront dislocations"; the same arithmetic as the
+  Aharonov-Bohm shift), and long waves are scattered only weakly by such flaws.
+- *The measurements it has to respect.* Distant galaxies are seen sharp, and the gravitational wave and
+  the light of the 2017 merger arrived within about two seconds after about 130 million years (general
+  knowledge, to verify). By the look's formula that is no strain if a link is tiny against every
+  wavelength we can see, which her picture has not yet set.
+- *Connected to dark energy?* In her record it already is: step 6 has the flaws as the candidate source,
+  and the story has the rate of growth set by how many flaw-to-flaw lines are empty. The look says nothing
+  about that. One thing is open between two of her own rules: step 6 has empty space growing "on a steady
+  clock", and time is what vibrating matter makes; what keeps the clock where nothing vibrates? Asked of
+  her below.
+
+*5. The paragraph on four dimensions and the stack: "tighten this up so each point is stated in separate
+paragraph and not repeated."* Done as suggestions: the chain with no beginning; the copies; the odds; the
+stack; the versions; each once. The count of four dimensions moves to the Time sketch.
+
+*6. "Reality and the universe we experience is the set of versions, not a single version ... (no Boltzmann
+brains, it's not random arrangements it is possible arrangements. observers evolve they do not
+spontaneously appear. it's a simulation with constraints ie the laws of physics."*
+- *Checks out.* In an endless collection every outcome the rules allow turns up, and only those (the
+  paper, and Garriga and Vilenkin 2001, which it cites for exact copies; the second not opened).
+- *Does not follow as worded.* "No Boltzmann brains" does not follow from "possible, not random". In
+  published physics an observer falling together by chance breaks no rule; it is only fantastically rare.
+  The published worry is a universe that goes on forever at a steady dark energy, where even fantastically
+  rare things happen without end and come to outnumber observers who evolved (general knowledge, to
+  verify). Kind: *a theory's structure*, not a measurement, so it stops nothing; and the story expects
+  dark energy to settle to a constant. Two things in her own picture could close the door: the story's
+  counting rule counts only civilizations that evolved (put in); and time as what vibrating matter makes,
+  since if nothing with mass is left, nothing keeps time and nothing happens. A published argument of that
+  second kind exists (Boddy, Carroll and Pollack 2014: an empty universe in its settled state has no
+  fluctuations that could build anything; general knowledge, to verify). Hers to say.
+- The suggested story line says only what stands: "The observers in it evolved, over billions of years.
+  None of them simply fell together."
+
+*7. Her question: do Aguirre and Tegmark "have descriptions or explanations for this that help communicate
+this difficult to comprehend idea"* (rule 21). Yes; the reading note lists six. The three most useful for a
+reader new to it: the repeats of an experiment are real and happening now, not imagined; uncertainty is not
+knowing which of the identical observers you are; and nothing has to split. For a reader who distrusts
+infinity the paper gives a number: 10^1000 copies already give the usual rule to 100 decimal places. For a
+reader who accepts no multiverse it asks only for ordinary space going on without end; her picture asks for
+more, so that help is theirs. Two of these are in the suggested text.
+
+*8. "Copies and versions ... why is this explanation here."* It sat after the arrows because its last
+sentences need them. It defined two words long after the story had begun using them. Withdrawn; each word
+is now defined where it first appears, and what is left after the arrows is the one new thing there (counts
+against arrows).
+
+*9. The review she asked for.* In the doc as suggestions where a change could be suggested; said to her in
+chat otherwise. The places for pictures, charts and short animations: the copies, the stack and one photo
+pulled out; arrows adding and cancelling; the corkscrew on the box diagonal; a still rope and a swinging
+one; a field and a wave around a mass, with the lamp's spheres; curl against twist; the proton's ring; rows
+of space appearing two at a time between flaws; a chart of when observers are likeliest (the story's 11
+billion years, with 8.5 to 21 and our 13.8 marked); and one film following the energy round the whole loop.
+
+*10. Her question: "what time due in EST?"* (rule 21). The last T113 run is due about 01:00 UTC on 25
+December, which is 8:00 in the evening of 24 December, Eastern time.
+
+*Asked of her, once.* (a) When nothing with mass is left, does time stop, and if so what keeps the "steady
+clock" of step 6 by which empty space grows? (b) The withdrawn line above: the same idea, or a different
+one? (c) "Simulation" in the story, or the plainer "runs itself, with nobody outside"?

@@ -572,6 +572,28 @@ earlier line of this page disagree, these are later.*
 - **What the toy is for** (hers, 24 December, late night: *"the toy is a work in progress, it will be the
   mathematical representations of the mechanical rules we develop here as they match to Einstein and
   published / accepted physics."*).
+- **Reality is the set of versions, not a single version** (hers, 24 December, late night, her second
+  message: *"reality and the universe we experience is the set of versions, not a single version. there
+  are some amount of versions for every possible arrangement of matter, waves, etc that could come while
+  meeting the rules (no Boltzmann brains, it's not random arrangements it is possible arrangements.
+  observers evolve they do not spontaneously appear. it's a simulation with constraints ie the laws of
+  physics. the underlying twist and curl parameters."*). Ours: every allowed outcome turning up in an
+  endless collection is published; "no Boltzmann brains" does not follow from "possible, not random" (a
+  theory's structure, not a measurement; the notebook has it, with two things in her own picture that
+  could close the door). Asked of her once: whether this brings back `WITHDRAWN.md` section 7's
+  "superposition as the set of undetectably different versions of the whole world"; our reading is that
+  it does not.
+- **Where the versions come from** (hers, the same message: the versions idea comes *"from there being
+  infinite statistically same versions because the quality of loop is no beginning no end and no way to
+  tell which we are in and they all run in identical spaces from a 0d space"*). This is the telling of the
+  published proposal (`docs/reading/notes/2026-12-24_aguirre_tegmark_reading.md`). Ours, from its text: it
+  gives the odds and not the amplitudes, which stay the published rule, put in (step 10).
+- **Reality as a simulation** (hers, the same message: *"I think that reality is a simulation, a self
+  referential loop projected as a 3d pattern. hugely complex from simple rules. reality is the set not the
+  one thing, it is the amplitudes of the versions."*). Step 10 already holds the computer and the word.
+  Ours: in published use the word means run by someone from outside, which her chain has no place for (a
+  convention); a machine with one definite value at every point cannot give the measured quantum results
+  (a measurement), and her last sentence, the set with its amplitudes, is what answers that.
 - **What slows clocks is the length change, one direction; what bends light is the angle, two directions**
   (hers, 24 December: *"passing light is bent by the angles formed from the box diagonals shrinking. what
   slows clocks is the length change. it's one directional. light bending is 2 directional, the angle."*).
