@@ -8330,3 +8330,20 @@ again and again, without end."
 possible" is the mathematician's reading exactly: a chain in which a start with a steady chance turns up
 only once is not forbidden, and the chance of getting such a chain is zero (general knowledge, to verify).
 Nothing changes in the story: its sentence already says "whatever keeps its chance".
+
+## 25 December 2026 (UTC): T113's prediction confirmed as hers (hers, chat)
+
+Asked in chat whether anything was learned from the cloud runs, she was told what T113 read at the held-out
+size, and that her prediction for it was still marked *inferred*: that her rule reads "one over the
+distance" and "at a fixed speed". Her answer, whole:
+
+> Yes that should be registered hypothesis.
+
+*Ours.* Recorded as her confirmation of the inferred prediction (`PREREGISTRATION.md`, T113), and as a
+statement of the hypothesis (`HYPOTHESIS.md`): around a mass the field's height falls as one over the
+distance, and a change in it goes out at a fixed speed, light's. Said plainly so it is not read as more
+than it is: the confirmation came **after** the readings, so it makes the prediction hers, and it does
+not make it a prediction she wrote down before the result. The prediction itself was written, as inferred
+from her earlier words, before any run. What T113 measured is unchanged: of four rules tried on her web
+only a steadily fed wave rule's height does both, and that rule is neither the toy's energy nor a rule she
+has chosen.

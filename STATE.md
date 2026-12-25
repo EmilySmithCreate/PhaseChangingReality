@@ -402,12 +402,16 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   vibrating wave landed inside every range written beforehand, with the words as written (ONE OVER DISTANCE
   and AT A FIXED SPEED; LIKE A LAMP). **Seven of the eight (24 December, late night):** the walk of turn 0.25 at the
   held-out 96 landed inside every written range (falloff -1.024, arrival slope 1.654, no word called, reads
-  OTHER); the walk of turn 1 at 64 read ONE OVER DISTANCE and OTHER like the smaller sizes. **Still
-  running:** the walk of turn 1 at 96, the last (the cloud ran the walks at 0.83 seconds a tick against the
-  laptop's 1.43; due about 01:00 UTC on 25 December). **To do when it finishes:** on that branch push a new
-  line with `t113_walk_*` in `cloud/fetch/request.txt`, accept the inbox (older folders there are not ours
-  and stay), bring the result here, read it with `scripts/analyse_t113.py`, score it against the written
-  ranges, and write the closing reading and its O entry. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
+  OTHER); the walk of turn 1 at 64 read ONE OVER DISTANCE and OTHER like the smaller sizes. **All eight,
+  and the test closed (25 December (UTC)):** the walk of turn 1 at the held-out 96 landed inside every
+  written range (falloff -0.996, arrival slope 1.617, OTHER as written). At the held-out size all eleven
+  numbers written beforehand are inside their ranges and all six words read as written. Our by-hand
+  SPREADS SLOWLY for the walks failed in twelve runs of twelve; the replacement from the edge look fits
+  every size from 48 up and is not promoted. The closing reading is in `PREREGISTRATION.md`; the O entry
+  is O187 (`ASSUMPTIONS.md`). Her prediction for T113, inferred before any run, was confirmed as hers on 25 December after the
+  readings ("Yes that should be registered hypothesis."; `HYPOTHESIS.md`). A bullet for the result is
+  laid in the story version as a suggestion (thirty-three waiting there). The status page (the private
+  web page) is still at 23 December; asked of her whether to bring it to today. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
   the six lengths, or the wiring near a mass. Unaudited.
 - **Her feedback on the story version, and what it settles** (24 December, late night; the notebook's
   last entry of the day has her words whole and ours beside them; `HYPOTHESIS.md` has the decisions). In the

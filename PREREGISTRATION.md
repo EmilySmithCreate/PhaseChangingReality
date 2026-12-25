@@ -534,3 +534,60 @@ The cloud took 1,612 seconds for the walk of turn 1 at 64 and 2,161 for the walk
 seconds a tick at radius 96, against the laptop's 1.43 on which "about seven hours" for the last run was
 written. At 0.83 seconds a tick its 17,162 ticks are about four hours, so it is due about 01:00 UTC on 25
 December. The closing reading and the O entry wait for it.
+
+**Closing reading: the eighth cloud run, and the test as a whole** (25 December 2026 (UTC); a third fetch
+on the archive branch, its commits `bfd743ae` and `a90a4209`; checked against its config by
+`scripts/accept_inbox.py`, 1 of 1 pass, 3,368 rows; copied here unchanged: `results/t113_walk_q100_r096`;
+17,162 ticks in 13,862 seconds of the cloud's clock). Every one of the 24 registered runs has now run and
+is read above or here; none was dropped.
+
+| rule, radius | falloff slope | word | arrival slope | word | beside |
+|---|---|---|---|---|---|
+| **walk, turn 1, 96 (held out)** | **-0.996** | ONE OVER DISTANCE | **1.617** | OTHER | d times height 0.4738; t_half D / d^2 0.761 |
+
+**The held-out size, scored for the walk of turn 1** (rule 14). Falloff -0.9964, written -0.995 with range
+-1.010 to -0.985: **inside**, word as written. Arrival 1.6166, written 1.62 with range 1.58 to 1.67:
+**inside**, word as written (OTHER). d times the height 0.4738, written 0.474 with range 0.472 to 0.477:
+**inside**.
+
+**The held-out size as a whole.** Eleven numbers were written with ranges for radius 96 before the cloud
+runs were submitted, and six words. All eleven landed inside their ranges and all six words read as
+written: the steady wave ONE OVER DISTANCE and AT A FIXED SPEED; the vibrating wave's slope squared LIKE A
+LAMP; both walks ONE OVER DISTANCE, and the walk of turn 1 OTHER on arrival (no word was called for the
+arrival of the walk of turn 0.25; it reads OTHER).
+
+**Scored against what was written, in full.**
+- *Hers (inferred; confirmed by her after these readings, see the end):* the rule that is hers reads ONE OVER DISTANCE and AT A FIXED
+  SPEED. Of the four rules tried, only the steady wave's height reads both, by the letter at radii 48, 64
+  and the held-out 96.
+- *Ours, the steady wave* (both words): held at 48, 64 and 96; OTHER on arrival at 24 and 32 (three near
+  probes and whole ticks).
+- *Ours, the vibrating wave's slope squared* (LIKE A LAMP): held at every radius from 24 to 96.
+- *Ours, the walks' falloff* (ONE OVER DISTANCE): held at every radius but the two flagged (turn 0.25 at
+  16 and 24).
+- ***Ours, the walks' arrival (SPREADS SLOWLY): FAILED, twelve runs of twelve.*** The slopes run from 1.21
+  to 1.65 and never reach the word's band (1.70 to 2.30). Previous claim -> failed because -> replacement
+  -> new test, as written in the reading of the laptop sizes. The new test was the closed form's numbers
+  for the sizes not then run: 1.573 and 1.591 at radius 64, 1.634 and 1.645 at radius 96 (turn 1, turn
+  0.25). The runs read 1.550, 1.585, 1.617 and 1.654: gaps of -0.023, -0.006, -0.017 and +0.009, all four
+  inside the 0.05 that the look had used as its own measure. No pass mark was registered for these four,
+  so this is said and not scored. The replacement ("the walk's half-way times are heat's in a ball with a
+  swallowing edge, and its registered slope stays below 2 at every size") fits every size from 48 up and
+  stays **not promoted**: the look's third expectation failed at the small sizes, and a sandbox look
+  cannot crown (rule 16).
+
+**What the test shows, and what it does not** (unchanged from the registration). *Measured:* on her web of
+face diagonals, a plain wave rule fed steadily at one point gives a height that falls as one over the
+distance (d times the height 0.198 at radius 96 against 0.199 by hand) and a change that arrives at a fixed
+speed (half-way at 0.87 cube edges a tick against the long-wave 0.894). A walk that turns gets the same
+falloff, and its change takes far longer to arrive (at radius 48, distance 16: 413 and 63 ticks against the
+wave's 18). The square of the slope of a ripple sent out by a vibration falls as one over the distance
+squared. *Interpretation, ours and unverified:* her stable field with a change at light's speed is what a
+wave rule's height does, and the swinging-rope share cannot be the square of a ripple that the mass sends
+out. *Not shown:* the wave rule is neither the toy's energy nor her rule; nothing here says why a mass
+would feed it, gives the six lengths, or wires the web near a mass. The O entry is O187 (`ASSUMPTIONS.md`).
+
+**Her prediction, confirmed as hers** (25 December 2026 (UTC), in chat, told the readings above and that the
+prediction was still marked *inferred*: "Yes that should be registered hypothesis."). The prediction stands
+as it was written before any run: the rule that is hers reads ONE OVER DISTANCE and AT A FIXED SPEED. The
+confirmation came after the readings, and is recorded as that.

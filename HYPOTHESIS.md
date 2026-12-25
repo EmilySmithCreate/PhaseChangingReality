@@ -654,6 +654,14 @@ earlier line of this page disagree, these are later.*
   kilometers a second for each megaparsec; a restatement, not a prediction). If nothing with mass is
   ever left in a daughter, its time ends there; Penrose is the published relative. Step 6's sentence was
   reworded on 25 December (UTC) at her word: *"this is good"*.
+- **The field falls as one over the distance, and a change in it goes out at a fixed speed** (hers, 25
+  December (UTC), of the prediction inferred for T113 from her earlier words: *"Yes that should be
+  registered hypothesis."*). Around a mass the height of the steady field of dark light\* falls as one over
+  the distance; when the mass changes, the change travels outward at a fixed speed, light's, and leaves a
+  field of stable strength behind it. *Measured* (T113, O187): on her web of face diagonals a plain wave
+  rule fed steadily at one point does both; a turning walk and the square of a sent-out ripple do not.
+  Her confirmation came after those readings. Which rule of spreading is hers is not yet said, and the
+  wave rule is not the toy's energy.
 - **What slows clocks is the length change, one direction; what bends light is the angle, two directions**
   (hers, 24 December: *"passing light is bent by the angles formed from the box diagonals shrinking. what
   slows clocks is the length change. it's one directional. light bending is 2 directional, the angle."*).
