@@ -1,4 +1,4 @@
-# Where the programme stands (24 December 2026)
+# Where the programme stands (25 December 2026)
 
 Brought to 11 November from the archive's programme page and `docs/HANDOFF_2026-11-04.md`, and kept up to date
 here since (the archive's last commit is of 17 November). Update this page when
@@ -447,6 +447,46 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   draw first. **Owed:** the paper's calculation sections; `REFERENCES.bib` entries; a search behind the
   published names for a universe that computes itself; a particle meeting a row end. Pull request 7 holds
   the branch. Unaudited.
+- **Her third message on the story version** (24 December, late night; the notebook's last entry has her
+  words whole and each of her questions answered). **Saved in the story directly, at her word** ("yes
+  proceed with edits as you recommend"), no wording changed: "The family tree" moved ahead of the quantum
+  part; a heading added, "The quantum world: one reality, many versions"; the paragraph on the black
+  hole's inner layer as a computer moved into the strange-loop section; six long paragraphs split into
+  sixteen. **As suggestions, hers to accept:** the quantum part in her order (the published proposal
+  first, her multiverse set beside it, versions add like waves, arrows, the stack of photos, a
+  measurement, from arrows to odds, what the set holds), with the one word "versions"; "A picture that
+  shows itself" in the strange-loop section; four rows in the table of published relatives; rows of
+  space two at a time. Fourteen new suggestions, eight of our earlier ones withdrawn and laid again,
+  thirty-one waiting in all. **Hers, new** (`HYPOTHESIS.md`): one word, versions; whole daughters that
+  began alike as the source of the versions; the loop need not be "real real"; a self-referential
+  projection in place of "a simulation". **Tabled by her: the flaw ideas** ("table them for now"); not
+  to be raised until she does; the story's dark-energy sketch and step 6 still use them, unchanged.
+  **Open, hers to choose:** time where nothing has mass against step 6's "steady clock"; three ways out
+  are in the notebook, ours to recommend the third (the tick everywhere, time where matter counts it).
+  **Her question on the withdrawn line** (`WITHDRAWN.md` section 7, the whole-world versions) is answered
+  in the notebook: the idea stands on a new footing, the old route stays withdrawn, the file is
+  unchanged. A search note for the published relatives of a universe that runs itself:
+  `docs/reading/notes/2026-12-24_prior_work_self_running_universe.md` (summaries only). **Owed:** those
+  six sources read in their own text; `REFERENCES.bib` entries. Nothing of this message is committed.
+  Unaudited.
+- **Her fourth message on the story version** (24 December, late night; the notebook's last entry). Hers,
+  new (`HYPOTHESIS.md`): the versions not yet told apart are one universe described endlessly many times;
+  each kind of start comes round again without end (put in; her reason, only so many ways a seed can
+  open); a loop that runs against one that only could is not to be worried about; no clock runs in empty
+  space, and step 6's "on a steady clock" and the story's "time itself does not stop" are dropped or told
+  from "time is what vibrating matter makes". By hand: the measured growth of space is one link for each
+  hop of light on a line about 14 billion light years long, whatever a link's length; no measurement we
+  know of puts a clock in empty space. In the story: five of our suggestions amended and one added
+  (thirty-two waiting), with "version" and "versions not yet told apart" each defined once and tied to
+  the arrows. Nothing of this message is committed. Unaudited.
+- **Her fifth message on the story version** (25 December (UTC); the notebook's last entry). **Step 6's
+  sentence is reworded at her word** ("this is good"): "Empty space grows at no cost, by whole rows, two
+  at a time, a steady number for each hop of light, and only where space is empty" (`HYPOTHESIS.md` step
+  6; `docs/A_PHASE_CHANGING_REALITY.md` item 6). Her reason for each start coming round again: an endless
+  loop in which nothing prevents repeats; ours, it holds once "each start keeps a chance that does not
+  shrink" is said, which her "the rules never change" is. 10^1000 as the published number of repeats is
+  what she meant. In the story: one of our suggestions amended to carry her reason. Nothing of this
+  message is committed. Unaudited.
 - **The blind outside review, answered** (the report as received:
   `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
   `sandbox/review_checks_look.py`, expectations first, four of four held; LOG). Right on every point we

@@ -8000,3 +8000,333 @@ December, which is 8:00 in the evening of 24 December, Eastern time.
 *Asked of her, once.* (a) When nothing with mass is left, does time stop, and if so what keeps the "steady
 clock" of step 6 by which empty space grows? (b) The withdrawn line above: the same idea, or a different
 one? (c) "Simulation" in the story, or the plainer "runs itself, with nobody outside"?
+
+## 24 December 2026, late night: one word, versions; the order of the quantum part; a self-referential projection (hers, chat)
+
+Her message, whole, in the order she wrote it. Each "->" is hers; the line before it is ours from the chat
+reply she is answering (or the story's), her note follows. Clear typos fixed; wording kept.
+
+> Endlessly many began exactly as ours did: the copies. -> we are using "versions" not copies, right?
+> versions are identical statistical versions of the same thing.
+>
+> Copies share the odds, not the outcomes (a floor of coin flips). do we need to introduce amplitudes before
+> this? odds get people thinking about probabilities which don't cancel. how can we understand versions like
+> waves that cancel.
+>
+> Versions are copies nothing has yet told apart; a measurement pulls one photo out. so before, were we
+> talking about copies or versions?
+>
+> Counts against arrows, then Aguirre and Tegmark. -> seems like we shouldn't conclude with their discussion
+> but pull it up to the top as it is more accepted than ours then we can compare our view of the multiverse.
+> I wonder if we need the arrows earlier when we introduce amplitudes / canceling. let's try adjusting the
+> order a bit to see if it helps my read.
+>
+> use what you think I meant in the What does not, as worded -> fix the wording.
+>
+> "runs itself, with nobody outside it" yeah, it's a spontaneously arriving self referential projection.
+> Nearest published, from memory and to verify: Wheeler's "it from bit" and self-excited circuit; 't Hooft's
+> cellular automaton; the holographic principle for "projected as a 3D pattern". see if there is useful
+> wording and descriptions in here that we may want to include and if it is worth outlining as a
+> contemplated description and when / by who.
+>
+> the rubber band do the same job is this the rubber band propeller or something else.
+>
+> When nothing with mass is left, does time stop? If so, what keeps step 6's "steady clock" for growing
+> space? explain this more, we may need to drop some of the time ideas. also may need to drop some of the
+> flaw ideas, table them for now.
+>
+> Superposition as the set of undetectably different versions of the whole world -> this is still an
+> important idea?
+>
+> whole daughters that began alike -> can this be the source of the infinite set of versions. they each run,
+> or they could. the strange loop doesn't need the beginning or end. it also doesn't need to be real real,
+> it can be experienced even if it's more of a mathematical possibility due to the 0D space makes it so
+> everything can either exist or not exist, the video screen is projecting the loop image or it is not.
+>
+> yes proceed with edits as you recommend
+
+**Ours, the same night.** The three things first, as for every message of hers; then each of her questions,
+answered (rule 21). Nothing here is a finding. What is said of published work is from search summaries
+(`docs/reading/notes/2026-12-24_prior_work_self_running_universe.md`) unless a reading note is named.
+
+*What checks out.*
+- One word is enough: "versions" for the endlessly many daughters that began exactly as ours did, and
+  "versions not yet told apart" where the two-word wording said "versions" against "copies". The choice of
+  words is *a convention*.
+- Arrows before odds is the usual order of teaching (the two slits first, the squaring rule after), and it
+  is the order the published proposal needs: it starts from the arrows and gets the odds out.
+- Whole daughters that began alike as the source of the endless set of versions is the published
+  proposal's structure, with daughters where it has far regions of one space
+  (`docs/reading/notes/2026-12-24_aguirre_tegmark_reading.md`). Her picture supplies one thing that
+  proposal needs, that the possible starts can be counted: a store is intact or it is not [ours].
+- A loop with nobody outside, built on yes or no, shown as a three-dimensional pattern: each part has a
+  published relative with a name and a year (item 6).
+
+*What does not, or is not there yet.*
+- The versions give the odds, not the cancelling. Whole daughters that each ran their own way are separate
+  things, and separate things pile up; they never cancel. For two versions to cancel they have to be one
+  thing not yet told apart (her own "one universe described twice"), and each has to carry an arrow. The
+  arrow rule is the published one, put in; the corkscrew is her proposed mechanism, untested. Kind: *a
+  measurement* (the two-slit result), which is why the story now puts the arrows first and says they are
+  borrowed.
+- "Endlessly many began exactly as ours did" needs each kind of start to come round again without end. Her
+  daughters differ in kind (the twins; a richer daughter from a well-fed black hole). The story now says
+  this is taken, not shown. Kind: *a theory's structure*.
+- "It doesn't need to be real real": no measurement we know of tells a loop that runs from one that only
+  could. Nothing can stop the idea and nothing can support it. It is in the story as a way of seeing, said
+  there to be closed to testing.
+- Two of her own rules meet where nothing has mass (item 8).
+
+*Nearest published.* Aguirre and Tegmark 2010 for the versions. For the self-referential projection: Zuse
+1969, Wheeler 1989, 't Hooft 1993 and 2014, Susskind 1995, Tegmark 2007.
+
+*1. "we are using "versions" not copies, right?"* Yes, from now. The record had two words because of her
+line of earlier the same night ("we should consistently call it copies and versions"); read back in the
+story, two words for nearly the same thing were harder to follow than one. One word now, in the story's
+suggestions, in `HYPOTHESIS.md` and in `GLOSSARY.md`.
+
+*2. "do we need to introduce amplitudes before this? ... how can we understand versions like waves that
+cancel."* Yes, before the odds. The telling now in the story: if versions were only counted they could
+only pile up; light through two slits leaves spots dark with both slits open that are lit with either one
+alone; so a version carries a direction, like the crest or the trough of a wave; physicists call that an
+amplitude, an arrow; arrows end to end can add or cancel. Only after that: the odds are the square of the
+summed arrow's length. Said beside it: the squaring rule and the fact that one start can turn out more
+than one way are standard physics, borrowed; the corkscrew is her guess at where an arrow comes from.
+
+*3. "so before, were we talking about copies or versions?"* Both, for overlapping things, and that was the
+trouble. "Copies" were all the daughters that began as ours did; "versions" were those of them still
+matching everything that has reached us. Now: versions, and versions not yet told apart.
+
+*4. Her order ("pull it up to the top as it is more accepted than ours then we can compare our view of the
+multiverse ... arrows earlier").* Laid in the story as suggestions, in this order: the sealed letter; a
+published starting point (Aguirre and Tegmark, in two paragraphs: endless space and its repeats; nothing
+splits, not knowing which one you are); her multiverse set beside theirs (the family tree in place of
+endless space; the chain with no first and no last; the versions); versions do not stay alike (the hall of
+coins; which version are you in); versions add like waves (the two slits); arrows, not weights; the stack
+of photos; a measurement; from arrows to odds; reality is the stack; what the set holds; the far end; the
+view from outside; then the corkscrew as before.
+
+*5. "use what you think I meant in the What does not, as worded -> fix the wording."* Fixed as follows
+(ours, at her word; hers to change):
+- "no Boltzmann brains ... observers evolve they do not spontaneously appear" becomes: the set holds what
+  can come about from that start under the rules; the observers counted in it are the ones who evolved.
+  Whether a settled, empty universe can also throw one up by chance is said to be an open question, with
+  one published argument that in some cases it cannot (Boddy, Carroll and Pollack 2014, abstract only).
+- "reality is a simulation" becomes her own words of this message: a self-referential projection, a loop
+  with nobody outside it to start it or to watch.
+- "the versions idea coming from there being infinite statistically same versions" becomes: the versions
+  come from the daughters that began alike, which gives the odds; the arrows are the published rule.
+- From her first message of the night: the electron is "so much faster" becomes "a light loop cannot be
+  held to so small a place: the tighter it is held, the faster it moves" (already a suggestion); growing
+  space "beyond the reach of the matter's gravity field" becomes "where the field is weak" (the story
+  already says "through empty space"); a flaw that "blocks a gravitational wave" is left out, with the
+  flaw ideas she tabled in this message.
+
+*6. Her question: is there "useful wording and descriptions in here that we may want to include and if it
+is worth outlining as a contemplated description and when / by who"* (rule 21). Yes, briefly, and it is
+done as suggestions: one paragraph in the strange-loop section in her own words ("A picture that shows
+itself"), marked as a way of seeing and not a claim to test, and four rows in the table of published
+relatives. The wording worth borrowing, with who and when: Wheeler's "it from bit" (1989; published 1990):
+every physical thing comes down to yes-or-no answers, in a "participatory universe" (his "self-excited
+circuit" was confirmed only at second hand); Zuse's "Calculating Space" (1969): the universe computed on a
+grid of cells; 't Hooft (2014): quantum mechanics rebuilt on such a grid; the holographic principle
+('t Hooft 1993; Susskind 1995, "The World as a Hologram"): the three-dimensional world as an image of data
+on a two-dimensional surface; Tegmark's "mathematical universe" (2007): the physical world is a
+mathematical structure. One caution kept out of the story and in the search note: a machine with one
+definite value at every point cannot give the measured quantum results (general knowledge, to verify);
+her "set with its amplitudes" is what answers that.
+
+*7. Her question: "the rubber band do the same job is this the rubber band propeller or something else"*
+(rule 21). It is the rubber band on the toy propeller plane, in the story's sketch of the stores ("A store
+is wound up like that band, and gravity is the hand on the propeller"). The story also says "a spring wound
+as tight as it will go" and "a wound spring can only hold so much" for the same thing, so two pictures do
+one job there. Hers to pick one.
+
+*8. Her question: "When nothing with mass is left, does time stop? If so, what keeps step 6's 'steady
+clock' for growing space? explain this more, we may need to drop some of the time ideas."* (rule 21.)
+The three lines that meet, all hers or the story's:
+- Time is what vibrating matter makes: "when matter is not moving through space, no time" (20 November);
+  "no matter vibrating, is there time?" (tonight).
+- Step 6: "Empty space grows at no cost, by whole rows, on a steady clock, and only where space is empty."
+- The story: "Something like 10^100 years on, everything is so far apart that almost nothing happens, but
+  time itself does not stop."
+Space grows only where there is no matter, and by the first line there is no clock there, so "a steady
+clock" has nothing to be steady against. And at the far end, if nothing with mass is left, the first line
+says time has stopped and the third says it has not. Kind: *a theory's structure* (two of her own rules),
+not a measurement. The measurements to respect are two: how fast space grows is measured in the seconds of
+clocks made of matter, ours; and in Einstein's theory no time passes along a ray of light itself (general
+knowledge, to verify), which already agrees with half of her first line. Three ways out, each in things
+her picture already has:
+- (A) Keep the first line strictly. Where nothing has mass there is order and no time. Rows are added in
+  steps, as inside the black hole there are "only sweeps". At the far end time ends. This is Penrose's
+  published picture (the search note on time from matter). Dropped: "time itself does not stop".
+- (B) Let any change count as time, light's hop of one link included. Then time runs everywhere, the steady
+  clock stands, and "no matter vibrating, no time" is dropped; slow clocks near a mass stay, as the slow
+  vibration of matter there.
+- (C) Keep both with two words she already uses: the *tick* (light moves one link a tick; the web's own
+  step, everywhere) and *time* (what matter's vibration counts those ticks into). Space grows at a steady
+  number of rows a tick; where nothing has mass the ticks go by with nothing to count them. Dropped: only
+  the one sentence "time itself does not stop". Reworded: step 6's "on a steady clock" to "at a steady
+  number of rows a tick". **Ours to recommend: (C).** Hers to choose; nothing changed in `HYPOTHESIS.md`
+  for this. In the story the sentence about 10^100 years is left out of the suggested paragraph, since the
+  far-end paragraph already carries that number.
+*The flaw ideas:* tabled by her in this message ("table them for now"). Not raised again until she does.
+The story's dark-energy sketch and step 6 still use flaws as the ends of a growing line; left as they are.
+
+*9. Her question, of the withdrawn line "Superposition as the set of undetectably different versions of
+the whole world": "this is still an important idea?"* (rule 21.) As she now holds it, yes: "the universe we
+experience is the set of versions, not a single version" is that sentence, and the story's quantum part
+rests on it. What was set aside (`WITHDRAWN.md` section 7) was one way of getting it: there a version was
+a renaming of the points of one arrangement, and counting renamings cannot give quantum behavior, so the
+statement was kept for single objects only. Tonight's versions are different things, whole daughters that
+began alike, carrying arrows by the published rule. So the idea stands on a new footing and the old route
+stays withdrawn. `WITHDRAWN.md` is unchanged; a note on that line saying so is hers to order.
+
+*10. "whole daughters that began alike -> can this be the source of the infinite set of versions. they
+each run, or they could ..."* It can be the source of the set and of the odds, with the two limits above
+(each kind of start must recur; the cancelling needs the arrows). "They each run, or they could" and "it
+can be experienced even if it's more of a mathematical possibility" are nearest to Tegmark's mathematical
+universe; "everything can either exist or not exist, the video screen is projecting the loop image or it
+is not" is nearest to Wheeler's yes or no. In `HYPOTHESIS.md` as hers, in the story as a suggestion.
+
+*11. "yes proceed with edits as you recommend."* Saved in the story directly, with no wording changed:
+"The family tree" moved ahead of the quantum part; a heading added, "The quantum world: one reality, many
+versions"; the paragraph on the black hole's inner layer as a computer moved into the strange-loop section;
+six long paragraphs split into sixteen. Everything else of tonight is a suggestion: fourteen new ones,
+eight of our earlier ones withdrawn and laid again in the new order, thirty-one waiting in all.
+
+## 24 December 2026, late night: versions described endlessly many times; no clock in empty space (hers, chat)
+
+Her message, whole, in the order she wrote it. The words before each of her notes are ours from the chat
+reply she is answering. Clear typos fixed; wording kept.
+
+> two versions have to be one thing not yet told apart (your "one universe described twice"), each carrying
+> an arrow. yes described, but not twice, but infinite times (or 10^1000 times). yes include this in the
+> explanation at the best time.
+>
+> It needs each kind of start to come round again without end, yes I want it to have this. maybe there are
+> only so many dimensions of the klein bottle and ways the seed can open.
+>
+> No measurement I know of tells a loop that runs from one that only could okay then we don't need to worry
+> about it.
+>
+> "Before, were we talking about copies or versions?" Both, for overlapping things, which was the trouble.
+> "Copies" were all the daughters that began as ours did; "versions" were those still matching everything
+> that has reached us. good lets be very clear and consistent defining these and connecting them to the
+> arrows.
+>
+> Step 6: empty space grows "on a steady clock", and only where space is empty.
+> The story: at 10^100 years "time itself does not stop". we can drop these or describe them as what comes
+> from the first point.
+>
+> there is no clock there -> makes sense to me but we have to see what measurement says. so between
+> galaxies, the universe's rate of expansion, increases two rows simultaneously.
+
+**Ours, the same night.** Nothing here is a finding. The arithmetic is by hand.
+
+*What checks out.*
+- "One universe, described endlessly many times" for the versions not yet told apart, with the arrows of
+  those descriptions added: this is the published rule for when arrows add and when plain odds add. Ways
+  that nothing can tell apart add their arrows; ways that something has told apart add their odds (general
+  knowledge, to verify; Feynman's lectures on quantum mechanics are the usual source).
+- "Each kind of start comes round again": *exact, by hand*, if there are only so many kinds and the chain
+  has no end, at least one kind comes round without end. That ours does needs a little more, and her rules
+  give part of it: the rules never change, and every universe of our kind grows black holes whose burps
+  make twins, one of each surplus, so a daughter with our kind of surplus is made in every generation
+  [ours, from her rules].
+- "No clock there" between galaxies. Every measurement of how fast space grows that we know of uses matter
+  at both ends: light from stars or exploding stars far away, read by clocks here. None puts a clock in
+  empty space. So the statement runs into no measurement we know of (general knowledge, to verify). Kind
+  of the earlier objection: *a theory's structure*.
+- Two rows at once: *exact, by hand* (the entry of earlier tonight): one row that ends partway breaks the
+  two colors, two rows keep them.
+
+*What does not, or is not there yet.*
+- 10^1000 is the published proposal's number for something else: how many repeats are enough for the odds
+  to come out right to a hundred decimal places. It counts repeats, and the arrows are still needed
+  before any counting. The story now uses the number in that place, with their name on it.
+- An exact repeat of our start, down to the number of stores, needs black holes of the same size to keep
+  being made. Likely in a chain without end, and still taken, not shown. Her reason ("only so many ...
+  ways the seed can open") is in the story as hers, marked as put in.
+- What the measurement does fix is a number her rule for growing must give. Space between galaxies grows
+  by about 7 percent in a billion years of our clocks (67 to 73 kilometers a second for each megaparsec;
+  general knowledge, to verify). *By hand:* links added a hop = (rate of growth) x (length of the line) /
+  (speed of light), whatever a link's length. So a straight line through empty space about 14 billion
+  light years long (13.4 to 14.5) gains one link for each hop of light; with her two rows at once, one
+  pair for every two hops. A count for each hop of light is something her empty space has (light moves one
+  link a tick), and seconds are not. This restates the measured rate; it predicts nothing.
+- A clock carried out between galaxies would, by Einstein's theory, run a little fast against ours, by
+  about a part in a million (general knowledge, to verify; not measured out there). Her rule has the same
+  sign: matter vibrates more slowly where the links are drawn in.
+
+*Nearest published.* The rule for adding arrows: standard quantum mechanics. Time ending when nothing with
+mass is left: Penrose (the search note on time from matter). Clocks in the empty stretches running at
+their own rate: Wiltshire's "timescape", already in the story's table.
+
+*Done in the story, as suggestions* (five of ours amended, one new; thirty-two waiting in all):
+- The definitions, once each and tied to the arrows. A version: one of the endlessly many daughters that
+  began exactly as ours did. The versions not yet told apart: those matching everything that has ever
+  touched you; "not many universes side by side ... one universe, described endlessly many times". Their
+  directions are added; "once something has told two groups of versions apart, their arrows no longer
+  meet, and from then on the groups are simply counted".
+- "I think there are only so many ways a seed can open. So in a chain without end, each kind of start
+  comes round again and again. That is something I put in, not something I have shown."
+- The published number, 10^1000, with the odds.
+- Time: "That includes the empty stretches between galaxies: space grows there, but the growing is timed by
+  clocks elsewhere, like ours." And at the far end: "if a day comes when nothing with mass is left in a
+  daughter, nothing there keeps time. Its time ends as it began, with matter." The sentence "time itself
+  does not stop" is out of the suggested text.
+
+*Left for her.* The new wording of step 6's sentence ("on a steady clock"): ours to offer, "a steady number
+of rows for each hop of light, two at a time"; hers to choose.
+
+## 25 December 2026 (UTC): repeats in an endless loop; step 6's sentence accepted (hers, chat)
+
+Her message, whole. The words before each of her notes are ours from the chat reply she is answering.
+
+> 10^1000 counts something else. It is Aguirre and Tegmark's number of repeats that is enough for the odds
+> to come out right to a hundred decimal places. this is what I meant
+>
+> An exact repeat of our start is still taken, not shown -> if it is an infinite loop and nothing prevents
+> repeats then every possible arrangement happens infinite times.
+>
+> "Empty space grows at no cost, by whole rows, two at a time, a steady number for each hop of light, and
+> only where space is empty." this is good
+
+**Ours, the same day.** Nothing here is a finding.
+
+*What checks out.* Her argument for repeats, once one condition is said out loud: each possible start
+keeps a chance that does not shrink from birth to birth. Then, in a chain without end, each start with a
+chance comes round endlessly many times, with probability one (the standard result for repeated
+independent tries, the second Borel-Cantelli lemma; general knowledge, to verify). Her rule "the rules
+never change" is that condition. And 10^1000 as the number of repeats is what the published proposal
+means by it.
+
+*What does not, as worded.* "Nothing prevents repeats" is not enough alone. *By hand:* a chain that runs
+through endlessly many kinds, one after another, repeats none, though nothing forbids a repeat; and a
+chain may settle into one kind and leave the others behind. So "every possible arrangement" has to be
+read as "every arrangement that keeps a chance". "With probability one" is also a shade less than
+"certainly": the published proposal's own footnote says an outcome the laws allow "could in principle
+occur in only one observable universe" (the reading note of 24 December). Kind: *a theory's structure*;
+it stops nothing.
+
+*Nearest published.* Aguirre and Tegmark, section II.D, read; Garriga and Vilenkin 2001, which they cite
+for exact repeats, not opened.
+
+*Done.* Step 6 of `HYPOTHESIS.md` now reads, at her word: "Empty space grows at no cost, by whole rows, two
+at a time, a steady number for each hop of light, and only where space is empty", with the earlier
+sentence kept in a dated note; the same sentence in `docs/A_PHASE_CHANGING_REALITY.md`, item 6. In the
+story, one of our suggestions now carries her reason: "The rules never change, so a start like ours keeps
+its chance, generation after generation. In a chain without end, whatever keeps its chance comes round
+again and again, without end."
+
+**Her answer, the same day (chat), whole:**
+
+> every arrangement that keeps a chance yes "Endlessly many times" is true with probability one, a shade
+> short of certain. Aguirre and Tegmark's own footnote says an outcome the laws allow "could in principle
+> occur in only one observable universe". i think that is unlikely but maybe possible
+
+*Ours.* Both hold. "Every arrangement that keeps a chance" is now her wording. And "unlikely but maybe
+possible" is the mathematician's reading exactly: a chain in which a start with a steady chance turns up
+only once is not forbidden, and the chance of getting such a chain is zero (general knowledge, to verify).
+Nothing changes in the story: its sentence already says "whatever keeps its chance".

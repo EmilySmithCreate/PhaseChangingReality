@@ -171,8 +171,13 @@ A candidate source, adopted as a hypothesis to test: the network's own thermal d
 any network carries at a coupling above zero. The coupling is the loop's, set by the loop's total energy once
 every daughter's energy has returned to the network at the end of a turn.
 
-Empty space grows at no cost, by whole rows, on a steady clock, and only where space is empty. The overall rate
+Empty space grows at no cost, by whole rows, two at a time, a steady number for each hop of light, and only
+where space is empty. The overall rate
 slows while matter clumps and speeds up as empty space takes over; observers are likeliest in between.
+*(25 December 2026 (UTC), her decision: this sentence replaces "Empty space grows at no cost, by whole rows,
+on a steady clock, and only where space is empty"; of the new wording, hers: "this is good". No clock runs
+in empty space, because time is what vibrating matter makes. Her words and the arithmetic are in the dated
+statement "No clock runs in empty space" below.)*
 
 ### 7. The books balance, and the rules hold.
 
@@ -562,7 +567,7 @@ earlier line of this page disagree, these are later.*
   proposed in the story version and is hers to accept: a copy is a whole daughter from the same setup;
   versions are copies not yet told apart; versions combine as arrows, and what has left a record combines
   as counts. "Amplitudes against probabilities on the copies" (below, "The quantum world") stays hers to
-  say until she accepts or rewords it.
+  say until she accepts or rewords it. **Superseded the same night by "One word: versions", below.**
 - **Time is the result of vibrating matter** (hers, 24 December, late night: *"I think of it more a result
   of vibrating matter. no matter vibrating, is there time? if everything is flat and empty and still and
   infinitely expanding, what can be the clock?"*). "Time" below already holds it (20 November: "when matter
@@ -594,6 +599,61 @@ earlier line of this page disagree, these are later.*
   Ours: in published use the word means run by someone from outside, which her chain has no place for (a
   convention); a machine with one definite value at every point cannot give the measured quantum results
   (a measurement), and her last sentence, the set with its amplitudes, is what answers that.
+- **One word: versions** (hers, 24 December, late night, her third message: *"we are using "versions" not
+  copies, right? versions are identical statistical versions of the same thing."*). This replaces "copies
+  and versions" above. A version is one of the endlessly many daughters that began exactly as ours did;
+  where the two-word wording said "versions" it now says "versions not yet told apart".
+- **Whole daughters that began alike are the source of the versions, and the loop need not be "real
+  real"** (hers, the same message: *"whole daughters that began alike -> can this be the source of the
+  infinite set of versions. they each run, or they could. the strange loop doesn't need the beginning or
+  end. it also doesn't need to be real real, it can be experienced even if it's more of a mathematical
+  possibility due to the 0D space makes it so everything can either exist or not exist, the video screen
+  is projecting the loop image or it is not."*). Ours: it can be the source of the set and of the odds,
+  with one thing taken and not shown (each kind of start comes round again without end); it is not the
+  source of the cancelling, which needs the published arrows (step 10). No measurement we know of tells
+  a loop that runs from one that only could, so the story carries this as a way of seeing. Published
+  relatives, with their years: `docs/reading/notes/2026-12-24_prior_work_self_running_universe.md`.
+- **A self-referential projection** (hers, the same message, of "runs itself, with nobody outside it":
+  *"yeah, it's a spontaneously arriving self referential projection"*). The story's wording follows this
+  in place of "a simulation". Of our note that no measurement tells a loop that runs from one that only
+  could, hers, her fourth message of the night: *"okay then we don't need to worry about it."*
+- **The versions not yet told apart are one universe described endlessly many times** (hers, 24 December,
+  late night, her fourth message, of "one universe described twice": *"yes described, but not twice, but
+  infinite times (or 10^1000 times)"*; and *"lets be very clear and consistent defining these and
+  connecting them to the arrows"*). The definitions as they stand: a **version** is one of the endlessly
+  many daughters that began exactly as ours did; the **versions not yet told apart** are those that match
+  in everything that has ever touched the observer, and they are one universe described endlessly many
+  times, not many universes side by side; each version carries an arrow (the published amplitude, put
+  in); the arrows of versions not yet told apart are added, and once something has told two groups
+  apart the groups are counted. Ours: this is the published rule for when arrows add and when odds add
+  (general knowledge, to verify); 10^1000 is the published proposal's number of repeats that gives the
+  odds to a hundred decimal places, and the story uses it there (hers, 25 December (UTC): *"this is what
+  I meant"*).
+- **Each kind of start comes round again without end** (hers, the same message: *"yes I want it to have
+  this. maybe there are only so many dimensions of the klein bottle and ways the seed can open."*).
+  Status: put in. Ours, exact by hand: with only so many kinds and a chain without end, at least one
+  kind recurs without end; that ours does is helped by her rules (the rules never change; each burp makes
+  twins, one of each surplus) and is otherwise taken, not shown. **Her reason, 25 December (UTC):** *"if
+  it is an infinite loop and nothing prevents repeats then every possible arrangement happens infinite
+  times."* Ours: it holds with one condition said out loud, that each possible start keeps a chance that
+  does not shrink from birth to birth; her "the rules never change" is that condition. Then each start
+  with a chance comes round without end, with probability one (the standard result for repeated
+  independent tries; general knowledge, to verify). "Nothing prevents" alone is not enough: a chain could
+  run through endlessly many kinds and never repeat one. The published proposal carries the same caution
+  (the reading note of 24 December, "Its own cautions"). Hers, the same day, accepting the reading "every
+  arrangement that keeps a chance" (*"yes"*), and of an outcome that turns up in only one universe: *"i
+  think that is unlikely but maybe possible"*.
+- **No clock runs in empty space** (hers, the same message, of step 6's "on a steady clock" and the
+  story's "time itself does not stop": *"we can drop these or describe them as what comes from the first
+  point"*, the first point being that time is what vibrating matter makes; and *"there is no clock there
+  -> makes sense to me but we have to see what measurement says. so between galaxies, the universe's
+  rate of expansion, increases two rows simultaneously."*). Ours: every measurement of the growth that
+  we know of uses matter at both ends, so the statement runs into none (general knowledge, to verify).
+  What measurement fixes is the count, by hand: a straight line through empty space about 14 billion
+  light years long gains one link for each hop of light, whatever a link's length (from 67 to 73
+  kilometers a second for each megaparsec; a restatement, not a prediction). If nothing with mass is
+  ever left in a daughter, its time ends there; Penrose is the published relative. Step 6's sentence was
+  reworded on 25 December (UTC) at her word: *"this is good"*.
 - **What slows clocks is the length change, one direction; what bends light is the angle, two directions**
   (hers, 24 December: *"passing light is bent by the angles formed from the box diagonals shrinking. what
   slows clocks is the length change. it's one directional. light bending is 2 directional, the angle."*).
