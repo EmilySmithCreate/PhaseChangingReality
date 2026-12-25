@@ -8347,3 +8347,175 @@ not make it a prediction she wrote down before the result. The prediction itself
 from her earlier words, before any run. What T113 measured is unchanged: of four rules tried on her web
 only a steadily fed wave rule's height does both, and that rule is neither the toy's energy nor a rule she
 has chosen.
+
+## 25 December 2026 (UTC): not a billion rows; the stores' release as its own kind of energy (hers, chat)
+
+Her message, whole:
+
+> What if it is not a billion rows long but the type of energy that is released from the stores is separate
+> from just the matter in the curl at the zipper. That would allow the dimensions to be different right?
+> But the proportions of mass vs total energy stay the same?
+
+("A billion rows" and "the zipper" are the story version's: "A sheet a billion rows deep nets one row of
+matter for every billion rows turned to light"; "each store comes apart like a zipper".)
+
+**Ours, the same day.** An idea, not a decision; nothing changes in `HYPOTHESIS.md` or the story. The
+arithmetic is by hand.
+
+*What checks out.*
+- Yes, the dimensions come free. *By hand, exact:* a sheet D rows deep, one row left over, and each store
+  ending as k particles of light for each particle of matter in the left-over row, gives a share of
+  1 / (D x k). The measurement fixes the product and nothing else: D x k is about 1.6 billion (from about
+  6.1 particles of matter for every ten billion of light; general knowledge, to verify, the Planck
+  satellite's value). At k = 1 that is the story's billion rows. If one store's bond gives a thousand times
+  more light than the story assumed, a sheet about 1.6 million rows deep does the same.
+- Step 3 already has the two kinds of energy apart: "(red - blue) / (red + blue + all stored energy) ...
+  the stores' barrier energy counted in". Her idea drops only the step from that formula to a fixed size
+  (5 November: "circumference over area is the one in a billion", a shell about two billion links across).
+
+*What does not, as worded.*
+- "The proportions of mass vs total energy stay the same": as a *count* yes, as *energy* no. What is
+  measured, and has stayed the same since the first seconds, is the number of particles of matter for
+  each particle of light. The energy does not keep step: light loses energy as space stretches and matter
+  does not, so today ordinary matter holds roughly a thousand times the energy that the old light does
+  (general knowledge, to verify). Kind: *a measurement*. The reading that holds: the count of matter
+  against light stays the same.
+- One measured number now has two unknowns behind it, the depth D and the yield k. The picture no longer
+  says how deep the sheet is until something else fixes k. Her record has a candidate: a store "weighs
+  about a proton" (6 November; the proton is the calibration there), which is close to k = 1 and brings
+  the billion rows back. A much bigger yield needs a store whose bond holds far more than its strips do.
+- Not looked at: how the count of light is set from an amount of energy (it depends on how hot the lump
+  is when it settles); the dark matter share (5.36 by mass, already in the record).
+
+*Nearest published* (general knowledge, to verify). The measured number is the "baryon-to-photon ratio".
+A surplus that starts large and is thinned afterwards by a separate release of energy is a standard move:
+"entropy dilution", used with the Affleck-Dine mechanism among others.
+
+*Asked of her, once, in her objects.* When one store unzips, is the light its bond gives about as much as
+the matter in one strip of the edge row, or far more?
+
+## 25 December 2026 (UTC): the ratios we know, and options for the size of the sheet of stores (hers, chat)
+
+Her message, whole (her answer to the question above is its second sentence). Clear typos fixed.
+
+> We know the starting point because we know the rate of change of the light energy? I'd expect a store's
+> bond to give more energy than the dark and regular matter that appears when the curl side of say one new
+> box forms from a set of 2 dots in flat space 12 cubes, 72 side diagonals/2 as faces touch another face.
+> Then 12 cubes is ...
+>
+> But everything in the black hole and say there are 100 trillion in the universe... say each universe came
+> from the 0d 2 same handed dark matter particles in a Klein bottle. Then the 2 same handed curls becomes
+> all the matter and 500 million x energy is in the bond vs the curls when separated. Seems like not enough.
+> And that is one seed when we want the zipper openings coming together to represent the 1/100,000 part of
+> space where galaxies formed. So we have a few ratios we know can we turn that into a set of options for
+> the size of the 2d Klein bottle and draw what that might look like. Why did I think it weighed about a
+> proton?
+
+**Ours, the same day.** A look, `sandbox/sheet_size_options_look.py` (arithmetic only; five expectations
+written first, all five held; output kept in `sandbox/out/`), and a drawing,
+`sandbox/drawings/2026-12-25_sheet_size_options.html` (not to scale). Nothing here is a finding, and
+nothing changes in `HYPOTHESIS.md` or the story. The inputs from the sky are general knowledge, to verify.
+
+*What checks out.*
+- "Seems like not enough": the arithmetic agrees. One store with a bond 500 million times its two curls
+  holds about 10^9 units. The part of the universe we can see holds about 9 x 10^79 particles of ordinary
+  matter and 1.5 x 10^89 of old light. Short by about 80 powers of ten, in the matter and in the light.
+- "I'd expect a store's bond to give more energy than the dark and regular matter" of the strips: her own
+  numbers of 6 November already say so. A store's bond was set at a proton's worth, 5,508 count units,
+  against the two one-diagonal loops it joins: about 2,750 times each.
+- Her count for 12 cubes: 12 cubes have 72 faces, 36 once shared faces are counted once, and two diagonals
+  a face gives 72 face diagonals, 36 black to black and 36 white to white (*exact*, the record's 6 a
+  cube). Beside them: 36 edges, 48 body diagonals, 144 box diagonals.
+- "We know the starting point because we know the rate of change of the light energy?" In part. Light's
+  energy falls in step with the stretching of space, so the film can be run back from today's 2.7 degrees
+  above absolute zero. It is checked against measurement back to about the first second (the amounts of
+  the lightest elements); earlier than that is not measured. And the count of matter against light does
+  not change on the way, so the count itself says nothing about when it was set.
+
+*What does not, or is not there yet.*
+- One round sheet cannot give both the share and the amount. The 5 November sheet (edge row over area) is
+  3.3 billion stores in radius and its edge holds 2 x 10^10: the right share, and 4 x 10^69 times too
+  little matter. A bigger round sheet has more matter and a smaller share. Kind: *a measurement* (the
+  two numbers together), with the arithmetic done.
+- "The 1/100,000 part of space where galaxies formed" is not what is measured. The early lumps are a
+  difference of about one part in 100,000 in how dense things were, everywhere and at every size, not a
+  100,000th of space. Galaxies grew wherever it was that little bit denser. Kind: *a measurement*. Read as
+  a spacing between zipper joins (the story's reading, hers) it gives option 3 below; a regular spacing
+  would make lumps of one size only, and the measured lumps come at all sizes [ours, to verify].
+- Every option runs into one thing. The matter alone in the part we can see weighs about 8 x 10^22 suns,
+  about 10^12 times the heaviest black hole reported; with the light at a proton's energy each, 10^21
+  times. So no option can be filled from what falls in. Each leans on her rules of 6 November and 23
+  December (inside the horizon gravity pays for the stores, with no outside cap; energy from the existence
+  of mass), which are hers, in the record, and stand unreconciled there with "energy is conserved across
+  the change".
+- "100 trillion" black holes: one published estimate for holes of a star's mass in the part we can see is
+  about 4 x 10^19. Nothing above depends on it.
+
+*The options* (D rows of light behind each unmatched row; k particles of light from a store for each
+particle of matter; D x k = 1.6 billion):
+1. *One store for a universe.* 80 powers of ten short.
+2. *A long ribbon.* 9 x 10^79 stores long and 1.6 billion deep at k = 1 (1.6 million deep at k = 1,000):
+   right share and right amount; 5 x 10^70 times longer than deep, a thread.
+3. *A sheet of zipper cells, the surplus on the joins.* The size of a cell sets the share and the number
+   of cells sets the amount, so both can be right and the sheet can be any shape. Cells 3.3 billion stores
+   across at k = 1. With her lumps number read as the spacing, cells 100,000 across, k has to be about
+   33,000, and there are 4 x 10^74 cells. Needs a rule not yet written: why every join carries the same
+   kind. The 33,000 is solved for, not predicted (rule 13).
+In every case the sheet holds about 1.5 x 10^89 / k stores.
+
+*Her question: "Why did I think it weighed about a proton?"* (rule 21.) It was a calibration she chose on
+6 November, not something derived. She had said a store's bond holds "about 5000"; that was read as the
+proton's 5,508 diagonals, and she decided a store holds a proton's worth of bond (332 MeV a link). The
+record says so beside it: "the proton is the calibration, so a store's mass is not a prediction". What it
+bought: dark particles near a GeV after the burp, and about 5.4 stores for each surplus proton against the
+measured 5.36 by mass. It is free to change (*a convention* in how the bond is set), and changing it moves
+k.
+
+*Nearest published* (general knowledge, to verify). A universe holding far more than the black hole it
+came from: in Einstein's theory the mass seen from outside does not limit what is inside (Wheeler's "bag
+of gold"; a closed universe's total energy counted as zero). Lumps at every size: the standard account is
+inflation's.
+
+## 25 December 2026 (UTC): the joins between zippers, held open (hers, chat)
+
+Her message, whole. It answers the question asked of her after the entry above ("does every join between
+two zippers leave an unmatched row, or only the one edge where the seed's foot stood?").
+
+> A join between 2 zipper openings, I don't know enough about this to call it one way or the other. I have
+> the idea that 1/100k where galaxies formed is related to the joining of the zipper seams but happy to
+> drop it if it doesn't fit or seems forced.
+
+**Ours, the same day.** No look was run: the one that would tell needs a rule her picture does not have
+yet (below). The arithmetic is by hand. Nothing changes in `HYPOTHESIS.md` or the story. The question
+stays open and is not to be pressed; nothing built, registered or decided depends on its answer.
+
+*What checks out.*
+- The idea itself is not forced. Lumps seeded on the seams where regions that formed apart come together
+  is a published kind of idea (below), so "the seams seed the galaxies" can stay as an open idea of hers.
+
+*What does not, or is not there yet.*
+- Reading the 100,000 as the width of a zipper cell is forced. The measured number is a strength (how much
+  denser one place was than another), not a width, and as a width it gives the right share of matter only
+  if each store is made to give about 33,000 particles of light, a number solved for (rule 13). Kind: *a
+  measurement* for what the number is; the cell width is *ours*, not hers. Our recommendation, hers to
+  decide: let that one reading go and keep the seams.
+- Chance alone in where the surplus sits is far too weak. *By hand:* things placed by chance are uneven
+  by about one over the square root of their number. A galaxy's worth of ordinary matter is about 10^68
+  particles (general knowledge, to verify), so chance gives an unevenness of about 10^-34 against the
+  measured 10^-5. So the seams would have to set a pattern, not only leave a scatter. Kind: *a
+  measurement*; it stops "a chance scatter" and does not stop the seams.
+- The published seam models met a measurement. The old light shows a sharp row of evenly spaced peaks
+  (the sound waves of the early universe), and seeds that keep forming along seams blur those peaks; they
+  are allowed as a small part of the lumps at most (general knowledge, to verify; the Planck satellite's
+  limits). Kind: *a measurement*. The arithmetic for her seams has not been done, so this does not stop
+  the idea. It says what the idea must face: seeds laid once, at the burp, and not kept being made.
+- What a look needs first, and the picture does not say: where in the daughter's space the matter of one
+  join ends up, and whether all the joins leave their matter at once. With that rule a look of seconds can
+  read the strength of the lumps against their size, for joins evenly and unevenly spaced, beside the
+  measured answer: nearly the same strength at every size, changing by a few percent for each factor of
+  ten in size (general knowledge, to verify).
+
+*Nearest published* (general knowledge, to verify; a search note is owed before any "we have not found",
+rule 15). Kibble's mechanism (1976): regions that settle separately leave defects on the seams where they
+meet. Cosmic strings and textures as the seeds of galaxies were worked on through the 1980s and 1990s and
+set aside as the main seed by the peaks in the old light. The standard account of the lumps is inflation's.

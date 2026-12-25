@@ -491,6 +491,26 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   shrink" is said, which her "the rules never change" is. 10^1000 as the published number of repeats is
   what she meant. In the story: one of our suggestions amended to carry her reason. Nothing of this
   message is committed. Unaudited.
+- **The size of the sheet of stores** (hers, 25 December (UTC), three messages; the notebook's last three
+  entries have her words whole and each question answered). Ideas, not decisions: nothing changed in
+  `HYPOTHESIS.md` or the story. Hers: the stores' release as its own kind of energy, apart from the matter
+  in the curl at the zipper, so the sheet need not be a billion rows deep; "I'd expect a store's bond to
+  give more energy" than the strips; one store for a universe "seems like not enough". A look
+  (`sandbox/sheet_size_options_look.py`, arithmetic only, five expectations first, all held; LOG; the
+  drawing `sandbox/drawings/2026-12-25_sheet_size_options.html`): the measured share of matter fixes only
+  rows deep times light from one store, 1.6 billion; one store is short by about 80 powers of ten; one
+  round sheet cannot give both the share and the amount; a long ribbon or a sheet of zipper cells with the
+  surplus on the joins can. Every option leans on her rule that inside the horizon gravity pays for the
+  stores. Her question "Why did I think it weighed about a proton?" is answered in the notebook (her
+  calibration of 6 November, not a prediction). **Left open by her:** whether every join between two
+  zippers leaves an unmatched row; she holds the seams as a possible seed of the galaxies and is "happy to
+  drop it if it doesn't fit or seems forced". Ours: the seams are not forced (a published kind of idea,
+  to verify); reading 100,000 as a cell's width is; a look waits on a rule for where a join's matter ends
+  up in the daughter. **Owed:** sources for the sky's numbers used (rule 19); a search note on seams as
+  seeds (rule 15). Unaudited.
+- **The handoff for the next session** (25 December (UTC), at her word): `docs/handoffs/HANDOFF_2026-12-25.md`.
+  It lists what waits on her word (pull request 8, the status page, the story's suggestions), what she
+  tabled, and what we owe, in order.
 - **The blind outside review, answered** (the report as received:
   `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
   `sandbox/review_checks_look.py`, expectations first, four of four held; LOG). Right on every point we

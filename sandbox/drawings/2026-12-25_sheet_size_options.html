@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Options for the size of the sheet of stores (25 December 2026)</title>
+<style>
+  :root { --ground: #f6f7f9; --card: #ffffff; --ink: #18212c; --ink2: #4d5868; --rule: #d5dbe3;
+          --sheet: #dfe5ee; --grid: #b9c3d1; --row: #c2410c; --ok: #0f7a57; --no: #a33a12; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ground: #12161c; --card: #1a2029; --ink: #e6eaf0; --ink2: #a7b1c0; --rule: #2c3542;
+            --sheet: #2a3340; --grid: #46525f; --row: #f08a4b; --ok: #3fb58c; --no: #ef8a5a; } }
+  body { margin: 0; padding: 24px 16px 48px; background: var(--ground); color: var(--ink);
+         font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  p { margin: 0 0 12px; color: var(--ink2); max-width: 75ch; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 16px; }
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 16px; }
+  .card h2 { font-size: 17px; margin: 0 0 4px; color: var(--ink); }
+  .card svg { width: 100%; height: auto; display: block; margin: 6px 0 8px; }
+  .card ul { margin: 0; padding-left: 18px; color: var(--ink2); font-size: 14.5px; }
+  .card li { margin: 2px 0; }
+  .ok { color: var(--ok); font-weight: 600; } .no { color: var(--no); font-weight: 600; }
+  .sheet { fill: var(--sheet); stroke: var(--grid); stroke-width: 1; }
+  .grid-line { stroke: var(--grid); stroke-width: 1; fill: none; }
+  .row { stroke: var(--row); stroke-width: 4; fill: none; stroke-linecap: round; }
+  .lab { fill: var(--ink2); font: 12px "Segoe UI", system-ui, sans-serif; }
+  .key { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; color: var(--ink2); margin-top: 10px; }
+  .sw { display: inline-block; width: 22px; height: 10px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  .note { font-size: 14px; margin-top: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Options for the size of the sheet of stores</h1>
+  <p>A sandbox drawing, 25 December 2026, for her question: "we have a few ratios we know, can we turn that
+  into a set of options for the size of the 2d Klein bottle and draw what that might look like." Not to scale:
+  the real proportions are far too extreme to draw. The numbers are from
+  <code>sandbox/sheet_size_options_look.py</code>; arithmetic only, a look and not a result.</p>
+  <p><strong>The rule being counted.</strong> Every store turns to light except one unmatched row, the matter.
+  If each unmatched row has D rows of light behind it, and a store ends as k particles of light for each
+  particle of matter, the share of matter is 1 / (D &times; k). The measured share fixes only the product:
+  D &times; k = 1.6 billion. The part of the universe we can see holds about 9 &times; 10<sup>79</sup> particles
+  of matter and 1.5 &times; 10<sup>89</sup> of light.</p>
+  <div class="key">
+    <span><span class="sw" style="background:var(--sheet);border:1px solid var(--grid)"></span>stores that turn to light</span>
+    <span><span class="sw" style="background:var(--row)"></span>the unmatched row: the matter that is left</span>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>1. One store for a universe</h2>
+      <svg viewBox="0 0 300 150" role="img" aria-label="Two dots joined by one bond">
+        <line x1="110" y1="75" x2="190" y2="75" class="grid-line" style="stroke-width:6"/>
+        <circle cx="110" cy="75" r="12" style="fill:var(--row)"/>
+        <circle cx="190" cy="75" r="12" style="fill:var(--row)"/>
+        <text x="150" y="60" text-anchor="middle" class="lab">bond: 500 million &times; the curls</text>
+        <text x="150" y="112" text-anchor="middle" class="lab">two same-handed curls</text>
+      </svg>
+      <ul>
+        <li>Holds about 10<sup>9</sup> units of energy.</li>
+        <li><span class="no">About 80 powers of ten short</span> of the light, and of the matter, in the part of the universe we can see.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. A round sheet (5 November)</h2>
+      <svg viewBox="0 0 300 150" role="img" aria-label="A round sheet with its edge row marked">
+        <circle cx="150" cy="75" r="58" class="sheet"/>
+        <circle cx="150" cy="75" r="58" class="row"/>
+        <line x1="150" y1="75" x2="208" y2="75" class="grid-line"/>
+        <text x="179" y="69" text-anchor="middle" class="lab">3.3 billion</text>
+        <text x="150" y="146" text-anchor="middle" class="lab">edge row: 21 billion stores</text>
+      </svg>
+      <ul>
+        <li>Edge over area is one in 1.6 billion: <span class="ok">the right share</span> (at k = 1).</li>
+        <li>But the edge holds only 2 &times; 10<sup>10</sup> units of matter: <span class="no">4 &times; 10<sup>69</sup> times too little</span>.</li>
+        <li>A bigger round sheet has more matter and a smaller share. One round sheet cannot give both.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. A long ribbon</h2>
+      <svg viewBox="0 0 300 150" role="img" aria-label="A long thin ribbon of stores with one long edge marked">
+        <rect x="14" y="52" width="118" height="46" class="sheet"/>
+        <rect x="168" y="52" width="118" height="46" class="sheet"/>
+        <line x1="14" y1="52" x2="132" y2="52" class="row"/>
+        <line x1="168" y1="52" x2="286" y2="52" class="row"/>
+        <text x="150" y="80" text-anchor="middle" class="lab">&middot;&middot;&middot;</text>
+        <text x="150" y="40" text-anchor="middle" class="lab">9 &times; 10^79 stores long</text>
+        <line x1="24" y1="56" x2="24" y2="94" class="grid-line"/>
+        <text x="30" y="80" class="lab">1.6 billion rows deep</text>
+        <text x="150" y="122" text-anchor="middle" class="lab">(with k = 1,000: 1.6 million rows deep)</text>
+      </svg>
+      <ul>
+        <li><span class="ok">Right share and right amount.</span></li>
+        <li>It is 5 &times; 10<sup>70</sup> times longer than it is deep: a thread, not a sheet.</li>
+        <li>1.5 &times; 10<sup>89</sup> / k stores in all.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. A sheet of zipper cells</h2>
+      <svg viewBox="0 0 300 150" role="img" aria-label="A sheet divided into square cells, every join marked">
+        <rect x="45" y="12" width="210" height="126" class="sheet"/>
+        <g class="row" style="stroke-width:3">
+          <line x1="45" y1="12" x2="255" y2="12"/><line x1="45" y1="54" x2="255" y2="54"/>
+          <line x1="45" y1="96" x2="255" y2="96"/><line x1="45" y1="138" x2="255" y2="138"/>
+          <line x1="45" y1="12" x2="45" y2="138"/><line x1="87" y1="12" x2="87" y2="138"/>
+          <line x1="129" y1="12" x2="129" y2="138"/><line x1="171" y1="12" x2="171" y2="138"/>
+          <line x1="213" y1="12" x2="213" y2="138"/><line x1="255" y1="12" x2="255" y2="138"/>
+        </g>
+        <text x="66" y="38" text-anchor="middle" class="lab">one</text>
+        <text x="66" y="50" text-anchor="middle" class="lab" style="font-size:10px">zipper</text>
+      </svg>
+      <ul>
+        <li>Many zippers; the surplus sits on the joins between them (the story's guess).</li>
+        <li>The size of a cell sets the share; the number of cells sets the amount. <span class="ok">Both can be right</span>, and the sheet can be any shape.</li>
+        <li>Cells 3.3 billion stores across if k = 1.</li>
+        <li>Cells 100,000 across (her lumps number read as a spacing) if k = 33,000; then 4 &times; 10<sup>74</sup> cells.</li>
+        <li>Needs a rule not yet written: why every join carries the same kind.</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="note"><strong>What every option runs into.</strong> The matter alone in the part of the universe we
+  can see weighs about 8 &times; 10<sup>22</sup> suns, about 10<sup>12</sup> times the heaviest black hole
+  reported, and the light at the start was far more. So no option can be filled from what falls into a black
+  hole. Each leans on her rule that inside the horizon gravity pays for the stores, with no outside cap.</p>
+</div>
+</body>
+</html>
