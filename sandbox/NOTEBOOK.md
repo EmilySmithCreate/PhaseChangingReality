@@ -8106,3 +8106,49 @@ versions out of step, and if not, what differs between two versions of one photo
   openings on the web, a long wave sent through, the stripes read at several screen distances. What could
   fail there: the web's speeds depend on direction for short waves, and the plainest arrow rule fails for
   light on all three of her webs (23 December), so which rule is hers for light has to be fixed first.
+
+## 26 December 2026, night, later: "One version to the next at same place", and a Reddit link (hers, chat)
+
+To "do the arrows differ slightly from one place to the next along the wave, or from one version to the next
+at the same place?":
+
+> https://www.reddit.com/r/LLMPhysics/s/3HrQjztqwW can this help?
+>
+> One version to the next at same place
+
+**Ours (rule 21; `sandbox/two_path_directions_look.py`, LOG of the same night).**
+
+- *Her question, "can this help?"* Not answered: the page could not be opened from the chat session (the
+  site refuses the session's reader, and no way round it was tried). Asked of her: the post's text, or the
+  paper or code it points to.
+- *What checks out.* On the web's rules of 23 December the arrows that reach one place by different routes
+  do differ slightly in direction, and the rule at a point is those arrows added. If the versions are the
+  ROUTES, her answer is true of the rule already in this record (ours, by hand; nothing run on it tonight).
+- *What does not (exact, the look; then a measurement).* If the versions are copies of the SAME route: (A)
+  versions that each start out pointing their own way and all turn at the one tight rate add to a single
+  tight arrow; two routes then give the standard pattern at the tight spacing and nothing slow, to eleven
+  figures, whether the directions are within 0.3 of a turn or anywhere, and the crowd is only dimmer (0.74 to
+  1.00 of all-in-step for the narrow spread, 0.006 to 0.99 for the wide). (B) With turn lengths spread as
+  well, the term between the two routes has no slow part at all (under 4e-12), whatever the directions. The
+  reason is one line and holds for any crowd: every piece of the term between the routes turns, as the
+  routes' difference grows, at the mean of two versions' rates. **So two routes interfere at the spacing of
+  whatever turns along the route, and at no other.** Red light's stripes are at red's spacing (a
+  measurement; the arithmetic is done): something has to turn once for each red wavelength along the route,
+  and no crowd of tight-turning copies of one route can stand in for it.
+- *What survives, and what it costs.* The tight turn as the shortest wave and as the step of the rule. Long
+  waves as arrows that turn slowly ALONG the route, which on the web is the slow change of direction from
+  link to neighboring link. The cost, a theory's structure: "every version turns tightly, and blending
+  makes the long wave" (her decision of 21 December) cannot stand as written; it is hers to withdraw or to
+  reword, and nothing is changed in `HYPOTHESIS.md`.
+- *Nearest published.* Feynman's sum over routes (general knowledge, to verify). On a lattice with one fixed
+  rule a step, the node this record already found for its arrow rule: Johns 1987, the transmission-line
+  method for Maxwell's waves (`docs/reading/notes/2026-12-23_prior_work_arrow_node_on_diagonals.md`; owed a
+  reading in its own paper). There the versions are the routes, and a wave's length is set where the light
+  starts, by how the arrows' direction changes across the source.
+- *Asked of her once, in chat.* Whether the versions that differ at one place can be the routes that arrive
+  there, each having come a different way.
+- *The test that would tell (not registered; hers to ask for).* Two openings on the web under the second
+  arrow rule (`sandbox/network_hand_look.py`, sound for long waves by the audit of 23 December), a long wave
+  sent through, the stripes read at several screen distances and for two directions of the screen on the
+  web. What could fail: the speed depends on direction at shorter waves, so the stripes could be uneven by
+  direction; and that rule is ours, a candidate, not yet hers for light.
