@@ -1,4 +1,4 @@
-# Where the programme stands (25 December 2026)
+# Where the programme stands (27 December 2026)
 
 Brought to 11 November from the archive's programme page and `docs/HANDOFF_2026-11-04.md`, and kept up to date
 here since (the archive's last commit is of 17 November). Update this page when
@@ -138,6 +138,50 @@ moves along a single edge (one degree of freedom by count; her second one asked)
 5.36 the first sky number the toy could miss; (2) the drift build on the sheet; (3) a move in which the burp
 releases the stores' bonds at the rim; (4) gravity's numbers: the clock's slowing shape on her prediction, one α,
 the speed of a change in the lengths; (5) a reader for paper 1.
+
+## 26 December
+
+- **The handoff of the day is the place to start**: `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md`.
+  It carries four chat-side pages and their comment threads of 25 and 26 December: her 28 decisions of those
+  days, eleven looks made in chat with the figures to rebuild them from, the tests that can run, the
+  questions owed by her, and her words from the threads, verbatim. **This page, `HYPOTHESIS.md`,
+  `WITHDRAWN.md`, `GLOSSARY.md` and `CLAUDE.md`'s list of opposite kinds do not yet hold those decisions**;
+  bringing them in, notebook first, is the handoff's housekeeping and is not done here.
+- **T115, the two-path test of her arrow rule, registered and run** (her prediction "Yes it will", given
+  before the run; notebook, 26 December). On our stand-in for how a photon's versions are out of step,
+  which she has not confirmed: **DEPENDS ON DISTANCE** at slow pulses of 10, 20 and 40 shortest waves and at
+  the held-out 80. Her prediction failed; ours held; the control reproduces the standard pattern. The one
+  home is `PREREGISTRATION.md`, T115, "Reading". Open with her, asked once in chat: whether the stand-in is
+  what she means, and if not, what differs between two versions of one photon.
+- **T116, two openings on the web under the second arrow rule, registered and run** (her "Yes proceed",
+  notebook, 26 December; her prediction *inferred*, hers to confirm; the rule ours, a candidate).
+  **STANDARD AT THE WAVE'S OWN LENGTH** at the control (the published node) and at all four scored settings
+  on her lane, the held-out size included. Her inferred prediction held; our word held and our written range
+  missed on one number of fifteen. Read beside: near her shortest wave the pattern is lost, most along the
+  face diagonal. The one home is `PREREGISTRATION.md`, T116, "Reading". Open with her: whether the second
+  arrow rule is her rule for light; and her decision of 21 December (every version turns tightly, blending
+  makes the long wave), which T115 failed and T116 does not rescue, hers to keep, reword or withdraw.
+- **Her predictions for the handoff's C2 and C3 are in** (notebook, 26 December): the one-sided tube, "Yes I
+  think so", with X's flip the long way; the burp that stops, "it releases the same amount because of the
+  barrier energy size". Neither is registered. C3 needs a design brief first.
+- **Not done:** the day has more than three decisions and no fresh reader has audited it (rule 22). The
+  push from the chat session was refused for want of write access; the commits reached her as a patch.
+- **Joined to this branch on 27 December (UTC), from the bundle she handed over.** The chat session worked
+  from `main` at `48494a5`, which did not hold this branch's three commits of 25 December (`a6fe4b2`,
+  `b280863`, `7ecdadd`: T113 closed, her "versions" and step 6's sentence, the sheet of stores,
+  `docs/handoffs/HANDOFF_2026-12-25.md`). Its eight commits are merged here with their hashes kept, the
+  ones the runs' meta files cite. Both sides had added to five record files (this page,
+  `PREREGISTRATION.md`, `RESULTS.md`, `sandbox/NOTEBOOK.md`, `sandbox/LOG.md`); each now holds both, in
+  date order, with no line of either side dropped but the older T113 row in `RESULTS.md`. To read the
+  handoff of 26 December by: where it says this page is dated 24 December and no file mentions 25
+  December, that was true of `main` only, and the handoff of 25 December still stands beside it (what
+  waits on her word, what she tabled, what we owe); its dates are her Eastern dates, where this record's
+  are UTC; its "the timing rule dropped by her on 23 December" is to be read beside `HYPOTHESIS.md`,
+  which has a longer link taking longer to cross as her working rule for runs. The full suite on the
+  joined tree: 1,606 passed, 74 skipped, 1 expected failure, the count the handoff gives. **Not pushed.** The
+  handoff file gives the addresses of three pages that are not yet in this public repository (the story
+  version, the list of inconsistencies, the page on the gap in the wiring); the handoff of 25 December
+  kept such addresses out. Hers to say before any push.
 
 ## 24 December
 

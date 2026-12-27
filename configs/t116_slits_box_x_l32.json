@@ -1,0 +1,7 @@
+{
+  "name": "t116_slits_box_x_l32",
+  "_purpose": "T116 (PREREGISTRATION.md, registered 26 December 2026 before any registered run): two openings on the web under the second arrow rule; do the stripes follow the wave's own length at every screen distance? Exact arithmetic, no seeds. Scored, HELD OUT: run only after 16 and 24 are read and its number is written.",
+  "web": "box",
+  "wavelength": 32,
+  "direction": "x"
+}

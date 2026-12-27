@@ -8519,3 +8519,181 @@ stays open and is not to be pressed; nothing built, registered or decided depend
 rule 15). Kibble's mechanism (1976): regions that settle separately leave defects on the seams where they
 meet. Cosmic strings and textures as the seeds of galaxies were worked on through the 1980s and 1990s and
 set aside as the main seed by the peaks in the old light. The standard account of the lumps is inflation's.
+
+## 26 December 2026, evening: three predictions, which way round the flip sits, "may as well be the same" (hers, chat)
+
+A chat session in which four pages and their comment threads were brought into one handoff,
+`docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md`. Her words of 20 to 26 December from the comment
+threads are in that file's last section, verbatim, and are not repeated here. Her words in the chat itself, in
+order, each after the question it answered:
+
+To "The burp on the one-sided tube. Does it still release a fixed amount per point?":
+
+> Yes I think so. Torus vs Klein bottles behave differently in this run? How/why?
+
+To which way round the flip sits in X, the long way (the tube's two ends joined with the ring mirrored) or
+round the curl (the first of the two as they were put to her being the long way):
+
+> The first but it releases the same amount because of the barrier energy size. Think tesselating pairs of
+> strips lots of versions, basically every area like this is the same in the multiverse. May as well be the
+> same. Every one same twist curl segment count, so small pressed so tiny, to a single point.
+
+To "whether your arrow rule will reproduce the stripes that red light really makes in a two-slit experiment":
+
+> Yes it will
+
+And then: "Can you push and run and kickoff the job".
+
+**Ours: the answers (rule 21).**
+
+- *Her question, "Torus vs Klein bottles behave differently in this run? How/why?"* A count of the wiring
+  alone, exact, on the tube four around at lengths 8, 16, 32, 64 (a scratch script in the chat, not in this
+  repository; to be rebuilt as a look). Glued straight: one square beyond the flat sheet's for every ring, 8,
+  16, 32, 64. The flip the long way: the same, 8, 16, 32, 64; every ring still closes. The flip round the
+  curl: 2 at every length; only the two mirror rows close into a ring. So the two Klein bottles differ, and
+  the look of 20 November (`sandbox/one_sided_slab_look.py`) used the second. Her choice is the first, which
+  answers the question asked of her on 20 November.
+- *Her predictions.* Three, each given before any run: the one-sided tube (the handoff's C2), the burp that
+  stops (C3, "it releases the same amount because of the barrier energy size"), and the two-path test (C1,
+  "Yes it will"). C1 is registered the same evening as T115, on a stand-in of ours for how a photon's
+  versions are out of step, which she has not confirmed.
+- *"May as well be the same."* What checks out: versions nobody can tell apart being one thing is her own
+  rule (the story version, "Versions do not stay alike"), and identical particles in one state are not
+  counted as separate arrangements in published physics (general knowledge, to verify). The nearest
+  published idea (from memory, to verify): Wheeler's remark to Feynman that every electron is the same
+  electron, told in Feynman's Nobel lecture. What does not, a theory's structure and one of her own targets:
+  if every area is the same in every way, nothing is left to say where the next burp starts (her pattern of
+  stores intact and snapped), and nothing to count for target 15. Recorded as our reading, hers to confirm:
+  the same kind of brick everywhere, the pattern still differing. Asked of her once, in chat.
+- *The push.* Refused: this session has no write access to the repository on GitHub. The work is committed
+  on a local branch and sent to her as a patch.
+
+## 26 December 2026, night: after T115 was read: the crowd is 10 to the hundredth, and what differs is the arrows' directions (hers, chat)
+
+T115 had been read to her: DEPENDS ON DISTANCE for two versions, 0.25 and 0.06 at the slow pulse's spacing for
+crowds of 8 and 32, and the question asked once, whether "slightly different turn lengths" is what she means by
+versions out of step, and if not, what differs between two versions of one photon. Her words:
+
+> With bigger crowds it washes out: 0.25 for 8 versions and 0.06 for 32. And we think there are 10 to the
+> hundredth power ie infinity to within a thousandth or more.
+>
+> Yes slightly different, arrow directions, Regge calc.
+
+**Ours: the reading, and the look (rule 21; `sandbox/two_path_crowd_look.py`, LOG of the same night).**
+
+- *How it is read, hers to confirm.* Three things in the second line: yes, versions are slightly different;
+  what differs is the directions of their arrows; and the lengths the arrows run along are Regge's, the link
+  lengths of her gravity picture. The first line gives the size of the crowd.
+- *What checks out (exact, the look).* The washing out is as she read it: the stripes at the slow pulse's
+  spacing are 2/n for n versions, to ten figures from 2 to 2048 versions. With her count of versions they are
+  gone, and with them the fault T115 found, stripes that come and go with the screen's distance.
+- *What does not (exact, the look; then a measurement).* The same crowd washes out more than the stripes. With
+  versions spread in turn length, the arrows along ONE route, with no second route at all, are in step only
+  at the source: the brightness is 0.40 of the source's a quarter of a slow pulse out, 0.016 at one and a
+  quarter, 0.00024 at ten, 0.0000024 at a hundred, never above 1 / (2 pi rho) squared at rho slow pulses,
+  and the same whether the slow pulse is 10 or 40 shortest waves long. An evenly spread crowd of n comes back
+  into step only every (n - 1) / 2 slow pulses. So a crowd of 10 to the hundredth spread in TURN LENGTH
+  sends no light anywhere, and light is measured to arrive (a measurement; the arithmetic is done). In
+  published physics a bundle of nearby wavelengths is also bunched in one place at any one moment, and the
+  bunch travels because each wave also turns as time passes (general knowledge, to verify); her arrow turns
+  with the route's length only, so the bunch stays at the source. Of our three written figures at a hundred
+  slow pulses one was off by 6 % (the large-crowd formula used by hand for 2048 versions); the closed form
+  for the crowd's own size was met to nine figures everywhere.
+- *What this does to T115's question.* The spread in turn length is what fails, twice over. A difference in
+  the arrows' DIRECTIONS is another thing, and it is the part of her answer that is new: T115 did not test
+  it. Versions whose arrows start out pointing slightly differently, all turning at the one tight rate, add
+  to a single arrow at the tight rate, with no slow pulse along a route; so a difference of direction from
+  version to version at one place cannot be the long wave either (by hand; one line).
+- *The nearest published, and the nearest thing already in this record.* (1) Feynman's sum over routes
+  (general knowledge, to verify; his "QED" uses these same arrows): the versions are the ROUTES, every route
+  from source to spot; one arrow turns along each at a rate set by the light's own color; the stripes, the
+  straight path and the mirror's law all come out of adding them. With Regge's lengths on the links the
+  same sum bends light toward a mass, because the shortest-time route moves (Fermat's rule; general
+  knowledge, to verify). Its cost to her picture, a theory's structure: the arrow's rate is the photon's
+  own, one turn for each of ITS wavelengths, and the tight turn is only the shortest wave there can be.
+  (2) In this record since 23 December: the rules on the web (`sandbox/network_of_links_look.py`, the two
+  arrow rules of `network_arrow_look.py` and `network_hand_look.py`; STATE, 23 and 24 December). There
+  the arrow sits on every link, the step from tick to tick is one fixed, tight rule, and a long wave is
+  arrows whose directions differ slightly FROM PLACE TO PLACE, link to neighboring link. Those rules are
+  lossless and add, so two routes interfere at the wave's own length at every distance (ours, by hand, from
+  their being linear; no two-slit run on the web exists). "Slightly different, arrow directions" may be
+  this, read as differing from place to place and not from version to version.
+- *Asked of her once, in chat.* Do the arrows differ slightly from one place to the next along the wave (the
+  web's rule, where the tight turn is the step of the rule and the long wave is the slow change of
+  direction across space), or from one version to the next at the same place?
+- *The test that would tell (not registered).* T115 again with the web's rule in place of the stand-in: two
+  openings on the web, a long wave sent through, the stripes read at several screen distances. What could
+  fail there: the web's speeds depend on direction for short waves, and the plainest arrow rule fails for
+  light on all three of her webs (23 December), so which rule is hers for light has to be fixed first.
+
+## 26 December 2026, night, later: "One version to the next at same place", and a Reddit link (hers, chat)
+
+To "do the arrows differ slightly from one place to the next along the wave, or from one version to the next
+at the same place?":
+
+> https://www.reddit.com/r/LLMPhysics/s/3HrQjztqwW can this help?
+>
+> One version to the next at same place
+
+**Ours (rule 21; `sandbox/two_path_directions_look.py`, LOG of the same night).**
+
+- *Her question, "can this help?"* Not answered: the page could not be opened from the chat session (the
+  site refuses the session's reader, and no way round it was tried). Asked of her: the post's text, or the
+  paper or code it points to.
+- *What checks out.* On the web's rules of 23 December the arrows that reach one place by different routes
+  do differ slightly in direction, and the rule at a point is those arrows added. If the versions are the
+  ROUTES, her answer is true of the rule already in this record (ours, by hand; nothing run on it tonight).
+- *What does not (exact, the look; then a measurement).* If the versions are copies of the SAME route: (A)
+  versions that each start out pointing their own way and all turn at the one tight rate add to a single
+  tight arrow; two routes then give the standard pattern at the tight spacing and nothing slow, to eleven
+  figures, whether the directions are within 0.3 of a turn or anywhere, and the crowd is only dimmer (0.74 to
+  1.00 of all-in-step for the narrow spread, 0.006 to 0.99 for the wide). (B) With turn lengths spread as
+  well, the term between the two routes has no slow part at all (under 4e-12), whatever the directions. The
+  reason is one line and holds for any crowd: every piece of the term between the routes turns, as the
+  routes' difference grows, at the mean of two versions' rates. **So two routes interfere at the spacing of
+  whatever turns along the route, and at no other.** Red light's stripes are at red's spacing (a
+  measurement; the arithmetic is done): something has to turn once for each red wavelength along the route,
+  and no crowd of tight-turning copies of one route can stand in for it.
+- *What survives, and what it costs.* The tight turn as the shortest wave and as the step of the rule. Long
+  waves as arrows that turn slowly ALONG the route, which on the web is the slow change of direction from
+  link to neighboring link. The cost, a theory's structure: "every version turns tightly, and blending
+  makes the long wave" (her decision of 21 December) cannot stand as written; it is hers to withdraw or to
+  reword, and nothing is changed in `HYPOTHESIS.md`.
+- *Nearest published.* Feynman's sum over routes (general knowledge, to verify). On a lattice with one fixed
+  rule a step, the node this record already found for its arrow rule: Johns 1987, the transmission-line
+  method for Maxwell's waves (`docs/reading/notes/2026-12-23_prior_work_arrow_node_on_diagonals.md`; owed a
+  reading in its own paper). There the versions are the routes, and a wave's length is set where the light
+  starts, by how the arrows' direction changes across the source.
+- *Asked of her once, in chat.* Whether the versions that differ at one place can be the routes that arrive
+  there, each having come a different way.
+- *The test that would tell (not registered; hers to ask for).* Two openings on the web under the second
+  arrow rule (`sandbox/network_hand_look.py`, sound for long waves by the audit of 23 December), a long wave
+  sent through, the stripes read at several screen distances and for two directions of the screen on the
+  web. What could fail: the speed depends on direction at shorter waves, so the stripes could be uneven by
+  direction; and that rule is ours, a candidate, not yet hers for light.
+
+## 26 December 2026, night, later still: "Yes proceed" (hers, chat)
+
+To "Can the versions that differ at one place be the routes that arrive there, each having come a different
+way? If yes, the next test is two openings on the web under your second arrow rule, with stripes read at
+several screen distances and two directions.":
+
+> Yes proceed
+
+**Ours.** Read as two things: yes, the versions that differ at one place can be the routes that arrive there;
+and a go-ahead for the test. She gave no prediction for it in words of her own. It is registered as T116 with
+her prediction marked *inferred* from "Yes it will" (T115, the same evening, to whether her arrow rule will
+reproduce the stripes red light really makes), hers to confirm. The rule the test runs on, the second arrow
+rule of 23 December, is ours and a candidate; she has not said it is her rule for light.
+
+## 26 December 2026, night, while T116 ran: her question about the handoff (hers, chat)
+
+> any updates going to be needed to the handoff, or should I pass it along as is?
+
+**Answered** (26 December, the same night; rule 21). Yes, it needed updating, and it has been: it stopped at
+T115's result and lacked the two looks after it, her words of the night and T116. The handoff page now
+opens with a "Start here" section (the eight commits and how to bring them in, both tests' words, T116's
+follow-ups, what is not done), her three later chat answers are in its list of her words, and one more
+question is in its list of questions owed. `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md` is
+replaced by an export of the page as it stood after those changes. T116's result has its one home in
+`PREREGISTRATION.md`, T116, "Reading".
