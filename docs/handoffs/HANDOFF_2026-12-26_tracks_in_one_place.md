@@ -2,7 +2,39 @@
 
 Dec 26, 2026 · @EMILY SMITH
 
-This carries four chat-side tracks of 25 and 26 December into the working copy, `PhaseChangingReality`. The repo’s `main` stands at 24 December and holds none of it. Nothing below is registered in the repo. Every run was a look made in chat, and none of the scripts is in the repo, so rebuild and re-run before relying on any number. Three tests are ready to register. All three have her prediction. The two-path test of the arrow rule is the cheapest decisive one. Status words as in `HYPOTHESIS.md`: **hers**, **exact**, **ours**, **open**.
+This carries four chat-side tracks of 25 and 26 December into the working copy, `PhaseChangingReality`, with the two tests registered and run on the night of 26 December, T115 and T116. The repo’s `main` stands at 24 December and holds none of it: the push was refused, so eight commits wait on a local branch and come as a file (next section). Apart from T115 and T116, every run below was a look made in chat and its script is not in the repo, so rebuild and re-run before relying on any of those numbers. Two tests are still to register, C2 and C3; both have her prediction. Status words as in `HYPOTHESIS.md`: **hers**, **exact**, **ours**, **open**.
+
+## Start here: eight commits to bring in
+
+Eight commits sit on the branch `handoff-2026-12-26`, on top of `main` at `48494a5`. GitHub refused the push from the chat session, so they come as two files. Use one.
+
+| File | How | What it keeps |
+| --- | --- | --- |
+| `handoff-2026-12-26.bundle` | `git fetch <file> handoff-2026-12-26:handoff-2026-12-26` | The commit hashes that the readings and the runs’ meta files cite. Use this one. |
+| `handoff-2026-12-26-t115.patch` | `git am --keep-cr <file>` on a branch from `main` | The same content under new hashes, so the hashes named in the readings match by commit subject only. Without --keep-cr the twelve result CSVs are altered: git strips the carriage returns from their line ends. |
+
+Then run `pytest`: 1606 passed, 74 skipped, 1 xfailed in the chat session. `HYPOTHESIS.md` is not touched by any of the eight.
+
+| Test | Question | Word | Her prediction | Ours |
+| --- | --- | --- | --- | --- |
+| T115 | Two routes under her arrow rule: with a photon as a crowd of versions slightly out of step, do the stripes follow the slow pulse alone? | DEPENDS ON DISTANCE at 10, 20, 40 and the held-out 80 | “Yes it will”: failed, on our stand-in, which she has not confirmed | Held |
+| T116 | One wave sent at two openings on the web under the second arrow rule of 23 December: standard stripes at the wave’s own length, the same at three screen distances? | STANDARD AT THE WAVE’S OWN LENGTH at the control (the published node) and at all four scored settings on her lane, the held-out 32 included | *Inferred* from “Yes it will” and “Yes proceed”, hers to confirm: held | The word held; the written range 0.93 to 1.04 missed on one number of fifteen (0.920) |
+
+The one home of each result is `PREREGISTRATION.md`, “Reading”, with a row in `RESULTS.md` and a bullet in `STATE.md`.
+
+**What T116 says (ours, unverified).** On the box web the candidate rule carries a wave of 16 to 32 cube edges, 2.3 to 4.6 of her shortest wave, through two openings with the standard stripes to a few percent, in two directions. T115’s failure does not recur. The rule adds, so interference was close to built in; what was open was the web. The long wave is put in, not made by a crowd of tightly turning versions, so her decision of 21 December is not rescued. The rule is ours and not yet hers for light.
+
+**Read beside, and a caution.** At 8 cube edges a wave, 1.15 of her shortest wave, the pattern is lost: MIXED along a cube edge, DEPENDS ON DISTANCE along a face diagonal (0.049, 0.353, 0.568). The layout is too coarse at that size to separate the rule from our wall. At 24 along a face diagonal the stripes fit a length 2.2 % short of the wave’s.
+
+**Two looks between the tests** (`sandbox/LOG.md`, 26 December). A larger crowd washes T115’s slow stripes out as 2 over the number of versions. Versions that differ only in the direction of their arrows at one place are a single tight arrow with nothing slow.
+
+**Follow-ups T116 names, none run, cheapest first.**
+
+1. The 2.2 % by direction: the box web along a face diagonal at 16 and 32, to see whether it falls as the wave lengthens. New configs, a registration each.
+2. A short wave with openings and screens made larger in cube edges, to separate the rule from the wall at 8.
+3. The 0.920 at 16 on the nearest screen: the opening’s width, or the web.
+
+**Not done by these commits.** C2 is not registered. C3 has no design brief. R1 to R9 are not rebuilt. The twelve result CSVs of T115 and T116 were written on Linux and are stored with CRLF line ends, where the repo’s other results are stored with LF; no value differs, and they are left as written because results are append-only. The copy of this handoff at `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md` is an export of this page made on the night of 26 December, in the eighth commit; if this page changes after that, export it again.
 
 ## Where the record lives
 
@@ -123,6 +155,8 @@ Each needs its text in `PREREGISTRATION.md` with her prediction in her words bef
 - **Her prediction:** “Yes it will” (hers, 26 December, before any run), to whether her arrow rule will reproduce the stripes red light really makes in a two-slit experiment. The story says the test “should check that red light’s interference follows the slow pulse alone”.
 - **Ours, said so it can fail, by hand and unverified:** adding arrows of two nearby turn lengths gives fringes at the shortest wave, and what is left after averaging does have stripes at the spacing of the sum’s slow rise and fall, but their strength rises, falls and swaps bright for dark as the screen moves back, which measured stripes do not (corrected 26 December: this line first said twice the spacing, which holds only if the pulse is counted by brightness). With a crowd of many turn lengths we expect even that leftover to wash out. In published physics that leftover is washed out by time, which her rule does not have. So we expect this to fail as written. Re-derive before writing it as the expectation.
 
+**C1 was registered and run on 26 December as T115.** The word is DEPENDS ON DISTANCE at slow pulses of 10, 20 and 40 shortest waves and at the held-out 80. The stripes at the slow pulse’s spacing read 1, 0.707, 0, −0.707, −1 as the screen moves back a quarter of a slow pulse. Her prediction failed and ours held, on our stand-in for how versions are out of step, which she has not confirmed. The control reproduced the standard pattern. The copy of this handoff in the repo was made before the run; the one home of the result is `PREREGISTRATION.md`, T115, “Reading”. Its commits are the first four of the eight on the branch `handoff-2026-12-26`, sent to her as `handoff-2026-12-26-t115.patch` because the push was refused.
+
 **C2. The burp on the one-sided tube.** Paper 1’s result is the firmest in the programme, and it was measured on the doughnut. X is now a Klein bottle.
 
 - **What it tests:** pieces 1 and 2 on the shape X now has. “Not lining up”, item 16.
@@ -160,7 +194,7 @@ Each needs its text in `PREREGISTRATION.md` with her prediction in her words bef
 
 ### The order
 
-1. C1 first. Her prediction is in. It is small, it is exact, and a measurement is at stake. Then the brief for C3, which has her prediction and tests what her fixed amount now rests on.
+1. C1 is done, as T115, and the test that followed from it is done as T116 (Start here); T116’s three follow-ups come next. It is small, it is exact, and a measurement is at stake. Then the brief for C3, which has her prediction and tests what her fixed amount now rests on.
 2. R7 and R6. Each is minutes of work and each sharpens a question she is being asked.
 3. R1, R2 and R5, so the hand counts of these two days stand on code in the repo.
 4. C2.
@@ -178,6 +212,7 @@ One list across the four pages and the threads, most unblocking first. `docs/OWE
 6. **Coils.** What a coil multiplies by, whether whole numbers or odd only, and what limits coils to three kinds. The multipliers measured are 207 for the muon, about 20 for strange and about 590 for charm.
 7. **Four readings of ours, a yes or no each.** The switched twist in a store runs with the curl (decision 3). The neutrino’s twists are two thirds each way, replacing the two halves, since with halves the rule leaves it as heavy as an electron. She keeps “the network is eternal; a daughter’s space grows” (decision 14). A store stays one-sided (decision 5).
 8. **Still open from the pages:** why a gluon’s two spins always line up when a meson’s can cancel. The early lumps, which are measured almost equally strong at every size, where joins between zippers would give one typical size. How many strips fit on one curl. Who “the LinkedIn guy” of 25 December is: he is not in the record.
+9. From T115 and T116 (26 December, night). Her prediction for T116 was inferred from “Yes it will” and “Yes proceed”: does she confirm it as hers? Is the second arrow rule of 23 December her rule for light? Her decision of 21 December, that every version turns tightly and blending makes the long wave, failed T115 and is not rescued by T116: keep, reword or withdraw? And is “the same kind of brick everywhere, the pattern still differing” what she means by versions out of step?
 
 **Answered since it was asked, and still listed as open on the programme page:** whether a longer link takes longer to cross. `STATE.md` records the timing rule as dropped by her on 23 December, and decision 22 has speed mean forward progress.
 
@@ -256,3 +291,6 @@ For the notebook (rule 9). The dates are hers, US Eastern. The typing is as she 
 * **26 December, in chat, to which way round the flip sits.** “The first but it releases the same amount because of the barrier energy size. Think tesselating pairs of strips lots of versions, basically every area like this is the same in the multiverse. May as well be the same. Every one same twist curl segment count, so small pressed so tiny, to a single point.”
 
 - **26 December, in chat, to whether her arrow rule will reproduce the stripes red light really makes in a two-slit experiment.** “Yes it will”
+- 26 December, in chat, after T115’s result. “With bigger crowds it washes out: 0.25 for 8 versions and 0.06 for 32. And we think there are 10 to the hundredth power ie infinity to within a thousandth or more. Yes slightly different, arrow directions, Regge calc.”
+- 26 December, in chat, to what differs between two versions of one photon. “One version to the next at same place”
+- 26 December, in chat, to “Can the versions that differ at one place be the routes that arrive there, each having come a different way? If yes, the next test is two openings on the web under your second arrow rule, with stripes read at several screen distances and two directions.” “Yes proceed”

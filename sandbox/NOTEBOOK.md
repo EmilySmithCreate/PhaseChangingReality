@@ -8166,3 +8166,15 @@ and a go-ahead for the test. She gave no prediction for it in words of her own. 
 her prediction marked *inferred* from "Yes it will" (T115, the same evening, to whether her arrow rule will
 reproduce the stripes red light really makes), hers to confirm. The rule the test runs on, the second arrow
 rule of 23 December, is ours and a candidate; she has not said it is her rule for light.
+
+## 26 December 2026, night, while T116 ran: her question about the handoff (hers, chat)
+
+> any updates going to be needed to the handoff, or should I pass it along as is?
+
+**Answered** (26 December, the same night; rule 21). Yes, it needed updating, and it has been: it stopped at
+T115's result and lacked the two looks after it, her words of the night and T116. The handoff page now
+opens with a "Start here" section (the eight commits and how to bring them in, both tests' words, T116's
+follow-ups, what is not done), her three later chat answers are in its list of her words, and one more
+question is in its list of questions owed. `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md` is
+replaced by an export of the page as it stood after those changes. T116's result has its one home in
+`PREREGISTRATION.md`, T116, "Reading".
