@@ -1,4 +1,4 @@
-# Where the programme stands (24 December 2026)
+# Where the programme stands (26 December 2026)
 
 Brought to 11 November from the archive's programme page and `docs/HANDOFF_2026-11-04.md`, and kept up to date
 here since (the archive's last commit is of 17 November). Update this page when
@@ -138,6 +138,26 @@ moves along a single edge (one degree of freedom by count; her second one asked)
 5.36 the first sky number the toy could miss; (2) the drift build on the sheet; (3) a move in which the burp
 releases the stores' bonds at the rim; (4) gravity's numbers: the clock's slowing shape on her prediction, one α,
 the speed of a change in the lengths; (5) a reader for paper 1.
+
+## 26 December
+
+- **The handoff of the day is the place to start**: `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md`.
+  It carries four chat-side pages and their comment threads of 25 and 26 December: her 28 decisions of those
+  days, eleven looks made in chat with the figures to rebuild them from, the tests that can run, the
+  questions owed by her, and her words from the threads, verbatim. **This page, `HYPOTHESIS.md`,
+  `WITHDRAWN.md`, `GLOSSARY.md` and `CLAUDE.md`'s list of opposite kinds do not yet hold those decisions**;
+  bringing them in, notebook first, is the handoff's housekeeping and is not done here.
+- **T115, the two-path test of her arrow rule, registered and run** (her prediction "Yes it will", given
+  before the run; notebook, 26 December). On our stand-in for how a photon's versions are out of step,
+  which she has not confirmed: **DEPENDS ON DISTANCE** at slow pulses of 10, 20 and 40 shortest waves and at
+  the held-out 80. Her prediction failed; ours held; the control reproduces the standard pattern. The one
+  home is `PREREGISTRATION.md`, T115, "Reading". Open with her, asked once in chat: whether the stand-in is
+  what she means, and if not, what differs between two versions of one photon.
+- **Her predictions for the handoff's C2 and C3 are in** (notebook, 26 December): the one-sided tube, "Yes I
+  think so", with X's flip the long way; the burp that stops, "it releases the same amount because of the
+  barrier energy size". Neither is registered. C3 needs a design brief first.
+- **Not done:** the day has more than three decisions and no fresh reader has audited it (rule 22). The
+  push from the chat session was refused for want of write access; the commits reached her as a patch.
 
 ## 24 December
 

@@ -617,3 +617,54 @@ that adding the arrows of versions with slightly different turn lengths is not h
 long wave; it does not touch the corkscrew as the shortest wave, the arrows themselves, or any other rule
 of blending she may give. A reading for her prediction would say the stand-in does it, and no more: the
 geometry of a real screen, the web and the toy's energy are not in this.
+
+**Reading** (26 December 2026; `results/t115_two_path_m010.csv`, `_m020`, `_m040`, then `_m080`, four runs
+from commit `4ef0246`, every setting that was run; under a second each). The first ran on a clean tree; the
+other three are marked dirty in their meta files only because the earlier runs' result files, listed there,
+were not yet committed, and no code differed. The words are the registered ones, by the letter.
+
+*The control first.* One version: visibility 1.00000 at its own fine spacing and 0.00000 at every slow
+spacing, at every m and offset. The standard two-slit pattern at the version's own wavelength is reproduced.
+
+*The scored case, the crowd of 2.* `v_pulse` at offsets 0, 1/16, 1/8, 3/16, 1/4 of a slow pulse:
+
+| m | `v_pulse` at the five offsets | word |
+|---|---|---|
+| 10 | +1.00000, +0.70711, +0.00000, -0.70711, -1.00000 | DEPENDS ON DISTANCE |
+| 20 | +1.00000, +0.70711, +0.00000, -0.70711, -1.00000 | DEPENDS ON DISTANCE |
+| 40 | +1.00000, +0.70711, +0.00000, -0.70711, -1.00000 | DEPENDS ON DISTANCE |
+| 80, held out | +1.00000, +0.70711, +0.00000, -0.70711, -1.00000 | DEPENDS ON DISTANCE |
+
+Nothing at twice or at half the slow pulse's spacing (0.00000). The fine spacings read 0.50000, 0.50000 and
+the same cos(4 pi s) as the slow one. **Her prediction, STANDARD AT THE SLOW PULSE: failed** at every m, on
+our stand-in. **Ours, DEPENDS ON DISTANCE: held.** The held-out size: every number inside its written range
+(the largest miss 4 parts in 10^13), the same word.
+
+*Read beside, not scored.* Crowds of 8 and 32 at the slow pulse's spacing: 0.25000 and 0.06250 at offset 0,
+falling through 0 to -0.25000 and -0.06250, as written (2/n times the same cosine). Not written beforehand:
+their largest slow pattern is at the window's own length, 7 and 31 slow pulses, reading 1.75 falling to
+1.58 and 1.9375 falling to 1.9276 over the five offsets; that is each route's own train of sharp pulses,
+2 (n - 1) / n at its strongest, and not a pattern between the two routes.
+
+*What it says (ours; an interpretation, unverified by anyone outside).* In the form rule 11 asks for.
+**Previous claim:** a photon's long wave is the slow rise and fall of its versions' added arrows, and that
+slow pulse is what makes its stripes. **Failed because:** with arrows set by the route's length alone,
+versions of different turn lengths give two routes that do not interfere at the slow spacing: what is left
+after the fine stripes average away is each route's own pulses added, so the stripes are strongest at one
+screen distance, gone an eighth of a slow pulse further back, and reversed a quarter back. Measured stripes
+keep their form at every distance (general knowledge, to verify): a measurement, and by it this blending
+rule cannot be how red light gets its wavelength. The result could not have come out otherwise once the
+stand-in was fixed: it is our algebra, checked, and the real question is whether the stand-in is hers.
+**Replacement:** hers to give; none is promoted. Candidates of ours, for her, each marked with what it
+costs: (a) the crowd as a whole carries one arrow that turns once for each slow pulse, which is the
+published rule with the corkscrew kept underneath as the shortest wave only; (b) the versions differ in a
+way that does not change their arrow's turning with the route's length (a starting angle, say), which
+gives no slow pulse along a route and so needs another source for the long wave; (c) a rule in which
+versions also turn at different rates as the ticks pass, the published reason the leftover is not seen,
+which brings time into the arrow. **The test that would tell them apart:** this same test, with the
+replacement in place of the stand-in; it passes only if `v_pulse` is 1 at every distance. Not run: no
+replacement has been given.
+
+*Asked of her, once.* Whether the stand-in (turn lengths spread from the shortest wave up, her two guitar
+strings read literally) is what she means by versions out of step; if it is not, what differs between two
+versions of one photon.
