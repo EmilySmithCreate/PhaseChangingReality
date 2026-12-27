@@ -781,3 +781,11 @@ a version is, and does not show a photon as a crowd of versions making a long wa
 put in. Everything is the same along z, so these are waves spreading in a plane. The wall is ours. The
 toy's energy is not in this. Her decision of 21 December that every version turns tightly and blending
 makes the long wave is not rescued by a pass and is hers to keep, reword or withdraw.
+
+**The held-out number, written 26 December 2026 after the control, 16 and 24 were read and before 32 ran**
+(rule 14; the commit order shows it). Read so far on the box web along a cube edge, `v_wave` at the three
+screens: at L = 16, 0.9205, 1.0028, 0.9873; at L = 24, 1.0154, 0.9865, 1.0023. The farthest any of them
+is from 1 falls from 0.08 at 16 to 0.015 at 24. For L = 32: **`v_wave` = 1.00 at each of the three screens,
+with the range 0.97 to 1.03, the best-fitting length within 2 % of L at each, and the word STANDARD AT THE
+WAVE'S OWN LENGTH.** The size claim, that the reading does not get worse as the wave gets longer, is scored
+on those three numbers alone.
