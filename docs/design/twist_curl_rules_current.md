@@ -25,7 +25,7 @@ combinatorial quantum gravity.*
   axes is for score-keeping and for light to pass through; it holds no box diagonals and so no mass.
 - **The sectors (hers, 31 October, a position, not yet a decision):** the box diagonals carry ordinary matter; the
   face diagonals carry dark matter and the neutrinos (**her correction, 21:16 UTC: neutrinos are not the dark matter;
-  the neutrino is two-sided, two half-twist loops of opposite hand; dark matter is a one-sided loop of surplus curl, a flaw
+  the neutrino is two-sided, two half-twist loops of opposite hand [replaced 27 December 2026, hers: two thirds of twist each way, on the box diagonals; the 3/2 below was worked out for the half-twist reading and is owed again]; dark matter is a one-sided loop of surplus curl, a flaw
   left when space opened, which meets gravity and not light.** *Exact:* no loop of box diagonals is one-sided in thirds, so
   the one-sided loop lives on the face diagonals; it costs 3/4, exactly half the neutrino's 3/2, under the term as built;
   its net half twist is not charge, by her rule of 23:26 UTC below, so the whole-charge rule has nothing to refuse;

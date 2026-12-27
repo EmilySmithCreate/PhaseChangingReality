@@ -8849,3 +8849,33 @@ this notebook and, quoted, in `HYPOTHESIS.md`.
 **Not done by this.** The steps of `HYPOTHESIS.md` are marked where they are replaced and not yet rewritten
 into one telling; the pages are. The decisions with no words of hers in this repository are carried on the
 authority of her working page, and say so line by line.
+
+## 27 December 2026 (UTC), later still: three answers (hers, chat)
+
+To the four places left for her, each with its two readings (where the one in a billion comes from; the
+neutrino's twists; "tightened space stops opening" against "fewer lines, not none"; whether the first points
+vibrate in place or each makes a new point):
+
+> the gap between the two stops.
+> 2/3 each way
+> degree
+
+The fourth she did not answer, nor whether the story's waiting suggestions are to be accepted; both stand as
+they were.
+
+**Checked before recording (ours).**
+
+- *The gap.* Checks out as arithmetic: one proton or neutron to about 1.6 billion particles of light is 30.6
+  doublings, so "about thirty rounds" gives the measured share. It is read off the measurement, not predicted
+  (rule 13); what sets each stop is still hers. The nearest published account sets the same share by a small
+  bias before matter and antimatter cancel (general knowledge, to verify); hers makes the light from balanced
+  boxes and the matter alone, which is the open item against measurement already on the list.
+- *Two thirds each way.* Checks out against her own rules: thirds on the box diagonals are matter's twist, net
+  zero is no charge, and thirds always cancel curl. Does not yet check out in one place, of the kind "a
+  theory's structure" with a measurement behind it: a plus two thirds with a minus two thirds is what the
+  neutral pion is made of in the published picture, and it turns into two photons almost at once, as her own
+  rule for a black and a white twist that meet also says. A neutrino does not. Recorded as open, not asked.
+- *Degree.* Checks out with what was already dropped on 25 December (tightened space blocking every line gave
+  an expansion too slow). Owed: where hard turns into mild.
+
+Homes: `HYPOTHESIS.md`, "Her answers of 27 December 2026"; `WITHDRAWN.md`, sections 3 and 4.

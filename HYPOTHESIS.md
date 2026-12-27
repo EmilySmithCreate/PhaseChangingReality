@@ -118,7 +118,7 @@ release is fast, a far bigger explosion than any bomb. *(Replaced 26 December 20
 The matter we are made of is that small excess: (red − blue) / (red + blue + all stored energy), about one part
 in a billion of the squares in the daughter, the stores' barrier energy counted in. Matter to antimatter is one
 to one by rule; the surplus is the stores' inside layer turned to curl, a count of stores against pairs, and
-there are other factors at play. Every daughter calls her own surplus matter. *(26 December 2026, hers: every
+there are other factors at play. *(Replaced 27 December 2026, hers: the one in a billion is the gap between the two stops, not a count on the sheet. See "Her answers of 27 December 2026" below.)* Every daughter calls her own surplus matter. *(26 December 2026, hers: every
 daughter is matter outright, made without antimatter where space opens from hot nothing; the one-to-one rule is
 set aside there and nowhere else. Below.)*
 
@@ -162,7 +162,8 @@ of the Klein store; inside X every kind of energy becomes it (step 2). The loops
 one place it is found, not what it is (*reworded 11 November 2026 at her word: "why is dark matter antimatter
 only flaw? It is also a store of energy"; it read "a flaw left when space opened, and its mirror image"; wording
 ours, hers to confirm*). Charge needs two sides and rides only on thirds, so dark matter carries
-none; it meets gravity and not light. The neutrino is two-sided, two half-twist loops of opposite hand. Whether
+none; it meets gravity and not light. The neutrino is two-sided, two half-twist loops of opposite hand. *(Replaced
+27 December 2026, hers: "2/3 each way", two thirds of twist each way, on the box diagonals. Below.)* Whether
 the toy's scrap is this dark matter is open.
 
 The dark-matter particle holds the most energy and mass of any particle: it can take no more curl or spin, and
@@ -844,6 +845,29 @@ measured. Where these and an earlier line of this file disagree, these are later
 - The first vibration is the rhythm of space. Time is matter's slower vibration (page).
 - A field and a wave are both made of versions ("I am saying both fields and waves are from versions").
 
+**Her answers of 27 December 2026** (hers, chat; to three places where the pages still held two readings)
+
+- **The one in a billion is the gap between the two stops** ("the gap between the two stops."). Matter stops
+  multiplying first; the balanced boxes go on doubling for about thirty more rounds and then cancel into light.
+  The surplus itself is the matter fed in. This replaces every reading that took the billionth from a count on
+  the sheet (an unpaired row in a sheet a billion rows deep; circumference over area in the inner shell; stores
+  against pairs), in step 3, in the decisions of 5 and 6 November and in her prediction for the size.
+  *Exact, and a caution (rule 13):* the measured share, one proton or neutron to about 1.6 billion particles of
+  light (the working page's figure, to verify), is 30.6 doublings; "about thirty" is read off that measurement,
+  not predicted. *Owed, hers:* what sets each stop, and so why the gap is about thirty rounds.
+- **The neutrino's twists are two thirds each way** ("2/3 each way"): plus two thirds and minus two thirds on
+  the box diagonals, net zero, so no charge. This replaces "two half-twist loops of opposite hand" (31 October),
+  and fits "thirds always cancel curl" and the neutrino's curl being cancelled completely. *What it must face
+  (a theory's structure, hers, with a measurement behind it):* by her own rule a black and a white twist that
+  meet cancel into two photons; and in the published picture a plus two thirds with a minus two thirds is the
+  makeup of the neutral pion, which is measured to turn into two photons almost at once (general knowledge, to
+  verify). A neutrino does not. So something must keep its two twists from cancelling; what that is, is open.
+- **Tightening is a matter of degree** ("degree"). Hard tightening, the crowding in a newborn daughter, stops
+  new matter opening; mild tightening, around matter today, thins the lines of growth and does not stop them.
+  So "tightened space stops opening" and "fewer lines, not none" are the two ends of one rule. *Owed:* where
+  the one turns into the other.
+- *Not answered, still hers:* whether the first points vibrate in place or each makes a new point.
+
 ### Her refinements of 4 November 2026 (hers; Update 157 and its addendum; folded into steps 1, 2, 3 and 8 on 6 November; kept here with their dates)
 
 - The burp happens at a reflection seam: a Klein bottle holding two dark-matter rings whose binding energy is
@@ -870,7 +894,8 @@ measured. Where these and an earlier line of this file disagree, these are later
 
 ### Her refinements of 5 November 2026 (hers; verbatim in the notebook; folded into steps 1, 2, 3 and 8 on 6 November except the taper, which stays open; kept here with their dates)
 
-- **The billionth lives in the inner shell, not on a sheet.** The stores move to the center and form a non-moving
+- **The billionth lives in the inner shell, not on a sheet.** *(Replaced 27 December 2026, hers: the one in a billion is the gap between the two stops, not a count on the sheet. See "Her answers of 27 December 2026" below.)*
+  The stores move to the center and form a non-moving
   shell held together by gravity, right-handed stores concentrated at one pole of the rod and left-handed at the
   other, tessellated because gravity beats the repulsion of like twists. The seam is round; the edge row is the
   matter row; circumference over area is the one in a billion, which becomes the net matter when the inner rows
@@ -990,7 +1015,7 @@ measured. Where these and an earlier line of this file disagree, these are later
   replicas (chance: 3 of 20); it sets the sign of the surplus and not yet its size (a few twists of 128 pairs).
   The published shape is the CPT-symmetric universe (Boyle, Finn and Turok 2018): the boundary is a mirror,
   whatever the outside foot carries the inside foot carries the reverse, and the pair together carries nothing.
-- **Her prediction for the size:** the surplus is about one in a billion of the squares in the daughter, the
+- **Her prediction for the size** (Replaced 27 December 2026, hers: the one in a billion is the gap between the two stops, not a count on the sheet. See "Her answers of 27 December 2026" below.): the surplus is about one in a billion of the squares in the daughter, the
   stores' barrier energy counted in. Testable in the toy only as a trend with size (rule 14).
 - **The collar of stores.** The rod and the outer whirlpools are three-dimensional; dark matter moves there,
   pressed on the torus that collars the rod, and layers into stores by binding two like-handed particles into one
@@ -1120,7 +1145,10 @@ measured. Where these and an earlier line of this file disagree, these are later
   heaviest"; it read "the heaviest particle"). Exact: a loop is one-sided exactly when its total twist
   is an odd number of halves, so no loop of thirds is one-sided; the cheapest one-sided loop costs 3/4, half the
   two-sided neutrino's 3/2.
-- **The neutrino** (hers): two-sided, two half-twist loops of opposite hand; not the dark matter.
+- **The neutrino** (hers): two thirds of twist each way on the box diagonals, net zero, so no charge; its curl
+  cancelled completely; spin a half; not the dark matter (27 December 2026, "2/3 each way"; it read "two-sided,
+  two half-twist loops of opposite hand"). The cost of 3/2 quoted for it elsewhere was worked out for the
+  half-twist reading and is owed again.
 - **The curl-pair dynamics** (hers, Update 156, the form is hers under S1 before any run): a pair is made across
   a shared side (in the square toy, on the two squares sharing a link, matter on one and antimatter on the
   other); a cancelling pair leaves as two photons; with nowhere to go the energy joins two same-twist one-sided

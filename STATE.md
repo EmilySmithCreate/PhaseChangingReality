@@ -308,6 +308,16 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   What is still open because of these decisions, and belongs on the "not lining up" list: matter made alone
   against the measured pairing of matter with antimatter; nothing in the toy shows a burp that stops; why
   matter stops about thirty rounds before the balanced boxes; why coils come in three kinds.
+- **Three answers of hers** (27 December, later still; notebook; `HYPOTHESIS.md`, "Her answers of 27 December
+  2026"). The one in a billion is the gap between the two stops (about thirty rounds; read off the measured
+  share, 30.6 doublings, not predicted); the readings that took it from a count on the sheet are withdrawn.
+  The neutrino's twists are two thirds each way on the box diagonals; the half-twist loops are withdrawn, and
+  the cost of 3/2 worked out for them is owed again. Tightening is a matter of degree. **New on the "not
+  lining up" list (a theory's structure, hers, with a measurement behind it):** a plus two thirds with a
+  minus two thirds is the neutral pion's makeup in the published picture and turns into two photons almost at
+  once, as her own cancelling rule says; something must keep the neutrino's twists from cancelling. **Still
+  hers:** whether the first points vibrate in place or each makes a new point; whether the story's waiting
+  suggestions are accepted.
 
 ## 26 December
 

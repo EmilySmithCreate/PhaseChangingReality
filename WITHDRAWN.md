@@ -75,6 +75,7 @@ Format: **withdrawn idea** → what replaced it (or "open / hers to propose") �
 - **The sorter of matter from antimatter is electromagnetism** (U104) → a handed charge; then the spin sorting a dipole's direction, each twin neutral — U123.
 - **The parent keeps the antimatter surplus; "all daughters of one mother share a direction"** → each burp makes twins, one of each kind; the black hole stays neutral — U120, U121.
 - **The twin daughters (one with a matter surplus, one with the matching antimatter surplus; the black hole stays neutral), the alternating surplus of successive burps, and "one daughter is one foot" as the carrier of a kind** (U120, U121; 5 and 6 November) → every daughter is matter, because the feed is matter; matter appears without antimatter only where space opens from hot nothing — hers, 26 December 2026 (her working page, "Always matter is locked in"; `HYPOTHESIS.md`, "Her decisions of 25 and 26 December 2026"). The straddling seed with its two feet, as what the toy shows where an escape starts, is a measured look and is not withdrawn.
+- **The one in a billion as a count on the sheet** (an unpaired row in a sheet a billion rows deep; circumference over area in the inner shell; stores against pairs; 5, 6 and 20 November, 21 December) → the gap between the two stops: matter stops multiplying about thirty rounds of doubling before the balanced boxes do — hers, 27 December 2026 (`HYPOTHESIS.md`, "Her answers of 27 December 2026"). The sheet of stores itself is not withdrawn.
 - **Dark matter kept dark by a different wavelength or by repulsion** → by charge coupling; "repulsion" was a slip — U33.
 
 ## 4. Particles (twist, curl, spin, charge, mass)
@@ -110,6 +111,7 @@ Format: **withdrawn idea** → what replaced it (or "open / hers to propose") �
 - **The rho-to-pion ratio as a matter-antimatter difference** → it is spin alignment — U146.
 - **Photons lose energy over time to the network's curvature** → tired light is ruled out — U86.
 - **"The toy's energy has nothing that comes in opposite kinds" / "the toy holds nothing of two signs"** (U42, U65, U136, U153) → **wrong and withdrawn**: curl and anti-curl are the two same-colour diagonals of one square; the *energy* cannot tell them apart and the wiring pairs them — U156.
+- **The neutrino as two half-twist loops of opposite hand, on the face diagonals** (31 October) → two thirds of twist each way on the box diagonals — hers, 27 December 2026 ("2/3 each way").
 
 ## 5. Gravity
 
