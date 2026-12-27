@@ -8048,3 +8048,61 @@ And then: "Can you push and run and kickoff the job".
   the same kind of brick everywhere, the pattern still differing. Asked of her once, in chat.
 - *The push.* Refused: this session has no write access to the repository on GitHub. The work is committed
   on a local branch and sent to her as a patch.
+
+## 26 December 2026, night: after T115 was read: the crowd is 10 to the hundredth, and what differs is the arrows' directions (hers, chat)
+
+T115 had been read to her: DEPENDS ON DISTANCE for two versions, 0.25 and 0.06 at the slow pulse's spacing for
+crowds of 8 and 32, and the question asked once, whether "slightly different turn lengths" is what she means by
+versions out of step, and if not, what differs between two versions of one photon. Her words:
+
+> With bigger crowds it washes out: 0.25 for 8 versions and 0.06 for 32. And we think there are 10 to the
+> hundredth power ie infinity to within a thousandth or more.
+>
+> Yes slightly different, arrow directions, Regge calc.
+
+**Ours: the reading, and the look (rule 21; `sandbox/two_path_crowd_look.py`, LOG of the same night).**
+
+- *How it is read, hers to confirm.* Three things in the second line: yes, versions are slightly different;
+  what differs is the directions of their arrows; and the lengths the arrows run along are Regge's, the link
+  lengths of her gravity picture. The first line gives the size of the crowd.
+- *What checks out (exact, the look).* The washing out is as she read it: the stripes at the slow pulse's
+  spacing are 2/n for n versions, to ten figures from 2 to 2048 versions. With her count of versions they are
+  gone, and with them the fault T115 found, stripes that come and go with the screen's distance.
+- *What does not (exact, the look; then a measurement).* The same crowd washes out more than the stripes. With
+  versions spread in turn length, the arrows along ONE route, with no second route at all, are in step only
+  at the source: the brightness is 0.40 of the source's a quarter of a slow pulse out, 0.016 at one and a
+  quarter, 0.00024 at ten, 0.0000024 at a hundred, never above 1 / (2 pi rho) squared at rho slow pulses,
+  and the same whether the slow pulse is 10 or 40 shortest waves long. An evenly spread crowd of n comes back
+  into step only every (n - 1) / 2 slow pulses. So a crowd of 10 to the hundredth spread in TURN LENGTH
+  sends no light anywhere, and light is measured to arrive (a measurement; the arithmetic is done). In
+  published physics a bundle of nearby wavelengths is also bunched in one place at any one moment, and the
+  bunch travels because each wave also turns as time passes (general knowledge, to verify); her arrow turns
+  with the route's length only, so the bunch stays at the source. Of our three written figures at a hundred
+  slow pulses one was off by 6 % (the large-crowd formula used by hand for 2048 versions); the closed form
+  for the crowd's own size was met to nine figures everywhere.
+- *What this does to T115's question.* The spread in turn length is what fails, twice over. A difference in
+  the arrows' DIRECTIONS is another thing, and it is the part of her answer that is new: T115 did not test
+  it. Versions whose arrows start out pointing slightly differently, all turning at the one tight rate, add
+  to a single arrow at the tight rate, with no slow pulse along a route; so a difference of direction from
+  version to version at one place cannot be the long wave either (by hand; one line).
+- *The nearest published, and the nearest thing already in this record.* (1) Feynman's sum over routes
+  (general knowledge, to verify; his "QED" uses these same arrows): the versions are the ROUTES, every route
+  from source to spot; one arrow turns along each at a rate set by the light's own color; the stripes, the
+  straight path and the mirror's law all come out of adding them. With Regge's lengths on the links the
+  same sum bends light toward a mass, because the shortest-time route moves (Fermat's rule; general
+  knowledge, to verify). Its cost to her picture, a theory's structure: the arrow's rate is the photon's
+  own, one turn for each of ITS wavelengths, and the tight turn is only the shortest wave there can be.
+  (2) In this record since 23 December: the rules on the web (`sandbox/network_of_links_look.py`, the two
+  arrow rules of `network_arrow_look.py` and `network_hand_look.py`; STATE, 23 and 24 December). There
+  the arrow sits on every link, the step from tick to tick is one fixed, tight rule, and a long wave is
+  arrows whose directions differ slightly FROM PLACE TO PLACE, link to neighboring link. Those rules are
+  lossless and add, so two routes interfere at the wave's own length at every distance (ours, by hand, from
+  their being linear; no two-slit run on the web exists). "Slightly different, arrow directions" may be
+  this, read as differing from place to place and not from version to version.
+- *Asked of her once, in chat.* Do the arrows differ slightly from one place to the next along the wave (the
+  web's rule, where the tight turn is the step of the rule and the long wave is the slow change of
+  direction across space), or from one version to the next at the same place?
+- *The test that would tell (not registered).* T115 again with the web's rule in place of the stand-in: two
+  openings on the web, a long wave sent through, the stripes read at several screen distances. What could
+  fail there: the web's speeds depend on direction for short waves, and the plainest arrow rule fails for
+  light on all three of her webs (23 December), so which rule is hers for light has to be fixed first.
