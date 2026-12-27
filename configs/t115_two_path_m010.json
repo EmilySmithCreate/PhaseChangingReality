@@ -1,0 +1,20 @@
+{
+  "name": "t115_two_path_m010",
+  "_purpose": "T115 (PREREGISTRATION.md, registered 26 December 2026 before any run): two routes to one point under her arrow rule; do the stripes follow the slow pulse alone? Exact arithmetic, no seeds.",
+  "m": 10,
+  "versions": [
+    1,
+    2,
+    8,
+    32
+  ],
+  "base_pulses": 651,
+  "offsets_pulses": [
+    0.0,
+    0.0625,
+    0.125,
+    0.1875,
+    0.25
+  ],
+  "samples_per_wave": 64
+}

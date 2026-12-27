@@ -8000,3 +8000,51 @@ December, which is 8:00 in the evening of 24 December, Eastern time.
 *Asked of her, once.* (a) When nothing with mass is left, does time stop, and if so what keeps the "steady
 clock" of step 6 by which empty space grows? (b) The withdrawn line above: the same idea, or a different
 one? (c) "Simulation" in the story, or the plainer "runs itself, with nobody outside"?
+
+## 26 December 2026, evening: three predictions, which way round the flip sits, "may as well be the same" (hers, chat)
+
+A chat session in which four pages and their comment threads were brought into one handoff,
+`docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md`. Her words of 20 to 26 December from the comment
+threads are in that file's last section, verbatim, and are not repeated here. Her words in the chat itself, in
+order, each after the question it answered:
+
+To "The burp on the one-sided tube. Does it still release a fixed amount per point?":
+
+> Yes I think so. Torus vs Klein bottles behave differently in this run? How/why?
+
+To which way round the flip sits in X, the long way (the tube's two ends joined with the ring mirrored) or
+round the curl (the first of the two as they were put to her being the long way):
+
+> The first but it releases the same amount because of the barrier energy size. Think tesselating pairs of
+> strips lots of versions, basically every area like this is the same in the multiverse. May as well be the
+> same. Every one same twist curl segment count, so small pressed so tiny, to a single point.
+
+To "whether your arrow rule will reproduce the stripes that red light really makes in a two-slit experiment":
+
+> Yes it will
+
+And then: "Can you push and run and kickoff the job".
+
+**Ours: the answers (rule 21).**
+
+- *Her question, "Torus vs Klein bottles behave differently in this run? How/why?"* A count of the wiring
+  alone, exact, on the tube four around at lengths 8, 16, 32, 64 (a scratch script in the chat, not in this
+  repository; to be rebuilt as a look). Glued straight: one square beyond the flat sheet's for every ring, 8,
+  16, 32, 64. The flip the long way: the same, 8, 16, 32, 64; every ring still closes. The flip round the
+  curl: 2 at every length; only the two mirror rows close into a ring. So the two Klein bottles differ, and
+  the look of 20 November (`sandbox/one_sided_slab_look.py`) used the second. Her choice is the first, which
+  answers the question asked of her on 20 November.
+- *Her predictions.* Three, each given before any run: the one-sided tube (the handoff's C2), the burp that
+  stops (C3, "it releases the same amount because of the barrier energy size"), and the two-path test (C1,
+  "Yes it will"). C1 is registered the same evening as T115, on a stand-in of ours for how a photon's
+  versions are out of step, which she has not confirmed.
+- *"May as well be the same."* What checks out: versions nobody can tell apart being one thing is her own
+  rule (the story version, "Versions do not stay alike"), and identical particles in one state are not
+  counted as separate arrangements in published physics (general knowledge, to verify). The nearest
+  published idea (from memory, to verify): Wheeler's remark to Feynman that every electron is the same
+  electron, told in Feynman's Nobel lecture. What does not, a theory's structure and one of her own targets:
+  if every area is the same in every way, nothing is left to say where the next burp starts (her pattern of
+  stores intact and snapped), and nothing to count for target 15. Recorded as our reading, hers to confirm:
+  the same kind of brick everywhere, the pattern still differing. Asked of her once, in chat.
+- *The push.* Refused: this session has no write access to the repository on GitHub. The work is committed
+  on a local branch and sent to her as a patch.

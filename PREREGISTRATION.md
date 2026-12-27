@@ -534,3 +534,86 @@ The cloud took 1,612 seconds for the walk of turn 1 at 64 and 2,161 for the walk
 seconds a tick at radius 96, against the laptop's 1.43 on which "about seven hours" for the last run was
 written. At 0.83 seconds a tick its 17,162 ticks are about four hours, so it is due about 01:00 UTC on 25
 December. The closing reading and the O entry wait for it.
+
+## T115. Two routes to one point under her arrow rule: do the stripes follow the slow pulse alone? (registered 26 December 2026, before any run; her prediction hers; the stand-in for the blending ours)
+
+**The number.** T114 is taken by a draft registered at her word on 26 December in a doc outside this
+repository ("From a gap in the wiring to twist"), run the same day as a look, and not yet written here (the
+handoff of 26 December, job R5). This test takes T115.
+
+**The question.** Her arrow rule (the programme page, piece 9, her decisions of 21 December; the story
+version): a version's arrow turns once for each full turn of its corkscrew, the tight turn is the shortest
+wave there is, and a photon is the crowd of its versions adding their arrows, so that versions slightly out
+of step give a sum that rises and falls slowly, "a long, red wave". Named on that page as the first test,
+"small and exact", and not run until now: send the crowd by two routes to one spot, add the arrows, square.
+Do the stripes on the screen follow the slow pulse alone, as red light's do?
+
+**The measurement it must meet.** Light of one wavelength through two slits makes stripes whose spacing
+follows that wavelength, bright where the two routes differ by a whole number of wavelengths, and the
+pattern keeps its form wherever the screen stands (general knowledge, to verify with a source; a
+measurement, so it can stop the rule as written).
+
+**What is run.** `graphity.two_path` (new; `tests/test_two_path.py`: a sum of arrows one spot at a time, the
+whole-cycle property the readings rest on, a planted pattern read back, a repeat bit for bit; nothing is
+random, so there are no seeds). Lengths in shortest waves, one shortest wave being 4 root 3 cube edges on
+her lane, which sets the unit and enters no result. A version of wave number k arriving by a route of
+length r carries the arrow exp(2 pi i k r); at a spot reached by routes r1 and r2 every version's arrows by
+both routes are added and the total's length squared.
+- *The stand-in for the blending (ours; hers to confirm).* A crowd is n versions whose wave numbers run
+  evenly from 1 - 2/m to 1: none turns more tightly than the shortest wave. With n = 2, her two guitar
+  strings, the sum is the tight turning inside a slow rise and fall of full period m shortest waves, sign
+  included (its brightness peaks every m/2). That full period is what is called **the slow pulse** below,
+  the reading most favorable to her: a standard wave of that length would give stripes at exactly that
+  spacing.
+- *The settings, fixed in `configs/t115_two_path_m*.json` before any run.* m = **10, 20, 40**, and **80 held
+  out** (rule 14). Crowds of 1 (the control), 2 (scored), 8 and 32 (read beside). The mean of the two routes
+  is 651 slow pulses plus an offset of 0, 1/16, 1/8, 3/16, 1/4 of a slow pulse: the screen moved back in
+  five steps. 64 samples of the route difference for each shortest wave. The runner is
+  `scripts/run_two_path.py`, the reader `scripts/analyse_t115.py`.
+
+**What is read, fixed now.** At each mean route, the brightness as the difference of the two routes runs
+over a window in which every term makes a whole number of cycles (2 slow pulses for one or two versions,
+n - 1 for more). Moving across the screen changes the difference; moving the screen back changes the mean.
+- *The visibility at the slow pulse's spacing*, `v_pulse`: twice the mean of brightness times the cosine at
+  that spacing, over the mean brightness. A standard pattern reads 1; no stripes at that spacing reads 0; a
+  pattern with dark where the standard has bright reads -1. Because every faster term makes whole cycles in
+  the window, this is what is left after averaging over the stripes too fine to see.
+- *Beside it:* the same at twice and at half that spacing; the largest among all spacings from a quarter of
+  the slow pulse up to the window; and at the three fine spacings (the loosest version's, the tightest's,
+  midway).
+- *The words, for the crowd of 2, over the five offsets, at each m.* **STANDARD AT THE SLOW PULSE** if
+  `v_pulse` is at least 0.98 at every offset. **DEPENDS ON DISTANCE** if the greatest and least `v_pulse`
+  differ by more than 0.10. **CARRIER ONLY** if its size is under 0.02 at every offset; **WRONG SPACING** in
+  that case if another slow spacing reads at least 0.50 at every offset. **MIXED** otherwise.
+- *The control, read before anything else (rule 2).* One version: the standard pattern at its own
+  wavelength, visibility 1 at the fine spacing and nothing at any slow one.
+
+**Her prediction (hers, 26 December 2026, before any run).** To "whether your arrow rule will reproduce the
+stripes that red light really makes in a two-slit experiment": **"Yes it will"**. In the registered words:
+STANDARD AT THE SLOW PULSE at every m. She has not seen or confirmed the stand-in for the blending.
+
+**Ours, by hand, said so it can fail.** With versions of wave numbers k_j, the brightness is the sum over
+pairs (j, l) of [cos(K r1) + cos(K r2)] with K = 2 pi (k_j - k_l), plus terms that turn at the fine
+spacings. So what is left at slow spacings is P(r1) + P(r2), where P(r) is the crowd's own brightness along
+one route: **the two routes do not interfere at the slow spacing at all; each route's own pulses are simply
+added.** For the crowd of 2 that is 4 + 4 cos(4 pi rbar / m) cos(2 pi (r1 - r2) / m), rbar the mean route:
+stripes at exactly the slow pulse's spacing, with visibility cos(4 pi s) at an offset of s slow pulses. So
+we expect `v_pulse` = **1, 0.7071, 0, -0.7071, -1** at the five offsets, each within 0.001, at every m: the
+word **DEPENDS ON DISTANCE**. The fine spacings: 0.5, 0.5 and cos(4 pi s). For n versions the visibility at
+the slow pulse's spacing is (2/n) cos(4 pi s): 0.25 and 0.0625 at offset 0 for 8 and 32, so a crowd washes
+it out. In published physics the leftover does not appear, because two waves of different wavelength also
+tick at different rates and the cross terms average away in time (general knowledge, to verify); her arrow
+depends on the route's length only. Where we may be wrong: the algebra; and the stand-in, which is the real
+risk (below).
+
+**The held-out size.** m = 80. Written now, from the algebra, since the claim is that the reading does not
+depend on how long the slow pulse is: `v_pulse` for the crowd of 2 = 1.000, 0.707, 0.000, -0.707, -1.000,
+each with the range plus or minus 0.001, and the same word as at 10, 20 and 40. The size claim is scored
+at 80 alone, and 80 is run only after the three smaller sizes are read.
+
+**What this cannot show.** Given the stand-in, the outcome is arithmetic: the run checks our algebra and
+our code, and of its numbers only her word against ours is a test. A reading against her prediction says
+that adding the arrows of versions with slightly different turn lengths is not how her photon becomes a
+long wave; it does not touch the corkscrew as the shortest wave, the arrows themselves, or any other rule
+of blending she may give. A reading for her prediction would say the stand-in does it, and no more: the
+geometry of a real screen, the web and the toy's energy are not in this.
