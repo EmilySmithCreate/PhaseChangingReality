@@ -789,3 +789,63 @@ is from 1 falls from 0.08 at 16 to 0.015 at 24. For L = 32: **`v_wave` = 1.00 at
 with the range 0.97 to 1.03, the best-fitting length within 2 % of L at each, and the word STANDARD AT THE
 WAVE'S OWN LENGTH.** The size claim, that the reading does not get worse as the wave gets longer, is scored
 on those three numbers alone.
+
+**Reading** (26 December 2026; `results/t116_slits_*.csv`, eight runs, every setting that was run; the control
+and five more from commit `89c6731`, the second direction and the held-out size from `5a0d1c5`, after the
+held-out number was committed). The first run of each commit ran on a clean tree; the others are marked dirty
+in their meta files only because earlier runs' result files, listed there, were not yet committed, and no
+code differed. The words are the registered ones, by the letter (`scripts/analyse_t116.py`).
+
+*The control first.* The cube edges, the published node, L = 24: `v_wave` **1.007, 1.011, 1.003** at the
+three screens, best-fitting length 0.99 L: **STANDARD AT THE WAVE'S OWN LENGTH**. The wall, the layout and
+the reader reproduce the standard two-slit pattern on the published rule, so the other readings are not void.
+
+*The scored settings, her lane (the box web).*
+
+| setting | `v_wave` at screens 3, 4.5, 6 waves back | best-fitting length over L | word |
+|---|---|---|---|
+| along a cube edge, L = 16 | 0.920, 1.003, 0.987 | 0.995, 0.995, 0.998 | STANDARD AT THE WAVE'S OWN LENGTH |
+| along a cube edge, L = 24 | 1.015, 0.987, 1.002 | 1.000, 0.998, 1.002 | STANDARD AT THE WAVE'S OWN LENGTH |
+| along a face diagonal, L = 24 | 1.013, 0.994, 0.988 | 0.978, 0.979, 0.978 | STANDARD AT THE WAVE'S OWN LENGTH |
+| along a cube edge, L = 32, held out | 0.991, 1.005, 0.992 | 1.002, 0.986, 0.995 | STANDARD AT THE WAVE'S OWN LENGTH |
+
+**Her prediction (*inferred*, hers to confirm), STANDARD at every scored setting: held.** **Ours, the word:
+held** at the control and all four. **Ours, the range 0.93 to 1.04: missed on one number of fifteen**, 0.920
+at L = 16 on the nearest screen; the other fourteen are inside it. **The held-out size: held**, all three
+numbers inside 0.97 to 1.03 and each best-fitting length within 2 % of L, so the reading does not get worse
+as the wave gets longer (the farthest from 1: 0.08 at 16, 0.015 at 24, 0.009 at 32). The sine part is zero to
+four places everywhere, as the mirror symmetry requires. The field with both open is within 0.3 to 0.9 % of
+the sum of the two fields with one open at the scored settings.
+
+*One thing the scored table shows that the word does not.* Along the face diagonal the stripes fit a wave
+length **2.2 % shorter** than L, the same at all three screens, where along the cube edge they fit L to half
+a percent. That is inside the registered 5 % and it is a difference by direction at 24 cube edges a wave.
+One setting; not followed up.
+
+*Read beside.* The face-diagonal web at L = 24: 1.004, 1.006, 1.003, STANDARD. The short wave on her lane,
+L = 8, which is 1.15 of her shortest wave (4 root 3 cube edges): along a cube edge **MIXED**, `v_wave` 0.955,
+0.966, 0.956 with the best-fitting length drifting from 0.98 L to 1.07 L as the screen moves back; along a
+face diagonal **DEPENDS ON DISTANCE**, `v_wave` **0.049, 0.353, 0.568** with best-fitting lengths 0.84 L,
+0.82 L, 0.91 L. At L = 8 the openings are under three cube edges wide, a screen holds 22 to 57 points, the
+dimmest point used is as little as 0.25 % of the brightest, and the both-open field is up to 4.5 % from the
+sum; so this says that the standard pattern is lost near the shortest wave in this layout, most of all along
+the diagonal, and does not separate the rule from our wall and reader at that size. We wrote no word for
+these two beforehand.
+
+**What it says, and what it does not** (interpretation; ours, unverified). On her lane for light the
+candidate rule carries a wave of 16 to 32 cube edges (2.3 to 4.6 of her shortest wave) through two openings
+and gives the standard stripes at the wave's own length, the same at three screen distances and in two
+directions, to a few percent. T115's failure does not recur: there the reading swapped bright for dark as
+the screen moved back; here it does not move. So "the versions that differ at one place are the routes that
+arrive there, their arrows passed along the links by this rule" is a replacement that survives its first
+test. It is a candidate still: the rule is ours and she has not taken it as hers; the long wave is put in,
+not made by a crowd of tightly turning versions, so her decision of 21 December is not rescued and is hers
+to keep, reword or withdraw; and near the shortest wave the pattern is lost, which a rule for light on the
+web must face if light that short exists. The rule adds, so interference was close to built in; what was
+open was the web, and the web passed at long waves.
+
+**What would tell more, not run.** (1) The direction difference of 2.2 %: the same setting at L = 16 and 32
+along the face diagonal, to see whether it falls as the wave lengthens (expected from the looks of 23
+December, which found the speed direction-dependent away from long waves; not written as a number). (2) A
+short wave with openings and screens made larger in cube edges, to separate the rule from the wall at L = 8.
+(3) The 0.920 at L = 16: one screen, the nearest; whether it is the opening's width or the web.

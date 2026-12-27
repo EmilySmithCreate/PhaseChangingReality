@@ -153,6 +153,14 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   the held-out 80. Her prediction failed; ours held; the control reproduces the standard pattern. The one
   home is `PREREGISTRATION.md`, T115, "Reading". Open with her, asked once in chat: whether the stand-in is
   what she means, and if not, what differs between two versions of one photon.
+- **T116, two openings on the web under the second arrow rule, registered and run** (her "Yes proceed",
+  notebook, 26 December; her prediction *inferred*, hers to confirm; the rule ours, a candidate).
+  **STANDARD AT THE WAVE'S OWN LENGTH** at the control (the published node) and at all four scored settings
+  on her lane, the held-out size included. Her inferred prediction held; our word held and our written range
+  missed on one number of fifteen. Read beside: near her shortest wave the pattern is lost, most along the
+  face diagonal. The one home is `PREREGISTRATION.md`, T116, "Reading". Open with her: whether the second
+  arrow rule is her rule for light; and her decision of 21 December (every version turns tightly, blending
+  makes the long wave), which T115 failed and T116 does not rescue, hers to keep, reword or withdraw.
 - **Her predictions for the handoff's C2 and C3 are in** (notebook, 26 December): the one-sided tube, "Yes I
   think so", with X's flip the long way; the burp that stops, "it releases the same amount because of the
   barrier energy size". Neither is registered. C3 needs a design brief first.

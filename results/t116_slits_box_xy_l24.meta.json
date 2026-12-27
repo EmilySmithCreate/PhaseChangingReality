@@ -1,0 +1,23 @@
+{
+  "config": {
+    "name": "t116_slits_box_xy_l24",
+    "_purpose": "T116 (PREREGISTRATION.md, registered 26 December 2026 before any registered run): two openings on the web under the second arrow rule; do the stripes follow the wave's own length at every screen distance? Exact arithmetic, no seeds. Scored: her lane for light, along a face diagonal (the second direction).",
+    "web": "box",
+    "wavelength": 24,
+    "direction": "xy"
+  },
+  "config_path": "configs/t116_slits_box_xy_l24.json",
+  "graphity_version": "0.1.0",
+  "numpy_version": "2.5.3",
+  "python": "3.13.18",
+  "git_commit": "5a0d1c588a1f825e56368e5559df05017229e606",
+  "git_dirty": false,
+  "git_untracked_count": 0,
+  "git_untracked": [],
+  "dims": [
+    666,
+    666,
+    2
+  ],
+  "seconds": 281.2
+}
