@@ -86,6 +86,17 @@ diagonal a packet's speed falls from 1.22 cube edges a tick to 0.95 and 1.03 at 
 and 0.56 at 4 root 3. Along a cube's long diagonal it falls to zero at 7.008 cube edges and is negative
 below (-0.87 at 4 root 3). A wall with no opening sends back 0.4 to 2.8 % of the sheet.
 
+**A look of the same day, later, after the published rules were read** (not a result; rule 16;
+`sandbox/neighbors_discrete_light_look.py`, `docs/reading/notes/2026-12-27_neighbors_discrete_light_rules.md`).
+The stall is not special to the long diagonal. On the box web the packet's speed reaches zero at waves of
+6.466, 6.702 and 7.008 cube edges along a cube edge, a face diagonal and the long diagonal, which is 2.64,
+2.74 and 2.86 box links. The published node on cube edges, whose printed dispersion relation (Trenkić 1995,
+eq. 7.22) our cube-web tick reproduces to rounding (now a test), stalls at 2.31 links in its worst
+direction. So the stall is the ordinary cutoff of a rule of this kind, and it sits near 7 cube edges
+because a box link is 2.449 cube edges long. At 4 root 3 the published node carries a packet forward at
+96 to 100 % of its long-wave speed in all three directions; so does our rule on the face and
+long-diagonal webs (84 to 96 %); only the box web fails there. *Theory's structure.*
+
 **Ours:** the rule (a candidate; on the cube edges the published symmetrical condensed node), the wall,
 the border, the slab, the openings, the screens, the reader. Her prediction was *inferred* and rests on
 an answer to an earlier question; hers to confirm.

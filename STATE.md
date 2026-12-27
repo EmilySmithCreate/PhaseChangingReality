@@ -197,7 +197,7 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   drop the candidate arrow rule as the rule for light on her lane, now that it stalls at her shortest
   wave along the winding's own axis; (2) whether the 28 are put to her one at a time, the seven that
   touch standing definitions first (5, 6, 10, 12, 15, 20, 21); (3) whether the handoff of 26 December may
-  be pushed with its four private page addresses in it. **Not pushed, not committed.** The full suite on
+  be pushed with its four private page addresses in it. **Not pushed, not committed.** *(Answered and done later the same day: the block below.)* The full suite on
   the tree with today's changes: 1,628 passed, 74 skipped, 1 expected failure (22 tests more than the
   1,606 of the join).
 - **Owed, cheapest first** (the reviewer's list, its part 5, with ours): the short-wave test of the arrow
@@ -211,6 +211,56 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   wave, meeting a row end; the mechanism for one over the distance squared; the starting energy of the
   sheet); the reviewer's sources opened by us (rule 1: none of them is yet). Rule 22 is met for 25 and
   26 December by this review only in part: it is a different family's read, not our own fresh reader's.
+
+**Later the same day: her answer, and the published neighbors read.**
+
+- **Her words** (notebook, 27 December, later): read the nearest published and lean on their definitions and
+  work where possible, "and come back to our own ideas afterward"; commit and push; the confirmation process is
+  "probably too conservative" and can be changed later, "often I just want to test things when they seem to
+  align well enough".
+- **Read, in the bodies of the papers, each paper's arithmetic redone first** (rule 2). The summary, with what
+  to lean on for each of her objects and where ours departs, is
+  `docs/reading/notes/2026-12-27_leaning_on_the_neighbors.md`; four notes and four looks stand behind it
+  (`sandbox/LOG.md`). In short:
+  - *Light on a grid.* Our rule on cube edges is the published node, now also by its printed dispersion
+    relation (Trenkić 1995, eq. 7.22; a test pins it). This morning's stall is the ordinary cutoff of such
+    rules, 2.6 to 2.9 links, in all three directions on the box web (6.466, 6.702, 7.008 cube edges); it sits
+    near 7 cube edges because box links are long. A wave of three box steps is 2.83 links; published practice
+    asks five to ten. At 4 root 3 the published node carries a packet forward at 96 to 100 %. No published rule
+    read steps along box diagonals.
+  - *Versions.* The published rule for which arrows add is hers (Field, eqs. 2.3 and 2.8). Its light does not
+    turn its arrow in flight, and its versions are ways through space at the source's one rate. Under it,
+    T115's crowd summed over a detector's time gives tight stripes, the same at every distance: light question
+    1 of this morning answers no in published terms too (exact for our stand-in; ours as physics).
+  - *Whole worlds as versions.* Published with a force between nearby worlds (Hall, Deckert and Wiseman);
+    without the force the counting gives no pattern (exact, eleven worlds).
+  - *The two shares of gravity.* Puthoff's one number K gives both, and the sun's measured bending; what
+    falls as one over the distance is a steady field (half the logarithm of K), which is how T113's still
+    field falls. It has no entry for a spinning mass's drag or for two kinds of wave (measurement; his own
+    words). Nobody read derives the pull from the medium.
+  - *Time and rules.* "A clock needs something that sets a scale" is published, about an epoch, not a place;
+    "every start comes round again" needs finitely many states, no chance and nothing lost ('t Hooft).
+- **Working choice from today (ours; *inferred* from her words; `HYPOTHESIS.md` not changed):** published
+  first. For light, the published node on cube edges; our rule on the face, long-diagonal and box webs, the
+  winding, the ropes as a cause and the daughters as versions are set aside to come back to, not withdrawn.
+- **The three questions of this morning, closed:** (1) by the line above; (2) the 28 are not queued for her;
+  they stay marked as proposals; (3) pushed on her "commit and push the work", the handoff as it stands (one
+  of its four addresses was already public; the pages open only for her).
+- **Corrected today by the reading:** the swinging-ropes note (Puthoff does name gravitational radiation,
+  once); the time-from-matter note (a rate of phase, disputed as a swing); the self-running note ('t Hooft
+  "rebuilt" said too much; Boddy and others with finitely many states); the response (a name, an emphasis);
+  O189 and `TOY.md` (the cutoff in links); a source for one "to verify" in `HYPOTHESIS.md`; 20 entries in
+  `REFERENCES.bib`.
+- **Next on the published base, cheapest first (proposals; none registered):** a packet launched at 4 root 3
+  on the cube web; two openings on the cube web at short waves read with Field's time-summed formula; Puthoff's
+  rods and ticks laid on the web from T113's solved field; whether Mendoza and Muñoz's face-diagonal update
+  is our face-web table; a search for the exact relation between the cube rule and the two handed rules
+  before anything is said of it. The owed list above stands.
+- **Not reached:** Feynman's Lectures; Johns 1987; Vanneste 2001; Lan and others; Page and Wootters and
+  Penrose in their own text. The rest of the review's 2.10 sources are unopened.
+- **The confirmation rules:** her words are in `docs/RULES_REVIEW.md` for the next review. Until then: test
+  what lines up, keep the labels, do not queue lists for her to confirm.
+- The full suite on the tree as pushed: 1,629 passed, 74 skipped, 1 expected failure (one test more than this morning: the cube-web tick against the printed dispersion relation).
 
 ## 26 December
 

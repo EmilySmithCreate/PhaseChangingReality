@@ -19,3 +19,18 @@ without this review, by the owner's list of 11 October 2026: rules 1, 2, 4, 5, 1
 | Every result in every tracker | Nothing | Seven to nine files a reading; the copies drift (three disagreements found on 11 October) | One fact, one home (rule 17) |
 
 Next review: the first working day of November 2026. Rules 16 to 18 are new and are reviewed then with the rest.
+
+## 27 December 2026 (UTC): a word of hers on confirming, for the next review (not a review)
+
+Hers, chat, the same day (the notebook has it in full): "We can make updates to my hypothesis confirmation
+process later. It is probably too conservative I have to confirm everything, often I just want to test things
+when they seem to align well enough and I think that is what we've been doing."
+
+Not acted on as a change of rule; she said later. For the review, what it bears on: rule 9 (`HYPOTHESIS.md`
+changes only for a decision of hers), rule 20 (her answers read back as one set), rule 4's "*inferred* until she
+confirms", and the habit of queuing lists for her to confirm (the 28 of the handoff of 26 December). What the
+outside review of the same day found cuts the other way and belongs beside it: the trouble was not too much
+asking, it was summaries of ours that wrote her tentative words as decisions. A candidate for the review to
+weigh (ours): test freely and label honestly ("tested, a candidate, not her decision"), and ask her only when
+something is to be written as hers. Until the review, working practice from today: do not queue lists for her
+to confirm; test what lines up; keep the labels.

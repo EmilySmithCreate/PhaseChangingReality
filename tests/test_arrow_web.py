@@ -303,3 +303,30 @@ def test_read_screens_reads_a_planted_standard_pattern():
         assert row["v_sine"] == pytest.approx(0.0, abs=1e-6)
         assert row["best_length_over_lam"] == pytest.approx(1.0, abs=0.002)
         assert row["both_less_sum"] < 1e-12
+
+
+def test_cube_web_beats_are_the_published_dispersion_relation():
+    """Rule 2, added 27 December 2026 (later, after the neighbors were read): on the cube web the tick's beats
+    are those of the printed dispersion relation of the symmetrical condensed node, Trenkic's thesis (Nottingham
+    1995), eq. (7.22): 4 cos^2(beat) = cos X cos Y + cos Y cos Z + cos Z cos X + 1. Eight of the twelve beats
+    obey it; the other four are 0 or pi (still, or flipping every tick). Along a cube edge a packet goes at half
+    a link a tick at every wave length (his eq. 7.28); along a cube's long diagonal the relation's low branch
+    turns over at X = pi/2, a wave of 4 / root 3 = 2.309 cube edges (read from 7.22 by us)."""
+    H, _ = aw.steps("cube")
+    S, _, _ = aw.node(H)
+    rng = np.random.default_rng(20261227)
+    for _ in range(50):
+        K = rng.uniform(-np.pi, np.pi, 3)
+        w, _ = aw._modes(H, S, K)
+        c = np.cos(K)
+        miss = np.abs(4.0 * np.cos(w) ** 2 - (c[0] * c[1] + c[1] * c[2] + c[2] * c[0] + 1.0))
+        order = np.argsort(miss)
+        assert miss[order[:8]].max() < 1e-9
+        assert np.allclose(np.abs(np.cos(w[order[8:]])), 1.0, atol=1e-9)
+    x = np.array([1.0, 0.0, 0.0])
+    for lam in (32.0, 8.0, 4.0 * np.sqrt(3.0)):
+        assert abs(aw.followed_group_speed(H, S, (2 * np.pi / lam) * x) - 0.5) < 1e-6
+    xyz = np.ones(3) / np.sqrt(3.0)
+    assert aw.followed_group_speed(H, S, (2 * np.pi / 2.40) * xyz) > 0
+    assert aw.followed_group_speed(H, S, (2 * np.pi / 2.25) * xyz) < 0
+    assert aw.followed_group_speed(H, S, (2 * np.pi / (4.0 * np.sqrt(3.0))) * xyz) > 0.45

@@ -8749,3 +8749,56 @@ the copy the reviewer read; each is taken up in the response):
 her quoted words. Where a headline of ours said more than she did, it is reworded and marked there. None
 of the handoff's 28 decisions is in `HYPOTHESIS.md`, and none goes in until put to her in its exact words;
 the sort is in `STATE.md` and the response.
+
+## 27 December 2026 (UTC), later: "lean on their definitions and work where possible" (hers, chat)
+
+Her message, after the summary of the outside review and its three questions to her (clear typing slips
+corrected, wording kept):
+
+> Please read the nearest published, incorporating their approach, math, models, and analogies where
+> possible. If they do not align with what we are seeing, explain where. I would like to lean on their
+> definitions and work where possible and come back to our own ideas afterward. Please check/incorporate
+> the feedback provided and commit and push the work and give me a PR link. We can make updates to my
+> hypothesis confirmation process later. It is probably too conservative I have to confirm everything,
+> often I just want to test things when they seem to align well enough and I think that is what we've been
+> doing.
+
+**Read back as one set (ours).**
+
+- *The nearest published, read.* Done the same day, in the bodies of the papers and with each paper's
+  arithmetic redone before leaning on it: four notes and four looks, and one summary,
+  `docs/reading/notes/2026-12-27_leaning_on_the_neighbors.md`. What checks out, what does not, and the nearest
+  published thing for each of her objects are in its table.
+- *"Lean on their definitions ... and come back to our own ideas afterward."* Taken as the working choice
+  from today, marked *inferred*: for light, the published node on cube edges first (our cube-web rule is that
+  node, now checked against its printed dispersion relation); for the two shares of gravity, Puthoff's one
+  number K; for versions, the published rule for which arrows add; for clocks, the time-clock relation; for
+  "the rules never change", 't Hooft's three conditions. Our rule on the face, long-diagonal and box webs,
+  the three-step winding, the swinging ropes as a cause and the daughters as versions are set aside to come
+  back to, not withdrawn. Nothing is moved into or out of `HYPOTHESIS.md` or `WITHDRAWN.md` by this.
+- *The three questions put to her this morning.* (1) Keep, reword or drop the candidate arrow rule on her
+  lane: answered as far as her words go by the line above (published first, ours afterward); she did not
+  say "drop". And the question was put on a wrong emphasis: the stall is the ordinary cutoff of such rules
+  (2.6 to 2.9 links), in all three directions on the box web, and sits near 7 cube edges because box links
+  are long; the winding's axis is only where it comes first. (2) The 28 put to her one at a time: no. She
+  would sooner test what lines up than confirm each. They stay marked as proposals and out of
+  `HYPOTHESIS.md`. (3) Whether the handoff of 26 December may be pushed with its four page addresses: she
+  said "commit and push the work" in reply to the message that asked it. Pushed as it stands, on that word.
+  The pages themselves open only for her; one of the four addresses was already in the public repository.
+  If she wants the addresses out, they come out of the file at a word, though not out of the history.
+- *The confirmation process.* Not changed today; she said later. Her words are in `docs/RULES_REVIEW.md` for
+  the next review, with the outside review's finding beside them (summaries of ours wrote her tentative
+  words as decisions). Working practice from today: test what lines up, label it honestly, do not queue
+  lists for her to confirm.
+
+**What the reading changed in what we said this morning (ours).** "It stalls at her shortest wave along the
+winding's own axis" was exact and badly aimed. Exact, from the look: on the box web the packet stops at
+6.466, 6.702 and 7.008 cube edges along a cube edge, a face diagonal and the long diagonal. A wave of three
+box steps is 2.83 links long; the engineers who use the published node ask for five to ten links a wave. So
+the lesson in published terms is that a wave of three steps is below what any rule of this kind carries as a
+packet, whatever the web (*theory's structure*).
+
+**Under the published rule, light question 1 has an answer (exact for our stand-in; ours as physics).** A
+crowd of tight versions, summed over the time a detector takes, gives tight stripes that are the same at
+every distance, each version interfering with itself alone. It is short-wave light. T115's "depends on
+distance" was one frozen instant of it.

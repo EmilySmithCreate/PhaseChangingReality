@@ -647,7 +647,10 @@ earlier line of this page disagree, these are later.*
   times, not many universes side by side; each version carries an arrow (the published amplitude, put
   in); the arrows of versions not yet told apart are added, and once something has told two groups
   apart the groups are counted. Ours: this is the published rule for when arrows add and when odds add
-  (general knowledge, to verify); 10^1000 is the published proposal's number of repeats that gives the
+  (general knowledge, to verify; *sourced 27 December 2026 (UTC): Field, arXiv quant-ph/0503026, eqs.
+  (2.3) and (2.8), read in the body, who credits Feynman's Lectures, volume III, not yet opened by us. In
+  the published rule light's arrow does not turn in flight and the versions are the ways through space at
+  the source's one rate: `docs/reading/notes/2026-12-27_leaning_on_the_neighbors.md`*); 10^1000 is the published proposal's number of repeats that gives the
   odds to a hundred decimal places, and the story uses it there (hers, 25 December (UTC): *"this is what
   I meant"*).
 - **Each kind of start comes round again without end** (hers, the same message: *"yes I want it to have

@@ -52,6 +52,10 @@ unverified by any physicist. Outside work is a target, not a confirmation (rule 
 - It works through "the gravitational redshift, the bending of light and the advance of the perihelion of
   Mercury" and compares each with the usual result.
 - The words "gravitational wave" and "gravitational radiation" do not occur in it (searched).
+  *Corrected 27 December 2026 (UTC), after the paper was read whole: "gravitational radiation" does occur,
+  once, in his section VI, split across a line break of the PDF, which is why the search missed it. He
+  says there that gravitational radiation and frame dragging "were not addressed". The reading is in
+  `2026-12-27_neighbors_emergent_light_and_effective_gravity.md`.*
 - It names its line: "Introduced by Wilson [2] and developed further by Dicke [3]". Wilson 1921 and Dicke
   1957 themselves: not opened.
 

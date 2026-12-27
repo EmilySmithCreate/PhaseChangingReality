@@ -90,6 +90,15 @@ with her particles, which are curl closed into a loop.
   nothing has mass is a physical scale, which is narrower than time ending (Rugh and Zinkernagel; the
   reviewer's source, not opened by us, to verify).]*
 - That a particle's mass sets a rate of ticking: **FOUND** (Lan and others; summary only).
+  *Narrowed 27 December 2026 (UTC), after the neighbors were read
+  (`2026-12-27_neighbors_time_and_computing_universe.md`): what is published and undisputed is the rate
+  of the particle's phase. That anything swings at that rate is disputed in print (Peil and Ekstrom,
+  arXiv:1402.6621, read whole; Wolf and others, arXiv:1012.1194, abstract and conclusion). Lan and others
+  is still unread (paywalled). The undisputed built case is a carrier going round a nanotube (Dolce and
+  Perali, arXiv:1403.7037). And for the first line above: the built clock's hand is a photon and its
+  works are quartz (Moreva and others, read whole); what is lost without mass is the scale of time, an
+  order of events may remain, and it concerns an epoch, not an empty place (Rugh and Zinkernagel,
+  Observation 4 and footnote 14).*
 - That the vibration of matter along the links of a web is the clock, and that a clock runs slow near a
   mass because the links there are shorter: **not searched as such**. The neighboring search of the same
   evening (`2026-12-24_prior_work_swinging_ropes.md`) is the nearest and its verdict is UNCLEAR.

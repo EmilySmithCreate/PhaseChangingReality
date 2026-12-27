@@ -126,7 +126,14 @@ Two conclusions of ours are withdrawn in the form we wrote them: that T113 shows
 - *2.11, nearer published models.* Eight neighbors named (path amplitudes in optics; many interacting
   worlds; string-net light; lattice-Boltzmann electromagnetism on related velocity sets; a cellular
   automaton for Maxwell's waves; and three others). Good news by the owner's lights. None read by us
-  yet; owed as reading notes on the template (rule 15).
+  yet; owed as reading notes on the template (rule 15). *Later the same day, at the owner's word: read,
+  in the body, with each paper's arithmetic redone before leaning on it. The summary is
+  `docs/reading/notes/2026-12-27_leaning_on_the_neighbors.md`; four notes and four looks stand behind
+  it. The review's table holds up as a description of what each supplies. What the reading adds to its
+  section 1.1: the stall is the ordinary cutoff of such rules (2.6 to 2.9 links, in all three directions
+  on the box web), not a property of the winding's axis; the published node on cube edges, which is our
+  cube-web rule to rounding in its printed dispersion relation, carries a packet forward at 4 root 3.
+  Not reached: Feynman's Lectures, Johns 1987, Vanneste 2001, Lan and others.*
 - *2.12, close numbers.* Accepted: its eight are all still exploratory. A ninth is ours from today,
   7.008 against 6.928.
 - *2.13, the earlier reviews.* It finds the line the last response could not: `STATE.md`'s "a smooth
@@ -152,6 +159,14 @@ Two conclusions of ours are withdrawn in the form we wrote them: that T113 shows
    not say this.
 4. *What it could not see.* The owner's comment threads and the chat of 21 December; the scratch scripts
    of the chat-side looks; which code ran in the cloud.
+5. *A name (2.10), found later the same day.* "Purdy and collaborators" on atom-interferometer clocks:
+   the paper that says what the review reports is Peil and Ekstrom, arXiv:1402.6621 (read whole); we
+   found no paper of Purdy's on it. The content is right.
+6. *An emphasis (1.1 and its part 4), found later the same day.* "The wave traveling along the proposed
+   corkscrew axis slows to a stop" is exact, and we repeated it as a fact about that axis. The rule also
+   stops along a cube edge (6.466) and a face diagonal (6.702), a little under 4 root 3; the long
+   diagonal is only where it comes first. The cause is the length of the box links. Ours as much as the
+   review's: our own summary of this morning said "along the winding's own axis".
 
 ## 5. Owed after this
 
@@ -164,3 +179,9 @@ its eight neighbors read by us; four unanswered questions of hers; and, before a
 `HYPOTHESIS.md`, the 28 put to her one at a time.
 
 The full suite after today's changes: 1,628 passed, 74 skipped, 1 expected failure.
+
+*Later the same day: "the reviewer's sources and its eight neighbors read by us" is done for the eight
+neighbors (above, 2.11) and for Puthoff, Will's sections 4.1 and 4.4, Lloyd and 't Hooft among the
+sources of its 2.10; the rest of 2.10's sources are still unopened. The owner's word on the 28: she
+would sooner test what lines up than confirm each (notebook, 27 December); they stay out of
+`HYPOTHESIS.md` and are not queued for her.*

@@ -56,7 +56,11 @@ to verify; **[ours]** our inference. Nothing here was read in a paper's own text
   proposal that the universe is computed step by step on a grid of cells. **[ours]** Nearest to her step
   10's computer; his grid is the whole of space, hers is the inner layer of a black hole.
 - **'t Hooft, "The Cellular Automaton Interpretation of Quantum Mechanics"** (arXiv:1405.1548, 2014).
-  **[abstract]** Quantum mechanics rebuilt on a system with one definite state at every cell. **[general]**
+  **[abstract]** Quantum mechanics rebuilt on a system with one definite state at every cell. *(27 December
+  2026 (UTC), after sections 2, 5, 7 and 10 were read: "rebuilt" says too much. It is a proposal, shown
+  for small models; no such basis is given for the known particles. His condition for every state to
+  return is finitely many states and a rule that is a permutation, his 2.2.2. The reading:
+  `2026-12-27_neighbors_time_and_computing_universe.md`.)* **[general]**
   A machine with one definite value at every point cannot give the measured quantum results unless the
   choices of the experimenters are themselves fixed in advance, the road he takes. **[ours]** Her "reality
   is the set, with the amplitudes of the versions" does not need that road.
@@ -72,7 +76,9 @@ to verify; **[ours]** our inference. Nothing here was read in a paper's own text
 - **Boddy, Carroll and Pollack, "De Sitter Space Without Dynamical Quantum Fluctuations"** (arXiv:1405.0298,
   2014; a companion, arXiv:1505.02780). **[abstract]** An empty universe in its settled state has no
   fluctuations that happen in time, which they call an escape from the problem of observers falling
-  together by chance; the abstract says the case of finitely many states differs. **[ours]** So it supports
+  together by chance; the abstract says the case of finitely many states differs. *(27 December 2026
+  (UTC), two passages of the body read: with finitely many states the fluctuations do return, so "only
+  so many ways" works against this escape, not for it.)* **[ours]** So it supports
   her "observers evolve, they do not spontaneously appear" only in some cases, and the story says "at
   least in some cases".
 - **Already in the story and the record:** Hofstadter's strange loop; Lloyd 2000 on a black hole as a
