@@ -8802,3 +8802,19 @@ packet, whatever the web (*theory's structure*).
 crowd of tight versions, summed over the time a detector takes, gives tight stripes that are the same at
 every distance, each version interfering with itself alone. It is short-wave light. T115's "depends on
 distance" was one frozen instant of it.
+
+## 27 December 2026 (UTC), later still: her question about the pages (hers, chat)
+
+> any updates to the a phase changing reality story or working versions artifacts
+
+**Answered (rule 21).** None had been made; all three pages were behind the repository. Done the same day,
+and recorded in `STATE.md` (27 December, the block's last three lines): the programme page brought up to
+the repository directly, in results and in statements of ours only; ten suggestions laid in the story
+version, hers to accept or reject; one section added to the outstanding-inconsistencies page. No step of
+her claim and no decision of hers was changed on any page.
+
+**What the pages showed that this repository did not have.** The outstanding-inconsistencies page holds a
+list "Settled on December 26", with "Always matter is locked in", written by the chat session that took
+her answers. So the outside review's "no words of hers in the record" for some of the 28 is true of this
+repository and not of her record as a whole. Those answers are still not here in her own words; the next
+session that tests one of them should copy her words in first.

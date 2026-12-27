@@ -261,6 +261,31 @@ the speed of a change in the lengths; (5) a reader for paper 1.
 - **The confirmation rules:** her words are in `docs/RULES_REVIEW.md` for the next review. Until then: test
   what lines up, keep the labels, do not queue lists for her to confirm.
 - The full suite on the tree as pushed: 1,629 passed, 74 skipped, 1 expected failure (one test more than this morning: the cube-web tick against the printed dispersion relation).
+- **Her pages, brought up to the repository** (her question the same day, "any updates to the a phase
+  changing reality story or working versions artifacts"; none had been touched until then).
+  *The programme page* (private to her), changed directly, results and statements of ours only: T113's
+  narrowed reading, T115, T116 and the wall's 0.4 to 2.8 %; a block "Light on the web"; item 22 of "not
+  lining up" amended (one published number gives both shares for a still round mass, no entry for a
+  spinning mass's drag or two kinds of wave) and items 37 to 39 added (a wave of three box steps is below a
+  grid rule's cutoff; where light's arrow turns; whole worlds need a push); the published sources under
+  pieces 8, 9, 10; the cube-edge rule as the published node; the working choice. No step of the claim and
+  no decision of hers changed. *The story version*: ten suggestions laid, all hers to accept or reject (the
+  two-path test ran and our stand-in failed; the web carries a long wave it is given; where light's arrow
+  turns in the published telling; what is published about clocks; unchanging rules alone do not guarantee
+  a return; 't Hooft's proposal as a proposal; three new rows of published relatives). *The outstanding
+  inconsistencies page*: one section added at its end.
+- **Found on the pages, and it bears on the 28:** the outstanding-inconsistencies page carries a list
+  "Settled on December 26" and "Always matter is locked in" as a chat session's record of her answers. The
+  outside reviewer could not see that page, so "no words of hers in the record" for decisions such as 6 is
+  a statement about this repository only. Both pages state as settled: every daughter is matter (the
+  programme page's step 1 still has the twins beside it); a store one-sided; energy of every kind as a
+  source of the collapse; thirds always cancel curl; the fixed burp and two thresholds; and the story has
+  "which is why a neutrino spins" against her quoted "No spin in the neutrino". None was changed on either
+  page. Not queued for her; listed here so the next time one of them is tested, its wording is checked
+  against her words first.
+- **Still on the programme page against her rule for it** (no dated log): entries headed by date in steps
+  2, 3, 5 and 6, piece 7, "owed by the owner" and the gravity block. Left; a rewrite of those steps is a
+  rewrite of her claim's wording and is hers to ask for.
 
 ## 26 December
 
