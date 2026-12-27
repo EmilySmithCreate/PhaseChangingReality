@@ -47,7 +47,7 @@ toward the doughnut and the tapering finishes there, the funnel feeding the doug
 hands at each; the top half of the doughnut holds a majority of one hand and the bottom half of the other, not
 purity, the hands arranged in rows; the two curled slabs of the earlier wording are these two halves, and the
 twin daughters come one from each (decided 6 November, night; the simple form adopted as feasible, her rows kept
-as what the toy is expected to show inside it).
+as what the toy is expected to show inside it). *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)*
 
 The rod is not a thing at the centre of the slab; it is the hole's axis. The centre of the black hole is the set
 of Klein stores sitting together on the doughnut's inner rim, where the spiralling dark matter can no longer move,
@@ -107,18 +107,20 @@ The burp's seed straddles the edge of the loose remnant with a foot on each side
 remnant; the outside foot grows outward through the doughnut and becomes the daughter: one daughter is one foot,
 a new three-dimensional spacetime born in the space the stores enclose. The first pair made across the boundary
 sets the outside foot's kind, and every pair after follows it; the inside foot carries the opposite kind, the one
-the previous burp's outside foot carried, so successive burps alternate. Then a gap, then another burp when enough
+the previous burp's outside foot carried, so successive burps alternate. *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)* Then a gap, then another burp when enough
 curl has built up again; they keep opening as each new two-dimensional space encloses a new centre to open a
 spacetime into.
 
 Each burp makes twin daughters, one from each hand, alike except that one has a small surplus of matter and the
 other the matching surplus of antimatter; each gets half the curl energy, and the black hole stays neutral. The
-release is fast, a far bigger explosion than any bomb.
+release is fast, a far bigger explosion than any bomb. *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)*
 
 The matter we are made of is that small excess: (red − blue) / (red + blue + all stored energy), about one part
 in a billion of the squares in the daughter, the stores' barrier energy counted in. Matter to antimatter is one
 to one by rule; the surplus is the stores' inside layer turned to curl, a count of stores against pairs, and
-there are other factors at play. Every daughter calls her own surplus matter.
+there are other factors at play. Every daughter calls her own surplus matter. *(26 December 2026, hers: every
+daughter is matter outright, made without antimatter where space opens from hot nothing; the one-to-one rule is
+set aside there and nowhere else. Below.)*
 
 While the light has nowhere to go it is pressed back into matter, and matter is curved space: tiny loops that
 are only a relationship, no points, metastable, which build quarks and then protons; once there is room, the
@@ -127,7 +129,8 @@ light leaves instead.
 A particle is a closed loop of twisted diagonals: matter twist in signed thirds on the box diagonals, dark
 twist in signed halves on the face diagonals, the sign the colour of the diagonal. What is whole is the loop's
 net twist, a whole number of thirds summed round the loop; charge needs two sides and is carried only on
-thirds. The loop's coil is a shape, not a charge. Mass has parts (twist, spin, charge, loop) in their own units, and how
+thirds. The loop's coil is a shape, not a charge. *(26 December 2026, hers: the coil is mass, in whole numbers,
+and multiplies the curl left over; this replaces "a shape, not a mass" of 29 October. Below.)* Mass has parts (twist, spin, charge, loop) in their own units, and how
 they combine is open; the count of looped box diagonals, twisted or not, is one part, not the whole, and a face
 diagonal's mass per length is a separate quantity, hers to set (*brought up on 11 November 2026 at her word, "I
 thought we'd agreed mass is more complex than a count of loops", from her decisions of 29 October, Update 148,
@@ -139,12 +142,13 @@ diagonals, charged and spinning. The unit: the loop of three thirds of one colou
 electron, 0.511 MeV, charge −1, spin one half.
 
 Matter and antimatter are the two colours of twist. A daughter keeps the twists whose partners are in her
-twin, so each has a surplus; a black and a white twist that meet cancel into two photons.
+twin, so each has a surplus; a black and a white twist that meet cancel into two photons. *(The first clause
+is replaced, 26 December 2026, hers: there is no twin. The second stands.)*
 
 ### 4. The release leaves one way, and X re-forms.
 
 The release goes into the twin daughters, one from each curled direction; nothing passes from open space back
-into X. The slab re-forms and goes on accepting energy, so the black hole is a converter, not a store.
+into X. *(26 December 2026, hers: into one daughter, always matter; the rest of this step stands.)* The slab re-forms and goes on accepting energy, so the black hole is a converter, not a store.
 
 ### 5. What did not convert is the scrap.
 
@@ -657,7 +661,8 @@ earlier line of this page disagree, these are later.*
   this. maybe there are only so many dimensions of the klein bottle and ways the seed can open."*).
   Status: put in. Ours, exact by hand: with only so many kinds and a chain without end, at least one
   kind recurs without end; that ours does is helped by her rules (the rules never change; each burp makes
-  twins, one of each surplus) and is otherwise taken, not shown. **Her reason, 25 December (UTC):** *"if
+  twins, one of each surplus: *since 26 December every daughter is matter and starts with the same amount, which
+  serves the same end*) and is otherwise taken, not shown. **Her reason, 25 December (UTC):** *"if
   it is an infinite loop and nothing prevents repeats then every possible arrangement happens infinite
   times."* Ours: it holds with one condition said out loud, that each possible start keeps a chance that
   does not shrink from birth to birth; her "the rules never change" is that condition. *(Corrected 27
@@ -730,6 +735,114 @@ earlier line of this page disagree, these are later.*
 - *Ours, not hers, and asked of her once (notebook, 22 December):* the working model drafted from these
   decisions puts one number on each point of one color's face-diagonal web, travelling as a wave. That is the
   point field of `WITHDRAWN.md`, section 5, in a new place; she answered on 23 December ("I never understood this anyway"): set aside, above.
+
+### Her decisions of 25 and 26 December 2026 (hers; carried from her working page "Story version: outstanding inconsistencies" and from `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md`; brought in 27 December 2026 at her word; **marked at the lines of steps 1, 3 and 4 and of the definitions that they replace, not yet rewritten into them**)
+
+*Why here, and how to read it. Her word of 27 December 2026 (notebook): "please fix the inconsistencies and change
+the descriptions from my wording to make it work better." Her pages told one claim (every daughter is matter) and
+this file another (twin daughters). Her working page lists what was "Settled on December 26"; the outside review of
+27 December could not see that page and found, rightly for this repository, that many of these had no words of hers
+here. So: words in quotation marks are hers, from her comment threads and chat as the handoff carries them (clear
+typing slips corrected); "page" means the line stands on her working page as settled; everything else is our
+wording, which she has asked for. What she said as a guess is marked as a guess. Nothing here is registered or
+measured. Where these and an earlier line of this file disagree, these are later.*
+
+**The burp and the daughters**
+
+- **Every daughter is matter** (page: "The daughter is always matter. The alternating sisters and the antimatter
+  twin are gone"; "Always matter is locked in"). The feed into the black hole is matter, so what a burp releases
+  is matter. This replaces the twin daughters, the alternating surplus and "the black hole stays neutral" in
+  steps 1, 3 and 4, in the decisions of 5 and 6 November and in the definitions; they are now in `WITHDRAWN.md`.
+  What comes in two opposite kinds is otherwise unchanged: point color, curl and anti-curl on the squares, twist
+  handedness, matter and antimatter as the two colors of twist, the two curled slabs of X.
+- **How matter appears without antimatter** (page, as her answer). A matter point opens only the curl side of a
+  new piece of space; the antimatter side opens as empty space. This happens only where space opens from hot
+  nothing, in a newborn daughter, and it keeps doubling until a threshold stops it; space today opens from cold
+  nothing. Uncurl is stored as twist, and heat forces the twist into the curl. *What it must face, a measurement:*
+  matter is only ever seen being made together with antimatter, and the count of matter has never been seen to
+  change (the working page gives the sources; not opened by us, to verify). The nearest published thing is the
+  standard theory's one process that changes the count, which has never been observed (the same page; to
+  verify). *Ours, hers to say:* of her two rules of 20 November, the zero-total rule (curl and uncurl) still
+  holds in a hot opening, and only the one-to-one rule (curl and anti-curl) is set aside there. *Owed:* why heat
+  makes the difference; what sets the threshold; how a gap in the wiring becomes twist in a loop (a chat-side
+  look of 26 December, not in this repository, found a slip along a line made of uncurl alone; our "twice the
+  distance" failed).
+- **Light makes curl and anti-curl together** (page; her correction of "the leftover row's light makes curl only").
+- **A burp releases a fixed amount** ("Yes I think so"; "it releases the same amount because of the barrier
+  energy size"). Two thresholds: the limit, the most a store can hold, sets a burp off; the barrier, lower, is
+  what a store must hold for a zipper to open it. Energy keeps moving inward; the next burp starts at the edge of
+  the last loose band and works outward. The steepness of the fill and the length of the seam are the same in
+  every black hole, so every daughter starts with the same amount; a well-fed black hole makes more daughters,
+  and a star-sized one burps too, in time (page). Nothing in the toy has yet shown a burp that stops.
+- **Three kinds of new point** (page). A matter point, from curl, opens a box of matter with no antimatter. An
+  energy point, from the stores' bond energy, opens a balanced box, which cancels into light. A plain pair opens
+  flat empty space and makes nothing. About one matter point to a billion of the others.
+- **Balanced boxes cannot cancel at first** ("balanced loops can't cancel, so they crowd space just as matter
+  does. I think yes they can't cancel so they keep making new points until the matter can form stably and
+  canceling into light."; "Yes when there is room for light they do"). So light first forms at the second stop.
+  *Owed:* why matter stops about thirty rounds before the balanced boxes do.
+- **The fabric of X** ("Think tessellating pairs of strips lots of versions, basically every area like this is
+  the same in the multiverse. May as well be the same. Every one same twist curl segment count, so small pressed
+  so tiny, to a single point."). X's flip sits the long way round ("The first").
+- **Who pays for a universe** (she quoted this line of ours with "Yes push them"): X snaps at black-hole size,
+  the daughter does the growing, and gravity pays.
+
+**Stores**
+
+- "A fixed limit where store snaps."
+- A stack of strips does not share one curl; it coils into more than one. An electron's thirds do stack in one
+  curl ("Does the whole stack share a curl? I don't think so, it can coil right that is more than one. For an
+  electron, yes it stacks in one curl").
+- *Her guess, not a decision:* under the squeeze a strip's half twist switches direction, so a store can carry
+  more ("it could be that ... when compressed it can carry more energy if it switches the twist direction").
+- Thirds always cancel curl. Only a half twist can be turned to add, in stores (page).
+- **A store is one-sided and carries no charge.** Chosen 27 December 2026, at her word, to make the pages agree;
+  the wording is ours. It follows two rules of hers: X's sheet is one-sided (20 November), and charge needs two
+  sides and rides only on thirds. Her words of 25 December for the squeezed store were "It's now 2 sided one
+  curl so one anti twist one curl in the bottle". If she means that a squeezed store has two sides, this line
+  goes back to hers.
+
+**Particles**
+
+- **Twist cancels curl, and mass is the curl left over** ("for an electron, say the 1 twist with a charge
+  cancels the curl's energy"). The neutrino has twists both ways, so its charge is zero and its curl is cancelled
+  completely, which is why it costs almost nothing to make (page).
+- **The neutrino has spin, a half.** *A measurement* (general knowledge, to verify: the spin is needed to balance
+  the decay of a neutron, and its handedness has been measured). Step 3 already says "the neutrino, whose twists
+  cancel, spins", and both pages keep that. Her words of 25 December were "In the electron maybe the spin adds
+  some back? No spin in the neutrino". Read as "no spin adding mass back in the neutrino", nothing conflicts
+  (ours, hers to say); read as "the neutrino has no spin", it is stopped by the measurement.
+- One closed loop is one bit of matter, with at least one full curl across versions. The electron's thirds share
+  one curl, and its two splits are versions; each quark has its own (page).
+- Quarks are stretches of one loop; every quark set and color is there at once, as versions, until a measurement.
+  A quark is one step on a box diagonal, and its color is that step's direction (page).
+- A gluon is a body-type particle that closes only across versions (page).
+- Spin belongs to twist, set going by light (page).
+- **The coil is mass**, in whole numbers, and multiplies the curl left over (page). This replaces "the coil is a
+  shape, not a mass" of 29 October. *Owed:* why coils come in three kinds only; the measured multipliers it has
+  to give are 207 for the muon, about 20 for the strange quark and about 590 for charm (the working page; to
+  verify).
+- Dark light corkscrews round four faces, and speed means forward progress (page). The ratio of dark matter to
+  ordinary matter is parked; nothing is to be run toward it.
+
+**Space, time and gravity**
+
+- **Gravity and the stop on new matter are two separate effects** ("I agree"). Any energy makes gravity, light
+  included (page, as her answer; her words in the same thread began as a question, "Light is affected by gravity
+  but doesn't create it right?"; in the published theory light's energy does make gravity: general knowledge, to
+  verify). Only a loop swinging the box diagonals in place stops new matter; light passes through as a wave and
+  stops nothing ("No light doesn't vibrate it travels in a wave. The vibration around the box diagonals does.").
+- **How space first opens.** "The points in the Klein's bottle start vibrating out of themselves, creating first
+  tiny high energy diagonals that have the highest frequency, which opens up a box of space"; points are added
+  "1 black and one white dot" at a time, in "separate boxes in rows".
+- **Tightened space starts fewer lines of growth, not none** ("Fewer lines is fine. They come in versions").
+  Flaws keep about the same spacing in new space as in old.
+- **Near a mass the extra delay does not change with a curl's rhythm** ("Yes no delay changes with rhythm,
+  vibration happens much slower than the space rhythm. Space rhythm is speed of light."). Her picture for it is
+  double Dutch, two ropes. *Her guess:* "Vibration is maybe due to quark spin". *Ours, unanswered:* the delay has
+  to follow total energy, since things with no quarks fall too.
+- The first vibration is the rhythm of space. Time is matter's slower vibration (page).
+- A field and a wave are both made of versions ("I am saying both fields and waves are from versions").
 
 ### Her refinements of 4 November 2026 (hers; Update 157 and its addendum; folded into steps 1, 2, 3 and 8 on 6 November; kept here with their dates)
 
@@ -870,6 +983,7 @@ earlier line of this page disagree, these are later.*
   inside foot stopping and the outside foot growing.
 - **One daughter is one foot.** The outside foot is the daughter and carries her surplus; the inside foot carries
   the opposite kind, which the previous burp's outside foot carried, so successive burps alternate the surplus.
+  *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)*
   (This keeps her clear of the measured absence of annihilation seams in the sky.)
 - **The kind rule:** the first pair made across the boundary sets the outside foot's kind, and every pair after
   follows it. *Measured as a look (6 November):* with that rule the two feet come out mirror images in 13 of 19
@@ -926,7 +1040,8 @@ earlier line of this page disagree, these are later.*
   sheet (exact, O116). In three directions no push or bath has opened a curled X into one space; with points
   compacting in whole layers the slab cycles, one daughter per curling cost (measured, T71, T74), and no graph
   mechanism for the burp has been found there (STATE, piece 5).
-- **The pair tie** (hers, Update 124): for the twin pair only, a point with exactly one of the pair's two curled
+- **The pair tie** (hers, Update 124; *moot since 26 December 2026, when the twin pair was withdrawn; kept for the
+  record of the looks*): for the twin pair only, a point with exactly one of the pair's two curled
   directions open pays one curling cost, so curling two directions costs the same as curling one; nothing is
   released when the first opens and the whole release comes with the second. Looks only. **Flagged for her:**
   Update 133 (27 October) replaced this tie by each curled direction carrying its own cost, 4(λ − 1) on each
@@ -1072,7 +1187,9 @@ earlier line of this page disagree, these are later.*
   raised by what falls in; the next X. Three layers: an outer shell inside the horizon, three-dimensional, light
   moving but not leaving; an inner shell, two-dimensional, movement stopped, one-sided dark matter oriented
   around the zero-dimensional knot; the knot. It dissolves only once its surroundings are colder. Its burps come
-  in twin daughters and the black hole stays neutral.
+  in twin daughters and the black hole stays neutral. *(The last sentence is replaced, 26 December 2026, hers:
+  each burp makes one daughter, always matter, of the same fixed amount; a well-fed black hole makes more of
+  them.)*
 - **Her fold mechanism** (hers, Update 51): concentrated energy, once there is too much of it for the space to
   hold any other way, curls a macro direction of the space itself. Measured: in the toy nothing has curled from
   energy alone; packed energy breaks flat space or heals it (T34, T57). The fold test waits on soft space's

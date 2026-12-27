@@ -8818,3 +8818,34 @@ list "Settled on December 26", with "Always matter is locked in", written by the
 her answers. So the outside review's "no words of hers in the record" for some of the 28 is true of this
 repository and not of her record as a whole. Those answers are still not here in her own words; the next
 session that tests one of them should copy her words in first.
+
+## 27 December 2026 (UTC), later still: "please fix the inconsistencies" (hers, chat)
+
+After the list of places where her pages contradicted each other or the repository (every daughter is matter
+against the twins; a store one-sided against her "2 sided"; a neutrino that spins against her "No spin in the
+neutrino"; the programme page's entries headed by date):
+
+> please fix the inconsistencies and change the descriptions from my wording to make it work better
+
+**Read back (ours).** A decision of hers on two things. First, the contradictions are to be settled, not
+listed. Second, the wording of her claim on the pages may be ours where that reads better; her words stay in
+this notebook and, quoted, in `HYPOTHESIS.md`.
+
+**How each was settled, and of what kind.**
+
+- *Every daughter is matter; the twins are gone.* Hers: her working page has "The daughter is always matter.
+  The alternating sisters and the antimatter twin are gone" under "Settled on December 26", and "Always matter
+  is locked in". Brought into `HYPOTHESIS.md`, `WITHDRAWN.md` and `CLAUDE.md` today. What it now has to face
+  is a measurement: matter is only ever seen made together with antimatter. Her answer (only where space
+  opens from hot nothing) is in the same section, as hers, open.
+- *A store has one side and no charge.* Ours, from two rules of hers. Her words of 25 December, "It's now 2
+  sided one curl so one anti twist one curl in the bottle", are kept beside it.
+- *The neutrino spins.* A measurement, so the pages keep it. Her "No spin in the neutrino" came in the same
+  breath as "In the electron maybe the spin adds some back?", so it may have meant no spin adding mass back;
+  under that reading nothing conflicts. Not asked of her; recorded.
+- *Light makes gravity.* Her recorded answer and the published theory agree; her earlier words were a
+  question.
+
+**Not done by this.** The steps of `HYPOTHESIS.md` are marked where they are replaced and not yet rewritten
+into one telling; the pages are. The decisions with no words of hers in this repository are carried on the
+authority of her working page, and say so line by line.

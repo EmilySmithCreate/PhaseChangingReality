@@ -74,6 +74,7 @@ Format: **withdrawn idea** → what replaced it (or "open / hers to propose") �
 - **λ > 1 caused by the network's negative curvature** (U89) → killed (T78, T79).
 - **The sorter of matter from antimatter is electromagnetism** (U104) → a handed charge; then the spin sorting a dipole's direction, each twin neutral — U123.
 - **The parent keeps the antimatter surplus; "all daughters of one mother share a direction"** → each burp makes twins, one of each kind; the black hole stays neutral — U120, U121.
+- **The twin daughters (one with a matter surplus, one with the matching antimatter surplus; the black hole stays neutral), the alternating surplus of successive burps, and "one daughter is one foot" as the carrier of a kind** (U120, U121; 5 and 6 November) → every daughter is matter, because the feed is matter; matter appears without antimatter only where space opens from hot nothing — hers, 26 December 2026 (her working page, "Always matter is locked in"; `HYPOTHESIS.md`, "Her decisions of 25 and 26 December 2026"). The straddling seed with its two feet, as what the toy shows where an escape starts, is a measured look and is not withdrawn.
 - **Dark matter kept dark by a different wavelength or by repulsion** → by charge coupling; "repulsion" was a slip — U33.
 
 ## 4. Particles (twist, curl, spin, charge, mass)
@@ -90,7 +91,7 @@ Format: **withdrawn idea** → what replaced it (or "open / hers to propose") �
 - **Charge = −(signed thirds)/3; "a full twist is neutral"; the electron's −1 as a bound photon half-curl** (U97, U100, U104) → charge = net signed thirds (U101) → spin angle = ½ × net twist, spin a function of charge → **killed** by the neutron, the charged pion and the photon (O166) → charge = twist + photons held → **charge is twist carried by spin; spins cancel while twists add** (U145) → narrowed: a charge needs two sides and is applied on thirds only — sheet.
 - **"Anything free carries a whole number of twists"** → for matter strands only — U102.
 - **Charge as the linking number (twist + writhe)** → charge is the net twist; writhe is a shape — U148.
-- **Mass = |twist| + |fold|; the proton needing 1,835 units of fold** (U135, U139) → mass counts looped diagonals, the coil is a shape — U140; **mass as one additive unit** → killed; mass has parts in separate units; Koide's form adopted as the first member — U148.
+- **Mass = |twist| + |fold|; the proton needing 1,835 units of fold** (U135, U139) → mass counts looped diagonals, the coil is a shape — U140 (*"the coil is a shape, not a mass" itself withdrawn 26 December 2026, hers: the coil is mass, in whole numbers, and multiplies the curl left over*); **mass as one additive unit** → killed; mass has parts in separate units; Koide's form adopted as the first member — U148.
 - **"One curl is three diagonals" (E = mc² in counts)** → does not account properly — U146.
 - **The pyramid as a candidate particle, 0.68 MeV** → miscounted; never a candidate — U145, sheet.
 - **"Fold must be whole" as the stability rule** → killed (48 five-loops with whole fold) — U144, sheet.

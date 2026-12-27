@@ -11,6 +11,10 @@ names its kind; only a measurement can stop an idea. The status page carries the
 
 1. **Twins against one foot** (inside the claim). Step 3 says one daughter is one foot and successive burps
    alternate, and also that each burp makes twin daughters at once, one from each half of the doughnut.
+   *Closed 27 December 2026: both are withdrawn. Every daughter is matter (hers, 26 December;
+   `HYPOTHESIS.md`, "Her decisions of 25 and 26 December 2026"). What takes its place on this list: matter
+   made without antimatter where space opens from hot nothing, against the measurement that matter is only
+   ever seen made with antimatter and its count never seen to change.*
 2. **What the burp releases** (claim against toy). The tube of pieces 1 and 2 releases its own curling cost; the
    burp of step 2 releases the stores' binding energy. No move releases a store's bond.
 3. **Which object is the dark matter in a daughter** (inside the claim, and a measurement). Step 5: the dark
@@ -286,6 +290,24 @@ the speed of a change in the lengths; (5) a reader for paper 1.
 - **Still on the programme page against her rule for it** (no dated log): entries headed by date in steps
   2, 3, 5 and 6, piece 7, "owed by the owner" and the gravity block. Left; a rewrite of those steps is a
   rewrite of her claim's wording and is hers to ask for.
+- **The inconsistencies fixed, at her word** ("please fix the inconsistencies and change the descriptions
+  from my wording to make it work better"; notebook). How each was settled:
+  - *Every daughter is matter.* Her working page records it as settled and locked in on 26 December. The
+    twin daughters and the alternating surplus are withdrawn (`WITHDRAWN.md`, section 3; `CLAUDE.md`'s list
+    of things in two opposite kinds). `HYPOTHESIS.md` has a new section, "Her decisions of 25 and 26 December
+    2026", with her words where the record has them and "page" where it stands on her working page; the lines
+    it replaces in steps 1, 3 and 4 and in the definitions are marked, not rewritten.
+  - *A store is one-sided and carries no charge.* Our wording, chosen to make the pages agree, from her rules
+    that X's sheet is one-sided and that charge rides only on thirds; her "2 sided" of 25 December is kept
+    beside it, and the line goes back to hers if she means the squeezed store has two sides.
+  - *The neutrino has spin.* A measurement; the pages and step 3 keep it. Her "No spin in the neutrino" is
+    kept beside it with the reading under which nothing conflicts.
+  - *Any energy makes gravity, light included.* Stands, as her recorded answer and as the published theory.
+  - *The coil is mass* replaces "a shape, not a mass" (hers, 26 December).
+  *On the pages:* the programme page is rewritten to the claim as it stands (no entry headed by a date; the twins and the alternation removed from steps 1 and 3, pieces 6 and 12 and the loop figure; items 1, 27 and 32 of its "not lining up" closed; "owed by the owner" cut to eleven undated items). The story version has 23 suggestions waiting, hers to accept (ten of this morning, thirteen for this: the two drawings that showed twins and an unmatched row redrawn, "always born together" made "in everything seen so far", the second stop, seven rewordings). Left to her on the pages, each with its two readings: where the one in a billion comes from (one unpaired row in a sheet a billion deep, or the gap between the two stops); the neutrino's twists (two halves of opposite hand, or two thirds each way); "tightened space stops opening" against "fewer lines, not none"; whether the first points vibrate in place or each makes a new point.
+  What is still open because of these decisions, and belongs on the "not lining up" list: matter made alone
+  against the measured pairing of matter with antimatter; nothing in the toy shows a burp that stops; why
+  matter stops about thirty rounds before the balanced boxes; why coils come in three kinds.
 
 ## 26 December
 

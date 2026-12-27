@@ -55,10 +55,12 @@ written "nothing here comes in opposites" more than once. The list, so that it i
   opposite kinds".
 - **Twist handedness**: twist is signed; the sign is the colour of the diagonal (black +, white −); a diagonal
   runs black to black, an anti-diagonal white to white.
-- **Matter and antimatter**: the two colours of twist; made as equal pairs by rule (one to one); a black and
-  a white twist that meet cancel into two photons.
-- **The twin daughters** of one burp: one with a small matter surplus, one with the matching antimatter
-  surplus; the black hole stays neutral.
+- **Matter and antimatter**: the two colours of twist; made as equal pairs by rule (one to one), except where
+  space opens from hot nothing in a newborn daughter, where matter is made alone (hers, 26 December 2026; open
+  against measurement); a black and a white twist that meet cancel into two photons.
+- ~~The twin daughters of one burp~~: **withdrawn 26 December 2026 (hers).** Every daughter is matter; there
+  is no antimatter twin and no alternating surplus (`HYPOTHESIS.md`, "Her decisions of 25 and 26 December
+  2026"; `WITHDRAWN.md`, section 3). Do not bring the twins back.
 - **The two curled slabs of X**: one curled right-handed, one left-handed, a rod between them.
 
 ## Non-negotiable rules (the owner's; the full text with dates is in the archive's `CLAUDE.md`)
