@@ -8152,3 +8152,17 @@ at the same place?":
   sent through, the stripes read at several screen distances and for two directions of the screen on the
   web. What could fail: the speed depends on direction at shorter waves, so the stripes could be uneven by
   direction; and that rule is ours, a candidate, not yet hers for light.
+
+## 26 December 2026, night, later still: "Yes proceed" (hers, chat)
+
+To "Can the versions that differ at one place be the routes that arrive there, each having come a different
+way? If yes, the next test is two openings on the web under your second arrow rule, with stripes read at
+several screen distances and two directions.":
+
+> Yes proceed
+
+**Ours.** Read as two things: yes, the versions that differ at one place can be the routes that arrive there;
+and a go-ahead for the test. She gave no prediction for it in words of her own. It is registered as T116 with
+her prediction marked *inferred* from "Yes it will" (T115, the same evening, to whether her arrow rule will
+reproduce the stripes red light really makes), hers to confirm. The rule the test runs on, the second arrow
+rule of 23 December, is ours and a candidate; she has not said it is her rule for light.

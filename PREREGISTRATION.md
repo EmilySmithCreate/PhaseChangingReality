@@ -668,3 +668,116 @@ replacement has been given.
 *Asked of her, once.* Whether the stand-in (turn lengths spread from the shortest wave up, her two guitar
 strings read literally) is what she means by versions out of step; if it is not, what differs between two
 versions of one photon.
+
+## T116. Two openings on the web under the second arrow rule: do the stripes follow the wave's own length at every screen distance? (registered 26 December 2026, before any registered run; her prediction *inferred*, hers to confirm; the rule ours, a candidate)
+
+**Why this test, in the form a failed prediction keeps (rule 11).** *Previous claim* (hers, 21 December,
+tested as T115): versions slightly out of step add their arrows into a long wave, and that long wave makes
+red light's stripes. *Failed because* (T115, on our stand-in): arrows that depend only on the length of the
+route do not interfere between the two routes at any slow spacing; each route's own pulses are added, and
+the stripes swap bright for dark as the screen moves back. *Her words after it* (26 December, chat; the
+notebook has them in full): the versions differ "One version to the next at same place"; and to "Can the
+versions that differ at one place be the routes that arrive there, each having come a different way?",
+"Yes proceed". *Replacement, a candidate and ours:* the arrows ride the links and are passed on at every
+point by the second arrow rule of 23 December; what differs at one place is which way each arrow came; a
+long wave is a wave of the web itself. *What exact test tells the causes apart:* this one. T115's stand-in
+fails by reading different numbers as the screen moves back; a wave of the web that carries light's
+stripes reads the same at every distance. It has not run.
+
+**The question.** Send one wave, by the second arrow rule, at a wall with two openings. Behind the wall, do
+the two routes make the standard stripes, at the wave's own length, the same at three screen distances, on
+her lane for light (the box diagonals, hers, 23 December), in two directions on the web?
+
+**The measurement it must meet.** As T115: light of one wavelength through two slits makes stripes whose
+spacing follows that wavelength, bright where the two routes differ by a whole number of wavelengths, and
+the pattern keeps its form wherever the screen stands (general knowledge, to verify with a source; a
+measurement).
+
+**What is run.** `graphity.arrow_web` (new; `tests/test_arrow_web.py`, 27 tests: the table lossless on four
+webs; on the cube edges the published node's pattern; long waves two crosswise waves at half a link a tick
+in four directions on three webs; the slab's wiring against coordinates one point at a time; one tick against
+a plain loop over points, the total kept, the same twice bit for bit; the layout the same on both sides; one
+opening alone the mirror image of the other alone; a planted standard pattern read back as 1.000 at the
+right length. Nothing is random, so there are no seeds). The rule is the one in `sandbox/network_hand_look.py`
+(run 2), S = 2 PE + 2 PB - 1, moved into `src` unchanged; on the cube edges it is the published symmetrical
+condensed node (Johns 1987; the prior-work note of 23 December).
+- *The slab and the wall (ours).* The web's points in a box wrapped round, two layers thin along z, so
+  everything is the same along z and the openings are slits. Every length is a fixed multiple of the wave
+  length L (in cube edges): the wall 1.5 L past the sheet's front, 3 units thick; two openings each L/3
+  wide, their middles 3 L apart; the wall swallows (arrows arriving at a wall point are set to nothing) and
+  a border strip 2 L wide swallows smoothly so that nothing comes back round the box. A flat sheet of the
+  one wave, 8 L long with ends ramped over L, its arrow along z, is sent at the wall and run for the time
+  the wave takes to travel 10.3 L.
+- *Two runs for each setting:* both openings open; one opening open. The other opening alone is the exact
+  mirror image (tested), so it is not run.
+- *The settings, fixed in `configs/t116_slits_*.json` before any registered run.*
+  **Control:** the cube edges, L = 24, along a cube edge.
+  **Scored:** the box web along a cube edge at L = **16, 24**, with **32 held out** (rule 14); the box web
+  along a face diagonal at L = 24 (the second direction).
+  **Read beside:** the face-diagonal web at L = 24 along a cube edge; the box web at L = 8 along a cube
+  edge and along a face diagonal (a short wave).
+  The runner is `scripts/run_arrow_web_slits.py`, the reader `scripts/analyse_t116.py`.
+
+**What is read, fixed now.** On screens 3, 4.5 and 6 wave lengths behind the wall, at every point within
+3.5 L of the middle line whose two routes differ by at most 1.5 L: the brightness with one opening open
+(I1), with the other (I2), with both (I12), and from them C = (I12 - I1 - I2) / (2 root(I1 I2)), what the
+two routes do together. For two waves that simply add, C is the cosine of the angle between their arrows;
+the standard pattern is C = cos(2 pi (r2 - r1) / L), r1 and r2 the straight distances from the middles of
+the two openings.
+- *`v_wave`*: the size of the cos(2 pi (r2 - r1) / L) part of C, by a least-squares fit with a sine part
+  beside it, every stretch of the route difference counted alike. The standard pattern reads 1; no stripes
+  at the wave's own length reads 0; bright and dark swapped reads -1.
+- *Beside it:* the sine part; the wave length between 0.8 L and 1.2 L that fits C best, over L; the
+  dimmest point used over the brightest; and how far the field with both open is from the sum of the two
+  with one open.
+- *The words, for each setting, over the three screens.* **STANDARD AT THE WAVE'S OWN LENGTH** if `v_wave`
+  is at least 0.90 at every screen and the best-fitting length is within 5 % of L at every screen.
+  **DEPENDS ON DISTANCE** if the greatest and least `v_wave` differ by more than 0.10. **NO STRIPES** if
+  its size is under 0.10 at every screen. **MIXED** otherwise.
+- *The control, read before anything else (rule 2).* The cube edges are the published node, which carries
+  Maxwell's waves; it must read STANDARD AT THE WAVE'S OWN LENGTH. If it does not, the wall, the layout or
+  the reader is unsound and every other reading of this test is **VOID** until that is found.
+
+**Her prediction (*inferred*; hers to confirm).** She gave none for this test in words of her own. Inferred
+from "Yes it will" (26 December, to whether her arrow rule will reproduce the stripes red light really
+makes, T115's question) and from "Yes proceed": **STANDARD AT THE WAVE'S OWN LENGTH** at every scored
+setting. The rule the test runs on is ours; she has not said it is her rule for light.
+
+**Ours, said so it can fail.** **STANDARD AT THE WAVE'S OWN LENGTH** at the control and at all four scored
+settings, `v_wave` between 0.93 and 1.04 at every screen. Why: the rule adds (twice the input gives twice
+the output, and two inputs give the sum of their outputs), so two routes to one point add as arrows; and
+for long waves it carries crosswise waves at one speed in every direction (the looks and the audit of 23
+December), so the arrows turn with the straight distance. That is a reason and not a derivation: nothing
+here is worked by hand to a number. Where it can fail: (a) the speed depends on direction once the wave is
+not long, so the two routes, which leave the openings at different angles, could turn at different rates
+and the stripes drift or tilt; we expect that to show at L = 8 and do not know how strongly at 16; (b)
+the wall is ours and sends a little back (the field with both open is within about 1 to 2 % of the sum,
+not equal); (c) the openings are L/3 wide and the screens only a few wave lengths back. For the two
+short-wave settings read beside we write no word: we do not know.
+
+**The held-out size.** L = 32 on the box web along a cube edge. Its number, with a range, is written below
+as a dated addition after 16 and 24 are read and before 32 runs; the claim "the reading does not get worse
+as the wave gets longer" is scored at 32 alone.
+
+**What was looked at while the code was built (said, since the sandbox does not peek at registered
+results).** No run on the box web was read before this registration; four ticks at L = 24 and 32 were
+timed with nothing read. Runs at L = 8, which is not a registered setting on these webs, were read while
+the reader was being debugged: the cube edges along a cube edge, 0.976, 0.974, 0.976 at the three screens
+(best-fitting length about 0.955 L); the face web along a cube edge, 0.941, 0.991, 1.000; the face web
+along a face diagonal, **0.131, 0.718, 0.974** (22 to 40 points a screen; best-fitting length 0.80 L, 0.93 L,
+1.01 L); and the face web along a face diagonal at L = 16, 1.007, 0.980, 1.016. So we registered knowing
+that a short wave along the diagonal can read badly near the wall on the face web, and that the same web
+at twice the length did not. The reader was changed three times during that work, each before any
+registered run: the real both-open run took the place of the sum of two one-open runs (the sum is off by 1
+to 2 %); the best-fitting length became the one leaving least over (the first form failed a planted
+pattern); the diagonal layout's coordinates were made exactly mirror-symmetric (a test caught a rounding
+difference).
+
+**What this cannot show.** The rule adds, so that two routes interfere is close to built in: the control
+checks our wall and reader, and the scored settings ask only whether her lane, with twenty-four steps of
+length root 6, carries the standard stripes at these wave lengths and in these two directions. A pass says
+the candidate rule does that for a wave of one length. It does not say the rule is hers, does not say what
+a version is, and does not show a photon as a crowd of versions making a long wave: here the long wave is
+put in. Everything is the same along z, so these are waves spreading in a plane. The wall is ours. The
+toy's energy is not in this. Her decision of 21 December that every version turns tightly and blending
+makes the long wave is not rescued by a pass and is hers to keep, reword or withdraw.
