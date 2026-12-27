@@ -6,14 +6,20 @@ route's length divided by the length of one turn; the tight turn is the shortest
 crowd of its versions adding their arrows, and versions slightly out of step give a sum that rises and falls
 slowly, "a long, red wave".
 
-OURS, a stand-in, hers to confirm: HOW the versions are out of step. Here a crowd is n versions whose turn
-lengths run evenly from the shortest wave up to a little longer, so that the sum of two of them (her two guitar
-strings) is the shortest wave's turning inside a slow rise and fall whose full period, sign included, is `m`
-shortest waves. Nothing here is the toy's energy, and nothing is random.
+OURS, a stand-in, hers to confirm: HOW the versions are out of step. Here a crowd is n versions whose WAVE
+NUMBERS (turns for each shortest wave of route) run evenly from a little under 1 up to 1, the tight turn. That
+is even spacing in the number of turns for a length, not in the turn's length: a turn's length is one over the
+wave number, and the turn lengths of a crowd of more than two are therefore NOT evenly spaced (corrected
+27 December 2026, the outside review of that date, 1.5: this paragraph used to say "turn lengths run evenly";
+with two versions the two ways of spacing give the same crowd). The sum of two of them (her two guitar strings)
+is the shortest wave's turning inside a slow rise and fall whose full period, sign included, is `m` shortest
+waves. Nothing here is the toy's energy, and nothing is random.
 
-Lengths are counted in shortest waves. One shortest wave is `SHORTEST_WAVE` cube edges: light on her lane makes
-one turn in three box-diagonal steps and advances 4 root 3 cube edges doing it (`STATE.md`, 24 December 2026).
-That number sets the unit and enters no result.
+Lengths are counted in shortest waves. One shortest wave is `SHORTEST_WAVE` cube edges: three box-diagonal steps
+can wind once round a cube's long diagonal and advance 4 root 3 cube edges doing it (`STATE.md`, 24 December
+2026). That winding is a path of OURS that the steps allow; no rule yet makes light follow it, and no rule makes
+its advance the shortest wave there is (`HYPOTHESIS.md` says so; the outside review of 27 December 2026, 1.2).
+So the number is a unit of length here and not a result: it enters no reading, and changing it changes none.
 
 A version with wave number k (turns for each shortest wave of route; k = 1 is the tight turn) arriving by a route
 of length r carries the arrow exp(2 pi i k r). At a spot reached by two routes of lengths r1 and r2 the arrows of
@@ -27,12 +33,13 @@ the readings below exact sums and not fits.
 """
 import numpy as np
 
-SHORTEST_WAVE = 4.0 * np.sqrt(3.0)       # cube edges advanced in one full turn on the box lane
+SHORTEST_WAVE = 4.0 * np.sqrt(3.0)       # cube edges advanced in one turn of our winding path on the box lane; a unit
 
 
 def wave_numbers(m, n_versions):
     """Turns for each shortest wave of route, one number for each version: 1 alone, or n evenly from 1 - 2/m to 1.
 
+    The wave numbers are what is evenly spaced; the turn lengths (one over each) are not, for n above 2.
     With two versions the sum is exp(2 pi i (1 - 1/m) r) * 2 cos(2 pi r / m): the slow rise and fall has the full
     period m (its brightness peaks every m / 2). No version turns more tightly than the shortest wave."""
     if m < 4 or int(m) != m:

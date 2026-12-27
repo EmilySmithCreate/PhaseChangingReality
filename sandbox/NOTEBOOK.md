@@ -8697,3 +8697,55 @@ follow-ups, what is not done), her three later chat answers are in its list of h
 question is in its list of questions owed. `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md` is
 replaced by an export of the page as it stood after those changes. T116's result has its one home in
 `PREREGISTRATION.md`, T116, "Reading".
+
+## 27 December 2026 (UTC): the outside review of 24 to 27 December, read and answered (ours)
+
+She pasted the reviewer's report into the working session with no words of her own. It is kept as received
+in `docs/handoffs/REVIEW_REPORT_2026-12-27.md`; our check of it, claim by claim, is
+`docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`, the one home. A look reran ten of its calculations with our
+code, expectations first (`sandbox/review_checks_dec27_look.py`; LOG).
+
+**What it found that is new** (exact; rerun here to the places it prints). Under our candidate arrow rule
+on her lane, a packet of light going along a cube's long diagonal slows as its wave shortens, stops at a
+wave of 7.008 cube edges, and runs backward below that; the winding's 4 root 3 is 6.928. Along a cube edge
+and a face diagonal the packet still goes forward at 4 root 3. The module had also been picking the wrong
+wave below 7.2 in that direction. T116 has no such direction and its scores stand.
+
+**Corrections to lines of ours in this notebook** (the entries stay as typed; the numbers are the lines of
+the copy the reviewer read; each is taken up in the response):
+
+- *24 December, the swinging ropes* (near line 7478): "Cassini therefore measures the speed of a rope's
+  swing to two parts in 100,000" does not follow. Cassini bounds a number in a stated theory of gravity;
+  a derivation from the rope to that number is not written, and the look's equal shares are its own
+  assumption handed back, to leading order.
+- *24 December, late night* (near 7731 and 8119): "every galaxy's field crossed them long ago" and "a flaw
+  blocks a gravitational wave" were called stopped by measurement. Neither is: the first is an argument
+  from age, the second rests on one wave on one route. "Where the field is weak" was our replacement and
+  changes her proposal. Both of hers are open, tabled with the flaws.
+- *24 December, late night* (near 7913 and 8135): "a machine with one definite value at every point
+  cannot give the measured quantum results" needs Bell's two conditions said (local; the hidden values
+  not tied to the choice of measurement).
+- *24 and 25 December* (near 8298 and 8330): "her 'the rules never change' is that condition" is wrong;
+  an unchanging rule can lock in its first coin flip for ever. Repeats stay put in.
+- *25 December, the sheet of stores* (near 8384 to 8428): "short by about 80 powers of ten, in the matter
+  and in the light" holds for the matter (a count over a count). For the light it divides a count of
+  photons by an energy with no rule between them, and is withdrawn. A bond worth 5,508 units is 5,508
+  times each of two one-unit loops (2,754 times the pair), not "about 2,750 times each". Twelve cubes
+  have 36 faces only when counted as a tiling that goes on for ever; a 2 by 2 by 3 block standing alone
+  has 52 faces and 104 face diagonals. The look's total of stores left out the unmatched row.
+- *26 December, night, the crowd made large* (near 8590): "sends no light anywhere" is wrong. One route's
+  brightness is 0.405 of its value at the source at a quarter of a slow pulse, small but not zero at 100,
+  and back to 1 at 1,023.5 slow pulses for 2,048 versions. The distances run were 10.25 and 100.25, not
+  10 and 100. What the look shows is a real loss of step for a still, evenly weighted spread of rates.
+- *26 December, night, later* (near 8617 and 8653): "two routes interfere at the spacing of whatever turns
+  along the route, and at no other" is too strong (rates 0.8 and 1 give a term at 0.9, which no version
+  has); and "those rules are lossless and add, so two routes interfere at the wave's own length at every
+  distance" does not follow from adding alone.
+- *Still not answered in the record* (rule 21; the reviewer's list, its 2.9): the linked discussion of
+  26 December; a particle, as against a wave, meeting a row end; a mechanism for one over the distance
+  squared; the starting energy of the sheet. Listed in `STATE.md`, 27 December.
+
+**Her words and the 28.** The reviewer went through `HYPOTHESIS.md` and the handoff of 26 December against
+her quoted words. Where a headline of ours said more than she did, it is reworded and marked there. None
+of the handoff's 28 decisions is in `HYPOTHESIS.md`, and none goes in until put to her in its exact words;
+the sort is in `STATE.md` and the response.

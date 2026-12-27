@@ -33,3 +33,65 @@ feed it, gives the six lengths at a point, or wires the web near a mass. Her pre
 ("Yes that should be registered hypothesis.").
 
 **Status:** Measured (ours); interpretation Ours, unverified.
+
+*Corrected 27 December 2026 (the outside review of that date, 1.14 to 1.17; `RESULTS.md`, "Readings
+corrected after scoring"; `docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`).* The interpretation's second
+sentence is narrower than written. The same reading of the **steady** wave's saved files also falls as one
+over the distance squared (-1.97 to -2.14 from radius 24 up), because the ripples left by switching the
+source on are still passing; the still field's slope, squared, falls as one over the distance to the
+fourth. So the registered reading shows what a freely spreading ripple's slope does, and does not tell a
+vibrating source from a steady one. It counts against one proposal (the slowing as the square of a ripple
+the mass sends out) and not against swinging links in general. Also: the wave's edge holds the field at
+zero and sends a little back; the walk's edge correction is an approximation taken from a continuous
+problem.
+
+## O188. T115: adding the arrows of versions whose wave numbers differ a little does not make a long wave that interferes (26 December 2026; entry written 27 December 2026)
+
+Registered 26 December 2026 before any run (`PREREGISTRATION.md`, T115, the one home of the numbers).
+Four configs, every one read; `results/t115_two_path_m*.csv`. Nothing random. This entry was owed under
+rule 17 and was written after the outside review of 27 December pointed out that it was missing.
+
+**Exact** (sums over whole cycles; the algebra is in the review, 1.4, and was checked there by hand). For
+two versions with wave numbers 1 and 1 - 2/m, every term that comes from the two routes together has a
+fine spacing; the slow term is each route's own pulses, added. The reading at the slow pulse's spacing is
+cos(4 pi s) at an offset of s slow pulses: 1, 0.7071, 0, -0.7071, -1 at the five offsets, at m = 10, 20,
+40 and the held-out 80. Word: DEPENDS ON DISTANCE. The held-out size was settled by the same algebra, so
+it checks the arithmetic and not a claim about size.
+
+**Ours, a stand-in:** how the versions are out of step (wave numbers evenly spaced from 1 - 2/m to 1).
+No words of hers for this were found in the record. Her "Yes it will" (26 December) answered whether her
+arrow rule will reproduce red light's stripes, not this stand-in.
+
+**Interpretation (ours, unverified).** A still crowd of versions that differ only in a fixed rate of
+turning along the route gives no slow stripes between two routes. Not tested: versions that differ in
+route, in the direction of their arrows, in time (a packet), or that act on each other (the review, 2.3,
+lists nine readings).
+
+**Status:** Exact for the stand-in (ours); interpretation Ours, unverified.
+
+## O189. T116: the second arrow rule carries a long wave through two openings on the box web; near the shortest wave it does not (26 December 2026; entry written 27 December 2026)
+
+Registered 26 December 2026 before any registered run (`PREREGISTRATION.md`, T116, the one home of the
+numbers; what was looked at beforehand is listed there). Eight configs, every one read;
+`results/t116_slits_*.csv`. Nothing random. Entry owed under rule 17, written after the review.
+
+**Measured** (exact arithmetic on a slab two layers thin; the readings are fitted numbers). STANDARD AT THE
+WAVE'S OWN LENGTH at the control (the published node on the cube edges, a wave of 24) and at the four
+scored settings on the box web (16, 24, 32 along a cube edge; 24 along a face diagonal); the nearest
+screen at 16 reads 0.920. At 8: MIXED along a cube edge, DEPENDS ON DISTANCE along a face diagonal.
+
+**Exact, added 27 December 2026** (the review, 1.1 and 1.12; rerun, `sandbox/review_checks_dec27_look.py`,
+X1 and X2). The rule's two crosswise waves, followed from long waves down: along a cube edge and a face
+diagonal a packet's speed falls from 1.22 cube edges a tick to 0.95 and 1.03 at a wave of 8 and to 0.62
+and 0.56 at 4 root 3. Along a cube's long diagonal it falls to zero at 7.008 cube edges and is negative
+below (-0.87 at 4 root 3). A wall with no opening sends back 0.4 to 2.8 % of the sheet.
+
+**Ours:** the rule (a candidate; on the cube edges the published symmetrical condensed node), the wall,
+the border, the slab, the openings, the screens, the reader. Her prediction was *inferred* and rests on
+an answer to an earlier question; hers to confirm.
+
+**Interpretation (ours, unverified).** Supplied with a long wave, the candidate rule on her lane behaves
+as light does at two openings. It does not make the long wave, and along the one direction her
+three-step winding goes round it cannot carry a forward packet at the length that winding gives.
+
+**Status:** Measured and Exact as marked (ours); interpretation Ours, unverified.

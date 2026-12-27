@@ -277,7 +277,7 @@ earlier line of this page disagree, these are later.*
 - **The dark photon\*** is massless and as fast as light: a hop takes time in proportion to the diagonal's length. *(The second half superseded by her on 23 December: "the diagonal's length does not matter or change anything. it moves at the speed of light."; on 24 December she let that line go in its turn: "The diagonal's length and its travel", below.)*
   It goes straight ahead along a face diagonal while its hand turns a quarter turn a step (4 steps to a full
   turn); light on a body diagonal turns a third of a turn a step (3 steps) *(from 23 December, by her decision,
-  light's steps are box diagonals, three of them winding once round a body diagonal; the lane is her decision, the winding is a path of ours that the steps allow and no rule yet makes light follow: the blind review of 24 December, 1.8)*. A heavy, slower dark photon (a chat
+  light's steps are box diagonals, three of them winding once round a body diagonal; the lane is her decision, the winding is a path of ours that the steps allow and no rule yet makes light follow: the blind review of 24 December, 1.8; and, 27 December 2026, exact: under the one rule for light we have tried on her lane, our candidate arrow rule, a packet going along that body diagonal slows to a stop at a wave of 7.008 cube edges and runs backward at the winding's 4 root 3 = 6.928, while along a cube edge and a face diagonal it still goes forward there. A fact about our candidate rule, not about her lane: `PREREGISTRATION.md`, T116, the correction of 27 December)*. A heavy, slower dark photon (a chat
   session of 21 December, not otherwise in this record) is set aside. *\*Differs from published physics, which
   uses "dark photon" for a different, proposed particle (`GLOSSARY.md`). The word stays, by her decision of the
   same day: "I think dark photon is still the right word as it is what a pair of is released when a particles
@@ -485,14 +485,19 @@ earlier line of this page disagree, these are later.*
   events (the change goes out as a wave at light's speed, the still field of the new mass behind it) is
   what the ten-number math does. What a measurement fixes: "more compact" cannot mean each link near the
   mass shorter at the same count as far away, since light would then pass a mass unbent
-  (`sandbox/clock_and_angle_look.py`, B3). Two readings pass with no links made, and no measurement tells
+  (`sandbox/clock_and_angle_look.py`, B3). *(Corrected 27 December 2026, the outside review of that date,
+  1.19: B3 is the angles alone, and they turn light AWAY from the mass, by as much as the slower clock
+  turns it toward. "Unbent" is the two together, which the look's A3 gets by putting the cancellation
+  in. The measurement stops the reading either way: light is seen to turn toward the mass.)* Two readings pass with no links made, and no measurement tells
   them apart: (a) the contraction is the mass's own and the links around it are pulled toward it and are
   longer, which joins "mass collapses some space cubes" and "they stretch to fill the gap" above, at the
   price that matter does not stretch with its links (ours, by hand, unverified); (b) the web is drawn in
   from farther out so that more of the same links lie along the way in, at the price that the wiring round
   a mass is not the regular one. Asked of her once which she means (24 December, chat); the notebook has
   both in full. Nothing built does either (the state page's item 24).
-  **Her answer, the same night: (a)**, the links around the mass pulled toward it and longer, and what
+  **Her answer, the same night: (a)** *(27 December 2026, the outside review, 2.7: "(a)" is our sorting
+  of her answer; she gave the mechanism with "i think"; and "each turn-back releases dark light", as
+  `STATE.md` has it, is our reading and not in her words)*, the links around the mass pulled toward it and longer, and what
   feeds the field (hers: *"i think it's like this: the mass quarks vibrate around the box diagonal paths,
   including turnbacks based on the mass structure (long loops holding 3 parts of twist and a bunch of gluon
   lengths adding up to one with + charge and a mass 4500x that of electron, which causes those diagonals to
@@ -536,7 +541,9 @@ earlier line of this page disagree, these are later.*
   out has a square that falls as one over the distance squared, against the measured one over the
   distance; a swing whose square is set by the height of the steady field the mass feeds has the measured
   falloff. That middle rule is not written; ours to propose, hers to accept or replace.
-- **The collapse of a cube into a pair is told through the versions** (hers, 24 December, late night: *"in
+- **The collapse of a cube into a pair may need the versions** *(headline reworded 27 December 2026, the
+  outside review, 2.7: it read "is told through the versions"; her words are "may need", "it could be",
+  "if it did happen")* (hers, 24 December, late night: *"in
   aggregate, combining amplitudes, these flashes may need a bunch of versions combining to compact a space
   and actually remove and return dark matter and antimatter. so it could be observable only at the macro
   scale in the form of dark light. if it did happen the whole way, the cube does disappear and reappear so
@@ -547,13 +554,22 @@ earlier line of this page disagree, these are later.*
   ahead and do this. for the purposes of this paper, we should put the lengths in and say we put it
   in."*). The lengths are Einstein's for a round, still mass. Getting them out of the web instead is
   published mathematics (Regge's rule), and a rule for the swing that settles to the same lengths is owed.
+  *(27 December 2026, the outside review, 1.28: said too strongly. Regge's calculus is the published
+  framework in which to try it. A derivation for this web is not supplied: it needs the flat pieces, the
+  lengths allowed, the direction of time, the source and the conditions at the edge all said, and a
+  curvature rule alone does not put the mass at the center.)*
 - **Space grows by a whole free row, two rows at a time** (hers, 24 December, late night: *"there needs to
   be a whole free row then space can expand adding 2 rows at a time (a black node and a white node)"*).
   *Exact, by hand:* one inserted row that ends partway leaves a closed walk of odd length round its end,
   so black and white cannot be kept apart there; two rows keep the coloring. Also hers the same night, and
   **not holding as worded** (the notebook has the measurements): that the growing stretches are *"beyond
   the reach of the matter's gravity field"*, and that a flaw *"blocks a gravitational wave"*; what is
-  measured fits "where the field is weak".
+  measured fits "where the field is weak". *(27 December 2026, the outside review, 1.27: "not holding"
+  was said too strongly by us. "Every galaxy's field crossed them long ago" is an argument from distance
+  and age, not a measurement. The one sighting of a gravitational wave together with light (2017) limits
+  how that wave traveled on that route; it does not show that no flaw anywhere can block, scatter or
+  delay a wave. "Where the field is weak" is our replacement and changes what she proposed. Both lines of
+  hers are open, not stopped; the flaws are tabled at her word.)*
 - **The first form of the burp's energy is not known** (hers, 24 December, late night: *"we decided we
   don't know how the energy is initially released but it changes a bunch so it doesn't matter that much.
   we can start with the phases we know about."*). Step 3 above still opens with the hot lump as light,
@@ -599,12 +615,17 @@ earlier line of this page disagree, these are later.*
   Ours: in published use the word means run by someone from outside, which her chain has no place for (a
   convention); a machine with one definite value at every point cannot give the measured quantum results
   (a measurement), and her last sentence, the set with its amplitudes, is what answers that.
+  *(27 December 2026, the outside review, 1.26: stated too widely. Bell's result stops a machine that is
+  local and whose hidden values do not depend on which measurement is chosen; those two conditions have
+  to be said. And giving the set amplitudes answers it only once the joint outcomes and their weights
+  are worked out, which is not done.)*
 - **One word: versions** (hers, 24 December, late night, her third message: *"we are using "versions" not
   copies, right? versions are identical statistical versions of the same thing."*). This replaces "copies
   and versions" above. A version is one of the endlessly many daughters that began exactly as ours did;
   where the two-word wording said "versions" it now says "versions not yet told apart".
-- **Whole daughters that began alike are the source of the versions, and the loop need not be "real
-  real"** (hers, the same message: *"whole daughters that began alike -> can this be the source of the
+- **Can whole daughters that began alike be the source of the versions? And the loop need not be "real
+  real"** *(headline reworded 27 December 2026, the outside review, 2.7: it read "are the source"; she
+  asked it, "can this be the source", and allows that the daughters only could run)* (hers, the same message: *"whole daughters that began alike -> can this be the source of the
   infinite set of versions. they each run, or they could. the strange loop doesn't need the beginning or
   end. it also doesn't need to be real real, it can be experienced even if it's more of a mathematical
   possibility due to the 0D space makes it so everything can either exist or not exist, the video screen
@@ -636,14 +657,20 @@ earlier line of this page disagree, these are later.*
   twins, one of each surplus) and is otherwise taken, not shown. **Her reason, 25 December (UTC):** *"if
   it is an infinite loop and nothing prevents repeats then every possible arrangement happens infinite
   times."* Ours: it holds with one condition said out loud, that each possible start keeps a chance that
-  does not shrink from birth to birth; her "the rules never change" is that condition. Then each start
+  does not shrink from birth to birth; her "the rules never change" is that condition. *(Corrected 27
+  December 2026, the outside review, 1.25: it is not. A machine that flips one coin at its first step
+  and repeats the result for ever has a rule that never changes, and half of its histories never show
+  the other face. What is needed is that the births are independent tries, or that each start's chance
+  stays above a fixed floor whatever came before. Neither follows from an unchanging rule, so "each kind
+  of start comes round again" stays put in, as its status line says.)* Then each start
   with a chance comes round without end, with probability one (the standard result for repeated
   independent tries; general knowledge, to verify). "Nothing prevents" alone is not enough: a chain could
   run through endlessly many kinds and never repeat one. The published proposal carries the same caution
   (the reading note of 24 December, "Its own cautions"). Hers, the same day, accepting the reading "every
   arrangement that keeps a chance" (*"yes"*), and of an outcome that turns up in only one universe: *"i
   think that is unlikely but maybe possible"*.
-- **No clock runs in empty space** (hers, the same message, of step 6's "on a steady clock" and the
+- **No clock runs in empty space, subject to what measurement says** *(headline 27 December 2026, the
+  outside review, 2.7: her condition, quoted below, was missing from it)* (hers, the same message, of step 6's "on a steady clock" and the
   story's "time itself does not stop": *"we can drop these or describe them as what comes from the first
   point"*, the first point being that time is what vibrating matter makes; and *"there is no clock there
   -> makes sense to me but we have to see what measurement says. so between galaxies, the universe's
@@ -675,7 +702,10 @@ earlier line of this page disagree, these are later.*
 - **No single link holds the angle** (hers, 24 December, on where the second effect lives: *"No single link
   holds it. this is true. it takes at least 2 box diagonals to form an angle."*). Exact (the same look):
   with every link at a point longer by one share there is no angle; only a difference between the lengths
-  round a point makes one. So "how slow a link is to cross for its length" (the brief's D5) is not taken by
+  round a point makes one. *(27 December 2026, the outside review, 1.19: this holds when every side of
+  the triangles round the point grows by the same share, which keeps their angles by plain geometry.
+  Lengthening only the links that meet at the point, with the sides opposite left alone, does change
+  the angles. The reviewer's statement; not rerun by us.)* So "how slow a link is to cross for its length" (the brief's D5) is not taken by
   her as a second number on a link; it stays ours, a stand-in for runs (our reading of her answer, hers to
   correct).
 - **Energy from the existence of mass** (hers, 23 December; her claim about reality: *"it is that force that
@@ -958,7 +988,9 @@ earlier line of this page disagree, these are later.*
   at one link per tick, costing nothing to pass; its energy is its curl per link, set by its wavelength
   (`graphity.twist.Photon`). Excitation is of the electron's orbit, the known science. **23 December 2026
   (hers):** its lane is the box diagonals. *Exact:* three box steps a third of a turn apart make four body
-  diagonals in a straight line, so the "smooth spiral" along a body diagonal is box steps winding round it.
+  diagonals in a straight line, so the "smooth spiral" along a body diagonal is box steps winding round it
+  *(a path the steps allow; no rule yet makes light follow it, as her decisions of 23 December above say;
+  the outside review of 27 December 2026, 1.2)*.
   The built object still steps on body diagonals; the code is not changed.
 - **Pairs and annihilation** (hers): curl is always made in pairs, curl with anti-curl, twist +θ with −θ; two
   photons closing an open diagonal make a matter and an antimatter loop; a black and a white twist meeting

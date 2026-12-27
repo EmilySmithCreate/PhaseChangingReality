@@ -1,5 +1,36 @@
 # Handoff, 26 December 2026: the tracks in one place, and the tests that can run
 
+> **Read this first (added in the repository, 27 December 2026 UTC; not part of the page as exported).** The
+> outside review of 27 December read this handoff against the record
+> (`REVIEW_REPORT_2026-12-27.md`, 1.2, 1.29 to 1.31, 2.8; our check is `REVIEW_RESPONSE_2026-12-27.md`).
+> Nothing below is rewritten. Read it with these in hand:
+>
+> - **The 28 "decisions" are proposed additions attributed to her by the chat session, not yet decisions in
+>   this record.** Against her own words as quoted here and in the notebook, the reviewer sorts them: her
+>   words say it, 1, 26, 27; her words say less, 2, 3, 5, 7, 8, 9, 11 to 17, 22, 24, 25, 28; no words of
+>   hers in the record, 4, 6, 10, 18 to 21, 23. Decision 12 gives "any energy makes gravity, light
+>   included" where her words are "Light is affected by gravity but doesn't create it right?". Decision 5
+>   gives "stays one-sided" where she wrote "now 2 sided". Decision 6 reverses the twins with no words of
+>   hers here. "A neutrino with no spin" is listed as ours and dropped; "No spin in the nutrino" is in her
+>   quoted reply. None goes into `HYPOTHESIS.md` until put to her in its exact wording.
+> - **"The shortest wave on her lane is ... 4√3"** (C1): the advance of a winding the box steps allow; no
+>   rule yet makes light follow it. Under the candidate arrow rule a packet along that winding's axis
+>   stalls at 7.008 cube edges (`PREREGISTRATION.md`, T116, the correction of 27 December).
+> - **"The same pattern wherever the screen stands"** (C1): misstated; on a real screen the stripes'
+>   spacing grows with the screen's distance. **"Turn lengths spread evenly"**: the code spreads wave
+>   numbers evenly.
+> - **About the repository:** C1 is said both never to have run and to have run as T115 (it ran). T112 is
+>   not cited in this record's `STATE.md`; T111 is. "The timing rule dropped by her on 23 December": she
+>   let that dropping go on 24 December; a longer link taking longer to cross is the working rule for runs
+>   and the mechanism is open (`WITHDRAWN.md`, section 5). "Who the LinkedIn guy is: he is not in the
+>   record": the notebook names the prior-work note (the reviewer, near its line 7160).
+> - **L6:** "Doubling: 10" is ten doublings; starting from one strip holding 1, 1,000 is passed at the
+>   11th strip (rerun). **L9:** the step from clear lines to "15 % too slow" is not written anywhere and
+>   could not be reproduced. **L3:** one hit in the fifteen settings of the grid (rerun), on a rule found
+>   knowing the masses; and by its own rule the proton (cancelling 5 of a curl worth 4 thirds) is left
+>   with a square of 1 and the neutron with 0, so the proton comes out the heavier unless a rule is added.
+> - **This file holds the addresses of four private pages.** Hers to say before any push.
+
 Dec 26, 2026 · @EMILY SMITH
 
 This carries four chat-side tracks of 25 and 26 December into the working copy, `PhaseChangingReality`, with the two tests registered and run on the night of 26 December, T115 and T116. The repo’s `main` stands at 24 December and holds none of it: the push was refused, so eight commits wait on a local branch and come as a file (next section). Apart from T115 and T116, every run below was a look made in chat and its script is not in the repo, so rebuild and re-run before relying on any of those numbers. Two tests are still to register, C2 and C3; both have her prediction. Status words as in `HYPOTHESIS.md`: **hers**, **exact**, **ours**, **open**.

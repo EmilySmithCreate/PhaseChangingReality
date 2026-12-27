@@ -28,6 +28,25 @@ EXPECTATIONS (written before computing):
   E3. The same at m = 40: the same five numbers (the answer is in slow pulses, whatever their length).
 
 Run: python sandbox/two_path_crowd_look.py   (prints; output kept in sandbox/out/two_path_crowd_look_run1.txt)
+
+CORRECTION, 27 December 2026 (the outside review of that date, 1.5 and 1.7;
+docs/handoffs/REVIEW_RESPONSE_2026-12-27.md). Four things, the code as run:
+  * "turn lengths spread evenly" (above, and in `graphity.two_path`) is not what is computed.
+    `two_path.wave_numbers` spaces the WAVE NUMBERS evenly (turns for each shortest wave of route); a turn
+    length is one over that, so the turn lengths are not evenly spaced. The closed form here is for even
+    wave numbers, which is what the code sums. With two versions the two are the same; with many they are
+    different crowds.
+  * This look does not show that such a crowd "sends no light anywhere" (the notebook's and the log's words
+    for it). One route's brightness is 0.405 of its value at the source at a quarter of a slow pulse and
+    2.36e-6 at 100.25, small and not zero, and it comes back to exactly 1 at 1,023.5 slow pulses for 2,048
+    versions (rerun in `sandbox/review_checks_dec27_look.py`, X5). What it shows: an even, equally weighted
+    spread of rates that never changes falls out of step fast. Nothing here moves in time, and no energy
+    reaching a detector is worked out.
+  * "under 1 / (2 pi rho)^2" is a bound on the large-crowd form sin(2 pi rho) / (2 pi rho), not on the sum
+    of n arrows, which revives every (n - 1) / 2 slow pulses.
+  * "to two figures" is coded as within 5 % (`two_figures`), which is a different test; the last written
+    number, 2.5e-6, misses it (the sum is 2.36e-6), and that failure stands as recorded.
+Checked by reading the code and by the rerun named.
 """
 import math
 import sys

@@ -2,7 +2,12 @@
 
 The table is checked against what the looks of 23 December found (lossless; on the cube edges the published
 node's pattern; two crosswise long waves at half a link a tick); the slab's wiring against coordinates worked
-out one point at a time; one tick against a plain loop over points; the mirror on a small run."""
+out one point at a time; one tick against a plain loop over points; the mirror on a small run.
+
+Added 27 December 2026 after the outside review of that date: the cube table against the published one with
+its signs (1.13); the crosswise pair followed down to short waves on the box web, where along a cube's long
+diagonal its packet stops at a wave length of 7.008 cube edges and goes backward below; and the refusal of
+`forward_pair` where its choice is not the followed pair (1.1)."""
 import numpy as np
 import pytest
 
@@ -33,7 +38,82 @@ def test_on_the_cube_edges_the_table_has_the_published_node_pattern():
                 assert abs(S[2 * opp[i] + a, 2 * i + b]) < 1e-13                # none straight back
 
 
-@pytest.mark.parametrize("kind", ["cube", "face", "box"])
+def _published_node():
+    """Johns's table in the block form printed in the encyclopedia article (the reading note of 23 December)."""
+    s0 = 0.5 * np.array([[0, 0, 1, -1], [0, 0, -1, 1], [1, 1, 0, 0], [1, 1, 0, 0]], dtype=float)
+    z = np.zeros((4, 4))
+    return np.block([[z, s0, s0.T], [s0.T, z, s0], [s0, s0.T, z]])
+
+
+def _relabelings(A, B, signed, first_only=False):
+    """(how many, the first found) relabelings of the ports, perm and signs s, with
+    B[perm[i], perm[j]] * s[i] * s[j] == A[i, j] for every i and j; signs all +1 unless `signed`."""
+    A2, B2 = np.rint(2 * A).astype(int), np.rint(2 * B).astype(int)
+    n = len(A2)
+    perm, sign, found = [], [], []
+    total = 0
+
+    def fits(j, img, sg):
+        for i in range(len(perm)):
+            if B2[perm[i], img] * sign[i] * sg != A2[i, j] or B2[img, perm[i]] * sign[i] * sg != A2[j, i]:
+                return False
+        return B2[img, img] == A2[j, j]
+
+    def go(j):
+        nonlocal total
+        if first_only and total:
+            return
+        if j == n:
+            total += 1
+            if not found:
+                found.append((list(perm), list(sign)))
+            return
+        for img in range(n):
+            if img in perm:
+                continue
+            for sg in ((1, -1) if signed else (1,)):
+                if fits(j, img, sg):
+                    perm.append(img), sign.append(sg)
+                    go(j + 1)
+                    perm.pop(), sign.pop()
+
+    go(0)
+    return total, (found[0] if found else None)
+
+
+def test_on_the_cube_edges_the_table_is_the_published_node_signs_and_all():
+    """The outside review of 27 December 2026, 1.13: the pattern test above would pass with every sign turned
+    over. Here the table is carried from labels by direction of travel to labels by port (a pulse arriving at a
+    face and the pulse leaving by that face share a label; the arriving pulse travels the opposite way, and its
+    frame's second arrow is the port's second arrow turned over) and matched to the published table entry by
+    entry, signs included, under a relabeling of the twelve ports found by search."""
+    H, opp = aw.steps("cube")
+    S, _, _ = aw.node(H)
+    fr = aw.frames(H)
+    by_port = np.zeros_like(S)
+    for j in range(6):
+        for b in range(2):
+            turn = float(fr[j][b] @ fr[opp[j]][b])          # +1 or -1: the same arrow in the two frames
+            assert abs(abs(turn) - 1.0) < 1e-13
+            by_port[:, 2 * j + b] = turn * S[:, 2 * opp[j] + b]
+    P = _published_node()
+    assert np.allclose(P, P.T) and np.allclose(P @ P, np.eye(12))
+    assert np.allclose(by_port, by_port.T, atol=1e-13) and np.allclose(by_port @ by_port, np.eye(12), atol=1e-13)
+    n, first = _relabelings(by_port, P, signed=True, first_only=True)
+    assert n == 1
+    perm, sign = first
+    Q = np.zeros((12, 12))
+    for i in range(12):
+        Q[perm[i], i] = sign[i]                              # port i of ours is port perm[i] of theirs, sign s
+    assert np.allclose(Q.T @ P @ Q, by_port, atol=1e-13)     # every entry, with its sign
+    # The published table's own relabelings: 48 with no sign turned, 768 with signs free (the review's count;
+    # the reading note's "96" was wrong). In this module's frames a relabeling with no sign turned does not exist.
+    assert _relabelings(P, P, signed=False)[0] == 48
+    assert _relabelings(P, P, signed=True)[0] == 768
+    assert _relabelings(by_port, P, signed=False)[0] == 0
+
+
+@pytest.mark.parametrize("kind", ["cube", "face", "body", "box"])
 @pytest.mark.parametrize("khat", [(1, 0, 0), (1, 1, 0), (1, 1, 1), (2, 1, 0)])
 def test_long_waves_are_two_crosswise_waves_at_half_a_link_a_tick(kind, khat):
     H, _ = aw.steps(kind)
@@ -46,6 +126,93 @@ def test_long_waves_are_two_crosswise_waves_at_half_a_link_a_tick(kind, khat):
     E = KE @ V
     assert (np.abs(khat @ E) ** 2).sum() < 1e-6 * (np.abs(E) ** 2).sum()        # nothing lengthwise
     assert aw.group_speed(H, S, k) == pytest.approx(L / 2.0, rel=1e-3)
+
+
+ROOT3_TURN = 4.0 * np.sqrt(3.0)      # the corkscrew path's advance, in cube edges
+REGISTERED = [("cube", "x", 24), ("face", "x", 24), ("box", "x", 8), ("box", "x", 16), ("box", "x", 24),
+              ("box", "x", 32), ("box", "xy", 8), ("box", "xy", 24)]       # T116's eight settings
+
+
+def _wave_number(direction, lam):
+    n = {"x": (1.0, 0.0, 0.0), "xy": (1.0, 1.0, 0.0), "xyz": (1.0, 1.0, 1.0)}[direction]
+    n = np.array(n) / np.linalg.norm(n)
+    return (2 * np.pi / lam) * n
+
+
+def test_followed_pair_on_the_box_web_along_the_long_diagonal_slows_stops_and_goes_back():
+    """The outside review of 27 December 2026, 1.1, rerun in `sandbox/review_checks_dec27_look.py` (X1): the two
+    crosswise waves followed from long waves down, along (1, 1, 1) on the box web."""
+    H, _ = aw.steps("box")
+    S, _, _ = aw.node(H)
+    for lam, want in ((8.0, 1.053), (7.1, 0.552), (ROOT3_TURN, -0.868)):
+        k = _wave_number("xyz", lam)
+        assert aw.followed_group_speed(H, S, k) == pytest.approx(want, abs=0.002)
+        assert aw.follow_pair(H, S, k)[2] > 0.97                                # never lost on the way
+    assert aw.followed_group_speed(H, S, _wave_number("xyz", 7.02)) > 0.0       # stops between 7.02 ...
+    assert aw.followed_group_speed(H, S, _wave_number("xyz", 7.00)) < 0.0       # ... and 7.00 (7.008)
+    w, Q, _ = aw.follow_pair(H, S, _wave_number("xyz", ROOT3_TURN))
+    assert np.allclose(w, 1.020597, atol=1e-5)
+    E = aw.node(H)[1] @ Q                                                       # still crosswise there
+    assert (np.abs(np.ones(3) @ E) ** 2).sum() < 1e-8 * (np.abs(E) ** 2).sum()
+    for direction, want in (("x", 0.618), ("xy", 0.556)):                       # forward the other two ways
+        assert aw.followed_group_speed(H, S, _wave_number(direction, ROOT3_TURN)) == pytest.approx(want, abs=0.002)
+
+
+@pytest.mark.parametrize("lam", [7.1, ROOT3_TURN])
+def test_forward_pair_refuses_where_its_choice_is_not_the_followed_pair(lam):
+    H, _ = aw.steps("box")
+    S, KE, _ = aw.node(H)
+    k = _wave_number("xyz", lam)
+    with pytest.raises(ValueError):
+        aw.forward_pair(H, S, k)
+    with pytest.raises(ValueError):
+        aw.group_speed(H, S, k)
+    with pytest.raises(ValueError):
+        aw.sheet_pattern(H, S, KE, k, np.array([1.0, -1.0, 0.0]) / np.sqrt(2.0))
+    assert aw.group_speed(H, S, k, check=False) < 0.0       # the choice alone, as it stood: a sheet going back
+    w, _ = aw.forward_pair(H, S, k, check=False)
+    assert abs(w.mean() - aw.follow_pair(H, S, k)[0].mean()) > 0.05             # and another pair of patterns
+
+
+@pytest.mark.parametrize("kind,direction,lam", REGISTERED)
+def test_at_the_registered_settings_the_choice_is_the_followed_pair(kind, direction, lam):
+    H, _ = aw.steps(kind)
+    S, _, _ = aw.node(H)
+    k = _wave_number(direction, lam)
+    w, V = aw.forward_pair(H, S, k)                                             # does not refuse
+    w0, V0 = aw.forward_pair(H, S, k, check=False)
+    assert np.array_equal(w, w0) and np.array_equal(V, V0)                      # the check changes no number
+    speed = aw.group_speed(H, S, k)
+    assert speed == aw.group_speed(H, S, k, check=False)                        # bit for bit
+    assert speed == pytest.approx(aw.followed_group_speed(H, S, k), abs=1e-6)
+
+
+@pytest.mark.parametrize("direction,lam,saved", [("x", 8, 0.9521162966347196), ("xy", 8, 1.0266338159636845),
+                                                 ("xy", 24, 1.2124455702960946)])
+def test_the_speeds_saved_by_t116_come_back(direction, lam, saved):
+    """The speeds in results/t116_slits_box_*.csv, written on another machine. The speed is a difference of two
+    beats over 2e-4, so rounding in the beats (1e-16) shows at 1e-12 to 1e-11 from one machine to the next."""
+    H, _ = aw.steps("box")
+    S, _, _ = aw.node(H)
+    assert aw.group_speed(H, S, _wave_number(direction, lam)) == pytest.approx(saved, abs=1e-10)
+
+
+def test_the_readers_two_inclusive_limits_count_as_inside():
+    """T116's words: at least 0.90, and a best length within 5 % of the wave's own, both limits inside. In binary
+    arithmetic abs(1.05 - 1.0) is a hair over 0.05 (the outside review of 27 December 2026, 1.11)."""
+    from scripts.analyse_t116 import word
+
+    def rows(v, length):
+        return [{"v_wave": str(v), "best_length_over_lam": str(x)} for x in length]
+
+    assert word(rows(0.90, (1.05, 0.95, 1.0))) == "STANDARD AT THE WAVE'S OWN LENGTH"
+    assert word(rows(0.95, (1.051, 1.0, 1.0))) == "MIXED"
+    assert word(rows(0.899, (1.0, 1.0, 1.0))) == "MIXED"
+
+
+def test_run_wall_refuses_a_run_of_no_ticks():
+    with pytest.raises(ValueError):
+        aw.run_wall("face", 8, "x", ticks=0)
 
 
 def test_sheet_pattern_gathers_to_the_arrow_asked_for():

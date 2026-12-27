@@ -592,6 +592,44 @@ prediction was still marked *inferred*: "Yes that should be registered hypothesi
 as it was written before any run: the rule that is hers reads ONE OVER DISTANCE and AT A FIXED SPEED. The
 confirmation came after the readings, and is recorded as that.
 
+**Corrected after the outside review of 27 December 2026** (its 1.14 to 1.18; the check is
+`docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`; nothing above is rewritten, and every registered word and
+held-out number stands as scored; the reviewer reran 16 of the 24 runs and read the other 8, the walks
+at 48, 64 and 96 and the waves at 96, from the saved files).
+
+- *The square of the slope cannot carry the conclusion drawn from it.* The interpretation above says the
+  swinging-rope share cannot be the square of a ripple the mass sends out. The same reading, taken from the
+  saved files of the **steady** wave over the same distances, falls as -1.775, -1.974, -2.008, -2.041,
+  -2.144, -2.088 at radii 16 to 96: LIKE A LAMP from 24 up, the same word as the vibrating source. A steady
+  source that has just been switched on is still sending ripples out, and the reading squares the slope
+  each tick before averaging. With the field averaged first the exponent at radius 32 is -4.06, and the
+  still field solved outright gives -4.08: a still one-over-the-distance field has a slope squared that
+  falls as one over the distance to the fourth. (Rerun here: `sandbox/review_checks_dec27_look.py`, X3.)
+  So the reading measures passing ripples whether or not the source vibrates. It still counts against one
+  proposal, that the slowing is the square of a freely spreading ripple's slope. It does not dispose of
+  swinging links.
+- *The wave's edge.* `falloff.Wave` holds the field at zero outside the ball, which sends a wave back; it
+  does not swallow. The config maker's "nothing reflected at the ball's edge has come back to any probe"
+  used the long-wave speed as a limit, and the lattice passes a little faster: on balls of radius 16 and
+  24 the shell at distance 4 differs from tick 24, by 7.9 × 10⁻⁵ against 0.047 at tick 28 (X4; the reviewer
+  wrote tick 22, with a mark it did not give). Small; not nothing. The walk does lose what leaves the ball.
+- *The walk's edge correction.* "The known effect of an edge that swallows" should read: the published
+  figure (0.71 of a free path) for a flat edge in the continuous problem, used here as an approximation.
+  The reviewer finds that at turn 0.25 the word at radius 16 changes if the edge is put at the ball's own
+  radius (-1.160 to -0.993), and that at radius 32 the fitted slope runs from -1.136 to -1.022 with the
+  range of distances fitted (its numbers; not rerun by us). The large-radius falloff does not depend on it
+  (turn 1 at 96: -0.9964 with the correction, -0.9925 with the edge at the radius).
+- *"Fits every size from 48 up"* (the closing reading). At turn 0.25, radius 48, the edge look's own gap
+  is 0.055, over the 0.05 it used. It fits the four cloud runs; the sentence should not include 48.
+- *Promised and not reported:* the spread of the height round a shell. The runs saved the least and the
+  greatest; the reader does not print them. At radius 96, turn 0.25, distance 8 the reviewer finds the
+  spread is 3.4 times the shell's mean.
+- *What the test had left to find* (the reviewer's point, accepted): both height laws were in textbooks
+  beforehand. What was open was the size of the lattice's departures, the edge, the walk that keeps its
+  heading, and the windows. Nothing in T113 ties the release to gravity's measured field or to a clock.
+- *The number.* The line at the head says T111 and T112 are cited by the handoff of 22 December. That
+  handoff cites T111 only (the reviewer; not rechecked by us line by line).
+
 ## T115. Two routes to one point under her arrow rule: do the stripes follow the slow pulse alone? (registered 26 December 2026, before any run; her prediction hers; the stand-in for the blending ours)
 
 **The number.** T114 is taken by a draft registered at her word on 26 December in a doc outside this
@@ -725,6 +763,45 @@ replacement has been given.
 *Asked of her, once.* Whether the stand-in (turn lengths spread from the shortest wave up, her two guitar
 strings read literally) is what she means by versions out of step; if it is not, what differs between two
 versions of one photon.
+
+**Corrected after the outside review of 27 December 2026** (its 1.3 to 1.6 and 2.3;
+`docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`; nothing above is rewritten; the word stands at all four
+sizes, and the reviewer reran all four configs to rounding).
+
+- *The measurement was misstated* (above, "The measurement it must meet": "the pattern keeps its form
+  wherever the screen stands"). Published (the reviewer's sources: OpenStax, University Physics, 3.1;
+  Milster's coherence notes; not opened by us, to verify): for two narrow openings a apart and a far screen
+  at distance D, bright stripes sit where the routes differ by a whole number of wavelengths, and their
+  spacing on the screen is about wavelength × D / a. Move the screen twice as far and the spacing doubles.
+  What keeps its form is the rule about whole wavelengths of route difference. For two nearby wavelengths
+  of equal strength, measured over a time long against their beat, the fine stripes fade, vanish and come
+  back as the route difference grows.
+- *"The screen moved back"* in this test changes the mean of the two routes and leaves their difference to
+  be swept on its own. A real screen changes both together, and the brightness reaching it.
+- *"The largest miss 4 parts in 10^13"* is against the exact cosine. Against the written 0.707 the miss is
+  0.000107 (inside the written 0.001; checked, X7). The pass is unchanged.
+- *"Turn lengths spread evenly"* (`TOY.md`, `RESULTS.md`, the module's first lines): the code spreads the
+  **wave numbers** evenly, as "How it is built" above says. With two versions the ends are the same; with
+  many the crowd is a different one.
+- *Promised and not made:* "the same at twice and at half that spacing". At twice the spacing the reader
+  returns no number when the window holds an odd count of slow cycles: forty rows, the crowds of 8 and 32.
+  And the reader's WRONG SPACING looks only at the single strongest spacing at each offset, where the
+  written rule asks whether any other spacing passes the mark at every offset; the saved files hold only
+  the strongest, so the written rule cannot be reread from them. Neither touches the scored crowd of two.
+- *The held-out 80* was settled by the algebra before it ran. It checks the code, not a claim about size.
+- *Why published physics does not show the leftover* ("the cross terms average away in time"): right for
+  a detector slow against the beat; too broad for a fast detector or for sources locked in step.
+- *What failed.* Our stand-in for a crowd: a still set of versions, each turning at its own fixed rate
+  along the route, equally weighted. We did not find, and the reviewer did not find, words of hers in this
+  record for the decision of 21 December this test cites (the tight corkscrew, the two guitar strings,
+  blending making the long wave). Her "Yes it will" answered whether her arrow rule will reproduce red
+  light's stripes. So the scored line "her prediction: failed, on our stand-in" should be read with the
+  weight on "our stand-in". The reviewer lists nine other things "out of step" could mean (its 2.3);
+  only a fixed difference of rate is tested here.
+- *The shortest wave.* 4 root 3 cube edges is the advance of a three-step winding that the box steps
+  allow and no rule yet makes light follow (`HYPOTHESIS.md`, 23 December). In this test it is the unit
+  of length and enters no result. "The corkscrew as the shortest wave is untouched" in the row of
+  `RESULTS.md` says more than that.
 
 ## T116. Two openings on the web under the second arrow rule: do the stripes follow the wave's own length at every screen distance? (registered 26 December 2026, before any registered run; her prediction *inferred*, hers to confirm; the rule ours, a candidate)
 
@@ -906,3 +983,48 @@ along the face diagonal, to see whether it falls as the wave lengthens (expected
 December, which found the speed direction-dependent away from long waves; not written as a number). (2) A
 short wave with openings and screens made larger in cube edges, to separate the rule from the wall at L = 8.
 (3) The 0.920 at L = 16: one screen, the nearest; whether it is the opening's width or the web.
+
+**Corrected after the outside review of 27 December 2026** (its 1.1, 1.2, 1.9 to 1.12, 2.4, 2.5;
+`docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`; nothing above is rewritten; all eight words stand, and the
+reviewer reran all eight configs to rounding).
+
+- **New, exact, and not seen by this test: along a cube's long diagonal the rule's packet stops near her
+  shortest wave.** The two crosswise waves were followed from long waves down, one small step of wave
+  number at a time (the reviewer's method; rerun here, `sandbox/review_checks_dec27_look.py`, X1, with
+  every number the review prints coming back). Along (1, 1, 1) on the box web a packet's speed is 1.053
+  cube edges a tick at a wave of 8, 0.788 at 7.2, 0.552 at 7.1, 0.313 at 7.05, zero at 7.008, and -0.868
+  at 4 root 3 = 6.928: below 7.008 a packet of those waves travels backward. That is the axis the
+  three-step winding goes round, the direction that gave "4 root 3" in the first place. Along a cube edge
+  and a face diagonal, the two directions this test has, the packet still goes forward at 4 root 3 (0.618
+  and 0.556; X2). This layout's wall cannot be set across a cube's long diagonal, so T116 could not have
+  found it. It is a statement about our candidate rule, not about her lane or her winding.
+- *A fault in the module that this test did not meet.* `arrow_web.forward_pair` took the two waves whose
+  beat is nearest the long-wave line, which is not the same as following the wave. Along (1, 1, 1) it has
+  left the followed wave by a wave length of 7.1 (it reports -1.86 where the followed wave gives +0.55).
+  At all six registered box settings the two agree to 10⁻⁶ (X2), so no saved number changes. The module
+  now checks its choice against the followed wave and refuses when they differ.
+- *"A swallowing wall"*: it reflects. A wall with no opening, in a narrow box the same all the way across,
+  sends back 2.8 %, 0.42 %, 0.49 % and 1.0 % of the sheet's squared size at wave lengths 8, 16, 24, 32
+  (X8; the reviewer: 2.65, 0.415, 0.473, 0.968).
+- *"The rule adds, so interference was close to built in"* says too much. If the field with both openings
+  open is the sum of the two fields with one open, what the two routes do together lies between -1 and 1.
+  That it is the cosine of the route difference needs the right arrows and the right travel besides; and
+  opening or closing an opening changes the wall, so the both-open field need not be the sum (up to 4.5 %
+  here). The reading v_wave is a fitted number, not a visibility: the saved files hold c up to 1.0895 (a
+  cube edge, 8) and down to -1.0325 (a face diagonal, 8) (X6).
+- *"To a few percent ... in two directions"*: the nearest screen at 16 is 8 % from 1, and two directions
+  were scored at the wave of 24 only. *"Does not get worse as the wave gets longer"*: true of the
+  stripes' strength (0.080, 0.015, 0.009 from 1 at 16, 24, 32), not of the best-fitting length (0.005,
+  0.002, 0.014). The held-out range checked a bound at 32, not a steady improvement.
+- *The trouble at 8 is not only the wall.* The reviewer opened each opening alone at 8 along the face
+  diagonal and added the two fields exactly: the sum reads 0.046, 0.341, 0.585 at tick 80 where the
+  both-open run reads 0.049, 0.353, 0.568, and both swing with the tick at which the screens are read
+  (its table, 1.10; not rerun by us). The reader's thresholds also need care at their edges (1.05 less 1
+  is not at most 0.05 in the machine's arithmetic); fixed in the reader, no saved word changes.
+- *Her prediction.* It was inferred from "Yes it will", an answer to T115's question, and "Yes proceed",
+  an answer to "can the versions be the routes, and if yes the next test is ...". That is leave to try the
+  reading and run the test. It is thin ground for a prediction of four STANDARD words, and the result is
+  best read as our candidate's, with her view of the candidate open.
+- *What the reader does not report:* what the fitted cosine leaves over. A good fitted number can sit
+  beside a poor pattern. Owed in any rerun, with the read time, the wall's thickness and the border varied
+  (the reviewer's list, 2.5).

@@ -26,6 +26,18 @@ EXPECTATIONS (written before computing; m = 10; crowds of 2, 8, 32; offsets 0, 0
       route, has no slow part: every slow spacing of the difference under 1e-9 of the mean brightness.
 
 Run: python sandbox/two_path_directions_look.py   (output kept in sandbox/out/two_path_directions_look_run1.txt)
+
+CORRECTION, 27 December 2026 (the outside review of that date, 1.8; docs/handoffs/REVIEW_RESPONSE_2026-12-27.md):
+the notebook and the log summed this look up as "two routes interfere at the spacing of whatever turns along
+the route, and at no other". The header's own line B above says otherwise and is the right one: each piece
+of the term between the routes turns at the MEAN of two versions' rates. With versions at 0.8 and 1 one
+piece turns at 0.9, a rate no version has (by hand: exp(2 pi i (k_a r1 - k_b r2)) with r1, r2 = R +- D / 2
+turns with D at (k_a + k_b) / 2). What holds: with fixed starting directions and rates all in a narrow band
+above zero, every spacing between the routes stays inside that band, so none is slow. Also: E1 and E2 are
+the identity sum of exp(i phi) exp(2 pi i r) = exp(2 pi i r) times one number, and E3 is the squared sum
+written out; the random directions test the code, not the statement in general; and if the directions
+cancel exactly (S = 0) the readings here divide by a mean brightness of zero, a case not handled. The code
+is as run.
 """
 import sys
 from pathlib import Path

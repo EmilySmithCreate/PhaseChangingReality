@@ -143,7 +143,7 @@ Format: **withdrawn idea** → what replaced it (or "open / hers to propose") �
 
 ## 7. Quantum
 
-- **Superposition as the set of undetectably different versions of the whole world** (U17) → survives only at the object level — U19.
+- **Superposition as the set of undetectably different versions of the whole world** (U17) → survives only at the object level — U19. *(27 December 2026, a cross-reference the outside review of that date asked for, 2.7: her versions of 24 and 25 December in `HYPOTHESIS.md` ("Reality is the set of versions", "One word: versions") are whole daughters that began alike, a different basis from this line's renamings of one world; this line's mechanism stays withdrawn. Whether the new versions bring this line back was asked of her once on 24 December; our reading is that they do not, and she has not said.)*
 - **The versions of one fixed arrangement reproduce quantum correlations** → CLASSICAL by argument; no positive count can beat Bell — U20, U155.
 - **Counting alone as the quantum rule** → the published amplitude rule adopted, put in and not derived — U57; the amplitude belongs at the cube and diagonal level — U148.
 - **"The options" as the renamings (U17) or the paths of the move (Gorard)** → **the options are copies**, the named-point count L = (n!)²/A — U155, U157.

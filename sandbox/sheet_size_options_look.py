@@ -35,6 +35,28 @@ EXPECTATIONS, written before the script was run (by hand):
       against about 1e89 needed: about 80 powers of ten short, as she says ("seems like not enough").
 
 Usage: python sandbox/sheet_size_options_look.py   (prints; writes sandbox/out/sheet_size_options_look_run1.txt)
+
+CORRECTION, 27 December 2026 (the outside review of that date, 1.22 to 1.24;
+docs/handoffs/REVIEW_RESPONSE_2026-12-27.md). Three things in E3 and E5 are wrong or say too much. The code
+below is as run and its saved output stands as printed; read it with these.
+  1. E3's "stores" is n_light / k, which counts only the stores that end as light. By this file's own
+     picture (one store for each place in the unmatched row) the total is n_light / k + n_matter. At k = 1
+     the difference is nothing; at k = 1e9, a row the script prints, the total is 61 % more than printed
+     (8.95e79 beside 1.47e80; by hand).
+  2. The last line of E3, "stores needed to fit inside the heaviest hole at a proton each: k at least
+     1.2e21", is false under this file's own fixed weight of a proton a store: the unmatched row alone is
+     7.5e11 times the heaviest hole whatever k is, as E1 prints and as the expectation E3 above already
+     said. No k fits the budget.
+  3. E5's "short by a factor 1.5e80 in energy" divides a COUNT of particles of light by an amount of energy
+     in curl units. Nothing here turns one into the other: a count of light gives an energy only with the
+     energy of each particle at a stated time. So "about 80 powers of ten short" stands for the matter (a
+     count against a count, 4.5e79) and is not shown for the light. The round sheet (E2) and the zipper
+     cells (E4) also leave the unmatched part out of their totals, and E4 solves for k after taking the
+     cell width from the lumps number: a number solved for, not found.
+The inputs from the sky were checked against sources by the reviewer (its 1.24; not opened by us, to
+verify): all reasonable as rounded figures; 1e11 solar masses is a generous scale, not a measured record;
+and the lumps number is a measured contrast of temperature, which cannot be read directly as a spacing of
+seams. Checked here by reading the code and the saved output, and the 61 % by hand.
 """
 import math
 import sys

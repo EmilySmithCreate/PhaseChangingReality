@@ -172,4 +172,6 @@ class Wave:
 def walk_diffusion_constant(turn):
     """Long-time spreading rate of the turning walk, cube edges squared a tick (by hand: the steps of one walker
     are correlated as (1 - turn)^k, so D = (2 / 6) * (2 - turn) / turn). Infinite at turn = 0."""
+    if turn == 0:
+        return float("inf")
     return (LINK_LENGTH_SQUARED / 6.0) * (2.0 - turn) / turn

@@ -94,7 +94,15 @@ The matrix was read where others reprint it:
 has entries 0 and ±1/2, four per row, nothing straight through and nothing straight back. Engineers label by
 port: a pulse arriving at a face and the pulse leaving through the same face share a label. After that
 relabeling our matrix equals Duffy's printing of Johns's matrix, and the encyclopedia's, under a relabeling of
-the twelve ports with no sign change (96 such relabelings exist; 768 if signs may flip). By hand, our rule for
+the twelve ports with no sign change (96 such relabelings exist; 768 if signs may flip). *[Correction, 27
+December 2026, the outside review of that date, 1.13 (`docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`): 96 is
+wrong; it is 48. Counted again two ways: the relabelings that leave the printed table exactly as it is
+(`sandbox/review_checks_dec27_look.py`, X9: 48, and 768 with signs free), and the relabelings from our table
+(`graphity.arrow_web`, the cube steps) onto the printed one (a scratch count, not kept: 48 with no sign
+change when each port's arrow is signed by the x, y, z axes, as Herring's names are; 768 with signs free).
+The script behind the 96 is not in this repository. "No sign change" rests on that signing: with the
+module's own choice of the two arrows across each step, no relabeling without a sign change exists, and the
+768 with signs do. The equality with the published table stands.]* By hand, our rule for
 the pulse leaving on the negative-y side with x polarization gives one half of (V_znx + V_zpx + V_xny − V_xpy),
 which is Herring's printed line. **[ours]** So the belief from memory is confirmed: same matrix.
 

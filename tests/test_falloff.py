@@ -197,6 +197,12 @@ def test_wave_speed_and_spreading_rate_by_hand():
     assert falloff.walk_diffusion_constant(0.25) == pytest.approx(7.0 / 3.0)
 
 
+def test_spreading_rate_of_a_walk_that_never_turns_is_infinite():
+    """Its docstring said so and the division failed (the outside review of 27 December 2026, 1.18)."""
+    assert falloff.walk_diffusion_constant(0) == float("inf")
+    assert falloff.walk_diffusion_constant(0.0) == float("inf")
+
+
 def test_bad_inputs_are_refused():
     with pytest.raises(ValueError):
         Walk(5, 1.5)

@@ -78,6 +78,17 @@ with her particles, which are curl closed into a loop.
 
 - That time needs something with mass to keep it, and is not a property of empty space alone: **FOUND**
   (Penrose; Page and Wootters; summaries only).
+  *[Narrowed, 27 December 2026, the outside review of that date, 2.10
+  (`docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`). This line leaned on Page and Wootters for more than they
+  say, and this note's own summary of them above already has it: their clock "may be any system at all;
+  nothing in it singles out vibration or mass". The reviewer reports a published laboratory illustration of
+  their relational time whose clock is the polarization of a photon, which has no mass (Moreva and others;
+  the reviewer's source, not opened by us, to verify). So the verdict is two lines, not one. That time is
+  what one part of the world reads off another part used as a clock, and not a property of empty space
+  alone: FOUND (Page and Wootters; summary only). That the clock must have mass: NOT shown by them;
+  Penrose's proposal alone speaks for it here, from summaries, and the reviewer notes that what is lost when
+  nothing has mass is a physical scale, which is narrower than time ending (Rugh and Zinkernagel; the
+  reviewer's source, not opened by us, to verify).]*
 - That a particle's mass sets a rate of ticking: **FOUND** (Lan and others; summary only).
 - That the vibration of matter along the links of a web is the clock, and that a clock runs slow near a
   mass because the links there are shorter: **not searched as such**. The neighboring search of the same

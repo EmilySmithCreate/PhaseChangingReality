@@ -13,13 +13,17 @@ STANDARD_AT_LEAST = 0.90      # v_wave at every screen distance
 LENGTH_WITHIN = 0.05          # and the best-fitting wave length within this of the wave's own, at every one
 DEPENDS_SPREAD = 0.10         # greatest v_wave less least v_wave
 NO_STRIPES_BELOW = 0.10       # |v_wave| at every screen distance
+EDGE = 1e-9                   # rounding allowed at the two limits that count as inside
 
 
 def word(rows):
     """The registered word for one config from its rows (one for each screen distance)."""
     v = [float(r["v_wave"]) for r in rows]
     length = [abs(float(r["best_length_over_lam"]) - 1.0) for r in rows]
-    if min(v) >= STANDARD_AT_LEAST and max(length) <= LENGTH_WITHIN:
+    # Both limits count as inside, as the registration's words say. In binary arithmetic abs(1.05 - 1.0) comes
+    # out a hair above 0.05, so a hair (EDGE) is allowed (the outside review of 27 December 2026, 1.11; no
+    # saved word changes).
+    if min(v) >= STANDARD_AT_LEAST - EDGE and max(length) <= LENGTH_WITHIN + EDGE:
         return "STANDARD AT THE WAVE'S OWN LENGTH"
     if max(v) - min(v) > DEPENDS_SPREAD:
         return "DEPENDS ON DISTANCE"

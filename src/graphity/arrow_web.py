@@ -16,12 +16,29 @@ December; long waves only: at shorter waves the speed comes to depend on directi
 
 WHAT IS ADDED HERE (ours). A slab: the web's points in a box wrapped round, thin along z, so that everything is
 the same all the way along z. A mask, a number at every point by which the arriving arrows are multiplied after
-each tick: 1 in the open, 0 in a wall (the wall swallows, it does not reflect), falling smoothly to 0 in a
-border strip so that nothing comes back round the wrapped box. A flat sheet of one wave, its arrow along z,
-sent at the wall. The layout is the same on both sides of the line midway between the openings, so the field
-with only the far opening open is the mirror image of the field with only the near one open, to rounding
-(tested). The field with both open is NOT exactly the sum of the two (it is within about 1 % at a wave length of
-8: a closed opening is wall, and this wall sends a little back along itself), so T116 runs both cases.
+each tick: 1 in the open, 0 in a wall, falling smoothly to 0 in a border strip so that little comes back round
+the wrapped box. The wall sets what arrives on it to zero. That is NOT a wall that sends nothing back: a wall
+with no opening sends back 2.8 %, 0.42 %, 0.49 % and 1.0 % of the sheet's squared size at wave lengths 8, 16, 24
+and 32 cube edges on the box web (`sandbox/review_checks_dec27_look.py`, X8; corrected 27 December 2026, the
+outside review of that date, 1.9: this paragraph used to say "the wall swallows, it does not reflect"). A flat
+sheet of one wave, its arrow along z, sent at the wall. The layout is the same on both sides of the line midway
+between the openings, so the field with only the far opening open is the mirror image of the field with only the
+near one open, to rounding (tested). The field with both open is NOT exactly the sum of the two (in T116's saved
+runs the two differ by up to 0.4 to 0.9 % of the largest field at wave lengths 16 to 32, 2.3 % at 8 along a cube
+edge and 4.5 % at 8 along a face diagonal: a closed opening is wall, and this wall sends some back), so T116 runs
+both cases.
+
+SHORT WAVES (27 December 2026; found by the outside review of that date, 1.1, and rerun by us in
+`sandbox/review_checks_dec27_look.py`, X1 and X2). The two crosswise waves are a pair of the update's patterns
+that can be FOLLOWED from long waves down, a small step of wave number at a time (`follow_pair`). On the box
+web, along a cube's long diagonal (1, 1, 1), the followed pair's packet speed (the slope of its beat against the
+wave number) falls from 1.053 cube edges a tick at a wave length of 8 to zero at 7.008 and is negative below
+it: -0.868 at 4 root 3 = 6.928, the length of the corkscrew path of ours. A packet of that length along that
+direction goes backward. Along a cube edge and along a face diagonal the followed pair still goes forward at
+4 root 3 (0.618 and 0.556). `forward_pair` picks its pair by nearness to the long-wave line, which below about
+7.1 along (1, 1, 1) is a different pair of patterns from the followed one; it now checks itself against the
+followed pair and refuses. T116's eight registered settings are not touched by this: at each of them the two
+ways of choosing give the same pair (tested), and the saved speeds are unchanged.
 """
 import itertools
 
@@ -69,8 +86,35 @@ def node(H):
     return 2 * PE + 2 * PB - np.eye(2 * d), KE, KB
 
 
-def forward_pair(H, S, k):
-    """The beats and patterns (2d by 2) of the two crosswise waves going forward at wave number k."""
+def _modes(H, S, k):
+    """(beats, patterns) of one tick at wave number k; the patterns come out at right angles to one another.
+
+    One tick on a wave of wave number k is the table times a turn for each step: a lossless (unitary) matrix.
+    Its patterns are found as those of a symmetric (Hermitian) mix of it, so that patterns with the same beat
+    are still at right angles; each is checked to be a pattern of the tick itself."""
+    ph = np.repeat(np.exp(-1j * H.astype(float) @ k), 2)
+    M = ph[:, None] * S
+    Mh = M.conj().T
+    for c in (0.6180339887498949, -1.3247179572447460, 2.2360679774997896):
+        _, Z = np.linalg.eigh((M + Mh) / 2.0 + c * (M - Mh) / 2.0j)
+        MZ = M @ Z
+        ev = np.einsum("ij,ij->j", Z.conj(), MZ)
+        if np.abs(MZ - Z * ev[None, :]).max() < 1e-9:
+            return -np.angle(ev), Z
+    raise AssertionError("the tick's patterns could not be separated")
+
+
+def _nearest_pair(H, S, k, Q):
+    """The two patterns at k most like the plane Q (2d by 2, at right angles): (beats, new plane, how alike)."""
+    w, Z = _modes(H, S, k)
+    alike = (np.abs(Q.conj().T @ Z) ** 2).sum(axis=0)
+    idx = np.argsort(alike)[-2:]
+    Qn, _ = np.linalg.qr(Z[:, idx])
+    return w[idx], Qn, float(alike[idx].sum() / 2.0)
+
+
+def _nearest_the_line(H, S, k):
+    """The two patterns whose beats are nearest the long-wave line, beat = half a link times the wave number."""
     L = np.linalg.norm(H[0])
     ph = np.repeat(np.exp(-1j * H.astype(float) @ k), 2)
     ev, vec = np.linalg.eig(ph[:, None] * S)
@@ -79,17 +123,89 @@ def forward_pair(H, S, k):
     return w[idx], vec[:, idx]
 
 
-def group_speed(H, S, k, dk=1e-4):
-    """Cube edges a tick at which a sheet of wave number k moves along k: the slope of the pair's mean beat."""
+FOLLOW_FROM = 0.05      # the wave number (a wave of 126 cube edges) at which the following starts
+FOLLOW_STEP = 0.005     # its largest step of wave number
+FOLLOW_ALIKE = 0.98     # a step is halved until the pair is at least this like the pair before it
+
+
+def follow_pair(H, S, k):
+    """The two crosswise forward waves at wave number k, FOLLOWED from a long wave down along k's direction.
+
+    At the wave number FOLLOW_FROM the pair is the two patterns nearest the long-wave line (there is no doubt
+    there). From there to k in steps of at most FOLLOW_STEP, each time taking the two patterns most like the pair
+    before; a step that leaves the pair less than FOLLOW_ALIKE like the last is halved. Returns (beats, the
+    pair's plane as 2d by 2 at right angles, the least likeness met on the way). For k at or below FOLLOW_FROM
+    the pair nearest the line is returned as it is."""
+    k = np.asarray(k, dtype=float)
+    kn = float(np.linalg.norm(k))
+    nhat = k / kn
+    w, V = _nearest_the_line(H, S, min(kn, FOLLOW_FROM) * nhat)
+    Q, _ = np.linalg.qr(V)
+    at, h, least = min(kn, FOLLOW_FROM), FOLLOW_STEP, 1.0
+    while at < kn:
+        nxt = min(at + h, kn)
+        wn, Qn, alike = _nearest_pair(H, S, nxt * nhat, Q)
+        if alike < FOLLOW_ALIKE and nxt - at > 1e-6:
+            h = (nxt - at) / 2.0
+            continue
+        at, w, Q, least = nxt, wn, Qn, min(least, alike)
+        h = min(FOLLOW_STEP, 2.0 * h)
+    return w, Q, least
+
+
+def followed_group_speed(H, S, k, dk=1e-4):
+    """Cube edges a tick at which a packet of the FOLLOWED pair moves along k: the slope of its mean beat.
+
+    May be zero or negative (the packet stands or goes backward); nothing is refused here."""
+    k = np.asarray(k, dtype=float)
     nhat = k / np.linalg.norm(k)
-    wp, _ = forward_pair(H, S, k + dk * nhat)
-    wm, _ = forward_pair(H, S, k - dk * nhat)
+    _, Q, _ = follow_pair(H, S, k)
+    wp, _, _ = _nearest_pair(H, S, k + dk * nhat, Q)
+    wm, _, _ = _nearest_pair(H, S, k - dk * nhat, Q)
     return float((wp.mean() - wm.mean()) / (2 * dk))
 
 
-def sheet_pattern(H, S, KE, k, arrow):
+def forward_pair(H, S, k, check=True):
+    """The beats and patterns (2d by 2) of the two patterns nearest the long-wave line at wave number k.
+
+    What is picked: of all the update's patterns at k, the two whose beats are nearest (half a link) times the
+    wave number, the line the two crosswise waves lie on when the wave is long. For long waves those two ARE the
+    crosswise forward waves. For short waves they need not be (on the box web along (1, 1, 1) they are another
+    pair below a wave length of about 7.1 cube edges: the module docstring, "SHORT WAVES"). With `check` (the
+    default) the choice is compared with the pair followed from long waves (`follow_pair`), and a ValueError
+    says so when they are not the same pair. `check=False` is the choice alone, as this function stood when
+    T116 was run; the arithmetic of the choice is unchanged."""
+    w, V = _nearest_the_line(H, S, k)
+    if check:
+        _, Q, least = follow_pair(H, S, k)
+        Qv, _ = np.linalg.qr(V)
+        alike = float((np.abs(Q.conj().T @ Qv) ** 2).sum() / 2.0)
+        if least < 0.9:
+            raise ValueError("the crosswise pair could not be followed from long waves down to this wave number")
+        if alike < 0.9:
+            raise ValueError("at this wave number the two patterns nearest the long-wave line are not the "
+                             "crosswise pair followed from long waves (likeness %.3f): the wave is too short "
+                             "for this choice in this direction" % alike)
+    return w, V
+
+
+def group_speed(H, S, k, dk=1e-4, check=True):
+    """Cube edges a tick at which a sheet of wave number k moves along k: the slope of the pair's mean beat.
+
+    With `check` (the default) the pair is checked at both ends of the slope (`forward_pair`), and a speed that
+    is not positive is refused with a ValueError: such a sheet does not go forward."""
+    nhat = k / np.linalg.norm(k)
+    wp, _ = forward_pair(H, S, k + dk * nhat, check=check)
+    wm, _ = forward_pair(H, S, k - dk * nhat, check=check)
+    speed = float((wp.mean() - wm.mean()) / (2 * dk))
+    if check and not speed > 0.0:
+        raise ValueError("the sheet's packet speed is %.4f cube edges a tick: it does not go forward" % speed)
+    return speed
+
+
+def sheet_pattern(H, S, KE, k, arrow, check=True):
     """The mix of the forward pair whose gathered arrow E is `arrow` (three numbers, across k)."""
-    _, V = forward_pair(H, S, k)
+    _, V = forward_pair(H, S, k, check=check)
     c, *_ = np.linalg.lstsq(KE @ V, np.asarray(arrow, dtype=complex), rcond=None)
     pat = V @ c
     if np.abs(KE @ pat - arrow).max() > 1e-9:
@@ -244,6 +360,8 @@ def run_wall(kind, lam, direction, open_plus=True, open_minus=False, ticks=None)
     arr *= (mask > 0)[:, None]
     if ticks is None:
         ticks = int(round(lay.travel / speed))
+    if ticks < 1:
+        raise ValueError("a run of fewer than one tick: the sheet would not move")
     for _ in range(ticks):
         arr = slab.step(arr, S, mask)
     return lay, slab, arr @ KE.T, {"ticks": ticks, "speed": speed, "points": slab.P,

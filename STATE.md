@@ -139,6 +139,79 @@ moves along a single edge (one degree of freedom by count; her second one asked)
 releases the stores' bonds at the rim; (4) gravity's numbers: the clock's slowing shape on her prediction, one α,
 the speed of a change in the lengths; (5) a reader for paper 1.
 
+## 27 December (UTC)
+
+- **The outside review of 24 to 27 December is in, checked, and answered** (rule 12). She pasted it into
+  the working session. As received: `docs/handoffs/REVIEW_REPORT_2026-12-27.md`. Our check, the one home:
+  `docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`. The reviewer reran 28 of the 36 registered configs and
+  every registered word and held-out number came back; what it faults is what we wrote around them. We
+  reran ten of its calculations with our own code (`sandbox/review_checks_dec27_look.py`): nine came back
+  to the places it prints, and the tenth to its numbers with one tick count off.
+- **The finding that matters most, new and exact:** our candidate arrow rule cannot carry a forward
+  packet of light at her shortest wave along the one direction that wave was built on. Along a cube's
+  long diagonal on the box web the packet's speed falls to zero at a wave of 7.008 cube edges and is
+  backward at 4 root 3 = 6.928; along a cube edge and a face diagonal it still goes forward there. T116's
+  layout has no such direction, so T116 could not see it; its scores stand. The home is
+  `PREREGISTRATION.md`, T116, the correction of this date; O189. A fact about the rule, which is ours.
+  Close numbers (7.008 against 6.928) are not a result (rule 13).
+- **Three light questions, kept apart from here on** (the reviewer's wording, taken): (1) can a crowd of
+  tightly turning versions *make* a long wave (T115: no, for our one stand-in); (2) can the web *carry* a
+  long wave it is given (T116: yes at 16 to 32 cube edges, in two directions at 24); (3) does that match
+  a measured experiment with a real source and detector (not tested). An answer to (2) does not mend (1).
+- **Corrected in the record today** (each with its date and the review's number): `RESULTS.md` ("Readings
+  corrected after scoring": T113, T115, T116); `PREREGISTRATION.md` (a correction paragraph under each of
+  the three); `ASSUMPTIONS.md` (O187 narrowed; O188 and O189 written, owed since 26 December);
+  `HYPOTHESIS.md` (eleven notes: three headlines that said more than her words, "the rules never change"
+  as the condition for repeats, Bell's conditions, B3 cited for the wrong thing, Regge's rule as already
+  giving the lengths, the flaw and reach lines as stopped by measurement); six looks' headers, a drawing
+  and two reading notes; `src/graphity/arrow_web.py` (the choice of wave is now checked), the T116
+  reader's edges, `falloff.walk_diffusion_constant(0)`; `TOY.md`; `WITHDRAWN.md` (a cross-reference).
+- **T113's swinging-rope conclusion is narrower than this page says below.** The square of the slope
+  reads LIKE A LAMP for the *steady* source too; it measures passing ripples, not what kind of source.
+  It counts against the slowing as the square of a freely spreading ripple, and does not dispose of
+  swinging links. The lines of 24 and 25 December below that say "the swinging-rope share cannot be the
+  square of a ripple the mass sends out" stand only in that narrow form.
+- **Lines below that are wrong as written, corrected here and not rewritten there:** (a) 24 December,
+  "(B3 of the same look): each link shorter at the same count would leave light unbent": B3 is the
+  angles alone and turns light away; unbent is A3, with the cancellation put in. (b) "the two shares
+  come out equal exactly when the rope's swing runs at light's speed": equal to leading order, and that
+  equality is the look's own assumption handed back (its header says so); at a slope of 0.4 the look's
+  ratio is 1.09. (c) "the replacement from the edge look fits every size from 48 up": not at turn 0.25,
+  radius 48 (0.055 against 0.05). (d) 23 December, "a smooth change of length lets a mover through; a
+  rough one does not": 17 % sent back leaves 83 % through; a rough change sends more back, it does not
+  stop the mover (the earlier review found this and we could not find the line then). (e) 26 December,
+  the join: "no line of either side dropped but the older T113 row" (six lines of running status and two
+  titles were also replaced, sensibly); "the addresses of three pages": the handoff carries **four**.
+  (f) the four "Nothing of this ... is committed" lines of 24 and 25 December: all since committed.
+- **The 28 decisions of the handoff of 26 December stay out of `HYPOTHESIS.md`** until each is put to her
+  in its exact wording. The reviewer's sort against her own words in the record: her words say it, 1, 26,
+  27; her words say less, 2, 3, 5, 7, 8, 9, 11 to 17, 22, 24, 25, 28; no words of hers in the record, 4,
+  6, 10, 18 to 21, 23. Four we checked ourselves and they hold: decision 12 has "any energy makes
+  gravity, light included" as hers where her words are a question the other way ("Light is affected by
+  gravity but doesn't create it right?"); decision 5 has "stays one-sided" where she wrote "now 2 sided";
+  decision 6 ("every daughter is matter", "locked in") has no words of hers in the record and reverses
+  the twins of `HYPOTHESIS.md`, `WITHDRAWN.md` and `CLAUDE.md`; and "a neutrino with no spin" is listed
+  as ours and dropped where "No spin in the nutrino" is in her quoted reply. Her comment threads are not
+  in this repository, so absence here is not proof she never said a thing.
+- **Hers to say** (asked once, in chat, 27 December; in her own objects): (1) whether to keep, reword or
+  drop the candidate arrow rule as the rule for light on her lane, now that it stalls at her shortest
+  wave along the winding's own axis; (2) whether the 28 are put to her one at a time, the seven that
+  touch standing definitions first (5, 6, 10, 12, 15, 20, 21); (3) whether the handoff of 26 December may
+  be pushed with its four private page addresses in it. **Not pushed, not committed.** The full suite on
+  the tree with today's changes: 1,628 passed, 74 skipped, 1 expected failure (22 tests more than the
+  1,606 of the join).
+- **Owed, cheapest first** (the reviewer's list, its part 5, with ours): the short-wave test of the arrow
+  rule made permanent (done today in `tests/test_arrow_web.py`); the steady-source control added to
+  T113's reader as a later diagnostic; a detector calculation for T115 with real two-slit distances and a
+  time average; T116's wall with the read time, thickness and border varied and what the fit leaves over
+  saved; the two missing face-diagonal wave lengths (16, 32), registered first; the walk's edge with the
+  unbounded-space formula; a closed clock on a swinging link; a relabeling that must read zero on the
+  shared links; a store budget that keeps counts and energies apart. And from the record: her questions
+  the reviewer finds unanswered (the linked discussion of the notebook's last pages; a particle, not a
+  wave, meeting a row end; the mechanism for one over the distance squared; the starting energy of the
+  sheet); the reviewer's sources opened by us (rule 1: none of them is yet). Rule 22 is met for 25 and
+  26 December by this review only in part: it is a different family's read, not our own fresh reader's.
+
 ## 26 December
 
 - **The handoff of the day is the place to start**: `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md`.
@@ -182,6 +255,17 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   handoff file gives the addresses of three pages that are not yet in this public repository (the story
   version, the list of inconsistencies, the page on the gap in the wiring); the handoff of 25 December
   kept such addresses out. Hers to say before any push.
+- **A handoff for the outside reviewer of another model family, drafted** (hers, 27 December (UTC):
+  "please draft a handoff to the codex reviewer"). `docs/handoffs/REVIEW_HANDOFF_2026-12-27.md`:
+  questions and files without our verdicts (rules 12 and 22), for everything since the blind review of
+  24 December (commit `3c785ba`): T113, T115 and T116 read blind, the nine looks since, her words of 24
+  to 26 December against `HYPOTHESIS.md`, the 28 decisions of the handoff of 26 December against her
+  words, and the join. Read-only for the reviewer. A draft: not committed, not sent, hers to change.
+  *(Sent by her and answered: the section of 27 December above.)*
+  Seen while drafting, hers to know: the decision of 21 December that T115 tests (every version turns
+  tightly, blending makes the long wave, her two guitar strings) has no entry in the notebook; T115's
+  registration cites the programme page for it. The handoff asks the reviewer to look for her words
+  and does not tell it this.
 
 ## 24 December
 
