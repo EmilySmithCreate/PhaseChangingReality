@@ -8000,3 +8000,280 @@ December, which is 8:00 in the evening of 24 December, Eastern time.
 *Asked of her, once.* (a) When nothing with mass is left, does time stop, and if so what keeps the "steady
 clock" of step 6 by which empty space grows? (b) The withdrawn line above: the same idea, or a different
 one? (c) "Simulation" in the story, or the plainer "runs itself, with nobody outside"?
+
+## 28 December 2026: the slack band; what the leftover jitter starts; dark energy as what the breaking strain leaves (Ashley, verbatim, voice chats with Claude of 2 and 28 December)
+
+Not Emily's; Ashley's, for his companion "crystal model" (X pictured as a crystal whose flawed, uneven snap starts
+each daughter). Nothing here touches `HYPOTHESIS.md`; whether any of it bears on the claim is Emily's to say.
+Written up 28 December; each idea carries the day it was said. Spoken words, with filler removed.
+
+**His words, 2 December 2026**
+
+- On what is missing: "I like the way we have it spawning now, but I do feel like what we are missing is the engine
+  that drives it."
+- The band: "I was thinking rubber band that is stretched, snaps, and then once it reaches its, you know, dispersed
+  energy limit, it's just a rubber band. It has no energy left. And then it's that starts over again."
+- Why it does not stay slack: "saying that a slack band just stays that way is the easy way out. [...] maybe it is
+  maybe some combination of spring and rubber band analogy where like a spring when it's pulled taut and snaps there
+  is some residual vibration left as it constricts again"
+
+**His words, 28 December 2026, first chat**
+
+- Where the next flaw forms: "It's chance. It's completely whichever point on the band happens to reach that
+  critical mass first."
+- The flaw and the first observation: "I think it's all simultaneous. [...] the time difference is so minute that I
+  almost see it as one event."
+- On time itself starting at the snap (Claude's suggestion, below): "I like that. That's kind of where I feel we
+  land."
+- On whether each daughter differs: "as they replicate via the process for the next one and the next one and the next
+  one, [...] the size, the density, the shape of the bands themselves would change and therefore giving us a multiple
+  variations of universes as they go and duplicate, not straight clones of each other?"
+- On whether the laws of physics change too: "my gut wants to say that there's probably a great chance that the laws
+  of physics are slightly different universe to universe, but my mind tells me that there's no real way to ever prove
+  that. So the logical way to proceed is that they are all the same."
+
+**His words, 28 December 2026, second chat**
+
+- What the band is: "how well could the band be gravitational waves? Wrapped around each other causing the stretch,
+  causing the tension."
+- Where dark energy comes from: "maybe the dark energy is the resulting energy or the resulting item from the
+  gravitational stress. That's how it's created, and that's why it's everywhere."
+- Which stress: "it's the original stress. There's some effect when gravitational forces are intertwined and pushed to
+  the brake. That gives a certain result that [...] is not consistent with general gravitation."
+- The general rule: "Everything has a point at which its state changes." His term for it is "a point of change of
+  state", and he limits it: "I don't want to use the point of state as a convenient answer to every question."
+- Why so little is left: "Emily's process says that when these things are created, they spin off a opposing pair, [...]
+  that also gives us handed flaw in the crystal, right? These little tiny differences between the cancellations. Give
+  us all the variation. But just enough variation. It's not wildly different."
+- Where it goes: "is the dark energy somehow fed back into the next black hole? [...] as it's drawn into the black
+  hole, it's compressed, the vibration increases, and again the cycle starts."
+
+**His words, 28 December 2026, midday**
+
+- On the vacuum estimate and the measurement disagreeing by about 120 powers of ten: "to someone like me, a very simple
+  person, that just means their equations are wrong."
+- On the mismatch showing up where gravity and quantum theory are put together: "it's right where the change of state
+  lives."
+- "I think everything that she's talked about and that we've talked about ends up at change of state."
+
+**Whose is whose.** His: the band, the leftover vibration, the critical mass, bands that vary from one to the next, the
+flaw and first observation as one event, the wound gravitational waves, dark energy as what the original stress leaves,
+the point of change of state, the imperfect cancellation as the source of the handed flaw and the variation, and dark
+energy fed back into the next black hole. Suggested by Claude in the chats and taken up by him: dark energy as the
+band's stored tension (2 December; his second chat replaces it); the leftover vibration as zero-point energy, and as
+the seed of the next flaw; chance as what picks the spot; time beginning at the snap, so that there is no gap at all;
+the cancelling pairs as what makes the leftover dark energy small; the change of state sitting exactly where the two best
+theories, quantum theory and general relativity, stop agreeing.
+
+**Read back.** Gravity, wound around itself, is the band. Pushed to its point of change of state it breaks, and dark
+energy is what that original stress leaves, everywhere at once. The band is then slack but never still. The jitter that
+is left tips one point past a critical amount, by chance, and that is the next flaw. The flaw, the first observation
+and the first tick of time are one event. Opposing pairs cancel nearly all of the jitter; the small mismatch gives the
+handed flaw and the variation. Dark energy taken into a black hole is compressed, and that winds up the next snap. Each
+new band differs in size, density and shape, so the universes are not clones; the laws of physics are taken to be the
+same in all of them. That last part is a working choice, not a finding.
+
+**Beside Emily's rubber band of 23 December.** Reached separately, as far as we know. Hers is the winding: energy
+builds in the band inside a black hole until it breaks and is released. His began as what comes after the release; with
+the second chat it also has a guess at what does the winding. Hers is set aside for now, with her question open (can
+gravity wind energy up in a space with no escape?).
+
+**Assessment (ours, unverified; general knowledge, to verify, except where a source is given).** No look has been run
+and no prediction written.
+
+*What checks out*
+- A quantum system is never perfectly still, even at its lowest energy.
+- A chance fluctuation setting off a sudden change at one spot is standard physics (nucleation, as when supercooled
+  water freezes from one point).
+- Time beginning with each universe agrees with `HYPOTHESIS.md` step 9 (each universe keeps its own clock).
+- Bands that vary while the laws stay the same agrees with step 7 (the rules "do not change from one generation to the
+  next"). Only the starting conditions differ.
+- Something laid down everywhere at the start would look the same in every direction, as dark energy does.
+
+*What does not, or is not there yet*
+- **Gravitational waves thin out; dark energy does not.** The energy density of waves falls as the fourth power of the
+  universe's size, faster than matter's. Dark energy's stays constant, or close to it. Kind: measurement. Waves alone
+  cannot be dark energy. His version, where the waves break and leave something that is not a wave, avoids this only if
+  it says what the something is and why it does not thin.
+- **The jitter can pull the trigger, but alone it cannot be the fuel.** Zero-point energy is the lowest there is, so none
+  can be drawn off to stretch the band again. Kind: theory's structure. Compression in a black hole is his candidate for
+  the fuel, which needs the next point answered.
+- **Dark energy does not clump,** so ordinary infall would not carry it into a black hole. Kind: measurement. How it gets
+  in is open, by his choice. Two options are kept: it changes state near the hole, or the hole takes it in by growing
+  along with space.
+- **The two leftovers are not the same size.** The matter surplus is about one part in a billion. Dark energy is about
+  120 powers of ten below the simple estimate of the vacuum's jitter. One mismatch cannot give both as it stands.
+  Kind: measurement.
+- **"First" needs a clock.** If time starts at the snap, no point on the band can get there before another. "Whichever
+  point tips over" says the same thing without one. Kind: convention.
+- **A jitter before time has the same trouble.** Vibration is change over time. Either the band keeps the old
+  universe's clock, or the jitter has to mean something that is not motion. Open.
+- **Dark energy running out is not what step 6 says.** There it is the energy of space itself. Measurements fit a
+  constant; recent DESI results hint that it may be weakening, short of a discovery. Kind: measurement, undecided.
+- **When the snap comes.** On 2 December a universe is spent before the next begins. In step 8 black holes birth many
+  daughters while the parent carries on. Feeding dark energy into black holes moves his picture toward step 8, but he
+  has not said that it replaces the first version.
+- **The first observation has no test.** Standard quantum mechanics needs an interaction, not an observer.
+- **No number yet.** He asked how to put one on the point of change of state. The obvious first guess is the Planck
+  scale, and running today's dark energy back to it meets the same 120 powers of ten.
+
+- **Where the change of state sits.** Placing it where quantum theory and general relativity stop agreeing says where to
+  look, not what happens there. It is a framing, not a mechanism, and his own limit above applies: it is not to be the
+  answer to every question.
+
+*Checked against measurement: neutron stars (neither for nor against)*
+- Smolin's cosmological natural selection is the nearest published version of varying daughters: black holes make new
+  universes with slightly changed constants. It predicts a ceiling on neutron star mass: 1.6 Suns at first (Smolin
+  2006, hep-th/0612185), later just under 2 (Smolin 2012, arXiv:1202.3373).
+- PSR J0952-0607 is measured at 2.35 +/- 0.11 Suns (Romani et al. 2025, arXiv:2512.05099), over that ceiling.
+- That counts against Smolin's version, where the constants change. Ashley's keeps the laws the same, so it makes no
+  neutron star prediction, and this neither helps nor hurts it.
+- Smolin's selection is already in `WITHDRAWN.md`. It is cited here only as the nearest published work and is not
+  proposed.
+
+*Nearest published (to verify at source)*
+- Coleman (1977) and Coleman and De Luccia (1980): a universe changing state by a bubble that forms by chance.
+- Steinhardt and Turok (2002): a cyclic universe in which dark energy decays and sets up the next cycle.
+- Farrah, Croker et al. (2023, ApJL 944 L31): black holes that grow with the expansion of space and act as the source of
+  dark energy. The reverse direction to his, and disputed (Mistele 2023, arXiv:2304.09817; Parnovsky 2023,
+  arXiv:2302.13333).
+- Wheeler: observers taking part in making the universe real.
+
+**For Emily**
+1. `WITHDRAWN.md` has "nucleation as a rising chance with no threshold", replaced by the gate (the split fires when the
+   stores beside the cut hold the slab's whole curling cost). His has a threshold, the critical mass, with chance
+   choosing only the spot. Is that different enough to keep, or is it the withdrawn idea again? Raised once, not
+   proposed.
+2. `WITHDRAWN.md` also has "dark energy as a direction's release", replaced by the energy space itself keeps, source
+   open. Is dark energy as what the original stress leaves the same idea, or a candidate for that open source? Raised
+   once, not proposed.
+3. Could your winding supply the energy that his jitter sets off, and could gravitational waves wound around each other
+   be what does the winding?
+
+Drafted with Claude (Anthropic) in conversation with Ashley.
+
+## 28 December 2026, midday: gravity and magnetism squeezed in the black hole until they touch; is it the physics that changes? (Ashley, verbatim, voice chat with Claude)
+
+Not Emily's; Ashley's, for his companion "crystal model". Follows the slack band entry above and tries to answer its
+open question, what winds the band up. Nothing here touches `HYPOTHESIS.md`. Spoken words, with filler removed.
+
+**His words**
+
+- The picture: "scale doesn't matter. [...] But when the gravitational waves intertwine and start to constrict because
+  they are playing against each other, [...] maybe it creates a magnetic field that is pushed against its other opposite
+  pole. Infinitely hard, until that push, the two opposing magnetic fields touch, and that is what causes the bounce
+  that gives us the unfolding and the snapping of the band."
+- The energy: "the missing energy has something to do with gravitational waves or gravitational forces and magnetic
+  forces being pushed together, being squeezed perhaps inside the cauldron of the black hole [...] And that energy
+  released when the two touch, perhaps that's our observation that turns everything loose."
+- The black hole's part: "The black hole is the cauldron that gives us the squeeze and the heat. To generate what's
+  needed to turn that trickle of light into enough light to push out."
+- His questions: "that would answer the expansion problem, yes?" And on the speeding up: "is it because the substrate
+  that it's expanding through has gotten thinner or more conducive?"
+- "are we bumping up against thinking that the underlying physics is what changes?"
+- On a test: "we really need to focus on finding the thing that our squeeze snap process generates that might be
+  measurable." And: "wouldn't there be some sort of trace to measure if, in fact, the gravitational intertwining is real?
+  Wouldn't the waves cast off from there have some sort of signature?"
+- On the pulsar data (lead 4 below): "I don't want to go down that [...] so far, but I would like to note it as something
+  that we think might be evidentiary for our idea. Once someone has kind of gone through and mapped that data."
+
+**Whose is whose.** His: the squeeze of opposed fields, the black hole as the cauldron, the touch as the snap and as
+the first observation, the substrate question, and that wound-up gravity should leave waves with a signature. Suggested by
+Claude: that a magnetic field can turn gravitational waves into light (the "trickle"), and the leads below, with twist
+as the signature. He asked for them to be written down.
+
+**Read back.** Wound gravitational waves tighten inside a black hole and raise magnetic fields that oppose each other.
+The hole squeezes them until they touch. The touch releases the stored energy, partly as light, and that is the snap,
+the first observation, and the start of the next universe.
+
+**Assessment (ours, unverified; general knowledge, to verify, except where a source is given).** No simulation has been
+run. One piece of arithmetic is below.
+
+*What checks out*
+- **Opposed magnetic fields squeezed until they touch do snap and release energy.** This is magnetic reconnection:
+  field lines of opposite direction are pressed together, break, rejoin, and turn magnetic energy into heat and motion.
+  It is worked out for the space just outside spinning black holes, where the hole's own rotation presses the opposed
+  lines together (Comisso and Asenjo 2020, arXiv:2012.00879). It is the nearest published thing to his picture.
+- **Gravitational waves do turn into light in a magnetic field** (the Gertsenshtein effect, 1961-62). The chance for a
+  wave crossing a field B over a distance L is about 4 pi G B^2 L^2 (natural units; review, arXiv:2501.11723, eq. 140),
+  so it grows with a stronger field and a longer path. It is tiny everywhere it has been worked out for real objects.
+- **Space can stretch faster than light.** Nothing moves through space faster than light when it does.
+
+*What does not, or is not there yet*
+- **Which poles.** Opposite magnetic poles attract. It is like poles, or field lines running in opposite directions,
+  that resist being pushed together. The picture survives if "opposing" is read that way. Kind: measurement.
+- **Where the magnetism comes from.** Gravitational waves need a magnetic field already there to make light; no
+  published way is known to us for them to raise one from nothing (no search done). Kind: theory's structure.
+- **Light may start the bang, but it cannot speed the expansion up.** Light thins out faster than matter as space
+  stretches, and its gravity slows the expansion. Kind: measurement. So this does not answer the expansion problem.
+  What is left behind still has to be something that does not thin.
+- **No substrate.** No medium that space expands through has been found. A thinner one is not needed: with a constant
+  energy in every piece of space, more space means more push.
+- **Reconnection outside is not a bounce inside.** The published cases release energy outside the horizon and take it
+  from the hole's spin. Nothing published that we know of carries this to the center.
+- **Against step 2 of Emily's picture.** There, photons cannot get through the curled slab; every kind of energy becomes
+  dark matter and gravity in the whirlpools outside it. So in her picture light could not be what sets off the snap,
+  though the gravity that arrives could.
+
+*Possible evidence, to note and not to claim (four leads; none is a prediction yet)*
+
+None gives a number, and a lead that could be counted as a win whichever way it came out is not a test. They are kept
+here, dated, for when someone has mapped the data. A registered prediction would need Emily's rules 4 and 13.
+
+1. **Twisted magnetic fields in the empty voids.** If magnetism takes part in the snap, a universe is born with magnetic
+   fields, and the handed flaw should twist them one way.
+   - Measured: gamma rays from distant galaxies point to weak fields in the voids, at least about 10^-16 gauss. That
+     bound is inferred, not direct, and is debated (arXiv:1309.2315).
+   - The twist has been looked for. A 2.5 sigma hint of left-handed twist in early Fermi data (Tashiro et al. 2014) went
+     away with more than 11 years of data: a fluctuation (Kachelriess and Martinez 2020, arXiv:2008.06279; Asplund et al.
+     2020, arXiv:2005.13065). **As of now there is no sign of a twist.** On the call Claude called it an unsettled hint;
+     that was out of date.
+   - The direction does not come free. Published ways of tying the twist to the matter surplus give left-handed in one
+     case and right-handed in another (Vachaspati 2001, astro-ph/0101261; Long et al. 2014, arXiv:1309.2315). Ashley's
+     flaw would have to say which, before anyone looks.
+2. **Twisted gravitational waves from the start.** If gravity was wound up and broke, the waves it threw off should
+   have one handedness more than the other, the same as lead 1.
+   - Where it would show: a match between two patterns in the oldest light that should be zero if neither hand is favored
+     (the TB and EB correlations of the cosmic microwave background). The swirl pattern alone does not show handedness.
+   - No waves from the start of the universe have been detected yet, of either hand. The LiteBIRD satellite will look;
+     its launch has been given as 2032 and, more recently, 2036 (to verify). Its own team expects most of its power to
+     come from the swirl itself, not from these matches (arXiv:2312.00717).
+   - Other published ideas also give twisted waves, so finding them would fit this picture without singling it out.
+3. **Dark energy fading as black holes take it in. Tried, and too small.**
+   - DESI's 2025 results favor a changing, apparently weakening dark energy at 2.8 to 4.2 sigma, depending on the data
+     combined (arXiv:2503.14738), short of a discovery.
+   - Arithmetic: all stellar black holes today hold about 5 x 10^7 Suns per cubic megaparsec, about 4 x 10^-4 of the
+     universe's energy (Sicilia et al. 2022, arXiv:2110.15607), and supermassive ones add about 1 percent to that. Dark
+     energy is about 0.69. If what a hole swallows adds to its mass, black holes cannot have taken in more than about
+     0.05 percent of today's dark energy. DESI's best fits have it down by roughly 7 to 19 percent from its peak (our
+     arithmetic from their published fits, to verify), a hundred times more or beyond.
+   - So the direction agrees and the size does not, and DESI cannot be counted as support. The lead lives only if the
+     swallowed energy does not show up as the hole's mass; then he would have to say where it goes.
+   - Published papers linking the two run the other way: black holes as the *source* of dark energy, not a drain (Farrah,
+     Croker et al. 2023, ApJL 944 L31; disputed). On the call Claude said a paper has them soaking it up. That was wrong.
+4. **The background hum in the pulsar data.** Pulsar timing groups reported in 2023 a background of very long gravitational
+   waves crossing the galaxy (NANOGrav, arXiv:2306.16213). The leading explanation is pairs of giant black holes; a part
+   left over from the early universe is not ruled out (general knowledge, to verify). The timing data are public
+   (NANOGrav 15-year data set, Zenodo, DOI 10.5281/zenodo.16051178). No look has been run.
+   - The catch: these arrays are blind to an overall twist. Only a twist that differs from one part of the sky to another
+     could show, and that needs a much stronger signal (Belgacem and Kamionkowski 2020, arXiv:2004.05480). On the call
+     Claude said the check had been run without finding a clear twist; the plainer truth is that it cannot be seen this
+     way yet.
+   - So for now it could speak to whether early waves exist, not to which way they turn.
+
+*His question: is it the underlying physics that changes?* It has a respectable small version: in standard theory the
+electromagnetic and weak forces were one until the early universe cooled, then separated in a change of state. The
+deeper law is the same before and after; what changes is how it shows itself. Read that way, it fits both his working
+choice of this morning (the laws the same in every universe) and step 7. Read as the laws themselves changing from one
+universe to the next, it contradicts both. Which he means is open.
+
+**For Ashley**
+1. When the state changes, does the deep law change, or only how it shows itself?
+2. If a black hole swallows dark energy, does the hole get heavier?
+3. Which way does the flaw twist, left or right, and what in the picture decides it?
+
+**For Emily**
+1. In your picture photons cannot reach the slab. Could the squeeze of two opposed fields still be read in your terms,
+   as the two like-handed pieces gravity presses together at the rim?
+
+Drafted with Claude (Anthropic) in conversation with Ashley.
