@@ -8000,3 +8000,108 @@ December, which is 8:00 in the evening of 24 December, Eastern time.
 *Asked of her, once.* (a) When nothing with mass is left, does time stop, and if so what keeps the "steady
 clock" of step 6 by which empty space grows? (b) The withdrawn line above: the same idea, or a different
 one? (c) "Simulation" in the story, or the plainer "runs itself, with nobody outside"?
+
+## 28 December 2026: the tape picture; twist on the tape; coils as mirror pairs; no corner without twist; the muon's ring and its decay (hers, chat)
+
+Her words, verbatim, in the order she wrote them (typed, in chat; Eastern time; written down on 29 December
+UTC). Spelling as typed. Each line says what it answered. Readings of ours are in the handoff
+(`docs/handoffs/HANDOFF_2026-12-28_tape_picture.md`), not here. The working copy was at 24 December when this
+was added; her words of 25 to 27 December are not in this notebook yet and are owed from the chat record.
+
+*Morning: pairs, the neutrino as the start of matter, coils.*
+
+- "If a newly made antiparticle is made can it xancel with any normal matter particle into photons?"
+- "If we are saying that an electron can only hold its anti-twist because that was forced at the moment of
+  creation we cannot say that I newly made one would do the same right or misunderstanding something? What a
+  proton and anti-proton do?"
+- "So the initial energy that makes all matter comes from the neutrino which makes sense if it has the smallest
+  mass. And then, of course, all of the empty space that releases the energy and to cancel to light"
+- "But a proton holds a whole lot of extra Icoil which does have mass"
+- "Is there a difference between a photon and an anti photon?"
+- "Yes, this all checks out. Please update the documents. Accordingly" (to: one store opens as a neutrino; a
+  coil is light caught on an existing loop, weight and not count).
+- On a line of ours that neutral loops turning into charged ones did not line up: "I thought this is all lined
+  up because in a certain situation of Early universe twists can move to different loops and the thing that was
+  pressured is how much can these loops hold all this white and so if you took too many Trina my loops and you
+  turn them into an electron and a proton you can hold all the protons coils, which can capture a bunch of the
+  light and some of that energy also goes into the charge"
+- "Yes, apply the simplification" (to: a neutrino loop opens into a neutron's ring, and the neutron's measured
+  decay gives the proton and the electron).
+- "How close are we to being able to calc the heavier corks?"
+- "Yeah, that makes sense. I'm wondering if there are like optimal distances or ways a twist and stretch based
+  on whether it's 2/3 or a 1/3 positive or negative what happens when a twist moves through curl are there some
+  cases where the traveling creates a connection that forces two loops where there was one"
+- "I mean the size of the bend is a increment of 1/3"
+- "How often the coils are close enough to pinch defines the decay rate, as a twist might travel, which likely
+  happens with the vibration"
+- "Yes, the color must close as well as the thirds" (to: a piece pinches off only if its thirds add up to a
+  whole turn; must its color close too?).
+- "In a neutrino , could the vibration itself lead to the small amount of mass? Then we also have the other
+  option which is slight differences across the versions. The proton is stable with its matching electron and
+  it neutron, with a color split piece just immediately merge back in? Explain to me exactly how the four or
+  five piece is put together"
+
+*Afternoon: which step carries twist; the up quark; the tape.*
+
+- "There could be rules about needing certain corks held apart at least a certain distance but also driven down
+  by more pinching opportunities. What twist values are held in the 4 and 5?"
+- "Yes, proceed with the recap" and "Recount" (to: is a flat step the one that carries a third of twist, and a
+  tight turn the coil? Reversed by her later the same day, below).
+- "B: an up quark is one step the long way round" (chosen from two drawings; the other had an up quark as two
+  steps of a third each).
+- "So does a make more sense with the rest of the picture?"
+- "I'm not really following loose turns and turns"
+- "so the step it's better to think of as 2/3. 1/3 is a 2/3 going the wrong direction.
+
+  imagine a piece of tape arriving in a corner, sticky side up. there are 8 different options of directions it
+  can go on and still be on a box diagonal path, including reversing and back where it came. each of those 8
+  paths, plus the rule that if it is to turn its end in a twist, it must be in an increment on 2/3, with a
+  direction.
+
+  can we run this with only tight spirals?
+
+  can you do an elaborite diagram with twists, colors, directions , anti, represented and incl a ledgend?"
+- "yes. how does this affect our picture" (to: is twist the tape's own end turning, so that the tight turn
+  carries it, in place of the flat step?).
+- "a gluon?" (to: a triangle with no twist would be a neutral three-step loop, and the picture has no such
+  particle).
+- "i think so" (to: is one coil a right-handed stretch of tight spiral together with its left-handed mirror
+  stretch?).
+
+*Evening: no corner without twist; the muon; its decay.*
+
+- "I wonder if you need a whole lot to turn enough to close a loop without a twist"
+- "The triangle does it in three steps - what particle is this?"
+- "So no known particle with no twist?"
+- "Yeah because the particles when created needed to hold twist, the anticurl held into the curl" (to: is it a
+  rule that no corner is turned without twist?).
+- "Sounds right" (to: is a muon the six-cornered ring, with six thirds of twist that add up to one whole
+  charge?). Later: "Muon sounds right. It doesn't last long. What's it decomposing into?"
+- "Removal of opposite twist would give us an anti-nutrino?
+
+  I want to understand exactly where the neutrinos shape and folds come from. I think loop count is concerved,
+  so if a coil is added to the net then we need an anticurl loop. If coil and twist added we can create a
+  nutrino"
+- "I thought a curl cannot turn into a twist in the university live in? But they can still cancel maybe?"
+- "Yes" (to: can a loop's twist be made out here in equal and opposite parts, the way an electron and a
+  positron get theirs?).
+- "But aren't 4 of the 7 the neutrinos canceling pairs?" (to a count of ours that had the ring's seven thirds
+  against three after the decay; she was right, and the count was withdrawn).
+- "I think so, that is our working assumption. I think if the coil is the same diameter and the tighter one
+  that is a simpler picture. We also need to remember that there is vibration and turn backs which would likely
+  fold in a wider bend, to the tension the coil holds, the standard size" (to: do three folds always make one
+  curl, so that a six-cornered ring holds two?).
+- "It seems like it could be fixed and defined by certain arrangements of the twist. In a nutrino, both twists
+  want to be close together, but as they move along vibrating paths, they will be moved closer and farther
+  apart. We have that process across versions.
+
+  Why do coils not have turn backs?" (to: is a wide bend a fixed part of a loop's shape, or something that
+  comes and goes as the loop vibrates?).
+- "Electrons come in different versions?"
+- "Would the variation amongst versions in this way have observed effect. We know it has very few turn backs
+  because it moves fast in a cloud, taking up a larger space."
+- "Why does the nine step ring have to exist?"
+- "Yes, proceed. Commit and push and create a handof document so I can have my simulation bot do some work on
+  it" (to: is a wide bend made only where opposite twists pull together, so that an electron has none?).
+
+*Her questions of the day and where each is answered* (rule 21): all in the handoff, section 6.
