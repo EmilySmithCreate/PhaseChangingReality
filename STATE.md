@@ -14,7 +14,9 @@ names its kind; only a measurement can stop an idea. The status page carries the
    *Closed 27 December 2026: both are withdrawn. Every daughter is matter (hers, 26 December;
    `HYPOTHESIS.md`, "Her decisions of 25 and 26 December 2026"). What takes its place on this list: matter
    made without antimatter where space opens from hot nothing, against the measurement that matter is only
-   ever seen made with antimatter and its count never seen to change.*
+   ever seen made with antimatter and its count never seen to change.* *(29 December 2026: "always matter
+   because the feed is matter" reopened by her, "not sold yet"; whether daughters alternate is open again;
+   the twins stay withdrawn. `HYPOTHESIS.md`, "Her decisions of 29 December 2026".)*
 2. **What the burp releases** (claim against toy). The tube of pieces 1 and 2 releases its own curling cost; the
    burp of step 2 releases the stores' binding energy. No move releases a store's bond.
 3. **Which object is the dark matter in a daughter** (inside the claim, and a measurement). Step 5: the dark
@@ -145,13 +147,77 @@ the speed of a change in the lengths; (5) a reader for paper 1.
 
 ## 29 December (UTC)
 
-- **The handoff of 28 December, the tape picture, is taken in. Nothing of today is committed.** She gave the
-  handoff file from her chat session (`docs/handoffs/HANDOFF_2026-12-28_tape_picture.md`, kept as received).
-  Its branch came as a bundle (`tape-picture-2026-12-28`, commits 09d0ff8 and a1171e7, on `origin/main`); it is
-  fetched to a remote-tracking name and **not merged**. Its files are in the working tree: the handoff, the
+- **Her answers of the day, a second look, and a second audit** (later on 29 December; notebook, verbatim;
+  `HYPOTHESIS.md`, "Her decisions of 29 December 2026"; the brief, section 9;
+  `docs/handoffs/AUDIT_2026-12-29.md`).
+  - *Decided by her:* a proton has a curl for each quark, an electron's three thirds share one curl; the swing
+    holds a proton open against the pull of the coils and sets its size; the pull is steady (every coil costs
+    the same); three folds go with the three colors (she also lists whether "three folds always make one curl"
+    survives as open); **her bar: "right on the money or no success"**, and a known gap means a missing line
+    to find; **"always matter because the feed is matter" is reopened** ("not sold yet"), so whether daughters
+    alternate is open again, while the twin daughters and "one foot" stay withdrawn. *Confirmed by her in her
+    chat assistant's wording:* one charge rule (each quark pays on its own curl, coils pay nothing); three
+    targets from one layout (0.841 fm, about −0.115 fm², 1.293 MeV); the ladder 16, 9, 4, 1, 0; a neutron born
+    with one curl and four thirds; the ball's edge at 1.08 fm. *Leaning, not a decision:* the thirds spread
+    and hop between diagonals. *Open by her word:* which ring is three up quarks; her prediction for pinching
+    (**rings at 7 to 14 coils stay unread**); the distance one coil takes up; the three folds; lines for spin
+    alignment, company and magnetic energy.
+  - *The second look* (`sandbox/curl_each_look.py`, three runs kept). Twelve expectations written first, most
+    of them arithmetic already done by hand, so the score (eleven held; **K9 failed as written**) checks the
+    arithmetic and is not a set of predictions. Parts 6 and 7 were added after runs and have no expectations.
+    *What checks out:* the ladder is one rule; given three places, the lightest layouts of five and of four
+    thirds are up-up-down and up-down-down (this follows from the square and is not a result); the steady
+    pull is the published string of fixed tension. *What does not, in the order it matters:* (1) with the
+    ball's edge corrected **the neutron's lead is 1.70 MeV, not 1.47**, against 1.2933; with no ball, the one
+    charge rule to the letter, 2.50; the rule needs a charge part of 1.20 MeV; (2) with coils paying nothing,
+    read as covering a muon (ours), **her muon needs 15.17 coils**, and over all layouts of its thirds the
+    count lands near a whole number only as often as chance; (3) with coils free to take twist the weight
+    rule goes on spreading thirds past three places; (4) at the published pull a proton's coils make about
+    1 fm of tape, which cannot hold a charge 0.84 fm from its middle: short 2.9 to 3.6 times if one strand
+    carries the pull, 1.4 to 1.8 if two share it (the charge on the ring and all the weight as coil are our
+    assumptions); (5) a swing that holds something open has weight: half of it against a steady pull if its
+    energy goes as one over the size, where the page has "the swing adds no weight"; (6) nine measured
+    differences between particles of the same quarks and two between the charged leptons are none of them a
+    whole number of coils at 6.93 MeV, and no single weight from 4 to 12 MeV fits them better than shuffled
+    numbers do: for the nine the missing line is spin alignment.
+  - *The audit of the day* (rule 22; a fresh reader, another model; as received, with our response). It
+    confirmed the arithmetic and found the writing ahead of her words or of the arithmetic in several places,
+    each checked and corrected before this was committed: the twins had been marked reopened where she
+    reopened only "always matter"; "no weight from 4 to 12 fits" was false as first written; two of the
+    "same quarks" eleven are leptons; the muon had been laid with an electron's three thirds and not her
+    seven; the push between twists was in the record of 20 November, and her words of that day ("the ring ...
+    cannot be everything") sit against today's pull of the coils; "not put in" was wrong for the layouts; the
+    tape argument left an assumption unsaid (one strand or two).
+  - *Sources paid* (rule 19): the lattice paper's table read in the body; the three other figures she gave
+    read in search excerpts; some thirty masses, the proton's radius (0.8407 ± 0.0006 fm in the 2026 tables)
+    and the neutron's charge spread and magnetic moment read from the Particle Data Group's public service.
+    Still from memory: the sigma(1385) and xi(1530), the rho, the pion's and kaon's radii, the lifetimes, up
+    over down, and which papers the pull's figures come from.
+  - *The story version was edited today and is not in this repository* (her message reports the edits and
+    does not say whose they were): "about a hundred coils" for the proton (a fit: 134 with coils paying
+    nothing, 116 if they paid as a muon's); the electron as three single thirds in every version; the 2015
+    lattice citation in the gap paragraph; the swing holding a proton open and a curl for each quark in the
+    gluon paragraph.
+  - *Asked of her, once* (`HYPOTHESIS.md`, the same section): whether the coils' pull is now the whole hold
+    or a part beside the room (her words of 20 November); and whether a muon's three thirds that are not the
+    neutrino's stay together on one curl or spread onto its coils. *Still open from her message:* her line on
+    the edit to `CLAUDE.md` (the two slabs of X) came unfilled; the edit is committed as written and is hers
+    to change.
+  - *To tell her:* "the one number the radius still needs" is one number only if the swing's strength is a
+    pure number; and tests 11 and 12 as designed take the size from where the thirds sit on the ring, so they
+    test the layout and not her decision that the swing sets the size (the brief, section 9).
+  - *Next, proposed:* test 11 (two shape numbers that need no ruler: the neutron's charge spread over the
+    proton's radius squared, −0.163, and the charge part of the lead times the radius, 0.70 needed), then
+    test 4 and test 5 as before.
+- **The handoff of 28 December, the tape picture, is taken in, committed and pushed** (52611d9, and 3983037,
+  which joins the chat session's branch `tape-picture-2026-12-28`, commits 09d0ff8 and a1171e7, with this
+  branch's files kept). She gave the handoff file from her chat session
+  (`docs/handoffs/HANDOFF_2026-12-28_tape_picture.md`, kept as received); its files are here: the handoff, the
   script `sandbox/tape_rings_look.py`, the drawing `sandbox/drawings/tape_corner_rules_2026-12-28.png`, its
   notebook entry (joined with her spelling corrected) and its LOG line. The handoff's section 0, "the working
   copy is behind", is true of `main` only: this branch already held her decisions of 25 to 27 December.
+  **This repository has no tests workflow on GitHub** (no `.github` folder), so the check after a push that
+  `CLAUDE.md` asks for has nothing to read here; the suite was run on the laptop (1,629 passed).
 - **Rerun, and audited by a fresh reader** (rules 2 and 22; seventeen decisions in one day). The script comes
   back fifteen of fifteen here. The audit, as received, with our response: `docs/handoffs/AUDIT_2026-12-28.md`.
   It confirmed every count by its own code and found the writing ahead of her words in four places, each
@@ -173,7 +239,7 @@ the speed of a change in the lengths; (5) a reader for paper 1.
     nothing yet tests a coil's weight (closing picks no count; one of sixteen ways of doing the sum lands near
     a whole number, where chance gives three); the cost of a charge is applied four different ways, and a
     proton's coils cannot pay as a muon's do (the neutron would be 39 to 123 MeV below the proton); one curl
-    for a proton's three folds puts the neutron below the proton, a curl for each quark 1.47 above (measured
+    for a proton's three folds puts the neutron below the proton, a curl for each quark 1.47 above (1.70 with the ball's edge corrected, later the same day; measured
     1.293); two measured effects have no line (spin alignment, 294 MeV; a swap cost that grows with the
     company); close approaches a ring do not rise with the coils at 3 to 6, where the handoff's task B6 needs
     a rate 7.6 million times higher for the tau.
@@ -187,17 +253,20 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   tape, turn, fold, wide bend, tight turn, part added. `WITHDRAWN.md`: nine lines in section 4 and a note in
   section 10. `CLAUDE.md`, the list of opposite kinds: the two slabs of X marked as replaced on the page, with
   the caution that her own words are not here (her "Yes" of 28 December to updating that list is in the
-  notebook). **Not brought in, for want of her words:** that "always one kind of daughter, or alternating" is
-  reopened, and "every daughter is one foot"; `WITHDRAWN.md`, section 3, stands.
+  notebook). **Not brought in that morning, for want of her words:** that "always one kind of daughter, or
+  alternating" is reopened, and "every daughter is one foot". *Later the same day she gave the words for the
+  first ("not sold yet"); it is in (first bullet above). "One foot" is still not brought in.*
 - **Held out, unread:** six-fold rings at 7 to 14 coils (their close approaches and sizes), for test 6 and
   test 9 of the brief. The auditor read stretch lengths at 13 coils, not those measures.
 - **Owed.** Sources within the week (rule 19) for the measured numbers taken from memory: the hyperon and
   delta masses, the neutrino's bound, the radii, the lifetimes, the published split of the neutron's lead; the
-  brief lists which were read and which were not. A prior-work search for the tape lattice (rule 15). The
+  brief lists which were read and which were not. *Partly paid the same day (first bullet above; the brief,
+  section 7): the split, the hyperon masses and the nucleons' radii are read; the rest is still owed.* A prior-work search for the tape lattice (rule 15). The
   handoff's B1 (the kernel under `src/` with its tests).
 - **Hers to say** (asked once, in the brief, section 6; none holds up the tests marked done or laptop): where
   the thirds sit on the tape; one curl for a proton's three quarks or a curl for each; which ring is three up
   quarks; and her prediction for whether a ring with more coil pinches more often, less often or the same.
+  *Answered the same day (first bullet above): a leaning; a curl for each; open; no prediction yet.*
 - **Next, proposed, cheapest first:** test 4 (the wide-bend rule as a count, three placements of the thirds),
   test 5 (the table of rings with no particle and particles with no ring), then, with her prediction, the
   held-out census for tests 6 and 9.
@@ -1495,7 +1564,9 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   model's known result"; the ring itself "cannot be everything"; step 2's front is in two dimensions and is not
   to be merged with a proton in spacetime (our line withdrawn; the toy's border finding, made in the curled
   slab, is not carried over either). *Read back, inferred until she confirms:* the room holds the ring in; the
-  ring may add a part. Exact (ours): the hold is then 1 / (4 − 2 f) of the total, a quarter to a half.
+  ring may add a part. *(29 December 2026, hers: the swing holds a proton open and the pull of the coils holds
+  it in; "This replaces push and pull between twists setting the size". Whether the coils' pull is the whole
+  hold or a part beside the room is asked of her: `HYPOTHESIS.md`, "Her decisions of 29 December 2026".)* Exact (ours): the hold is then 1 / (4 − 2 f) of the total, a quarter to a half.
   Corrected for her with the measurement: the fast rings go to two whole closed things with a new matter and
   antimatter pair (the Δ to a nucleon and a pion, 99.4 %), not to their components. **Next:** her confirmation;
   then what in the room is paid for (uncurl under zero total, light's push), so that the bag's constant, 338

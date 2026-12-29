@@ -47,7 +47,7 @@ toward the doughnut and the tapering finishes there, the funnel feeding the doug
 hands at each; the top half of the doughnut holds a majority of one hand and the bottom half of the other, not
 purity, the hands arranged in rows; the two curled slabs of the earlier wording are these two halves, and the
 twin daughters come one from each (decided 6 November, night; the simple form adopted as feasible, her rows kept
-as what the toy is expected to show inside it). *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)*
+as what the toy is expected to show inside it). *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)* *(Whether every daughter is matter, or successive daughters alternate, was reopened by her: see "Her decisions of 29 December 2026".)*
 
 The rod is not a thing at the centre of the slab; it is the hole's axis. The centre of the black hole is the set
 of Klein stores sitting together on the doughnut's inner rim, where the spiralling dark matter can no longer move,
@@ -107,13 +107,13 @@ The burp's seed straddles the edge of the loose remnant with a foot on each side
 remnant; the outside foot grows outward through the doughnut and becomes the daughter: one daughter is one foot,
 a new three-dimensional spacetime born in the space the stores enclose. The first pair made across the boundary
 sets the outside foot's kind, and every pair after follows it; the inside foot carries the opposite kind, the one
-the previous burp's outside foot carried, so successive burps alternate. *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)* Then a gap, then another burp when enough
+the previous burp's outside foot carried, so successive burps alternate. *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)* *(Whether every daughter is matter, or successive daughters alternate, was reopened by her: see "Her decisions of 29 December 2026".)* Then a gap, then another burp when enough
 curl has built up again; they keep opening as each new two-dimensional space encloses a new centre to open a
 spacetime into.
 
 Each burp makes twin daughters, one from each hand, alike except that one has a small surplus of matter and the
 other the matching surplus of antimatter; each gets half the curl energy, and the black hole stays neutral. The
-release is fast, a far bigger explosion than any bomb. *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)*
+release is fast, a far bigger explosion than any bomb. *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)* *(Whether every daughter is matter, or successive daughters alternate, was reopened by her: see "Her decisions of 29 December 2026".)*
 
 The matter we are made of is that small excess: (red − blue) / (red + blue + all stored energy), about one part
 in a billion of the squares in the daughter, the stores' barrier energy counted in. Matter to antimatter is one
@@ -148,7 +148,7 @@ is replaced, 26 December 2026, hers: there is no twin. The second stands.)*
 ### 4. The release leaves one way, and X re-forms.
 
 The release goes into the twin daughters, one from each curled direction; nothing passes from open space back
-into X. *(26 December 2026, hers: into one daughter, always matter; the rest of this step stands.)* The slab re-forms and goes on accepting energy, so the black hole is a converter, not a store.
+into X. *(26 December 2026, hers: into one daughter, always matter; the rest of this step stands.)* *(Whether every daughter is matter, or successive daughters alternate, was reopened by her: see "Her decisions of 29 December 2026".)* The slab re-forms and goes on accepting energy, so the black hole is a converter, not a store.
 
 ### 5. What did not convert is the scrap.
 
@@ -663,7 +663,7 @@ earlier line of this page disagree, these are later.*
   Status: put in. Ours, exact by hand: with only so many kinds and a chain without end, at least one
   kind recurs without end; that ours does is helped by her rules (the rules never change; each burp makes
   twins, one of each surplus: *since 26 December every daughter is matter and starts with the same amount, which
-  serves the same end*) and is otherwise taken, not shown. **Her reason, 25 December (UTC):** *"if
+  serves the same end; "always matter" was reopened by her, see "Her decisions of 29 December 2026"*) and is otherwise taken, not shown. **Her reason, 25 December (UTC):** *"if
   it is an infinite loop and nothing prevents repeats then every possible arrangement happens infinite
   times."* Ours: it holds with one condition said out loud, that each possible start keeps a chance that
   does not shrink from birth to birth; her "the rules never change" is that condition. *(Corrected 27
@@ -758,7 +758,11 @@ measured. Where these and an earlier line of this file disagree, these are later
   handedness, matter and antimatter as the two colors of twist, the two curled slabs of X. *(29 December 2026:
   the programme page of 27 December has X holding one kind only, the rows of alternating hand dropped, marked
   hers there and "not yet sold" in another place; her own words are not in this record. Marked, not replaced.
-  See "Her decisions of 28 December 2026" below.)*
+  See "Her decisions of 28 December 2026" below.)* *(**"Always matter" reopened by her**, in her words of
+  29 December 2026: "on 27 Dec I reopened 'always matter because the feed is matter'. I am 'not sold yet'." So
+  whether every daughter is matter, or successive daughters alternate, is not settled; write neither as
+  standing. The twin daughters and "one daughter is one foot" are not named in her words and stay withdrawn.
+  See "Her decisions of 29 December 2026" below.)*
 - **How matter appears without antimatter** (page, as her answer). A matter point opens only the curl side of a
   new piece of space; the antimatter side opens as empty space. This happens only where space opens from hot
   nothing, in a newborn daughter, and it keeps doubling until a threshold stops it; space today opens from cold
@@ -817,7 +821,10 @@ measured. Where these and an earlier line of this file disagree, these are later
   some back? No spin in the neutrino". Read as "no spin adding mass back in the neutrino", nothing conflicts
   (ours, hers to say); read as "the neutrino has no spin", it is stopped by the measurement.
 - One closed loop is one bit of matter, with at least one full curl across versions. The electron's thirds share
-  one curl, and its two splits are versions; each quark has its own (page).
+  one curl, and its two splits are versions; each quark has its own (page). *(29 December 2026: her message
+  reports that the story version, which is not in this repository, now has no split of two thirds and one
+  third in the electron: "Three single thirds in every version." It does not say whose edit that was. Marked,
+  not replaced.)*
 - Quarks are stretches of one loop; every quark set and color is there at once, as versions, until a measurement.
   A quark is one step on a box diagonal, and its color is that step's direction (page).
 - A gluon is a body-type particle that closes only across versions (page).
@@ -936,6 +943,9 @@ section above and in Part 2; those lines are marked, not rewritten, until her ow
   one curl, so that a six-cornered ring holds two? *Against a measurement, for the proton (29 December,
   arithmetic):* one curl shared by a proton's three folds puts the neutron below the proton; a curl for each
   quark, which the page and the section above have, puts it 1.47 MeV above, against 1.293 measured. Open.
+  *(Narrowed by her, 29 December 2026: a curl for each quark in a proton; an electron's three thirds share one
+  curl; "3 folds are related to the 3 colors". The 1.47 is 1.70 with the ball's edge corrected. See "Her
+  decisions of 29 December 2026" below.)*
 - **One size of coil.** "I think if the coil is the same diameter and the tighter one that is a simpler
   picture. We also need to remember that there is vibration and turn backs which would likely fold in a wider
   bend, to the tension the coil holds, the standard size".
@@ -960,6 +970,137 @@ certain distance but also driven down by more pinching opportunities."
 against the muon's, the proton's long life, particles of three like quarks, and a neutrino loop opening into
 a neutron, which changes a count the standard theory never changes (a theory's structure, with measurements
 behind it).
+
+### Her decisions of 29 December 2026: a curl for each quark, the steady pull, the swing that holds a proton open (hers where her words are quoted; given in one message on the laptop, laid out with her chat session; verbatim in the notebook; **the steps and the definitions of Part 2 are not rewritten**)
+
+*How to read it.* Three kinds of line, kept apart: hers (quoted, or said by her as "mine"); her chat
+assistant's wording that she confirmed (under its own heading, and she says the wording is not hers); and
+ours (marked). The arithmetic is `sandbox/curl_each_look.py` and the brief
+(`docs/design/energy_ledger_brief_2026-12-29.md`, section 9); here it is one line each.
+
+**Hers**
+
+- **A curl for each quark in a proton, and not in an electron.** "So the table has always meant three curls
+  for three quarks. got it this makes sense." And: "a curl for each quark -> but not in an electron." An
+  electron's three thirds share one curl. Her rate stands: four thirds of twist is one anti-curl, used three
+  times in a proton (up, up, down: three curls, twelve thirds of curl, five cancel, seven left, 17 parts).
+  *Ours:* this narrows her working assumption of 28 December, "three folds always make one curl", marked
+  above. *Exact (29 December):* on exactly three curls the lightest way to place five thirds is 2, 2, 1 and
+  the lightest way to place four is 2, 1, 1, which are up-up-down and up-down-down. That is not a result: the
+  rule is a square, so the most even split is always the lightest, and the three places and the totals of
+  five and four were put in.
+- **Three folds go with the three colors.** "3 folds are related to the 3 colors. where possible, the fold
+  will occur on the twisted coil segment." Given as her answer to whether "three folds always make one curl"
+  survives a curl for each quark; the same message also lists that question under "open, no answer from
+  anyone". *Ours:* so it is both, answered this far and not closed, and it is in the open list below.
+- **The swing holds a proton open.** "yes", to: the swing holds the proton open against the pull of the coils
+  and sets its size; the push between twists is ordinary electricity and only shifts where each twist sits.
+  "This replaces push and pull between twists setting the size" (her message). *Ours:* the push is in this
+  record from 20 November, as our reading of her rule that like-handed twists repel: "the ring is pushed
+  open", and something holds it in (notebook, 20 November; `docs/design/bag_in_the_toy_2026-11-20.md` and
+  `STATE.md` under 20 November, both marked). Her
+  words then on the hold were "I like the idea of using the bag model's known result" and "the ring itself
+  doesnt really hold it togather ... there could be some energy in that ... but it cannot be everything",
+  read back as "the room holds the ring in; the ring may add a part" and never confirmed. Today the pull of
+  the coils is the hold. Whether that is now the whole hold, or a part beside the room, is asked of her once
+  (below).
+- **The pull is steady.** "I agree w this approach", to: moving two quarks apart means more coil between them,
+  and every coil costs the same 6.93 MeV, so the cost rises in step with the distance and the pull is the same
+  strength at any distance; a string under fixed tension, not a spring that tightens.
+- **Her bar.** "for us is right on the money or no success." And: "if there's a number we know needs to match
+  within a certain confidence interval, and we know we're missing part of the bookkeeping. We should find out
+  what that part is and include".
+- **Versions in the radius; no lone quark.** "Make sure we are counting versions when we're calculating the
+  radius." "Are we accounting for the idea that there is no lone quark?" Both answered in the notebook under
+  this date.
+- **What a coil weighs is a fit.** "Agreed it is a fit, and agreed thirteen is not mine." Her way to test it
+  ("other ways we can calculate the weight ... that return the same, where they would not if the rule was
+  incorrect") is in the notebook, and was run the same day (below).
+- **Alternating daughters: reopened.** "Alternating daughters: on 27 Dec I reopened 'always matter because
+  the feed is matter'. I am 'not sold yet'. That is mine and can go in as reopened." *Ours, on what that
+  covers:* whether every daughter is matter (26 December, the section above) or successive daughters
+  alternate is open again; write neither as standing. The twin daughters (two at once from one burp, one of
+  each kind) and "one daughter is one foot" are not named in her words and stay withdrawn. Marked in that
+  section and at the lines of steps 1, 3, 4 and 8 and of the definitions that say "always matter", in
+  `WITHDRAWN.md`, section 3, in `STATE.md` (item 1 of the list at its head) and in `CLAUDE.md`.
+
+**Her leanings, not decisions**
+
+- *Where the thirds sit.* "maybe spread out and experience different swings if they are on different diagonals
+  I see them sort of vibrating and hopping between different diagonals with different swings but because of
+  all the hopping, we see smoothing." Her chat assistant reads that as "free to move"; she asks for it to be
+  kept as a leaning.
+- *What spreads twist onto separate curls in a proton and not in an electron.* "The muon is the test case. I
+  think the twist moves towards its optimal spots as the molecule vibrates, so the twist spreads to separate
+  coils when they exist."
+- *What makes one twist's swing differ from another's* (the twist's size, the coils on its stretch, the push
+  from its neighbors): "I respect all of those things could have impact".
+
+**Her chat assistant's proposals, confirmed by her** (the wording is the assistant's; she says so)
+
+- One charge rule: each quark pays on its own curl, and coils pay nothing.
+- Three targets from one layout of the ring: the proton's radius 0.841 fm, the neutron's charge spread about
+  −0.115 fm squared, the gap 1.293 MeV.
+- The ladder 16, 9, 4, 1, 0 parts is bare coil, down, up, electron, neutrino, so a quark is a coil with some
+  twist on it. ("The arithmetic is from my table. The wording is Claude's.")
+- A neutron is born with one curl and four thirds of twist, and the twist spreads onto three curls once coils
+  are caught.
+- The ball for the charge's cost: 0.84 fm is the proton's average charge radius, and an even ball with that
+  average has its edge near 1.08, which gives 0.80 MeV, not 1.
+
+**Open by her word.** Which ring is three up quarks (her chat assistant's guess, "not mine": the proton's
+kind of ring with the spins lined up). Her prediction for pinching ("no prediction from me yet. Keep rings 7
+to 14 unread"). How much distance one coil takes up ("the one number the radius still needs"). Whether
+"three folds always make one curl" survives a curl for each quark (listed by her as open as well as
+answered). Ledger lines for spin alignment, for company, and for magnetic energy between the stretches.
+
+**Asked of her, once** (ours; neither holds up a test). (1) On 20 November you said of the ring that it
+"cannot be everything" in holding a proton together, and liked the bag's result; today the pull of the coils
+is the hold. Is the coils' pull now the whole hold, or a part of it beside the room? (2) In a muon, your
+seven thirds (four of them the neutrino's): do the other three stay together on one curl, as in an electron,
+or spread onto the coils, as a proton's do?
+
+**What it must face** (ours; arithmetic of 29 December, a sandbox look and not a registered result; each with
+its kind; the full account, with what each reading assumes, is the brief, section 9, as corrected after the
+fresh reader's audit of the day, `docs/handoffs/AUDIT_2026-12-29.md`)
+
+- *The lead moves away when the ball is corrected* (a measurement). 1.47 becomes 1.70 MeV, against 1.2933.
+  With no ball at all, which is the one charge rule to the letter, it is 2.50; by pairs of charges, for two
+  example layouts, 2.0 to 2.2. The rule needs a charge part of 1.20 MeV; three published values are 0.58,
+  1.00 and 1.30.
+- *One charge rule, and the muon* (a measurement, after the arithmetic; that the rule covers a muon's coils is
+  our reading, her confirmed line names quarks). With coils paying nothing her muon of 28 December (seven
+  thirds, four of them the neutrino's) needs 15.17 coils, so the page's 13.07 is gone. Over every way of
+  laying its thirds the count runs from 10.6 to 15.2 and lands near a whole number about as often as chance,
+  so the count cannot pick a layout and a near-whole one is not evidence.
+- *Spreading does not stop at three* (her rule against itself; exact). With coils free to take twist, five
+  single thirds on five curls weigh less than up-up-down (45 parts against 49), and three thirds beside two
+  coils weigh less spread out (27 against 33). Her line on three folds and three colors is what has to stop
+  it. Spread over three curls, three like thirds are the thirds of three down quarks; whether such curls show
+  a color her picture has not yet said, and a muon is measured to show none (general knowledge, to verify).
+- *The neutron's birth is on the neutrino's row* (exact): one curl with four thirds weighs nothing. A neutrino
+  turning into a neutron changes a count the standard theory never changes (a theory's structure, with
+  measurements behind it; already in the section above).
+- *The tape is short at the published pull* (a measured radius; a published pull read in excerpts; three
+  assumptions of ours). If the charge sits on the ring, all the weight past the quarks is coil at rest, and
+  one strand of her ring carries the whole published pull (0.8 to 1.0 GeV for each fm, measured between heavy
+  quarks), then a proton's 134 coils make about 1 fm of tape and nothing on it is farther than 0.23 to 0.29 fm
+  from its middle; the charge is measured 0.84 fm out. Short by 2.9 to 3.6 times; by 1.4 to 1.8 if the ring's
+  two strands share the pull.
+- *A swing that holds something open has weight* (a theory's structure). A push comes from an energy that
+  falls as the size grows. If the swing's energy goes as one over the size, then against a steady pull it
+  carries half the weight at the size where it rests (a third if it goes as one over the size squared); the
+  programme page has "The swing adds no weight" (marked hers there). Its "weight times width comes out the
+  same for every loop" is the one-over-the-size form, and it does not hold across measured particles (4.0,
+  0.47 and 1.4 for the proton, pion and kaon). The same arithmetic is in the record of 20 November: the hold
+  is a half, a third or a quarter of the total as it follows length, surface or volume.
+- *Same makeup, different weights* (measurements). Nine measured differences between particles made of the
+  same quarks (about seven of them independent), and two between the charged leptons. If a coil weighs 6.93
+  MeV and nothing else differs, each would be a whole number of coils: none is within a tenth. No other
+  single weight from 4 to 12 MeV fits them better than shuffled numbers do (some weights put seven of the
+  eleven near whole numbers, and shuffled numbers do that nine times in ten). So these differences are not
+  coils alone. For the nine, the missing line is the one she names, spin alignment; coils together with a
+  spin line are not ruled out. For the two leptons spin alignment cannot be it.
 
 ### Her refinements of 4 November 2026 (hers; Update 157 and its addendum; folded into steps 1, 2, 3 and 8 on 6 November; kept here with their dates)
 
@@ -1101,7 +1242,7 @@ behind it).
   inside foot stopping and the outside foot growing.
 - **One daughter is one foot.** The outside foot is the daughter and carries her surplus; the inside foot carries
   the opposite kind, which the previous burp's outside foot carried, so successive burps alternate the surplus.
-  *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)*
+  *(Replaced 26 December 2026, hers: every daughter is matter; the twins and the alternating surplus are withdrawn. See "Her decisions of 25 and 26 December 2026" below.)* *(Whether every daughter is matter, or successive daughters alternate, was reopened by her: see "Her decisions of 29 December 2026".)*
   (This keeps her clear of the measured absence of annihilation seams in the sky.)
 - **The kind rule:** the first pair made across the boundary sets the outside foot's kind, and every pair after
   follows it. *Measured as a look (6 November):* with that rule the two feet come out mirror images in 13 of 19
@@ -1312,7 +1453,7 @@ behind it).
   around the zero-dimensional knot; the knot. It dissolves only once its surroundings are colder. Its burps come
   in twin daughters and the black hole stays neutral. *(The last sentence is replaced, 26 December 2026, hers:
   each burp makes one daughter, always matter, of the same fixed amount; a well-fed black hole makes more of
-  them.)*
+  them.)* *(Whether every daughter is matter, or successive daughters alternate, was reopened by her: see "Her decisions of 29 December 2026".)*
 - **Her fold mechanism** (hers, Update 51): concentrated energy, once there is too much of it for the space to
   hold any other way, curls a macro direction of the space itself. Measured: in the toy nothing has curled from
   energy alone; packed energy breaks flat space or heals it (T34, T57). The fold test waits on soft space's

@@ -9055,3 +9055,166 @@ the wrong rule.
 
 Homes: `docs/design/energy_ledger_brief_2026-12-29.md` (the design, with the tests); `STATE.md`, 29 December;
 `HYPOTHESIS.md`, "Her decisions of 28 December 2026"; `sandbox/LOG.md`.
+
+## 29 December 2026 (UTC), later: her answers to the four questions; a curl for each quark; the steady pull; the swing holds a proton open; her bar (hers, chat on the laptop, in one message laid out with her chat session)
+
+*As received, in one message. Her spelling is corrected in four places where the word is clear ("hopping",
+"there", "measured", "plane") and three doubled bullet dashes are single; the wording is hers. Her own
+words are the ones in quotation marks or said in
+the first person. The lines under "Claude chat's proposals, confirmed" are her chat assistant's wording with
+her confirmation, and she says so. The line about the edit to `CLAUDE.md` came with its answer not filled in.*
+
+> COMMIT AND PUSH
+>
+> CLAUDE.md EDIT (two slabs of X marked as replaced): [Emily to fill in after reading it]
+>
+> YOUR FOUR QUESTIONS
+>
+> 2\. One curl, or a curl for each: a curl for each quark in a proton, and not in an electron, whose three
+> thirds share one curl. Mine, today, after the table was laid out as three rows added (up, up, down: three
+> curls, 12 thirds of curl, 5 cancel, 7 left, 17 parts). My words: "So the table has always meant three curls
+> for three quarks. got it this makes sense." And: "a curl for each quark -> but not in an electron." My rate
+> stands: 4 thirds of twist is one anti-curl. A curl for each quark uses that rate three times.
+>
+> 1\. Where the thirds sit: not answered outright. My words today about a proton's twists: "maybe spread out
+> and experience different swings if they are on different diagonals I see them sort of vibrating and hopping
+> between different diagonals with different swings but because of all the hopping, we see smoothing." Claude
+> chat reads that as "free to move". Record it as a leaning, not a decision.
+>
+> 3\. Which ring is three up quarks: open. Claude chat's guess, not mine: the same kind of ring as the proton
+> with the spins lined up, which would mean the wide-bend rule is not what admits coils.
+>
+> 4\. Pinching with more coil: no prediction from me yet. Keep rings 7 to 14 unread.
+>
+> ALSO MINE, TODAY (my words, for the notebook)
+>
+> - The bar: "for us is right on the money or no success." And: "if there's a number we know needs to match
+>   within a certain confidence interval, and we know we're missing part of the bookkeeping. We should find
+>   out what that part is and include".
+> - "Make sure we are counting versions when we're calculating the radius."
+> - "Are we accounting for the idea that there is no lone quark?"
+> - On what makes one twist's swing differ from another's (the twist's size, the coils on its stretch, the
+>   push from its neighbours): "I respect all of those things could have impact".
+> - "yes" to this: the swing holds the proton open against the pull of the coils and sets its size. The push
+>   between twists is ordinary electricity and only shifts where each twist sits. This replaces push and pull
+>   between twists setting the size.
+> - "I agree w this approach" to this: moving two quarks apart means more coil between them, and every coil
+>   costs the same 6.93 MeV, so the cost rises in step with the distance and the pull is the same strength at
+>   any distance. A string under fixed tension, not a spring that tightens.
+> - What makes twist spread onto separate curls in a proton but stay on one curl in an electron. The muon is
+>   the test case. I think the twist moves towards its optimal spots as the molecule vibrates, so the twist
+>   spreads to separate coils when they exist.
+> - Whether my 28 Dec working assumption "three folds always make one curl" survives a curl for each quark.
+>   -> 3 folds are related to the 3 colors. where possible, the fold will occur on the twisted coil segment.
+> - What a coil weighs. Agreed it is a fit, and agreed thirteen is not mine. suggested approach: are there
+>   other ways we can calculate the weight using the math from this system and other measured particles that
+>   return the same, where they would not if the rule was incorrect. what defines the shape of the curve on a
+>   twist by curl give weight sort of line/plane/point set
+>
+> CLAUDE CHAT'S PROPOSALS, CONFIRMED
+>
+> - One charge rule: each quark pays on its own curl, and coils pay nothing.
+> - Three targets from one layout of the ring: proton radius 0.841 fm, neutron charge spread about -0.115 fm
+>   squared, gap 1.293 MeV.
+> - The ladder 16, 9, 4, 1, 0 parts is bare coil, down, up, electron, neutrino, so a quark is a coil with some
+>   twist on it. The arithmetic is from my table. The wording is Claude's.
+> - A neutron is born with one curl and 4 thirds of twist, and the twist spreads onto three curls once coils
+>   are caught.
+> - The ball for the charge cost: 0.84 fm is the proton's average charge radius, and an even ball with that
+>   average has its edge near 1.08, which gives 0.80 MeV, not 1. Your 1.47 would then be about 1.6 to 1.7.
+>
+> OPEN, NO ANSWER FROM ANYONE
+>
+> - How much distance one coil takes up. With the steady pull, this is the one number the radius still needs.
+> - Whether my 28 Dec working assumption "three folds always make one curl" survives a curl for each quark.
+> - Ledger lines for spin alignment and for company. Magnetic energy between the stretches has no line either.
+> - Alternating daughters: on 27 Dec I reopened "always matter because the feed is matter". I am "not sold
+>   yet". That is mine and can go in as reopened.
+>
+> SOURCES FOR THE CHARGE PART (you had it from memory)
+>
+> - Borsanyi et al., Science 2015, arXiv:1406.4088: 2.52(30) from the quark masses, minus 1.00(16) from
+>   electromagnetism, total 1.51(28) MeV.
+> - Other published values for the electromagnetic part: 0.58 +/- 0.16 (Gasser, Leutwyler, Rusetsky,
+>   arXiv:2003.13612) and 1.30 +/- 0.47 (Walker-Loud, Carlson, Miller, arXiv:1203.0254). A longer list is in
+>   arXiv:1810.02502.
+>
+> STORY VERSION, EDITED TODAY (not in the repo)
+>
+> - Proton sketch: "about a hundred coils" in place of "several loops". By your audit that number is a fit.
+> - Electron: the two-thirds and one-third split is removed. Three single thirds in every version.
+> - Gap paragraph: the Borsanyi citation is added.
+> - Gluon paragraph: the swing of its parts holds a proton open, and each quark has a curl of its own.
+
+**Read as (ours), her answers as one set (rule 20).** Decided by her today: a proton has a curl for each
+quark and an electron's three thirds share one curl; the rate stands (four thirds of twist is one anti-curl);
+the swing holds a proton open against the pull of the coils and sets its size, and the push between twists is
+ordinary electricity; the pull is steady, the same at any distance, because every coil costs the same; three
+folds go with the three colors, and where possible a fold sits on the twisted stretch of coil; the bar is an
+exact match inside the measurement's range, and a known gap means a missing line to find; "always matter
+because the feed is matter" is reopened, so whether daughters alternate is open again (the twin daughters and
+"one foot" are not named by her and stay withdrawn). Confirmed by her in her chat assistant's wording: one charge rule; three targets from
+one layout; the ladder; the neutron's birth; the ball's edge. Leanings, not decisions: the thirds are spread
+and hop between diagonals; twist moves to its best spots and spreads onto coils where there are coils. Open by
+her word: which ring is three up quarks; her prediction for pinching; the distance a coil takes up; lines for
+spin alignment, for company and for magnetic energy. She lists "three folds always make one curl" twice, once
+with an answer and once as open; both are recorded, and we read the answer as: it holds in an electron and
+gives way in a proton to a fold and a curl for each quark (ours, hers to correct).
+
+**Her questions of today, answered (rule 21).**
+
+- *"Are we accounting for the idea that there is no lone quark?"* In two places yes, in two no. Yes: the
+  steady pull gives it (the cost of drawing a quark out rises with the distance without end), and the pinch
+  rule of 28 December lets a piece leave only with whole thirds and closed color, which is what is measured to
+  come out; the published picture is the same, a string of fixed tension that breaks near 1 fm by making a
+  quark and an antiquark (search excerpt read today: about 1.25 fm with heavier-than-real quarks, nearer 1 fm
+  with real ones). No: the cost of a quark's charge is taken from a formula for a charge on its own
+  (Weisskopf's), and the quark weights 2.18 and 4.68 MeV are set beside published quark masses that are not
+  weights of lone quarks either, only numbers agreed at a chosen scale. So the targets have to be whole
+  particles, which her three targets are.
+- *"Are there other ways we can calculate the weight ... that return the same, where they would not if the
+  rule was incorrect"* Yes, and a first one was run today (`sandbox/curl_each_look.py`, parts 3 and 7). If a
+  coil weighs 6.93 MeV, pays nothing, and nothing else differs, then two particles of the same makeup differ
+  by whole coils. Eleven such differences are measured well enough to tell: nine between particles made of
+  the same quarks (about seven of them independent) and two between the charged leptons. None is within a
+  tenth of a whole number of coils (chance would give two), and no other single weight for a coil between 4
+  and 12 MeV fits them better than shuffled numbers do. So these differences are not coils alone. For the
+  nine, the line that is missing is the one she names herself, spin alignment (coils together with a spin
+  line are not ruled out); for the two leptons it cannot be spin alignment, and nothing is named. That does
+  not test the coil's weight inside one particle; nothing yet does.
+- *"What defines the shape of the curve ... twist by curl give weight, sort of line/plane/point set"* The
+  rule is a surface over the flat sheet of (curls, thirds): zero along the line where the thirds are four
+  times the curls, and rising as the square of the distance from that line. Particles are points on it,
+  because curls and thirds come whole; with one curl there are five points, 16, 9, 4, 1, 0. One choice
+  defines the shape: that the weight is the square of what is left over (the four is her rate and the unit is
+  the electron). One measured number tests that choice so far: up over down comes out 0.70 for the first
+  power, 0.47 for the square and 0.31 for the cube, against about 0.47 measured (part 6). The 0.47 includes
+  the color cost, which was set after seeing the numbers; without the costs the square gives 0.444. The
+  powers were compared after the look's first run, with no expectation written. A square is also
+  what a twisted ribbon's energy and a charge's field energy give (published; general knowledge, to verify).
+- *"Make sure we are counting versions when we're calculating the radius."* Not yet: no radius has been
+  calculated. So far the two measured radii are used as the averages over versions that they are, and one
+  cost between two charges was averaged over a bell-shaped spread (which raises it by 38 %). Counting
+  versions belongs in test 11 of the brief, where a ring's reach is first worked out.
+- *"How much distance one coil takes up. With the steady pull, this is the one number the radius still
+  needs."* (a statement of hers, answered because the tests lean on it.) One number is enough only if the
+  swing's strength is a pure number. If the swing sets the size against the pull, the size comes from both:
+  the pull, which the coil's length sets, and how hard the swing pushes. The page's "weight times width comes
+  out the same for every loop" would make the swing's strength a pure number, and across measured particles
+  it is not the same (4.0, 0.47 and 1.4 for the proton, pion and kaon). And tests 11 and 12 of the brief, as
+  designed, take the size from where the thirds sit on the ring: they test the layout, not the swing.
+
+**Checked before recording (ours; sandbox; arithmetic; nothing registered).** `sandbox/curl_each_look.py`,
+three runs kept; twelve expectations written first, most of them arithmetic already done by hand; eleven held,
+one failed as written (K9: the tape comes out 2.9 to 3.6 times too short, where "three or more" was written).
+A fresh reader audited the day (rule 22), and these entries were corrected before they were committed:
+`docs/handoffs/AUDIT_2026-12-29.md`. The numbers and what they do not show are in
+`sandbox/LOG.md` and `STATE.md` under this date. Her four published figures for the charge part were checked
+the same day: the lattice paper's own table, read in the body, gives 1.51(16)(23) = 2.52(17)(24) − 1.00(07)(14),
+which is her 1.51(28), 2.52(30) and 1.00(16) with the two errors combined; 0.58 ± 0.16 and 1.30 ± 0.47 were
+read in search excerpts of their papers, not in the bodies; arXiv:1810.02502 is O. Tomalak's review of the same
+quantity (title and excerpt read).
+
+Homes: `HYPOTHESIS.md`, "Her decisions of 29 December 2026"; `STATE.md`, 29 December; the brief
+(`docs/design/energy_ledger_brief_2026-12-29.md`, section 9); `sandbox/LOG.md`;
+`docs/handoffs/AUDIT_2026-12-29.md`.

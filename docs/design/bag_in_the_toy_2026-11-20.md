@@ -89,6 +89,9 @@ light, which is not built as a field.
    now:* like twists repel, so her proton's ring is pushed open, and it is measured to stop at 0.84 fm; what
    holds it in: the ring itself (cost follows length), a skin (surface), the room (volume, the published bag),
    or something else? Exact arithmetic (ours): the hold is then a half, a third or a quarter of the total.
+   *(29 December 2026, hers: the swing holds a proton open and the pull of the coils holds it in; "This
+   replaces push and pull between twists setting the size". Whether the coils' pull is the whole hold or a
+   part beside the room is asked of her: `HYPOTHESIS.md`, "Her decisions of 29 December 2026".)*
    **Her reply the same day, verbatim:** "I like the idea of using the bag model's known result." and "the ring
    itself doesnt really hold it togather … there could be some energy in that, a rule of the form thing, but it
    cannot be everything." and, of step 2's membrane, "the front on the doughnut is in 2d, it is very different

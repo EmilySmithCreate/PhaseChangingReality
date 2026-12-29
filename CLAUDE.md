@@ -58,9 +58,12 @@ written "nothing here comes in opposites" more than once. The list, so that it i
 - **Matter and antimatter**: the two colours of twist; made as equal pairs by rule (one to one), except where
   space opens from hot nothing in a newborn daughter, where matter is made alone (hers, 26 December 2026; open
   against measurement); a black and a white twist that meet cancel into two photons.
-- ~~The twin daughters of one burp~~: **withdrawn 26 December 2026 (hers).** Every daughter is matter; there
-  is no antimatter twin and no alternating surplus (`HYPOTHESIS.md`, "Her decisions of 25 and 26 December
-  2026"; `WITHDRAWN.md`, section 3). Do not bring the twins back.
+- ~~The twin daughters of one burp~~: **withdrawn 26 December 2026 (hers).** There is no antimatter twin
+  (`HYPOTHESIS.md`, "Her decisions of 25 and 26 December 2026"; `WITHDRAWN.md`, section 3). Do not bring the
+  twins back. **One part of that decision is reopened by her:** whether every daughter is matter "because the
+  feed is matter", or successive daughters alternate. In her words of 29 December 2026: "on 27 Dec I reopened
+  'always matter because the feed is matter'. I am 'not sold yet'." That question is open and hers: write
+  neither answer as standing and argue for neither (`HYPOTHESIS.md`, "Her decisions of 29 December 2026").
 - ~~The two curled slabs of X: one curled right-handed, one left-handed, a rod between them~~: **replaced on
   her programme page, 27 December 2026** ("X holds one kind only: every pair made on the way in has merged the
   same way round, a curl carrying its anti-curl as twist. The rows of alternating hand are dropped (hers)").
