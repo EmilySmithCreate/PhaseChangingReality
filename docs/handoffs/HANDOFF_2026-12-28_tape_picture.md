@@ -16,8 +16,9 @@ three minutes; `quick` under a minute), fifteen of fifteen as in chat. Her words
   reconcile before recording anything.
 - `CLAUDE.md`'s list "Things that come in two opposite kinds" still has the twin daughters and the two curled
   slabs of X. By her later decisions every daughter is one foot, and X holds one kind only (a store is a curl
-  holding its anti-curl as twist). That file says "do not say otherwise", so it needs her word before it is
-  changed: ask her once.
+  holding its anti-curl as twist). That file says "do not say otherwise", so it needed her word. Asked on
+  28 December, "may the bot update that list?", she answered "Yes". Update those two entries in task B0, each
+  from her dated decision and in her words; the other four entries stand.
 - Decisions of 27 December that today's work leans on (hers; from the programme page, to be brought into
   `HYPOTHESIS.md` with their dates): only diagonals are real; a dark loop is two steps on one short diagonal,
   out and back; a store is a merged pair, the anti-curl held on the curl as its whole twist; in open space curl
@@ -126,7 +127,7 @@ In this order. B0 is record-keeping and comes before any run.
 
 | | Task | Done when, or fails if |
 |---|---|---|
-| B0 | Bring the record in step: her words of 25 to 27 December into the notebook; `HYPOTHESIS.md`, `GLOSSARY.md`, `STATE.md` and `WITHDRAWN.md` by her dated decisions (section 0, section 1, section 7); answer section 0's question about `CLAUDE.md`. Then a fresh-reader audit of 28 December (rule 22: seventeen decisions in one day). | The audit is recorded with what it found. |
+| B0 | Bring the record in step: her words of 25 to 27 December into the notebook; `HYPOTHESIS.md`, `GLOSSARY.md`, `STATE.md` and `WITHDRAWN.md` by her dated decisions (section 0, section 1, section 7); update the two stale entries of `CLAUDE.md`'s list of opposite kinds (her yes, section 0). Then a fresh-reader audit of 28 December (rule 22: seventeen decisions in one day). | The audit is recorded with what it found. |
 | B1 | Move the lattice out of the sandbox: a kernel for steps, turns, the tape's holonomy and ring enumeration under `src/`, with tests (rule 6): a brute-force check of the enumeration against a plain search, the closing formula against the holonomy on random rings, and the numbers of section 2 as regression tests. | `pytest` passes; the sandbox file calls the kernel. |
 | B2 | **Her eight.** Her words include "reversing and back where it came"; the counts used the eight thirds of a turn, which leave out straight on and straight back. Ask her which eight she means, then redo looks 2 and 3 if they differ. | The ladder of section 3 survives, or it does not. |
 | B3 | **The wide-bend rule as a count** (decision 17). Put thirds on the folds; write, for her to confirm, what "opposite twists pull the loop back" means on the lattice (a proposal: a loose bend may sit only between two folds of opposite twist); count which rings it leaves for the electron's set, the proton's, the neutron's and the muon's six. | Fails if the electron keeps a ring other than the triangle, or a proton's set loses every ring that holds coil. |

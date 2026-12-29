@@ -8105,3 +8105,8 @@ was added; her words of 25 to 27 December are not in this notebook yet and are o
   it" (to: is a wide bend made only where opposite twists pull together, so that an electron has none?).
 
 *Her questions of the day and where each is answered* (rule 21): all in the handoff, section 6.
+
+*Added the same evening.*
+
+- "Yes" (to: the repository's instructions file lists the twin daughters and the two slabs of opposite hand
+  under "do not say otherwise", and her later decisions replaced both; may the bot update that list?).
