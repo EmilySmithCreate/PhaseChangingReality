@@ -1,4 +1,4 @@
-# Where the programme stands (27 December 2026)
+# Where the programme stands (29 December 2026)
 
 Brought to 11 November from the archive's programme page and `docs/HANDOFF_2026-11-04.md`, and kept up to date
 here since (the archive's last commit is of 17 November). Update this page when
@@ -142,6 +142,65 @@ moves along a single edge (one degree of freedom by count; her second one asked)
 5.36 the first sky number the toy could miss; (2) the drift build on the sheet; (3) a move in which the burp
 releases the stores' bonds at the rim; (4) gravity's numbers: the clock's slowing shape on her prediction, one α,
 the speed of a change in the lengths; (5) a reader for paper 1.
+
+## 29 December (UTC)
+
+- **The handoff of 28 December, the tape picture, is taken in. Nothing of today is committed.** She gave the
+  handoff file from her chat session (`docs/handoffs/HANDOFF_2026-12-28_tape_picture.md`, kept as received).
+  Its branch came as a bundle (`tape-picture-2026-12-28`, commits 09d0ff8 and a1171e7, on `origin/main`); it is
+  fetched to a remote-tracking name and **not merged**. Its files are in the working tree: the handoff, the
+  script `sandbox/tape_rings_look.py`, the drawing `sandbox/drawings/tape_corner_rules_2026-12-28.png`, its
+  notebook entry (joined with her spelling corrected) and its LOG line. The handoff's section 0, "the working
+  copy is behind", is true of `main` only: this branch already held her decisions of 25 to 27 December.
+- **Rerun, and audited by a fresh reader** (rules 2 and 22; seventeen decisions in one day). The script comes
+  back fifteen of fifteen here. The audit, as received, with our response: `docs/handoffs/AUDIT_2026-12-28.md`.
+  It confirmed every count by its own code and found the writing ahead of her words in four places, each
+  checked and corrected in the record: (1) a "coil" as counted is six tight steps of a ring's total, three of
+  each hand, and no ring is made of whole turns or mirror stretches; (2) "thirteen" is our fitted number, not
+  hers; (3) her yes on twist was to "the tight turn carries it", so "the thirds sit at the folds" is ours and
+  open; (4) the counts are 8.05 MeV apart at the muon's share, not 6.9. It also found three questions of hers
+  unanswered; they are answered in that file (rule 21).
+- **Her request of 29 December** (notebook): tests and runs that "clearly define the energies associated with
+  each component and their interactions", to tell an unidentified factor from a combined effect from a
+  mis-described one. **The design is `docs/design/energy_ledger_brief_2026-12-29.md`** (a proposal; ours;
+  nothing registered; a "current definitions" box at its head; ten tests, cheapest first, each with what would
+  count as failing). Its first look is `sandbox/energy_ledger_look.py` (four runs kept; `sandbox/LOG.md`): 18
+  expectations written by hand before their runs; one failed as written on run 1 through a faulty measure of
+  ours and held once the measure was corrected, which is said wherever it is cited.
+  - *What checks out:* the programme page's numbers all come back; the lattice facts of 28 December go on at
+    size (rings close as tape at every whole number of coils from 3 to 230).
+  - *What does not* (each with its kind in the brief): the count of coils is fitted for each heavy particle and
+    nothing yet tests a coil's weight (closing picks no count; one of sixteen ways of doing the sum lands near
+    a whole number, where chance gives three); the cost of a charge is applied four different ways, and a
+    proton's coils cannot pay as a muon's do (the neutron would be 39 to 123 MeV below the proton); one curl
+    for a proton's three folds puts the neutron below the proton, a curl for each quark 1.47 above (measured
+    1.293); two measured effects have no line (spin alignment, 294 MeV; a swap cost that grows with the
+    company); close approaches a ring do not rise with the coils at 3 to 6, where the handoff's task B6 needs
+    a rate 7.6 million times higher for the tau.
+  - *These touch the programme page's list of what is not lining up* at its items on the coil as the holder
+    of mass, the color cost, the neutron's lead, the proton's hundred coils and the fifth power of lifetimes
+    (35, 42, 43, 46 and 47 there). **That list, items 25 to 48, is on the page and not in this file**; the list
+    above stops at 24. Bringing it here is owed.
+- **The record brought in step** (the handoff's task B0). `HYPOTHESIS.md`: a section "Her decisions of
+  28 December 2026: the tape picture", each answer of hers with the question it answered, the page's items of
+  27 December marked "page", and markers at the lines they would replace. `GLOSSARY.md`: coil rewritten; step,
+  tape, turn, fold, wide bend, tight turn, part added. `WITHDRAWN.md`: nine lines in section 4 and a note in
+  section 10. `CLAUDE.md`, the list of opposite kinds: the two slabs of X marked as replaced on the page, with
+  the caution that her own words are not here (her "Yes" of 28 December to updating that list is in the
+  notebook). **Not brought in, for want of her words:** that "always one kind of daughter, or alternating" is
+  reopened, and "every daughter is one foot"; `WITHDRAWN.md`, section 3, stands.
+- **Held out, unread:** six-fold rings at 7 to 14 coils (their close approaches and sizes), for test 6 and
+  test 9 of the brief. The auditor read stretch lengths at 13 coils, not those measures.
+- **Owed.** Sources within the week (rule 19) for the measured numbers taken from memory: the hyperon and
+  delta masses, the neutrino's bound, the radii, the lifetimes, the published split of the neutron's lead; the
+  brief lists which were read and which were not. A prior-work search for the tape lattice (rule 15). The
+  handoff's B1 (the kernel under `src/` with its tests).
+- **Hers to say** (asked once, in the brief, section 6; none holds up the tests marked done or laptop): where
+  the thirds sit on the tape; one curl for a proton's three quarks or a curl for each; which ring is three up
+  quarks; and her prediction for whether a ring with more coil pinches more often, less often or the same.
+- **Next, proposed, cheapest first:** test 4 (the wide-bend rule as a count, three placements of the thirds),
+  test 5 (the table of rings with no particle and particles with no ring), then, with her prediction, the
+  held-out census for tests 6 and 9.
 
 ## 27 December (UTC)
 

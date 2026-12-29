@@ -8879,3 +8879,179 @@ they were.
   an expansion too slow). Owed: where hard turns into mild.
 
 Homes: `HYPOTHESIS.md`, "Her answers of 27 December 2026"; `WITHDRAWN.md`, sections 3 and 4.
+
+---
+
+## 28 December 2026: the tape picture; twist on the tape; coils as mirror pairs; no corner without twist; the muon's ring and its decay (hers, chat)
+
+*Joined on the laptop on 29 December 2026 (UTC)* from the chat session's branch `tape-picture-2026-12-28`
+(a bundle, commits 09d0ff8 and a1171e7, which holds this entry as typed). Two things differ from that commit.
+Her spelling is corrected where the word is clear (her instruction of 23 December); three words are left as
+typed because they are not clear ("pressured", "white", "Trina my"), and one word is added in square brackets.
+And the entry's own note that the working copy was at 24 December is true of `main` only: this branch already
+holds her words of 25 to 27 December, above.
+
+Her words, in the order she wrote them (typed, in chat; Eastern time; written down on 29 December UTC). Each
+line says what it answered. Readings of ours are in the handoff
+(`docs/handoffs/HANDOFF_2026-12-28_tape_picture.md`) and in the audit of it
+(`docs/handoffs/AUDIT_2026-12-28.md`), not here.
+
+*Morning: pairs, the neutrino as the start of matter, coils.*
+
+- "If a newly made antiparticle is made can it cancel with any normal matter particle into photons?"
+- "If we are saying that an electron can only hold its anti-twist because that was forced at the moment of
+  creation we cannot say that I newly made one would do the same right or misunderstanding something? What a
+  proton and anti-proton do?"
+- "So the initial energy that makes all matter comes from the neutrino which makes sense if it has the smallest
+  mass. And then, of course, all of the empty space that releases the energy and to cancel to light"
+- "But a proton holds a whole lot of extra coil which does have mass"
+- "Is there a difference between a photon and an anti photon?"
+- "Yes, this all checks out. Please update the documents. Accordingly" (to: one store opens as a neutrino; a
+  coil is light caught on an existing loop, weight and not count).
+- On a line of ours that neutral loops turning into charged ones did not line up: "I thought this is all lined
+  up because in a certain situation of Early universe twists can move to different loops and the thing that was
+  pressured is how much can these loops hold all this white and so if you took too many Trina my loops and you
+  turn them into an electron and a proton you can hold all the protons coils, which can capture a bunch of the
+  light and some of that energy also goes into the charge"
+- "Yes, apply the simplification" (to: a neutrino loop opens into a neutron's ring, and the neutron's measured
+  decay gives the proton and the electron).
+- "How close are we to being able to calc the heavier quarks?"
+- "Yeah, that makes sense. I'm wondering if there are like optimal distances or ways a twist and stretch based
+  on whether it's 2/3 or a 1/3 positive or negative what happens when a twist moves through curl are there some
+  cases where the traveling creates a connection that forces two loops where there was one"
+- "I mean the size of the bend is a increment of 1/3"
+- "How often the coils are close enough to pinch defines the decay rate, as a twist might travel, which likely
+  happens with the vibration"
+- "Yes, the color must close as well as the thirds" (to: a piece pinches off only if its thirds add up to a
+  whole turn; must its color close too?).
+- "In a neutrino , could the vibration itself lead to the small amount of mass? Then we also have the other
+  option which is slight differences across the versions. The proton is stable with its matching electron and
+  it neutron, with a color split piece just immediately merge back in? Explain to me exactly how the four or
+  five piece is put together"
+
+*Afternoon: which step carries twist; the up quark; the tape.*
+
+- "There could be rules about needing certain quarks held apart at least a certain distance but also driven
+  down by more pinching opportunities. What twist values are held in the 4 and 5?"
+- "Yes, proceed with the recap" and "Recount" (to: is a flat step the one that carries a third of twist, and a
+  tight turn the coil? Reversed by her later the same day, below).
+- "B: an up quark is one step the long way round" (chosen from two drawings; the other had an up quark as two
+  steps of a third each).
+- "So does a make more sense with the rest of the picture?"
+- "I'm not really following loose turns and turns"
+- "so the step it's better to think of as 2/3. 1/3 is a 2/3 going the wrong direction.
+
+  imagine a piece of tape arriving in a corner, sticky side up. there are 8 different options of directions it
+  can go on and still be on a box diagonal path, including reversing and back where it came. each of those 8
+  paths, plus the rule that if it is to turn its end in a twist, it must be in an increment on 2/3, with a
+  direction.
+
+  can we run this with only tight spirals?
+
+  can you do an elaborate diagram with twists, colors, directions , anti, represented and incl a legend?"
+- "yes. how does this affect our picture" (to: is twist the tape's own end turning, so that the tight turn
+  carries it, in place of the flat step?).
+- "a gluon?" (to: a triangle with no twist would be a neutral three-step loop, and the picture has no such
+  particle).
+- "i think so" (to: is one coil a right-handed stretch of tight spiral together with its left-handed mirror
+  stretch?).
+
+*Evening: no corner without twist; the muon; its decay.*
+
+- "I wonder if you need a whole lot to turn enough to close a loop without a twist"
+- "The triangle does it in three steps - what particle is this?"
+- "So no known particle with no twist?"
+- "Yeah because the particles when created needed to hold twist, the anticurl held into the curl" (to: is it a
+  rule that no corner is turned without twist?).
+- "Sounds right" (to: is a muon the six-cornered ring, with six thirds of twist that add up to one whole
+  charge?). Later: "Muon sounds right. It doesn't last long. What's it decomposing into?"
+- "Removal of opposite twist would give us an anti-neutrino?
+
+  I want to understand exactly where the neutrinos shape and folds come from. I think loop count is conserved,
+  so if a coil is added to the net then we need an anticurl loop. If coil and twist added we can create a
+  neutrino"
+- "I thought a curl cannot turn into a twist in the universe [we] live in? But they can still cancel maybe?"
+- "Yes" (to: can a loop's twist be made out here in equal and opposite parts, the way an electron and a
+  positron get theirs?).
+- "But aren't 4 of the 7 the neutrinos canceling pairs?" (to a count of ours that had the ring's seven thirds
+  against three after the decay; she was right, and the count was withdrawn).
+- "I think so, that is our working assumption. I think if the coil is the same diameter and the tighter one
+  that is a simpler picture. We also need to remember that there is vibration and turn backs which would likely
+  fold in a wider bend, to the tension the coil holds, the standard size" (to: do three folds always make one
+  curl, so that a six-cornered ring holds two?).
+- "It seems like it could be fixed and defined by certain arrangements of the twist. In a neutrino, both twists
+  want to be close together, but as they move along vibrating paths, they will be moved closer and farther
+  apart. We have that process across versions.
+
+  Why do coils not have turn backs?" (to: is a wide bend a fixed part of a loop's shape, or something that
+  comes and goes as the loop vibrates?).
+- "Electrons come in different versions?"
+- "Would the variation amongst versions in this way have observed effect. We know it has very few turn backs
+  because it moves fast in a cloud, taking up a larger space."
+- "Why does the nine step ring have to exist?"
+- "Yes, proceed. Commit and push and create a handoff document so I can have my simulation bot do some work on
+  it" (to: is a wide bend made only where opposite twists pull together, so that an electron has none?).
+
+*Her questions of the day and where each is answered* (rule 21): in the handoff, section 6; three that it
+missed are answered in the audit file, in our response.
+
+*Added the same evening.*
+
+- "Yes" (to: the repository's instructions file lists the twin daughters and the two slabs of opposite hand
+  under "do not say otherwise", and her later decisions replaced both; may the bot update that list?).
+
+---
+
+## 29 December 2026 (UTC): the handoff taken in; her request for the energies of each part and of each pair (hers, chat on the laptop)
+
+She gave the handoff file of 28 December and wrote:
+
+> I will also ask you to help refine this and identify/design tests and simulation runs that can help us
+> clearly define the energies associated with each component and their interactions, especially to determine if
+> there is a factor at play we have not identified, an identified factor has an emergent or combinatorial
+> effect, or we mis-described an effect
+
+**Read as (ours).** Three jobs: take the handoff in (its task B0); refine it; and design the tests that pin
+down what each part of a loop weighs (curl, thirds of twist, folds, coils, wide bends, charge, color, spin,
+size) and what each pair of parts does together. And three ways a ledger can be wrong, which the tests must
+tell apart: a part nobody has listed; a listed part that behaves differently in company; a listed part given
+the wrong rule.
+
+**Checked before recording (ours; sandbox; exact arithmetic and enumeration; nothing registered).**
+
+- The handoff's script was rerun: fifteen of fifteen, as the chat had them.
+- A fresh reader audited 28 December (rule 22): `docs/handoffs/AUDIT_2026-12-28.md`. Its main findings, each
+  checked: a "coil" as counted is six tight steps of a ring's total, three of each hand, and no ring is made
+  of whole turns or of mirror stretches; thirteen is our number, not hers; her yes on twist was to "the tight
+  turn carries it", and the handoff's "thirds sit at the folds" is ours.
+- `sandbox/energy_ledger_look.py`, four runs kept, expectations written by hand first. What checks out: the
+  programme page's numbers all come back (0.433 MeV a part, the electron's 18 % share, 6.93 MeV a coil, the
+  quarks' 2.18 and 4.68, the neutron 1.47 MeV over the proton against 1.293 measured, the muon's 105.1). What
+  does not, in the order it matters:
+  1. The count of coils is fitted to each heavy particle's weight, one count for each, so a coil's weight is
+     not yet tested by anything: closing picks no count (rings close at every whole number of coils from 3 to
+     230, and at 13, 222 and 223 alike), and of sixteen ways of doing the sum only the page's muon lands within
+     a tenth of a whole number, where chance gives three.
+  2. The cost of a charge is applied four different ways (a share of all of a muon's weight; a share of a
+     quark's own curl by its charge squared; about 1 MeV for the proton as a charged ball; and a color cost
+     set equal to one share). If a proton's coils paid as a muon's do, the neutron would come out 39 to 123 MeV
+     below the proton; measured, it is 1.293 above.
+  3. One curl shared by a proton's three folds (her working assumption of 28 December) puts the neutron below
+     the proton by 0.43 MeV, 1.46 with the proton's charge; a curl for each quark (the page) gives +1.47. The
+     measurement sides with a curl for each quark.
+  4. Two measured effects have no line in the ledger: the weight that comes with how the quarks' spins line up
+     (the delta is 294 MeV above the proton with the same thirds, colors and charge), and a cost of swapping
+     an up for a down that grows with the company it is in (1.3, then 3.3 and 4.8, then 6.9 MeV as strange
+     quarks are added).
+  5. Close approaches between different parts of a ring do not rise with the coils at 3 to 6 (0.55, 0.55,
+     0.41, 0.38 a ring), where her pinch rule needs a rate that climbs by 7.6 million between the muon and the
+     tau.
+- The nearest published models, each already worked out with numbers: the elastic ribbon (twist and coiling
+  add up to a whole number; cost as the square of the twist over the length), the bag model and the quark
+  model's mass formulas (a term for each part and a term for each pair), the liquid-drop formula for nuclei
+  (terms found one at a time from the pattern of the misses), and the published split of the neutron's lead
+  into a quark part and a charge part (+2.5 and −1.0 MeV). All general knowledge, to verify, except where the
+  brief says read.
+
+Homes: `docs/design/energy_ledger_brief_2026-12-29.md` (the design, with the tests); `STATE.md`, 29 December;
+`HYPOTHESIS.md`, "Her decisions of 28 December 2026"; `sandbox/LOG.md`.

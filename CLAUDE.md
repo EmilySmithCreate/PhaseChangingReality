@@ -61,7 +61,13 @@ written "nothing here comes in opposites" more than once. The list, so that it i
 - ~~The twin daughters of one burp~~: **withdrawn 26 December 2026 (hers).** Every daughter is matter; there
   is no antimatter twin and no alternating surplus (`HYPOTHESIS.md`, "Her decisions of 25 and 26 December
   2026"; `WITHDRAWN.md`, section 3). Do not bring the twins back.
-- **The two curled slabs of X**: one curled right-handed, one left-handed, a rod between them.
+- ~~The two curled slabs of X: one curled right-handed, one left-handed, a rod between them~~: **replaced on
+  her programme page, 27 December 2026** ("X holds one kind only: every pair made on the way in has merged the
+  same way round, a curl carrying its anti-curl as twist. The rows of alternating hand are dropped (hers)").
+  The same page says she is "not yet sold" on the reason, and her own words for it are not in this repository
+  yet; on 28 December she answered "Yes" to bringing this list up to date (notebook). Do not write the two
+  slabs as standing, and do not write "X holds one kind" as settled in her words (`HYPOTHESIS.md`, "Her
+  decisions of 28 December 2026").
 
 ## Non-negotiable rules (the owner's; the full text with dates is in the archive's `CLAUDE.md`)
 

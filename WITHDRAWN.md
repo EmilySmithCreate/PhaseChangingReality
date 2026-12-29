@@ -112,6 +112,15 @@ Format: **withdrawn idea** → what replaced it (or "open / hers to propose") �
 - **Photons lose energy over time to the network's curvature** → tired light is ruled out — U86.
 - **"The toy's energy has nothing that comes in opposite kinds" / "the toy holds nothing of two signs"** (U42, U65, U136, U153) → **wrong and withdrawn**: curl and anti-curl are the two same-colour diagonals of one square; the *energy* cannot tell them apart and the wiring pairs them — U156.
 - **The neutrino as two half-twist loops of opposite hand, on the face diagonals** (31 October) → two thirds of twist each way on the box diagonals — hers, 27 December 2026 ("2/3 each way").
+- **The coil multiplies the curl left over** (page, 26 December 2026) → a coil brings a full curl of its own with nothing cancelled, 16 parts, and adds (page, 27 December 2026; no words of hers in this record) — `HYPOTHESIS.md`, "Her decisions of 28 December 2026".
+- **A flat step carries a third of twist, and a tight turn is the coil** (ours; her yes at midday, 28 December 2026) → twist is the tape's own end turning, "so that the tight turn carries it, in place of the flat step" (her "yes", the same day), after the count showed a flat turn does not turn the tape's end — handoff of 28 December, section 7; notebook.
+- **A coil has to bring loose turns with it, about two to each tight one** (ours, 28 December 2026) → an artifact of counting three flat steps — handoff, section 7.
+- **Total twist with an antiparticle's twist counted as minus** (ours, 28 December 2026) → her correction ("But aren't 4 of the 7 the neutrinos canceling pairs?") — notebook, 28 December.
+- **The nine-step ring as a version of the electron; the untwisted triangle as a loose coil or a glueball** (ours, 28 December 2026) → removed by "a wide bend only where opposite twists pull together" and by "no corner without twist" (hers, the same day) — handoff, section 7.
+- **The muon as an electron's loop with coils added** (the handoff has it as hers; her words for it are not in this record) → the six-cornered ring with six thirds ("Sounds right", 28 December 2026) — handoff, section 7.
+- **A coil as a mirror pair of whole turns, a thing on the ring** (the handoff's definition, ours, 28 December 2026) → as counted, six tight steps of a ring's total, three of each hand; no ring is made of whole turns (exact, 29 December 2026). Her "i think so" to the mirror pair stands as her answer and is not withdrawn — `docs/handoffs/AUDIT_2026-12-28.md`, finding 1; `sandbox/energy_ledger_look.py`, C5.
+- **"Muon at thirteen (hers)"; "a rung every 6.9 MeV"** (the handoff's, ours) → thirteen is our fitted count, not hers; the counts are 8.05 MeV apart at the muon's share — the audit, findings 2 and 4.
+- **Whether rings close at about a hundred coils, or at 222 or 223, as a test of the proton or the tau** (the handoff's tasks B4 and B5, ours) → every whole number of coils closes, so closing picks no count (exact, 29 December 2026) — `sandbox/energy_ledger_look.py`, part C.
 
 ## 5. Gravity
 
@@ -198,7 +207,7 @@ Format: **withdrawn idea** → what replaced it (or "open / hers to propose") �
 - **"First order"** for claim 4 → "sharp, a jump in energy, a decay over a wall" — U56.
 - **"Her bar" / "scored her way"** → her words were continued interest, not a lower bar — U53.
 - **"Barrier", "critical patch"** for T54's numbers → "completed-patch energy" — O118.
-- **"Fold"** for a loop's writhe → "coil" — U147.
+- **"Fold"** for a loop's writhe → "coil" — U147. *(From 28 December 2026 "coil" is tight spiral on the tape and "fold" is a flat turn of the tape; for the ribbon mathematics write "writhe" — `GLOSSARY.md`.)*
 - **"Combinatorial quantum gravity" / "CQG" at λ ≠ 1**; a bare "the model" → "our family around the published model"; "the published model" (theirs) and "the toy" (ours) — U22.
 - **"The lump"** on public pages → "the burp's energy" — glossary.
 - **"Universe"** in claims → "reality" (her word) — glossary.

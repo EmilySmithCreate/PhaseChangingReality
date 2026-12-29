@@ -755,7 +755,10 @@ measured. Where these and an earlier line of this file disagree, these are later
   is matter. This replaces the twin daughters, the alternating surplus and "the black hole stays neutral" in
   steps 1, 3 and 4, in the decisions of 5 and 6 November and in the definitions; they are now in `WITHDRAWN.md`.
   What comes in two opposite kinds is otherwise unchanged: point color, curl and anti-curl on the squares, twist
-  handedness, matter and antimatter as the two colors of twist, the two curled slabs of X.
+  handedness, matter and antimatter as the two colors of twist, the two curled slabs of X. *(29 December 2026:
+  the programme page of 27 December has X holding one kind only, the rows of alternating hand dropped, marked
+  hers there and "not yet sold" in another place; her own words are not in this record. Marked, not replaced.
+  See "Her decisions of 28 December 2026" below.)*
 - **How matter appears without antimatter** (page, as her answer). A matter point opens only the curl side of a
   new piece of space; the antimatter side opens as empty space. This happens only where space opens from hot
   nothing, in a newborn daughter, and it keeps doubling until a threshold stops it; space today opens from cold
@@ -819,7 +822,9 @@ measured. Where these and an earlier line of this file disagree, these are later
   A quark is one step on a box diagonal, and its color is that step's direction (page).
 - A gluon is a body-type particle that closes only across versions (page).
 - Spin belongs to twist, set going by light (page).
-- **The coil is mass**, in whole numbers, and multiplies the curl left over (page). This replaces "the coil is a
+- **The coil is mass**, in whole numbers, and multiplies the curl left over (page). *(Replaced on the page,
+  27 December 2026: a coil brings a full curl of its own with nothing cancelled, 16 parts; it adds and does not
+  multiply. See "Her decisions of 28 December 2026" below.)* This replaces "the coil is a
   shape, not a mass" of 29 October. *Owed:* why coils come in three kinds only; the measured multipliers it has
   to give are 207 for the muon, about 20 for the strange quark and about 590 for charm (the working page; to
   verify).
@@ -867,6 +872,94 @@ measured. Where these and an earlier line of this file disagree, these are later
   So "tightened space stops opening" and "fewer lines, not none" are the two ends of one rule. *Owed:* where
   the one turns into the other.
 - *Not answered, still hers:* whether the first points vibrate in place or each makes a new point.
+
+### Her decisions of 28 December 2026: the tape picture (hers where her words are quoted; carried from a chat session's handoff, `docs/handoffs/HANDOFF_2026-12-28_tape_picture.md`; brought in 29 December 2026 (UTC) with the corrections of the fresh reader's audit, `docs/handoffs/AUDIT_2026-12-28.md`; **the steps and the definitions of Part 2 are not rewritten**)
+
+*How to read it.* Her words of the day are in the notebook under 28 December. Most of them are answers ("Yes",
+"i think so", "Sounds right") to a question the chat assistant put, so each line below gives her answer with
+the question it answered, and keeps her hedge. Where the handoff said more than she did, this section says
+what she said and marks the rest ours. Counts and readings of ours are in the handoff and in
+`docs/design/energy_ledger_brief_2026-12-29.md`, not here.
+
+**Carried from the programme page with no words of hers in this record** (page; dated 27 December there).
+Only diagonals are real. A dark loop is two steps on one short diagonal, out and back. A store is a merged
+pair: a curl holding its anti-curl as its whole twist. A full curl is worth four thirds of twist, a loop's
+weight is the square of the curl left over, and the electron is the unit. A coil brings a full curl of its own
+with nothing cancelled, which replaces "multiplies the curl left over" in the section above. A quark's color
+is the direction its two-cube box points. Koide's relation is set aside; she works from her own parts only
+(coils, loops, twists, colors, charge, spin). And one that touches a list this record is told never to get
+wrong: the page says "X holds one kind only: every pair made on the way in has merged the same way round, a
+curl carrying its anti-curl as twist. The rows of alternating hand are dropped (hers)", and in another place
+that she is "not yet sold" on the reason. That would replace the two curled slabs of X in step 1, in the
+section above and in Part 2; those lines are marked, not rewritten, until her own words are here.
+
+**The tape** (hers, in her words)
+
+- "imagine a piece of tape arriving in a corner, sticky side up. there are 8 different options of directions
+  it can go on and still be on a box diagonal path, including reversing and back where it came. each of those 8
+  paths, plus the rule that if it is to turn its end in a twist, it must be in an increment on 2/3, with a
+  direction."
+- "so the step it's better to think of as 2/3. 1/3 is a 2/3 going the wrong direction."
+- An up quark is one step: "B: an up quark is one step the long way round" (chosen from two drawings; the
+  other had an up quark as two steps of a third each).
+- A bend comes in thirds: "I mean the size of the bend is a increment of 1/3".
+- *Ours, open:* the counts so far use the eight thirds of a turn round a cube's corner lines, which leave out
+  straight on and straight back; her words include "reversing and back where it came" (the handoff's task B2).
+
+**Her answers, each with the question it answered**
+
+- **Twist is the tape's own end turning.** "yes", to: is twist the tape's own end turning, so that the tight
+  turn carries it, in place of the flat step? This replaced her yes, at midday the same day, to the opposite
+  suggestion of ours. *Ours, and not hers:* the handoff then put the thirds at the folds (the flat turns).
+  *Exact:* in every ring that closes as tape the right- and left-handed tight steps balance, so the turning the
+  tight steps give the tape adds up to nothing, and the thirds are a turning of the tape's end beyond that.
+  Where along the tape they sit, her words do not say. Open, hers.
+- **A coil is a mirror pair.** "i think so", to: is one coil a right-handed stretch of tight spiral together
+  with its left-handed mirror stretch? *Exact (29 December, sandbox, and the audit):* no ring counted is made
+  of whole turns, and few have right and left stretches of the same lengths; only the total of tight steps
+  divides by six. As counted, a coil is six tight steps of a ring's total, three of each hand.
+- **No corner without twist.** "Yeah because the particles when created needed to hold twist, the anticurl
+  held into the curl", to: is it a rule that no corner is turned without twist? So no loop closes with no
+  twist at all.
+- **The muon is the six-cornered ring.** "Sounds right", to: is a muon the six-cornered ring, with six thirds
+  of twist that add up to one whole charge? *Not hers:* thirteen coils. That count is ours, chosen so that the
+  weight comes out near the muon's.
+- **The count of loops is kept.** "I think loop count is conserved, so if a coil is added to the net then we
+  need an anticurl loop. If coil and twist added we can create a neutrino".
+- **Curl and twist out here** (a question of hers, recorded as her leaning): "I thought a curl cannot turn
+  into a twist in the universe [we] live in? But they can still cancel maybe?"
+- **Twist can be made out here in equal and opposite parts.** "Yes", to: can a loop's twist be made out here
+  in equal and opposite parts, the way an electron and a positron get theirs?
+- **A count of ours corrected by her.** "But aren't 4 of the 7 the neutrinos canceling pairs?" The ring's seven
+  thirds had been set against three after the decay; the four are the neutrino's (the split is ours).
+- **Three folds make one curl.** "I think so, that is our working assumption", to: do three folds always make
+  one curl, so that a six-cornered ring holds two? *Against a measurement, for the proton (29 December,
+  arithmetic):* one curl shared by a proton's three folds puts the neutron below the proton; a curl for each
+  quark, which the page and the section above have, puts it 1.47 MeV above, against 1.293 measured. Open.
+- **One size of coil.** "I think if the coil is the same diameter and the tighter one that is a simpler
+  picture. We also need to remember that there is vibration and turn backs which would likely fold in a wider
+  bend, to the tension the coil holds, the standard size".
+- **Wide bends come from the twist.** "It seems like it could be fixed and defined by certain arrangements of
+  the twist. In a neutrino, both twists want to be close together, but as they move along vibrating paths,
+  they will be moved closer and farther apart. We have that process across versions." And "Yes, proceed", to:
+  is a wide bend made only where opposite twists pull together, so that an electron has none?
+- **Matter starts as a neutrino; a coil is caught light.** "Yes, this all checks out", to: one store opens as
+  a neutrino; a coil is light caught on an existing loop, weight and not count. And "Yes, apply the
+  simplification", to: a neutrino loop opens into a neutron's ring, and the neutron's measured decay gives the
+  proton and the electron.
+- **Decay is by pinching** (the heading is ours). "How often the coils are close enough to pinch defines the
+  decay rate, as a twist might travel, which likely happens with the vibration". And "Yes, the color must
+  close as well as the thirds", to: a piece pinches off only if its thirds add up to a whole turn; must its
+  color close too?
+
+**Her leanings, not decisions.** The neutrino's small weight could come from its vibration, or from "slight
+differences across the versions". "There could be rules about needing certain quarks held apart at least a
+certain distance but also driven down by more pinching opportunities."
+
+**What it must face** is in the handoff, section 8, and in the brief: the neutron's lead, the tau's lifetime
+against the muon's, the proton's long life, particles of three like quarks, and a neutrino loop opening into
+a neutron, which changes a count the standard theory never changes (a theory's structure, with measurements
+behind it).
 
 ### Her refinements of 4 November 2026 (hers; Update 157 and its addendum; folded into steps 1, 2, 3 and 8 on 6 November; kept here with their dates)
 
@@ -1053,7 +1146,9 @@ measured. Where these and an earlier line of this file disagree, these are later
 
 ### X and the burp
 
-- **X** (hers): a rod between two curled slabs of opposite hand (step 1). Its stand-in in the toy: the
+- **X** (hers): a rod between two curled slabs of opposite hand (step 1). *(29 December 2026: the programme
+  page of 27 December has X holding one kind only; her own words are not in this record. Marked, not replaced;
+  see "Her decisions of 28 December 2026".)* Its stand-in in the toy: the
   **curled slab**, 4 × L × L with six links, two directions open and one curled tight (Update 47, 58), and in
   two dimensions the **tube**, the 4 × L torus with one direction curled (paper 1). X may begin with one
   direction already open (Update 39). *The toy's hot random phase is never X.* **20 November 2026 (hers):** "it
