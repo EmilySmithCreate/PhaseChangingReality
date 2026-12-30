@@ -1,4 +1,4 @@
-# Where the programme stands (24 December 2026)
+# Where the programme stands (29 December 2026)
 
 Brought to 11 November from the archive's programme page and `docs/HANDOFF_2026-11-04.md`, and kept up to date
 here since (the archive's last commit is of 17 November). Update this page when
@@ -11,6 +11,12 @@ names its kind; only a measurement can stop an idea. The status page carries the
 
 1. **Twins against one foot** (inside the claim). Step 3 says one daughter is one foot and successive burps
    alternate, and also that each burp makes twin daughters at once, one from each half of the doughnut.
+   *Closed 27 December 2026: both are withdrawn. Every daughter is matter (hers, 26 December;
+   `HYPOTHESIS.md`, "Her decisions of 25 and 26 December 2026"). What takes its place on this list: matter
+   made without antimatter where space opens from hot nothing, against the measurement that matter is only
+   ever seen made with antimatter and its count never seen to change.* *(29 December 2026: "always matter
+   because the feed is matter" reopened by her, "not sold yet"; whether daughters alternate is open again;
+   the twins stay withdrawn. `HYPOTHESIS.md`, "Her decisions of 29 December 2026".)*
 2. **What the burp releases** (claim against toy). The tube of pieces 1 and 2 releases its own curling cost; the
    burp of step 2 releases the stores' binding energy. No move releases a store's bond.
 3. **Which object is the dark matter in a daughter** (inside the claim, and a measurement). Step 5: the dark
@@ -138,6 +144,363 @@ moves along a single edge (one degree of freedom by count; her second one asked)
 5.36 the first sky number the toy could miss; (2) the drift build on the sheet; (3) a move in which the burp
 releases the stores' bonds at the rim; (4) gravity's numbers: the clock's slowing shape on her prediction, one α,
 the speed of a change in the lengths; (5) a reader for paper 1.
+
+## 29 December (UTC)
+
+- **Her answers of the day, a second look, and a second audit** (later on 29 December; notebook, verbatim;
+  `HYPOTHESIS.md`, "Her decisions of 29 December 2026"; the brief, section 9;
+  `docs/handoffs/AUDIT_2026-12-29.md`).
+  - *Decided by her:* a proton has a curl for each quark, an electron's three thirds share one curl; the swing
+    holds a proton open against the pull of the coils and sets its size; the pull is steady (every coil costs
+    the same); three folds go with the three colors (she also lists whether "three folds always make one curl"
+    survives as open); **her bar: "right on the money or no success"**, and a known gap means a missing line
+    to find; **"always matter because the feed is matter" is reopened** ("not sold yet"), so whether daughters
+    alternate is open again, while the twin daughters and "one foot" stay withdrawn. *Confirmed by her in her
+    chat assistant's wording:* one charge rule (each quark pays on its own curl, coils pay nothing); three
+    targets from one layout (0.841 fm, about −0.115 fm², 1.293 MeV); the ladder 16, 9, 4, 1, 0; a neutron born
+    with one curl and four thirds; the ball's edge at 1.08 fm. *Leaning, not a decision:* the thirds spread
+    and hop between diagonals. *Open by her word:* which ring is three up quarks; her prediction for pinching
+    (**rings at 7 to 14 coils stay unread**); the distance one coil takes up; the three folds; lines for spin
+    alignment, company and magnetic energy.
+  - *The second look* (`sandbox/curl_each_look.py`, three runs kept). Twelve expectations written first, most
+    of them arithmetic already done by hand, so the score (eleven held; **K9 failed as written**) checks the
+    arithmetic and is not a set of predictions. Parts 6 and 7 were added after runs and have no expectations.
+    *What checks out:* the ladder is one rule; given three places, the lightest layouts of five and of four
+    thirds are up-up-down and up-down-down (this follows from the square and is not a result); the steady
+    pull is the published string of fixed tension. *What does not, in the order it matters:* (1) with the
+    ball's edge corrected **the neutron's lead is 1.70 MeV, not 1.47**, against 1.2933; with no ball, the one
+    charge rule to the letter, 2.50; the rule needs a charge part of 1.20 MeV; (2) with coils paying nothing,
+    read as covering a muon (ours), **her muon needs 15.17 coils**, and over all layouts of its thirds the
+    count lands near a whole number only as often as chance; (3) with coils free to take twist the weight
+    rule goes on spreading thirds past three places; (4) at the published pull a proton's coils make about
+    1 fm of tape, which cannot hold a charge 0.84 fm from its middle: short 2.9 to 3.6 times if one strand
+    carries the pull, 1.4 to 1.8 if two share it (the charge on the ring and all the weight as coil are our
+    assumptions); (5) a swing that holds something open has weight: half of it against a steady pull if its
+    energy goes as one over the size, where the page has "the swing adds no weight"; (6) nine measured
+    differences between particles of the same quarks and two between the charged leptons are none of them a
+    whole number of coils at 6.93 MeV, and no single weight from 4 to 12 MeV fits them better than shuffled
+    numbers do: for the nine the missing line is spin alignment.
+  - *The audit of the day* (rule 22; a fresh reader, another model; as received, with our response). It
+    confirmed the arithmetic and found the writing ahead of her words or of the arithmetic in several places,
+    each checked and corrected before this was committed: the twins had been marked reopened where she
+    reopened only "always matter"; "no weight from 4 to 12 fits" was false as first written; two of the
+    "same quarks" eleven are leptons; the muon had been laid with an electron's three thirds and not her
+    seven; the push between twists was in the record of 20 November, and her words of that day ("the ring ...
+    cannot be everything") sit against today's pull of the coils; "not put in" was wrong for the layouts; the
+    tape argument left an assumption unsaid (one strand or two).
+  - *Sources paid* (rule 19): the lattice paper's table read in the body; the three other figures she gave
+    read in search excerpts; some thirty masses, the proton's radius (0.8407 ± 0.0006 fm in the 2026 tables)
+    and the neutron's charge spread and magnetic moment read from the Particle Data Group's public service.
+    Still from memory: the sigma(1385) and xi(1530), the rho, the pion's and kaon's radii, the lifetimes, up
+    over down, and which papers the pull's figures come from.
+  - *The story version was edited today and is not in this repository* (her message reports the edits and
+    does not say whose they were): "about a hundred coils" for the proton (a fit: 134 with coils paying
+    nothing, 116 if they paid as a muon's); the electron as three single thirds in every version; the 2015
+    lattice citation in the gap paragraph; the swing holding a proton open and a curl for each quark in the
+    gluon paragraph.
+  - *Asked of her, once* (`HYPOTHESIS.md`, the same section): whether the coils' pull is now the whole hold
+    or a part beside the room (her words of 20 November); and whether a muon's three thirds that are not the
+    neutrino's stay together on one curl or spread onto its coils. *Still open from her message:* her line on
+    the edit to `CLAUDE.md` (the two slabs of X) came unfilled; the edit is committed as written and is hers
+    to change.
+  - *To tell her:* "the one number the radius still needs" is one number only if the swing's strength is a
+    pure number; and tests 11 and 12 as designed take the size from where the thirds sit on the ring, so they
+    test the layout and not her decision that the swing sets the size (the brief, section 9).
+  - *Next, proposed:* test 11 (two shape numbers that need no ruler: the neutron's charge spread over the
+    proton's radius squared, −0.163, and the charge part of the lead times the radius, 0.70 needed), then
+    test 4 and test 5 as before.
+- **The handoff of 28 December, the tape picture, is taken in, committed and pushed** (52611d9, and 3983037,
+  which joins the chat session's branch `tape-picture-2026-12-28`, commits 09d0ff8 and a1171e7, with this
+  branch's files kept). She gave the handoff file from her chat session
+  (`docs/handoffs/HANDOFF_2026-12-28_tape_picture.md`, kept as received); its files are here: the handoff, the
+  script `sandbox/tape_rings_look.py`, the drawing `sandbox/drawings/tape_corner_rules_2026-12-28.png`, its
+  notebook entry (joined with her spelling corrected) and its LOG line. The handoff's section 0, "the working
+  copy is behind", is true of `main` only: this branch already held her decisions of 25 to 27 December.
+  **This repository has no tests workflow on GitHub** (no `.github` folder), so the check after a push that
+  `CLAUDE.md` asks for has nothing to read here; the suite was run on the laptop (1,629 passed).
+- **Rerun, and audited by a fresh reader** (rules 2 and 22; seventeen decisions in one day). The script comes
+  back fifteen of fifteen here. The audit, as received, with our response: `docs/handoffs/AUDIT_2026-12-28.md`.
+  It confirmed every count by its own code and found the writing ahead of her words in four places, each
+  checked and corrected in the record: (1) a "coil" as counted is six tight steps of a ring's total, three of
+  each hand, and no ring is made of whole turns or mirror stretches; (2) "thirteen" is our fitted number, not
+  hers; (3) her yes on twist was to "the tight turn carries it", so "the thirds sit at the folds" is ours and
+  open; (4) the counts are 8.05 MeV apart at the muon's share, not 6.9. It also found three questions of hers
+  unanswered; they are answered in that file (rule 21).
+- **Her request of 29 December** (notebook): tests and runs that "clearly define the energies associated with
+  each component and their interactions", to tell an unidentified factor from a combined effect from a
+  mis-described one. **The design is `docs/design/energy_ledger_brief_2026-12-29.md`** (a proposal; ours;
+  nothing registered; a "current definitions" box at its head; ten tests, cheapest first, each with what would
+  count as failing). Its first look is `sandbox/energy_ledger_look.py` (four runs kept; `sandbox/LOG.md`): 18
+  expectations written by hand before their runs; one failed as written on run 1 through a faulty measure of
+  ours and held once the measure was corrected, which is said wherever it is cited.
+  - *What checks out:* the programme page's numbers all come back; the lattice facts of 28 December go on at
+    size (rings close as tape at every whole number of coils from 3 to 230).
+  - *What does not* (each with its kind in the brief): the count of coils is fitted for each heavy particle and
+    nothing yet tests a coil's weight (closing picks no count; one of sixteen ways of doing the sum lands near
+    a whole number, where chance gives three); the cost of a charge is applied four different ways, and a
+    proton's coils cannot pay as a muon's do (the neutron would be 39 to 123 MeV below the proton); one curl
+    for a proton's three folds puts the neutron below the proton, a curl for each quark 1.47 above (1.70 with the ball's edge corrected, later the same day; measured
+    1.293); two measured effects have no line (spin alignment, 294 MeV; a swap cost that grows with the
+    company); close approaches a ring do not rise with the coils at 3 to 6, where the handoff's task B6 needs
+    a rate 7.6 million times higher for the tau.
+  - *These touch the programme page's list of what is not lining up* at its items on the coil as the holder
+    of mass, the color cost, the neutron's lead, the proton's hundred coils and the fifth power of lifetimes
+    (35, 42, 43, 46 and 47 there). **That list, items 25 to 48, is on the page and not in this file**; the list
+    above stops at 24. Bringing it here is owed.
+- **The record brought in step** (the handoff's task B0). `HYPOTHESIS.md`: a section "Her decisions of
+  28 December 2026: the tape picture", each answer of hers with the question it answered, the page's items of
+  27 December marked "page", and markers at the lines they would replace. `GLOSSARY.md`: coil rewritten; step,
+  tape, turn, fold, wide bend, tight turn, part added. `WITHDRAWN.md`: nine lines in section 4 and a note in
+  section 10. `CLAUDE.md`, the list of opposite kinds: the two slabs of X marked as replaced on the page, with
+  the caution that her own words are not here (her "Yes" of 28 December to updating that list is in the
+  notebook). **Not brought in that morning, for want of her words:** that "always one kind of daughter, or
+  alternating" is reopened, and "every daughter is one foot". *Later the same day she gave the words for the
+  first ("not sold yet"); it is in (first bullet above). "One foot" is still not brought in.*
+- **Held out, unread:** six-fold rings at 7 to 14 coils (their close approaches and sizes), for test 6 and
+  test 9 of the brief. The auditor read stretch lengths at 13 coils, not those measures.
+- **Owed.** Sources within the week (rule 19) for the measured numbers taken from memory: the hyperon and
+  delta masses, the neutrino's bound, the radii, the lifetimes, the published split of the neutron's lead; the
+  brief lists which were read and which were not. *Partly paid the same day (first bullet above; the brief,
+  section 7): the split, the hyperon masses and the nucleons' radii are read; the rest is still owed.* A prior-work search for the tape lattice (rule 15). The
+  handoff's B1 (the kernel under `src/` with its tests).
+- **Hers to say** (asked once, in the brief, section 6; none holds up the tests marked done or laptop): where
+  the thirds sit on the tape; one curl for a proton's three quarks or a curl for each; which ring is three up
+  quarks; and her prediction for whether a ring with more coil pinches more often, less often or the same.
+  *Answered the same day (first bullet above): a leaning; a curl for each; open; no prediction yet.*
+- **Next, proposed, cheapest first:** test 4 (the wide-bend rule as a count, three placements of the thirds),
+  test 5 (the table of rings with no particle and particles with no ring), then, with her prediction, the
+  held-out census for tests 6 and 9.
+
+## 27 December (UTC)
+
+- **The outside review of 24 to 27 December is in, checked, and answered** (rule 12). She pasted it into
+  the working session. As received: `docs/handoffs/REVIEW_REPORT_2026-12-27.md`. Our check, the one home:
+  `docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`. The reviewer reran 28 of the 36 registered configs and
+  every registered word and held-out number came back; what it faults is what we wrote around them. We
+  reran ten of its calculations with our own code (`sandbox/review_checks_dec27_look.py`): nine came back
+  to the places it prints, and the tenth to its numbers with one tick count off.
+- **The finding that matters most, new and exact:** our candidate arrow rule cannot carry a forward
+  packet of light at her shortest wave along the one direction that wave was built on. Along a cube's
+  long diagonal on the box web the packet's speed falls to zero at a wave of 7.008 cube edges and is
+  backward at 4 root 3 = 6.928; along a cube edge and a face diagonal it still goes forward there. T116's
+  layout has no such direction, so T116 could not see it; its scores stand. The home is
+  `PREREGISTRATION.md`, T116, the correction of this date; O189. A fact about the rule, which is ours.
+  Close numbers (7.008 against 6.928) are not a result (rule 13).
+- **Three light questions, kept apart from here on** (the reviewer's wording, taken): (1) can a crowd of
+  tightly turning versions *make* a long wave (T115: no, for our one stand-in); (2) can the web *carry* a
+  long wave it is given (T116: yes at 16 to 32 cube edges, in two directions at 24); (3) does that match
+  a measured experiment with a real source and detector (not tested). An answer to (2) does not mend (1).
+- **Corrected in the record today** (each with its date and the review's number): `RESULTS.md` ("Readings
+  corrected after scoring": T113, T115, T116); `PREREGISTRATION.md` (a correction paragraph under each of
+  the three); `ASSUMPTIONS.md` (O187 narrowed; O188 and O189 written, owed since 26 December);
+  `HYPOTHESIS.md` (eleven notes: three headlines that said more than her words, "the rules never change"
+  as the condition for repeats, Bell's conditions, B3 cited for the wrong thing, Regge's rule as already
+  giving the lengths, the flaw and reach lines as stopped by measurement); six looks' headers, a drawing
+  and two reading notes; `src/graphity/arrow_web.py` (the choice of wave is now checked), the T116
+  reader's edges, `falloff.walk_diffusion_constant(0)`; `TOY.md`; `WITHDRAWN.md` (a cross-reference).
+- **T113's swinging-rope conclusion is narrower than this page says below.** The square of the slope
+  reads LIKE A LAMP for the *steady* source too; it measures passing ripples, not what kind of source.
+  It counts against the slowing as the square of a freely spreading ripple, and does not dispose of
+  swinging links. The lines of 24 and 25 December below that say "the swinging-rope share cannot be the
+  square of a ripple the mass sends out" stand only in that narrow form.
+- **Lines below that are wrong as written, corrected here and not rewritten there:** (a) 24 December,
+  "(B3 of the same look): each link shorter at the same count would leave light unbent": B3 is the
+  angles alone and turns light away; unbent is A3, with the cancellation put in. (b) "the two shares
+  come out equal exactly when the rope's swing runs at light's speed": equal to leading order, and that
+  equality is the look's own assumption handed back (its header says so); at a slope of 0.4 the look's
+  ratio is 1.09. (c) "the replacement from the edge look fits every size from 48 up": not at turn 0.25,
+  radius 48 (0.055 against 0.05). (d) 23 December, "a smooth change of length lets a mover through; a
+  rough one does not": 17 % sent back leaves 83 % through; a rough change sends more back, it does not
+  stop the mover (the earlier review found this and we could not find the line then). (e) 26 December,
+  the join: "no line of either side dropped but the older T113 row" (six lines of running status and two
+  titles were also replaced, sensibly); "the addresses of three pages": the handoff carries **four**.
+  (f) the four "Nothing of this ... is committed" lines of 24 and 25 December: all since committed.
+- **The 28 decisions of the handoff of 26 December stay out of `HYPOTHESIS.md`** until each is put to her
+  in its exact wording. The reviewer's sort against her own words in the record: her words say it, 1, 26,
+  27; her words say less, 2, 3, 5, 7, 8, 9, 11 to 17, 22, 24, 25, 28; no words of hers in the record, 4,
+  6, 10, 18 to 21, 23. Four we checked ourselves and they hold: decision 12 has "any energy makes
+  gravity, light included" as hers where her words are a question the other way ("Light is affected by
+  gravity but doesn't create it right?"); decision 5 has "stays one-sided" where she wrote "now 2 sided";
+  decision 6 ("every daughter is matter", "locked in") has no words of hers in the record and reverses
+  the twins of `HYPOTHESIS.md`, `WITHDRAWN.md` and `CLAUDE.md`; and "a neutrino with no spin" is listed
+  as ours and dropped where "No spin in the nutrino" is in her quoted reply. Her comment threads are not
+  in this repository, so absence here is not proof she never said a thing.
+- **Hers to say** (asked once, in chat, 27 December; in her own objects): (1) whether to keep, reword or
+  drop the candidate arrow rule as the rule for light on her lane, now that it stalls at her shortest
+  wave along the winding's own axis; (2) whether the 28 are put to her one at a time, the seven that
+  touch standing definitions first (5, 6, 10, 12, 15, 20, 21); (3) whether the handoff of 26 December may
+  be pushed with its four private page addresses in it. **Not pushed, not committed.** *(Answered and done later the same day: the block below.)* The full suite on
+  the tree with today's changes: 1,628 passed, 74 skipped, 1 expected failure (22 tests more than the
+  1,606 of the join).
+- **Owed, cheapest first** (the reviewer's list, its part 5, with ours): the short-wave test of the arrow
+  rule made permanent (done today in `tests/test_arrow_web.py`); the steady-source control added to
+  T113's reader as a later diagnostic; a detector calculation for T115 with real two-slit distances and a
+  time average; T116's wall with the read time, thickness and border varied and what the fit leaves over
+  saved; the two missing face-diagonal wave lengths (16, 32), registered first; the walk's edge with the
+  unbounded-space formula; a closed clock on a swinging link; a relabeling that must read zero on the
+  shared links; a store budget that keeps counts and energies apart. And from the record: her questions
+  the reviewer finds unanswered (the linked discussion of the notebook's last pages; a particle, not a
+  wave, meeting a row end; the mechanism for one over the distance squared; the starting energy of the
+  sheet); the reviewer's sources opened by us (rule 1: none of them is yet). Rule 22 is met for 25 and
+  26 December by this review only in part: it is a different family's read, not our own fresh reader's.
+
+**Later the same day: her answer, and the published neighbors read.**
+
+- **Her words** (notebook, 27 December, later): read the nearest published and lean on their definitions and
+  work where possible, "and come back to our own ideas afterward"; commit and push; the confirmation process is
+  "probably too conservative" and can be changed later, "often I just want to test things when they seem to
+  align well enough".
+- **Read, in the bodies of the papers, each paper's arithmetic redone first** (rule 2). The summary, with what
+  to lean on for each of her objects and where ours departs, is
+  `docs/reading/notes/2026-12-27_leaning_on_the_neighbors.md`; four notes and four looks stand behind it
+  (`sandbox/LOG.md`). In short:
+  - *Light on a grid.* Our rule on cube edges is the published node, now also by its printed dispersion
+    relation (Trenkić 1995, eq. 7.22; a test pins it). This morning's stall is the ordinary cutoff of such
+    rules, 2.6 to 2.9 links, in all three directions on the box web (6.466, 6.702, 7.008 cube edges); it sits
+    near 7 cube edges because box links are long. A wave of three box steps is 2.83 links; published practice
+    asks five to ten. At 4 root 3 the published node carries a packet forward at 96 to 100 %. No published rule
+    read steps along box diagonals.
+  - *Versions.* The published rule for which arrows add is hers (Field, eqs. 2.3 and 2.8). Its light does not
+    turn its arrow in flight, and its versions are ways through space at the source's one rate. Under it,
+    T115's crowd summed over a detector's time gives tight stripes, the same at every distance: light question
+    1 of this morning answers no in published terms too (exact for our stand-in; ours as physics).
+  - *Whole worlds as versions.* Published with a force between nearby worlds (Hall, Deckert and Wiseman);
+    without the force the counting gives no pattern (exact, eleven worlds).
+  - *The two shares of gravity.* Puthoff's one number K gives both, and the sun's measured bending; what
+    falls as one over the distance is a steady field (half the logarithm of K), which is how T113's still
+    field falls. It has no entry for a spinning mass's drag or for two kinds of wave (measurement; his own
+    words). Nobody read derives the pull from the medium.
+  - *Time and rules.* "A clock needs something that sets a scale" is published, about an epoch, not a place;
+    "every start comes round again" needs finitely many states, no chance and nothing lost ('t Hooft).
+- **Working choice from today (ours; *inferred* from her words; `HYPOTHESIS.md` not changed):** published
+  first. For light, the published node on cube edges; our rule on the face, long-diagonal and box webs, the
+  winding, the ropes as a cause and the daughters as versions are set aside to come back to, not withdrawn.
+- **The three questions of this morning, closed:** (1) by the line above; (2) the 28 are not queued for her;
+  they stay marked as proposals; (3) pushed on her "commit and push the work", the handoff as it stands (one
+  of its four addresses was already public; the pages open only for her).
+- **Corrected today by the reading:** the swinging-ropes note (Puthoff does name gravitational radiation,
+  once); the time-from-matter note (a rate of phase, disputed as a swing); the self-running note ('t Hooft
+  "rebuilt" said too much; Boddy and others with finitely many states); the response (a name, an emphasis);
+  O189 and `TOY.md` (the cutoff in links); a source for one "to verify" in `HYPOTHESIS.md`; 20 entries in
+  `REFERENCES.bib`.
+- **Next on the published base, cheapest first (proposals; none registered):** a packet launched at 4 root 3
+  on the cube web; two openings on the cube web at short waves read with Field's time-summed formula; Puthoff's
+  rods and ticks laid on the web from T113's solved field; whether Mendoza and Muñoz's face-diagonal update
+  is our face-web table; a search for the exact relation between the cube rule and the two handed rules
+  before anything is said of it. The owed list above stands.
+- **Not reached:** Feynman's Lectures; Johns 1987; Vanneste 2001; Lan and others; Page and Wootters and
+  Penrose in their own text. The rest of the review's 2.10 sources are unopened.
+- **The confirmation rules:** her words are in `docs/RULES_REVIEW.md` for the next review. Until then: test
+  what lines up, keep the labels, do not queue lists for her to confirm.
+- The full suite on the tree as pushed: 1,629 passed, 74 skipped, 1 expected failure (one test more than this morning: the cube-web tick against the printed dispersion relation).
+- **Her pages, brought up to the repository** (her question the same day, "any updates to the a phase
+  changing reality story or working versions artifacts"; none had been touched until then).
+  *The programme page* (private to her), changed directly, results and statements of ours only: T113's
+  narrowed reading, T115, T116 and the wall's 0.4 to 2.8 %; a block "Light on the web"; item 22 of "not
+  lining up" amended (one published number gives both shares for a still round mass, no entry for a
+  spinning mass's drag or two kinds of wave) and items 37 to 39 added (a wave of three box steps is below a
+  grid rule's cutoff; where light's arrow turns; whole worlds need a push); the published sources under
+  pieces 8, 9, 10; the cube-edge rule as the published node; the working choice. No step of the claim and
+  no decision of hers changed. *The story version*: ten suggestions laid, all hers to accept or reject (the
+  two-path test ran and our stand-in failed; the web carries a long wave it is given; where light's arrow
+  turns in the published telling; what is published about clocks; unchanging rules alone do not guarantee
+  a return; 't Hooft's proposal as a proposal; three new rows of published relatives). *The outstanding
+  inconsistencies page*: one section added at its end.
+- **Found on the pages, and it bears on the 28:** the outstanding-inconsistencies page carries a list
+  "Settled on December 26" and "Always matter is locked in" as a chat session's record of her answers. The
+  outside reviewer could not see that page, so "no words of hers in the record" for decisions such as 6 is
+  a statement about this repository only. Both pages state as settled: every daughter is matter (the
+  programme page's step 1 still has the twins beside it); a store one-sided; energy of every kind as a
+  source of the collapse; thirds always cancel curl; the fixed burp and two thresholds; and the story has
+  "which is why a neutrino spins" against her quoted "No spin in the neutrino". None was changed on either
+  page. Not queued for her; listed here so the next time one of them is tested, its wording is checked
+  against her words first.
+- **Still on the programme page against her rule for it** (no dated log): entries headed by date in steps
+  2, 3, 5 and 6, piece 7, "owed by the owner" and the gravity block. Left; a rewrite of those steps is a
+  rewrite of her claim's wording and is hers to ask for.
+- **The inconsistencies fixed, at her word** ("please fix the inconsistencies and change the descriptions
+  from my wording to make it work better"; notebook). How each was settled:
+  - *Every daughter is matter.* Her working page records it as settled and locked in on 26 December. The
+    twin daughters and the alternating surplus are withdrawn (`WITHDRAWN.md`, section 3; `CLAUDE.md`'s list
+    of things in two opposite kinds). `HYPOTHESIS.md` has a new section, "Her decisions of 25 and 26 December
+    2026", with her words where the record has them and "page" where it stands on her working page; the lines
+    it replaces in steps 1, 3 and 4 and in the definitions are marked, not rewritten.
+  - *A store is one-sided and carries no charge.* Our wording, chosen to make the pages agree, from her rules
+    that X's sheet is one-sided and that charge rides only on thirds; her "2 sided" of 25 December is kept
+    beside it, and the line goes back to hers if she means the squeezed store has two sides.
+  - *The neutrino has spin.* A measurement; the pages and step 3 keep it. Her "No spin in the neutrino" is
+    kept beside it with the reading under which nothing conflicts.
+  - *Any energy makes gravity, light included.* Stands, as her recorded answer and as the published theory.
+  - *The coil is mass* replaces "a shape, not a mass" (hers, 26 December).
+  *On the pages:* the programme page is rewritten to the claim as it stands (no entry headed by a date; the twins and the alternation removed from steps 1 and 3, pieces 6 and 12 and the loop figure; items 1, 27 and 32 of its "not lining up" closed; "owed by the owner" cut to eleven undated items). The story version has 23 suggestions waiting, hers to accept (ten of this morning, thirteen for this: the two drawings that showed twins and an unmatched row redrawn, "always born together" made "in everything seen so far", the second stop, seven rewordings). Left to her on the pages, each with its two readings: where the one in a billion comes from (one unpaired row in a sheet a billion deep, or the gap between the two stops); the neutrino's twists (two halves of opposite hand, or two thirds each way); "tightened space stops opening" against "fewer lines, not none"; whether the first points vibrate in place or each makes a new point.
+  What is still open because of these decisions, and belongs on the "not lining up" list: matter made alone
+  against the measured pairing of matter with antimatter; nothing in the toy shows a burp that stops; why
+  matter stops about thirty rounds before the balanced boxes; why coils come in three kinds.
+- **Three answers of hers** (27 December, later still; notebook; `HYPOTHESIS.md`, "Her answers of 27 December
+  2026"). The one in a billion is the gap between the two stops (about thirty rounds; read off the measured
+  share, 30.6 doublings, not predicted); the readings that took it from a count on the sheet are withdrawn.
+  The neutrino's twists are two thirds each way on the box diagonals; the half-twist loops are withdrawn, and
+  the cost of 3/2 worked out for them is owed again. Tightening is a matter of degree. **New on the "not
+  lining up" list (a theory's structure, hers, with a measurement behind it):** a plus two thirds with a
+  minus two thirds is the neutral pion's makeup in the published picture and turns into two photons almost at
+  once, as her own cancelling rule says; something must keep the neutrino's twists from cancelling. **Still
+  hers:** whether the first points vibrate in place or each makes a new point; whether the story's waiting
+  suggestions are accepted.
+
+## 26 December
+
+- **The handoff of the day is the place to start**: `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md`.
+  It carries four chat-side pages and their comment threads of 25 and 26 December: her 28 decisions of those
+  days, eleven looks made in chat with the figures to rebuild them from, the tests that can run, the
+  questions owed by her, and her words from the threads, verbatim. **This page, `HYPOTHESIS.md`,
+  `WITHDRAWN.md`, `GLOSSARY.md` and `CLAUDE.md`'s list of opposite kinds do not yet hold those decisions**;
+  bringing them in, notebook first, is the handoff's housekeeping and is not done here.
+- **T115, the two-path test of her arrow rule, registered and run** (her prediction "Yes it will", given
+  before the run; notebook, 26 December). On our stand-in for how a photon's versions are out of step,
+  which she has not confirmed: **DEPENDS ON DISTANCE** at slow pulses of 10, 20 and 40 shortest waves and at
+  the held-out 80. Her prediction failed; ours held; the control reproduces the standard pattern. The one
+  home is `PREREGISTRATION.md`, T115, "Reading". Open with her, asked once in chat: whether the stand-in is
+  what she means, and if not, what differs between two versions of one photon.
+- **T116, two openings on the web under the second arrow rule, registered and run** (her "Yes proceed",
+  notebook, 26 December; her prediction *inferred*, hers to confirm; the rule ours, a candidate).
+  **STANDARD AT THE WAVE'S OWN LENGTH** at the control (the published node) and at all four scored settings
+  on her lane, the held-out size included. Her inferred prediction held; our word held and our written range
+  missed on one number of fifteen. Read beside: near her shortest wave the pattern is lost, most along the
+  face diagonal. The one home is `PREREGISTRATION.md`, T116, "Reading". Open with her: whether the second
+  arrow rule is her rule for light; and her decision of 21 December (every version turns tightly, blending
+  makes the long wave), which T115 failed and T116 does not rescue, hers to keep, reword or withdraw.
+- **Her predictions for the handoff's C2 and C3 are in** (notebook, 26 December): the one-sided tube, "Yes I
+  think so", with X's flip the long way; the burp that stops, "it releases the same amount because of the
+  barrier energy size". Neither is registered. C3 needs a design brief first.
+- **Not done:** the day has more than three decisions and no fresh reader has audited it (rule 22). The
+  push from the chat session was refused for want of write access; the commits reached her as a patch.
+- **Joined to this branch on 27 December (UTC), from the bundle she handed over.** The chat session worked
+  from `main` at `48494a5`, which did not hold this branch's three commits of 25 December (`a6fe4b2`,
+  `b280863`, `7ecdadd`: T113 closed, her "versions" and step 6's sentence, the sheet of stores,
+  `docs/handoffs/HANDOFF_2026-12-25.md`). Its eight commits are merged here with their hashes kept, the
+  ones the runs' meta files cite. Both sides had added to five record files (this page,
+  `PREREGISTRATION.md`, `RESULTS.md`, `sandbox/NOTEBOOK.md`, `sandbox/LOG.md`); each now holds both, in
+  date order, with no line of either side dropped but the older T113 row in `RESULTS.md`. To read the
+  handoff of 26 December by: where it says this page is dated 24 December and no file mentions 25
+  December, that was true of `main` only, and the handoff of 25 December still stands beside it (what
+  waits on her word, what she tabled, what we owe); its dates are her Eastern dates, where this record's
+  are UTC; its "the timing rule dropped by her on 23 December" is to be read beside `HYPOTHESIS.md`,
+  which has a longer link taking longer to cross as her working rule for runs. The full suite on the
+  joined tree: 1,606 passed, 74 skipped, 1 expected failure, the count the handoff gives. **Not pushed.** The
+  handoff file gives the addresses of three pages that are not yet in this public repository (the story
+  version, the list of inconsistencies, the page on the gap in the wiring); the handoff of 25 December
+  kept such addresses out. Hers to say before any push.
+- **A handoff for the outside reviewer of another model family, drafted** (hers, 27 December (UTC):
+  "please draft a handoff to the codex reviewer"). `docs/handoffs/REVIEW_HANDOFF_2026-12-27.md`:
+  questions and files without our verdicts (rules 12 and 22), for everything since the blind review of
+  24 December (commit `3c785ba`): T113, T115 and T116 read blind, the nine looks since, her words of 24
+  to 26 December against `HYPOTHESIS.md`, the 28 decisions of the handoff of 26 December against her
+  words, and the join. Read-only for the reviewer. A draft: not committed, not sent, hers to change.
+  *(Sent by her and answered: the section of 27 December above.)*
+  Seen while drafting, hers to know: the decision of 21 December that T115 tests (every version turns
+  tightly, blending makes the long wave, her two guitar strings) has no entry in the notebook; T115's
+  registration cites the programme page for it. The handoff asks the reviewer to look for her words
+  and does not tell it this.
 
 ## 24 December
 
@@ -402,12 +765,16 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   vibrating wave landed inside every range written beforehand, with the words as written (ONE OVER DISTANCE
   and AT A FIXED SPEED; LIKE A LAMP). **Seven of the eight (24 December, late night):** the walk of turn 0.25 at the
   held-out 96 landed inside every written range (falloff -1.024, arrival slope 1.654, no word called, reads
-  OTHER); the walk of turn 1 at 64 read ONE OVER DISTANCE and OTHER like the smaller sizes. **Still
-  running:** the walk of turn 1 at 96, the last (the cloud ran the walks at 0.83 seconds a tick against the
-  laptop's 1.43; due about 01:00 UTC on 25 December). **To do when it finishes:** on that branch push a new
-  line with `t113_walk_*` in `cloud/fetch/request.txt`, accept the inbox (older folders there are not ours
-  and stay), bring the result here, read it with `scripts/analyse_t113.py`, score it against the written
-  ranges, and write the closing reading and its O entry. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
+  OTHER); the walk of turn 1 at 64 read ONE OVER DISTANCE and OTHER like the smaller sizes. **All eight,
+  and the test closed (25 December (UTC)):** the walk of turn 1 at the held-out 96 landed inside every
+  written range (falloff -0.996, arrival slope 1.617, OTHER as written). At the held-out size all eleven
+  numbers written beforehand are inside their ranges and all six words read as written. Our by-hand
+  SPREADS SLOWLY for the walks failed in twelve runs of twelve; the replacement from the edge look fits
+  every size from 48 up and is not promoted. The closing reading is in `PREREGISTRATION.md`; the O entry
+  is O187 (`ASSUMPTIONS.md`). Her prediction for T113, inferred before any run, was confirmed as hers on 25 December after the
+  readings ("Yes that should be registered hypothesis."; `HYPOTHESIS.md`). A bullet for the result is
+  laid in the story version as a suggestion (thirty-three waiting there). The status page (the private
+  web page) is still at 23 December; asked of her whether to bring it to today. Neither rule is the toy's energy or her rule; nothing here is about why a mass would feed it,
   the six lengths, or the wiring near a mass. Unaudited.
 - **Her feedback on the story version, and what it settles** (24 December, late night; the notebook's
   last entry of the day has her words whole and ours beside them; `HYPOTHESIS.md` has the decisions). In the
@@ -447,6 +814,66 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   draw first. **Owed:** the paper's calculation sections; `REFERENCES.bib` entries; a search behind the
   published names for a universe that computes itself; a particle meeting a row end. Pull request 7 holds
   the branch. Unaudited.
+- **Her third message on the story version** (24 December, late night; the notebook's last entry has her
+  words whole and each of her questions answered). **Saved in the story directly, at her word** ("yes
+  proceed with edits as you recommend"), no wording changed: "The family tree" moved ahead of the quantum
+  part; a heading added, "The quantum world: one reality, many versions"; the paragraph on the black
+  hole's inner layer as a computer moved into the strange-loop section; six long paragraphs split into
+  sixteen. **As suggestions, hers to accept:** the quantum part in her order (the published proposal
+  first, her multiverse set beside it, versions add like waves, arrows, the stack of photos, a
+  measurement, from arrows to odds, what the set holds), with the one word "versions"; "A picture that
+  shows itself" in the strange-loop section; four rows in the table of published relatives; rows of
+  space two at a time. Fourteen new suggestions, eight of our earlier ones withdrawn and laid again,
+  thirty-one waiting in all. **Hers, new** (`HYPOTHESIS.md`): one word, versions; whole daughters that
+  began alike as the source of the versions; the loop need not be "real real"; a self-referential
+  projection in place of "a simulation". **Tabled by her: the flaw ideas** ("table them for now"); not
+  to be raised until she does; the story's dark-energy sketch and step 6 still use them, unchanged.
+  **Open, hers to choose:** time where nothing has mass against step 6's "steady clock"; three ways out
+  are in the notebook, ours to recommend the third (the tick everywhere, time where matter counts it).
+  **Her question on the withdrawn line** (`WITHDRAWN.md` section 7, the whole-world versions) is answered
+  in the notebook: the idea stands on a new footing, the old route stays withdrawn, the file is
+  unchanged. A search note for the published relatives of a universe that runs itself:
+  `docs/reading/notes/2026-12-24_prior_work_self_running_universe.md` (summaries only). **Owed:** those
+  six sources read in their own text; `REFERENCES.bib` entries. Nothing of this message is committed.
+  Unaudited.
+- **Her fourth message on the story version** (24 December, late night; the notebook's last entry). Hers,
+  new (`HYPOTHESIS.md`): the versions not yet told apart are one universe described endlessly many times;
+  each kind of start comes round again without end (put in; her reason, only so many ways a seed can
+  open); a loop that runs against one that only could is not to be worried about; no clock runs in empty
+  space, and step 6's "on a steady clock" and the story's "time itself does not stop" are dropped or told
+  from "time is what vibrating matter makes". By hand: the measured growth of space is one link for each
+  hop of light on a line about 14 billion light years long, whatever a link's length; no measurement we
+  know of puts a clock in empty space. In the story: five of our suggestions amended and one added
+  (thirty-two waiting), with "version" and "versions not yet told apart" each defined once and tied to
+  the arrows. Nothing of this message is committed. Unaudited.
+- **Her fifth message on the story version** (25 December (UTC); the notebook's last entry). **Step 6's
+  sentence is reworded at her word** ("this is good"): "Empty space grows at no cost, by whole rows, two
+  at a time, a steady number for each hop of light, and only where space is empty" (`HYPOTHESIS.md` step
+  6; `docs/A_PHASE_CHANGING_REALITY.md` item 6). Her reason for each start coming round again: an endless
+  loop in which nothing prevents repeats; ours, it holds once "each start keeps a chance that does not
+  shrink" is said, which her "the rules never change" is. 10^1000 as the published number of repeats is
+  what she meant. In the story: one of our suggestions amended to carry her reason. Nothing of this
+  message is committed. Unaudited.
+- **The size of the sheet of stores** (hers, 25 December (UTC), three messages; the notebook's last three
+  entries have her words whole and each question answered). Ideas, not decisions: nothing changed in
+  `HYPOTHESIS.md` or the story. Hers: the stores' release as its own kind of energy, apart from the matter
+  in the curl at the zipper, so the sheet need not be a billion rows deep; "I'd expect a store's bond to
+  give more energy" than the strips; one store for a universe "seems like not enough". A look
+  (`sandbox/sheet_size_options_look.py`, arithmetic only, five expectations first, all held; LOG; the
+  drawing `sandbox/drawings/2026-12-25_sheet_size_options.html`): the measured share of matter fixes only
+  rows deep times light from one store, 1.6 billion; one store is short by about 80 powers of ten; one
+  round sheet cannot give both the share and the amount; a long ribbon or a sheet of zipper cells with the
+  surplus on the joins can. Every option leans on her rule that inside the horizon gravity pays for the
+  stores. Her question "Why did I think it weighed about a proton?" is answered in the notebook (her
+  calibration of 6 November, not a prediction). **Left open by her:** whether every join between two
+  zippers leaves an unmatched row; she holds the seams as a possible seed of the galaxies and is "happy to
+  drop it if it doesn't fit or seems forced". Ours: the seams are not forced (a published kind of idea,
+  to verify); reading 100,000 as a cell's width is; a look waits on a rule for where a join's matter ends
+  up in the daughter. **Owed:** sources for the sky's numbers used (rule 19); a search note on seams as
+  seeds (rule 15). Unaudited.
+- **The handoff for the next session** (25 December (UTC), at her word): `docs/handoffs/HANDOFF_2026-12-25.md`.
+  It lists what waits on her word (pull request 8, the status page, the story's suggestions), what she
+  tabled, and what we owe, in order.
 - **The blind outside review, answered** (the report as received:
   `docs/handoffs/REVIEW_REPORT_2026-12-24.md`, saved by her; our answer, claim by claim: `docs/handoffs/REVIEW_RESPONSE_2026-12-24.md`;
   `sandbox/review_checks_look.py`, expectations first, four of four held; LOG). Right on every point we
@@ -1137,7 +1564,9 @@ the speed of a change in the lengths; (5) a reader for paper 1.
   model's known result"; the ring itself "cannot be everything"; step 2's front is in two dimensions and is not
   to be merged with a proton in spacetime (our line withdrawn; the toy's border finding, made in the curled
   slab, is not carried over either). *Read back, inferred until she confirms:* the room holds the ring in; the
-  ring may add a part. Exact (ours): the hold is then 1 / (4 − 2 f) of the total, a quarter to a half.
+  ring may add a part. *(29 December 2026, hers: the swing holds a proton open and the pull of the coils holds
+  it in; "This replaces push and pull between twists setting the size". Whether the coils' pull is the whole
+  hold or a part beside the room is asked of her: `HYPOTHESIS.md`, "Her decisions of 29 December 2026".)* Exact (ours): the hold is then 1 / (4 − 2 f) of the total, a quarter to a half.
   Corrected for her with the measurement: the fast rings go to two whole closed things with a new matter and
   antimatter pair (the Δ to a nucleon and a pion, 99.4 %), not to their components. **Next:** her confirmation;
   then what in the room is paid for (uncurl under zero total, light's push), so that the bag's constant, 338

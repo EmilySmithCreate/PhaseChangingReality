@@ -34,6 +34,22 @@ p = c_rope^2 A^2 k^2 / 8).
       light's speed, nothing else.
   E4. A large swing (A k = 0.4, a share of about 0.02): p / s is off 1 by more than 0.1 % and less than
       20 %. The equality is expected only to leading order.
+
+CORRECTION, 27 December 2026 (the outside review of that date, 1.20; docs/handoffs/REVIEW_RESPONSE_2026-12-27.md):
+what this look can and cannot be quoted for. The header above is right that the equal shares are assumption
+R1 at light's speed handed back (E3), and only to leading order (E4); later summaries wrote "equal exactly
+when the rope's swing runs at light's speed", and the look's own output says otherwise: p / s is 1.00085 at
+A k = 0.04 and 1.09 at 0.4. Three more things, checked by reading the code:
+  * "light late" is not a third measurement. From the definitions in `shares` (s = 1 - 1 / arc_ratio,
+    p = time / (gained * arc_ratio) - 1, light = time / gained - 1), light = (p + s) / (1 - s) for any
+    numbers at all (by hand). So E2 follows from E1, and E3's "5" from its "0.25".
+  * No closed clock is built. A runner is sent along one open, moving curve, and "a clock loses the pace
+    only" is said, not run. The rope is not held to its own length either: its length over the distance
+    between its ends is a mean over place and time (`arc_ratio`).
+  * The measurement named above ("to about 2 parts in 100,000") is Cassini's bound on one number of a stated
+    theory of gravity's delay of light. It is not a measurement of s and p, and it says nothing about a
+    rope until the rope's shares are tied to that delay by a derivation, which this look does not give.
+So: a possible leading-order mechanism worth a real test, not a derivation of light's measured delay.
 """
 import sys
 from pathlib import Path

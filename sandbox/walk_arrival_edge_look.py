@@ -33,6 +33,24 @@ terms, which needs about 80,000 terms at d = 4, so the search for the half-way t
 CHANGED FOR RUN 2, after seeing run 1, and only this: E4 is computed at Re = 4,000, where 6,000 terms are
 enough, and passes if t_half D / d^2 is within 0.03 of 1.10 and the slope within 0.02 of 2 (the edge at
 4,000 still takes about 1 %). E1 to E3 and everything they use are untouched.
+
+CORRECTION, 27 December 2026 (the outside review of that date, 1.17; docs/handoffs/REVIEW_RESPONSE_2026-12-27.md).
+Checked by reading this file and both saved outputs, and one line of arithmetic:
+  * The record wrote that the edge formula "fits every size from 48 up". The saved output does not say
+    that: at turn 0.25, radius 48, the measured slope is 1.6124 and the formula's 1.5577, 0.0547 apart, over
+    this look's own mark of 0.05. E3 stands as it was read, FAILED at 4 of 8.
+  * Run 1's failed E4 was not only too few terms. `tau_half` starts its search at 1e-9, and the right
+    answer for d = 4 at Re = 1,000,000 is about 1.76e-11 (1.099 * 16 / 1e12), below that floor; run 1's
+    62.5, 15.6, 3.9, 0.98 are the floor itself. More terms alone would not have mended it. Endless space
+    needs no large ball: the answer there is the plain closed form, t_half D / d^2 = 1.099.
+  * Run 2's E4 was written after run 1 had been seen (said above). It is a fair repair of the arithmetic
+    and it is evidence gathered after the result: keep it apart from E1 to E3.
+  * A trap for anyone who runs this again: the loop in `main` reads every `results/t113_walk_*.csv`. There
+    were 8 when it ran and there are 12 now (the four cloud runs), while the last lines still ask for "at
+    least 6". A fresh run would score twelve runs against the mark written for eight, and it would also
+    stop at once, since the output name is fixed at run 2. The eight laptop runs are the set E3 was
+    written for.
+The code is as run.
 """
 import csv
 import json

@@ -32,6 +32,18 @@ EXPECTATIONS, written before the first run (ours):
 Not looked at, and not shown by this: lengths, a pull, the three-dimensional web of face diagonals, a
 particle (a loop) meeting a row end, or anything about how space grows.
 
+CORRECTION, 27 December 2026 (the outside review of that date, 1.21; docs/handoffs/REVIEW_RESPONSE_2026-12-27.md):
+the header claimed, in W4, "nothing here is blocked", and in W3 that spreading "can only raise the share".
+Neither is shown. The number read (`run`, the last four lines of its loop) is the square of the line's mean
+over the mean of its squares: it says how nearly the points of the line move together, and it does not
+change if every value on the line is made a million times smaller. A wave almost wholly stopped could read
+1. So this look shows that a row end puts the two sides of a crossing wave out of step by k links, in this
+one-number wave rule on a flat square web; it does not measure how much of the wave gets through, how much
+is sent back, or anything about a particle or a wave of gravity. And "can only raise" is wrong by the
+look's own output: across the rows the pair reads 0.4982, 0.8523, 0.9616 against 0.500, 0.854, 0.962 by
+hand, all three below (only the first, 0.0195 against 0, is above). Checked by reading the code and the
+saved output; nothing was rerun, and the code is as run.
+
 Usage:  PYTHONPATH=src python sandbox/wave_past_row_ends_look.py   (writes sandbox/out/..._run1.txt; refuses
 to overwrite)
 """

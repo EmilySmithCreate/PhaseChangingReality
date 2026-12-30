@@ -47,8 +47,8 @@ In one paragraph each:
    a converter, not a store.
 5. **What did not convert is the scrap.** Dark matter is a one-sided loop of surplus curl on the face diagonals:
    it meets gravity and not light, and it is the heaviest particle.
-6. **Dark energy is the energy of space itself.** Empty space grows at no cost, by whole rows, on a steady clock,
-   only where space is empty.
+6. **Dark energy is the energy of space itself.** Empty space grows at no cost, by whole rows, two at a time,
+   a steady number for each hop of light, and only where space is empty.
 7. **The books balance, and the rules hold.** Energy is conserved across the change; curl and uncurl total zero;
    the constants do not change from one generation to the next.
 8. **Black holes curl space back, and each births many daughters.** Gravity is carried on the cube edges of open

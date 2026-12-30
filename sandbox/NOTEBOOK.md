@@ -8000,3 +8000,1221 @@ December, which is 8:00 in the evening of 24 December, Eastern time.
 *Asked of her, once.* (a) When nothing with mass is left, does time stop, and if so what keeps the "steady
 clock" of step 6 by which empty space grows? (b) The withdrawn line above: the same idea, or a different
 one? (c) "Simulation" in the story, or the plainer "runs itself, with nobody outside"?
+
+## 24 December 2026, late night: one word, versions; the order of the quantum part; a self-referential projection (hers, chat)
+
+Her message, whole, in the order she wrote it. Each "->" is hers; the line before it is ours from the chat
+reply she is answering (or the story's), her note follows. Clear typos fixed; wording kept.
+
+> Endlessly many began exactly as ours did: the copies. -> we are using "versions" not copies, right?
+> versions are identical statistical versions of the same thing.
+>
+> Copies share the odds, not the outcomes (a floor of coin flips). do we need to introduce amplitudes before
+> this? odds get people thinking about probabilities which don't cancel. how can we understand versions like
+> waves that cancel.
+>
+> Versions are copies nothing has yet told apart; a measurement pulls one photo out. so before, were we
+> talking about copies or versions?
+>
+> Counts against arrows, then Aguirre and Tegmark. -> seems like we shouldn't conclude with their discussion
+> but pull it up to the top as it is more accepted than ours then we can compare our view of the multiverse.
+> I wonder if we need the arrows earlier when we introduce amplitudes / canceling. let's try adjusting the
+> order a bit to see if it helps my read.
+>
+> use what you think I meant in the What does not, as worded -> fix the wording.
+>
+> "runs itself, with nobody outside it" yeah, it's a spontaneously arriving self referential projection.
+> Nearest published, from memory and to verify: Wheeler's "it from bit" and self-excited circuit; 't Hooft's
+> cellular automaton; the holographic principle for "projected as a 3D pattern". see if there is useful
+> wording and descriptions in here that we may want to include and if it is worth outlining as a
+> contemplated description and when / by who.
+>
+> the rubber band do the same job is this the rubber band propeller or something else.
+>
+> When nothing with mass is left, does time stop? If so, what keeps step 6's "steady clock" for growing
+> space? explain this more, we may need to drop some of the time ideas. also may need to drop some of the
+> flaw ideas, table them for now.
+>
+> Superposition as the set of undetectably different versions of the whole world -> this is still an
+> important idea?
+>
+> whole daughters that began alike -> can this be the source of the infinite set of versions. they each run,
+> or they could. the strange loop doesn't need the beginning or end. it also doesn't need to be real real,
+> it can be experienced even if it's more of a mathematical possibility due to the 0D space makes it so
+> everything can either exist or not exist, the video screen is projecting the loop image or it is not.
+>
+> yes proceed with edits as you recommend
+
+**Ours, the same night.** The three things first, as for every message of hers; then each of her questions,
+answered (rule 21). Nothing here is a finding. What is said of published work is from search summaries
+(`docs/reading/notes/2026-12-24_prior_work_self_running_universe.md`) unless a reading note is named.
+
+*What checks out.*
+- One word is enough: "versions" for the endlessly many daughters that began exactly as ours did, and
+  "versions not yet told apart" where the two-word wording said "versions" against "copies". The choice of
+  words is *a convention*.
+- Arrows before odds is the usual order of teaching (the two slits first, the squaring rule after), and it
+  is the order the published proposal needs: it starts from the arrows and gets the odds out.
+- Whole daughters that began alike as the source of the endless set of versions is the published
+  proposal's structure, with daughters where it has far regions of one space
+  (`docs/reading/notes/2026-12-24_aguirre_tegmark_reading.md`). Her picture supplies one thing that
+  proposal needs, that the possible starts can be counted: a store is intact or it is not [ours].
+- A loop with nobody outside, built on yes or no, shown as a three-dimensional pattern: each part has a
+  published relative with a name and a year (item 6).
+
+*What does not, or is not there yet.*
+- The versions give the odds, not the cancelling. Whole daughters that each ran their own way are separate
+  things, and separate things pile up; they never cancel. For two versions to cancel they have to be one
+  thing not yet told apart (her own "one universe described twice"), and each has to carry an arrow. The
+  arrow rule is the published one, put in; the corkscrew is her proposed mechanism, untested. Kind: *a
+  measurement* (the two-slit result), which is why the story now puts the arrows first and says they are
+  borrowed.
+- "Endlessly many began exactly as ours did" needs each kind of start to come round again without end. Her
+  daughters differ in kind (the twins; a richer daughter from a well-fed black hole). The story now says
+  this is taken, not shown. Kind: *a theory's structure*.
+- "It doesn't need to be real real": no measurement we know of tells a loop that runs from one that only
+  could. Nothing can stop the idea and nothing can support it. It is in the story as a way of seeing, said
+  there to be closed to testing.
+- Two of her own rules meet where nothing has mass (item 8).
+
+*Nearest published.* Aguirre and Tegmark 2010 for the versions. For the self-referential projection: Zuse
+1969, Wheeler 1989, 't Hooft 1993 and 2014, Susskind 1995, Tegmark 2007.
+
+*1. "we are using "versions" not copies, right?"* Yes, from now. The record had two words because of her
+line of earlier the same night ("we should consistently call it copies and versions"); read back in the
+story, two words for nearly the same thing were harder to follow than one. One word now, in the story's
+suggestions, in `HYPOTHESIS.md` and in `GLOSSARY.md`.
+
+*2. "do we need to introduce amplitudes before this? ... how can we understand versions like waves that
+cancel."* Yes, before the odds. The telling now in the story: if versions were only counted they could
+only pile up; light through two slits leaves spots dark with both slits open that are lit with either one
+alone; so a version carries a direction, like the crest or the trough of a wave; physicists call that an
+amplitude, an arrow; arrows end to end can add or cancel. Only after that: the odds are the square of the
+summed arrow's length. Said beside it: the squaring rule and the fact that one start can turn out more
+than one way are standard physics, borrowed; the corkscrew is her guess at where an arrow comes from.
+
+*3. "so before, were we talking about copies or versions?"* Both, for overlapping things, and that was the
+trouble. "Copies" were all the daughters that began as ours did; "versions" were those of them still
+matching everything that has reached us. Now: versions, and versions not yet told apart.
+
+*4. Her order ("pull it up to the top as it is more accepted than ours then we can compare our view of the
+multiverse ... arrows earlier").* Laid in the story as suggestions, in this order: the sealed letter; a
+published starting point (Aguirre and Tegmark, in two paragraphs: endless space and its repeats; nothing
+splits, not knowing which one you are); her multiverse set beside theirs (the family tree in place of
+endless space; the chain with no first and no last; the versions); versions do not stay alike (the hall of
+coins; which version are you in); versions add like waves (the two slits); arrows, not weights; the stack
+of photos; a measurement; from arrows to odds; reality is the stack; what the set holds; the far end; the
+view from outside; then the corkscrew as before.
+
+*5. "use what you think I meant in the What does not, as worded -> fix the wording."* Fixed as follows
+(ours, at her word; hers to change):
+- "no Boltzmann brains ... observers evolve they do not spontaneously appear" becomes: the set holds what
+  can come about from that start under the rules; the observers counted in it are the ones who evolved.
+  Whether a settled, empty universe can also throw one up by chance is said to be an open question, with
+  one published argument that in some cases it cannot (Boddy, Carroll and Pollack 2014, abstract only).
+- "reality is a simulation" becomes her own words of this message: a self-referential projection, a loop
+  with nobody outside it to start it or to watch.
+- "the versions idea coming from there being infinite statistically same versions" becomes: the versions
+  come from the daughters that began alike, which gives the odds; the arrows are the published rule.
+- From her first message of the night: the electron is "so much faster" becomes "a light loop cannot be
+  held to so small a place: the tighter it is held, the faster it moves" (already a suggestion); growing
+  space "beyond the reach of the matter's gravity field" becomes "where the field is weak" (the story
+  already says "through empty space"); a flaw that "blocks a gravitational wave" is left out, with the
+  flaw ideas she tabled in this message.
+
+*6. Her question: is there "useful wording and descriptions in here that we may want to include and if it
+is worth outlining as a contemplated description and when / by who"* (rule 21). Yes, briefly, and it is
+done as suggestions: one paragraph in the strange-loop section in her own words ("A picture that shows
+itself"), marked as a way of seeing and not a claim to test, and four rows in the table of published
+relatives. The wording worth borrowing, with who and when: Wheeler's "it from bit" (1989; published 1990):
+every physical thing comes down to yes-or-no answers, in a "participatory universe" (his "self-excited
+circuit" was confirmed only at second hand); Zuse's "Calculating Space" (1969): the universe computed on a
+grid of cells; 't Hooft (2014): quantum mechanics rebuilt on such a grid; the holographic principle
+('t Hooft 1993; Susskind 1995, "The World as a Hologram"): the three-dimensional world as an image of data
+on a two-dimensional surface; Tegmark's "mathematical universe" (2007): the physical world is a
+mathematical structure. One caution kept out of the story and in the search note: a machine with one
+definite value at every point cannot give the measured quantum results (general knowledge, to verify);
+her "set with its amplitudes" is what answers that.
+
+*7. Her question: "the rubber band do the same job is this the rubber band propeller or something else"*
+(rule 21). It is the rubber band on the toy propeller plane, in the story's sketch of the stores ("A store
+is wound up like that band, and gravity is the hand on the propeller"). The story also says "a spring wound
+as tight as it will go" and "a wound spring can only hold so much" for the same thing, so two pictures do
+one job there. Hers to pick one.
+
+*8. Her question: "When nothing with mass is left, does time stop? If so, what keeps step 6's 'steady
+clock' for growing space? explain this more, we may need to drop some of the time ideas."* (rule 21.)
+The three lines that meet, all hers or the story's:
+- Time is what vibrating matter makes: "when matter is not moving through space, no time" (20 November);
+  "no matter vibrating, is there time?" (tonight).
+- Step 6: "Empty space grows at no cost, by whole rows, on a steady clock, and only where space is empty."
+- The story: "Something like 10^100 years on, everything is so far apart that almost nothing happens, but
+  time itself does not stop."
+Space grows only where there is no matter, and by the first line there is no clock there, so "a steady
+clock" has nothing to be steady against. And at the far end, if nothing with mass is left, the first line
+says time has stopped and the third says it has not. Kind: *a theory's structure* (two of her own rules),
+not a measurement. The measurements to respect are two: how fast space grows is measured in the seconds of
+clocks made of matter, ours; and in Einstein's theory no time passes along a ray of light itself (general
+knowledge, to verify), which already agrees with half of her first line. Three ways out, each in things
+her picture already has:
+- (A) Keep the first line strictly. Where nothing has mass there is order and no time. Rows are added in
+  steps, as inside the black hole there are "only sweeps". At the far end time ends. This is Penrose's
+  published picture (the search note on time from matter). Dropped: "time itself does not stop".
+- (B) Let any change count as time, light's hop of one link included. Then time runs everywhere, the steady
+  clock stands, and "no matter vibrating, no time" is dropped; slow clocks near a mass stay, as the slow
+  vibration of matter there.
+- (C) Keep both with two words she already uses: the *tick* (light moves one link a tick; the web's own
+  step, everywhere) and *time* (what matter's vibration counts those ticks into). Space grows at a steady
+  number of rows a tick; where nothing has mass the ticks go by with nothing to count them. Dropped: only
+  the one sentence "time itself does not stop". Reworded: step 6's "on a steady clock" to "at a steady
+  number of rows a tick". **Ours to recommend: (C).** Hers to choose; nothing changed in `HYPOTHESIS.md`
+  for this. In the story the sentence about 10^100 years is left out of the suggested paragraph, since the
+  far-end paragraph already carries that number.
+*The flaw ideas:* tabled by her in this message ("table them for now"). Not raised again until she does.
+The story's dark-energy sketch and step 6 still use flaws as the ends of a growing line; left as they are.
+
+*9. Her question, of the withdrawn line "Superposition as the set of undetectably different versions of
+the whole world": "this is still an important idea?"* (rule 21.) As she now holds it, yes: "the universe we
+experience is the set of versions, not a single version" is that sentence, and the story's quantum part
+rests on it. What was set aside (`WITHDRAWN.md` section 7) was one way of getting it: there a version was
+a renaming of the points of one arrangement, and counting renamings cannot give quantum behavior, so the
+statement was kept for single objects only. Tonight's versions are different things, whole daughters that
+began alike, carrying arrows by the published rule. So the idea stands on a new footing and the old route
+stays withdrawn. `WITHDRAWN.md` is unchanged; a note on that line saying so is hers to order.
+
+*10. "whole daughters that began alike -> can this be the source of the infinite set of versions. they
+each run, or they could ..."* It can be the source of the set and of the odds, with the two limits above
+(each kind of start must recur; the cancelling needs the arrows). "They each run, or they could" and "it
+can be experienced even if it's more of a mathematical possibility" are nearest to Tegmark's mathematical
+universe; "everything can either exist or not exist, the video screen is projecting the loop image or it
+is not" is nearest to Wheeler's yes or no. In `HYPOTHESIS.md` as hers, in the story as a suggestion.
+
+*11. "yes proceed with edits as you recommend."* Saved in the story directly, with no wording changed:
+"The family tree" moved ahead of the quantum part; a heading added, "The quantum world: one reality, many
+versions"; the paragraph on the black hole's inner layer as a computer moved into the strange-loop section;
+six long paragraphs split into sixteen. Everything else of tonight is a suggestion: fourteen new ones,
+eight of our earlier ones withdrawn and laid again in the new order, thirty-one waiting in all.
+
+## 24 December 2026, late night: versions described endlessly many times; no clock in empty space (hers, chat)
+
+Her message, whole, in the order she wrote it. The words before each of her notes are ours from the chat
+reply she is answering. Clear typos fixed; wording kept.
+
+> two versions have to be one thing not yet told apart (your "one universe described twice"), each carrying
+> an arrow. yes described, but not twice, but infinite times (or 10^1000 times). yes include this in the
+> explanation at the best time.
+>
+> It needs each kind of start to come round again without end, yes I want it to have this. maybe there are
+> only so many dimensions of the klein bottle and ways the seed can open.
+>
+> No measurement I know of tells a loop that runs from one that only could okay then we don't need to worry
+> about it.
+>
+> "Before, were we talking about copies or versions?" Both, for overlapping things, which was the trouble.
+> "Copies" were all the daughters that began as ours did; "versions" were those still matching everything
+> that has reached us. good lets be very clear and consistent defining these and connecting them to the
+> arrows.
+>
+> Step 6: empty space grows "on a steady clock", and only where space is empty.
+> The story: at 10^100 years "time itself does not stop". we can drop these or describe them as what comes
+> from the first point.
+>
+> there is no clock there -> makes sense to me but we have to see what measurement says. so between
+> galaxies, the universe's rate of expansion, increases two rows simultaneously.
+
+**Ours, the same night.** Nothing here is a finding. The arithmetic is by hand.
+
+*What checks out.*
+- "One universe, described endlessly many times" for the versions not yet told apart, with the arrows of
+  those descriptions added: this is the published rule for when arrows add and when plain odds add. Ways
+  that nothing can tell apart add their arrows; ways that something has told apart add their odds (general
+  knowledge, to verify; Feynman's lectures on quantum mechanics are the usual source).
+- "Each kind of start comes round again": *exact, by hand*, if there are only so many kinds and the chain
+  has no end, at least one kind comes round without end. That ours does needs a little more, and her rules
+  give part of it: the rules never change, and every universe of our kind grows black holes whose burps
+  make twins, one of each surplus, so a daughter with our kind of surplus is made in every generation
+  [ours, from her rules].
+- "No clock there" between galaxies. Every measurement of how fast space grows that we know of uses matter
+  at both ends: light from stars or exploding stars far away, read by clocks here. None puts a clock in
+  empty space. So the statement runs into no measurement we know of (general knowledge, to verify). Kind
+  of the earlier objection: *a theory's structure*.
+- Two rows at once: *exact, by hand* (the entry of earlier tonight): one row that ends partway breaks the
+  two colors, two rows keep them.
+
+*What does not, or is not there yet.*
+- 10^1000 is the published proposal's number for something else: how many repeats are enough for the odds
+  to come out right to a hundred decimal places. It counts repeats, and the arrows are still needed
+  before any counting. The story now uses the number in that place, with their name on it.
+- An exact repeat of our start, down to the number of stores, needs black holes of the same size to keep
+  being made. Likely in a chain without end, and still taken, not shown. Her reason ("only so many ...
+  ways the seed can open") is in the story as hers, marked as put in.
+- What the measurement does fix is a number her rule for growing must give. Space between galaxies grows
+  by about 7 percent in a billion years of our clocks (67 to 73 kilometers a second for each megaparsec;
+  general knowledge, to verify). *By hand:* links added a hop = (rate of growth) x (length of the line) /
+  (speed of light), whatever a link's length. So a straight line through empty space about 14 billion
+  light years long (13.4 to 14.5) gains one link for each hop of light; with her two rows at once, one
+  pair for every two hops. A count for each hop of light is something her empty space has (light moves one
+  link a tick), and seconds are not. This restates the measured rate; it predicts nothing.
+- A clock carried out between galaxies would, by Einstein's theory, run a little fast against ours, by
+  about a part in a million (general knowledge, to verify; not measured out there). Her rule has the same
+  sign: matter vibrates more slowly where the links are drawn in.
+
+*Nearest published.* The rule for adding arrows: standard quantum mechanics. Time ending when nothing with
+mass is left: Penrose (the search note on time from matter). Clocks in the empty stretches running at
+their own rate: Wiltshire's "timescape", already in the story's table.
+
+*Done in the story, as suggestions* (five of ours amended, one new; thirty-two waiting in all):
+- The definitions, once each and tied to the arrows. A version: one of the endlessly many daughters that
+  began exactly as ours did. The versions not yet told apart: those matching everything that has ever
+  touched you; "not many universes side by side ... one universe, described endlessly many times". Their
+  directions are added; "once something has told two groups of versions apart, their arrows no longer
+  meet, and from then on the groups are simply counted".
+- "I think there are only so many ways a seed can open. So in a chain without end, each kind of start
+  comes round again and again. That is something I put in, not something I have shown."
+- The published number, 10^1000, with the odds.
+- Time: "That includes the empty stretches between galaxies: space grows there, but the growing is timed by
+  clocks elsewhere, like ours." And at the far end: "if a day comes when nothing with mass is left in a
+  daughter, nothing there keeps time. Its time ends as it began, with matter." The sentence "time itself
+  does not stop" is out of the suggested text.
+
+*Left for her.* The new wording of step 6's sentence ("on a steady clock"): ours to offer, "a steady number
+of rows for each hop of light, two at a time"; hers to choose.
+
+## 25 December 2026 (UTC): repeats in an endless loop; step 6's sentence accepted (hers, chat)
+
+Her message, whole. The words before each of her notes are ours from the chat reply she is answering.
+
+> 10^1000 counts something else. It is Aguirre and Tegmark's number of repeats that is enough for the odds
+> to come out right to a hundred decimal places. this is what I meant
+>
+> An exact repeat of our start is still taken, not shown -> if it is an infinite loop and nothing prevents
+> repeats then every possible arrangement happens infinite times.
+>
+> "Empty space grows at no cost, by whole rows, two at a time, a steady number for each hop of light, and
+> only where space is empty." this is good
+
+**Ours, the same day.** Nothing here is a finding.
+
+*What checks out.* Her argument for repeats, once one condition is said out loud: each possible start
+keeps a chance that does not shrink from birth to birth. Then, in a chain without end, each start with a
+chance comes round endlessly many times, with probability one (the standard result for repeated
+independent tries, the second Borel-Cantelli lemma; general knowledge, to verify). Her rule "the rules
+never change" is that condition. And 10^1000 as the number of repeats is what the published proposal
+means by it.
+
+*What does not, as worded.* "Nothing prevents repeats" is not enough alone. *By hand:* a chain that runs
+through endlessly many kinds, one after another, repeats none, though nothing forbids a repeat; and a
+chain may settle into one kind and leave the others behind. So "every possible arrangement" has to be
+read as "every arrangement that keeps a chance". "With probability one" is also a shade less than
+"certainly": the published proposal's own footnote says an outcome the laws allow "could in principle
+occur in only one observable universe" (the reading note of 24 December). Kind: *a theory's structure*;
+it stops nothing.
+
+*Nearest published.* Aguirre and Tegmark, section II.D, read; Garriga and Vilenkin 2001, which they cite
+for exact repeats, not opened.
+
+*Done.* Step 6 of `HYPOTHESIS.md` now reads, at her word: "Empty space grows at no cost, by whole rows, two
+at a time, a steady number for each hop of light, and only where space is empty", with the earlier
+sentence kept in a dated note; the same sentence in `docs/A_PHASE_CHANGING_REALITY.md`, item 6. In the
+story, one of our suggestions now carries her reason: "The rules never change, so a start like ours keeps
+its chance, generation after generation. In a chain without end, whatever keeps its chance comes round
+again and again, without end."
+
+**Her answer, the same day (chat), whole:**
+
+> every arrangement that keeps a chance yes "Endlessly many times" is true with probability one, a shade
+> short of certain. Aguirre and Tegmark's own footnote says an outcome the laws allow "could in principle
+> occur in only one observable universe". i think that is unlikely but maybe possible
+
+*Ours.* Both hold. "Every arrangement that keeps a chance" is now her wording. And "unlikely but maybe
+possible" is the mathematician's reading exactly: a chain in which a start with a steady chance turns up
+only once is not forbidden, and the chance of getting such a chain is zero (general knowledge, to verify).
+Nothing changes in the story: its sentence already says "whatever keeps its chance".
+
+## 25 December 2026 (UTC): T113's prediction confirmed as hers (hers, chat)
+
+Asked in chat whether anything was learned from the cloud runs, she was told what T113 read at the held-out
+size, and that her prediction for it was still marked *inferred*: that her rule reads "one over the
+distance" and "at a fixed speed". Her answer, whole:
+
+> Yes that should be registered hypothesis.
+
+*Ours.* Recorded as her confirmation of the inferred prediction (`PREREGISTRATION.md`, T113), and as a
+statement of the hypothesis (`HYPOTHESIS.md`): around a mass the field's height falls as one over the
+distance, and a change in it goes out at a fixed speed, light's. Said plainly so it is not read as more
+than it is: the confirmation came **after** the readings, so it makes the prediction hers, and it does
+not make it a prediction she wrote down before the result. The prediction itself was written, as inferred
+from her earlier words, before any run. What T113 measured is unchanged: of four rules tried on her web
+only a steadily fed wave rule's height does both, and that rule is neither the toy's energy nor a rule she
+has chosen.
+
+## 25 December 2026 (UTC): not a billion rows; the stores' release as its own kind of energy (hers, chat)
+
+Her message, whole:
+
+> What if it is not a billion rows long but the type of energy that is released from the stores is separate
+> from just the matter in the curl at the zipper. That would allow the dimensions to be different right?
+> But the proportions of mass vs total energy stay the same?
+
+("A billion rows" and "the zipper" are the story version's: "A sheet a billion rows deep nets one row of
+matter for every billion rows turned to light"; "each store comes apart like a zipper".)
+
+**Ours, the same day.** An idea, not a decision; nothing changes in `HYPOTHESIS.md` or the story. The
+arithmetic is by hand.
+
+*What checks out.*
+- Yes, the dimensions come free. *By hand, exact:* a sheet D rows deep, one row left over, and each store
+  ending as k particles of light for each particle of matter in the left-over row, gives a share of
+  1 / (D x k). The measurement fixes the product and nothing else: D x k is about 1.6 billion (from about
+  6.1 particles of matter for every ten billion of light; general knowledge, to verify, the Planck
+  satellite's value). At k = 1 that is the story's billion rows. If one store's bond gives a thousand times
+  more light than the story assumed, a sheet about 1.6 million rows deep does the same.
+- Step 3 already has the two kinds of energy apart: "(red - blue) / (red + blue + all stored energy) ...
+  the stores' barrier energy counted in". Her idea drops only the step from that formula to a fixed size
+  (5 November: "circumference over area is the one in a billion", a shell about two billion links across).
+
+*What does not, as worded.*
+- "The proportions of mass vs total energy stay the same": as a *count* yes, as *energy* no. What is
+  measured, and has stayed the same since the first seconds, is the number of particles of matter for
+  each particle of light. The energy does not keep step: light loses energy as space stretches and matter
+  does not, so today ordinary matter holds roughly a thousand times the energy that the old light does
+  (general knowledge, to verify). Kind: *a measurement*. The reading that holds: the count of matter
+  against light stays the same.
+- One measured number now has two unknowns behind it, the depth D and the yield k. The picture no longer
+  says how deep the sheet is until something else fixes k. Her record has a candidate: a store "weighs
+  about a proton" (6 November; the proton is the calibration there), which is close to k = 1 and brings
+  the billion rows back. A much bigger yield needs a store whose bond holds far more than its strips do.
+- Not looked at: how the count of light is set from an amount of energy (it depends on how hot the lump
+  is when it settles); the dark matter share (5.36 by mass, already in the record).
+
+*Nearest published* (general knowledge, to verify). The measured number is the "baryon-to-photon ratio".
+A surplus that starts large and is thinned afterwards by a separate release of energy is a standard move:
+"entropy dilution", used with the Affleck-Dine mechanism among others.
+
+*Asked of her, once, in her objects.* When one store unzips, is the light its bond gives about as much as
+the matter in one strip of the edge row, or far more?
+
+## 25 December 2026 (UTC): the ratios we know, and options for the size of the sheet of stores (hers, chat)
+
+Her message, whole (her answer to the question above is its second sentence). Clear typos fixed.
+
+> We know the starting point because we know the rate of change of the light energy? I'd expect a store's
+> bond to give more energy than the dark and regular matter that appears when the curl side of say one new
+> box forms from a set of 2 dots in flat space 12 cubes, 72 side diagonals/2 as faces touch another face.
+> Then 12 cubes is ...
+>
+> But everything in the black hole and say there are 100 trillion in the universe... say each universe came
+> from the 0d 2 same handed dark matter particles in a Klein bottle. Then the 2 same handed curls becomes
+> all the matter and 500 million x energy is in the bond vs the curls when separated. Seems like not enough.
+> And that is one seed when we want the zipper openings coming together to represent the 1/100,000 part of
+> space where galaxies formed. So we have a few ratios we know can we turn that into a set of options for
+> the size of the 2d Klein bottle and draw what that might look like. Why did I think it weighed about a
+> proton?
+
+**Ours, the same day.** A look, `sandbox/sheet_size_options_look.py` (arithmetic only; five expectations
+written first, all five held; output kept in `sandbox/out/`), and a drawing,
+`sandbox/drawings/2026-12-25_sheet_size_options.html` (not to scale). Nothing here is a finding, and
+nothing changes in `HYPOTHESIS.md` or the story. The inputs from the sky are general knowledge, to verify.
+
+*What checks out.*
+- "Seems like not enough": the arithmetic agrees. One store with a bond 500 million times its two curls
+  holds about 10^9 units. The part of the universe we can see holds about 9 x 10^79 particles of ordinary
+  matter and 1.5 x 10^89 of old light. Short by about 80 powers of ten, in the matter and in the light.
+- "I'd expect a store's bond to give more energy than the dark and regular matter" of the strips: her own
+  numbers of 6 November already say so. A store's bond was set at a proton's worth, 5,508 count units,
+  against the two one-diagonal loops it joins: about 2,750 times each.
+- Her count for 12 cubes: 12 cubes have 72 faces, 36 once shared faces are counted once, and two diagonals
+  a face gives 72 face diagonals, 36 black to black and 36 white to white (*exact*, the record's 6 a
+  cube). Beside them: 36 edges, 48 body diagonals, 144 box diagonals.
+- "We know the starting point because we know the rate of change of the light energy?" In part. Light's
+  energy falls in step with the stretching of space, so the film can be run back from today's 2.7 degrees
+  above absolute zero. It is checked against measurement back to about the first second (the amounts of
+  the lightest elements); earlier than that is not measured. And the count of matter against light does
+  not change on the way, so the count itself says nothing about when it was set.
+
+*What does not, or is not there yet.*
+- One round sheet cannot give both the share and the amount. The 5 November sheet (edge row over area) is
+  3.3 billion stores in radius and its edge holds 2 x 10^10: the right share, and 4 x 10^69 times too
+  little matter. A bigger round sheet has more matter and a smaller share. Kind: *a measurement* (the
+  two numbers together), with the arithmetic done.
+- "The 1/100,000 part of space where galaxies formed" is not what is measured. The early lumps are a
+  difference of about one part in 100,000 in how dense things were, everywhere and at every size, not a
+  100,000th of space. Galaxies grew wherever it was that little bit denser. Kind: *a measurement*. Read as
+  a spacing between zipper joins (the story's reading, hers) it gives option 3 below; a regular spacing
+  would make lumps of one size only, and the measured lumps come at all sizes [ours, to verify].
+- Every option runs into one thing. The matter alone in the part we can see weighs about 8 x 10^22 suns,
+  about 10^12 times the heaviest black hole reported; with the light at a proton's energy each, 10^21
+  times. So no option can be filled from what falls in. Each leans on her rules of 6 November and 23
+  December (inside the horizon gravity pays for the stores, with no outside cap; energy from the existence
+  of mass), which are hers, in the record, and stand unreconciled there with "energy is conserved across
+  the change".
+- "100 trillion" black holes: one published estimate for holes of a star's mass in the part we can see is
+  about 4 x 10^19. Nothing above depends on it.
+
+*The options* (D rows of light behind each unmatched row; k particles of light from a store for each
+particle of matter; D x k = 1.6 billion):
+1. *One store for a universe.* 80 powers of ten short.
+2. *A long ribbon.* 9 x 10^79 stores long and 1.6 billion deep at k = 1 (1.6 million deep at k = 1,000):
+   right share and right amount; 5 x 10^70 times longer than deep, a thread.
+3. *A sheet of zipper cells, the surplus on the joins.* The size of a cell sets the share and the number
+   of cells sets the amount, so both can be right and the sheet can be any shape. Cells 3.3 billion stores
+   across at k = 1. With her lumps number read as the spacing, cells 100,000 across, k has to be about
+   33,000, and there are 4 x 10^74 cells. Needs a rule not yet written: why every join carries the same
+   kind. The 33,000 is solved for, not predicted (rule 13).
+In every case the sheet holds about 1.5 x 10^89 / k stores.
+
+*Her question: "Why did I think it weighed about a proton?"* (rule 21.) It was a calibration she chose on
+6 November, not something derived. She had said a store's bond holds "about 5000"; that was read as the
+proton's 5,508 diagonals, and she decided a store holds a proton's worth of bond (332 MeV a link). The
+record says so beside it: "the proton is the calibration, so a store's mass is not a prediction". What it
+bought: dark particles near a GeV after the burp, and about 5.4 stores for each surplus proton against the
+measured 5.36 by mass. It is free to change (*a convention* in how the bond is set), and changing it moves
+k.
+
+*Nearest published* (general knowledge, to verify). A universe holding far more than the black hole it
+came from: in Einstein's theory the mass seen from outside does not limit what is inside (Wheeler's "bag
+of gold"; a closed universe's total energy counted as zero). Lumps at every size: the standard account is
+inflation's.
+
+## 25 December 2026 (UTC): the joins between zippers, held open (hers, chat)
+
+Her message, whole. It answers the question asked of her after the entry above ("does every join between
+two zippers leave an unmatched row, or only the one edge where the seed's foot stood?").
+
+> A join between 2 zipper openings, I don't know enough about this to call it one way or the other. I have
+> the idea that 1/100k where galaxies formed is related to the joining of the zipper seams but happy to
+> drop it if it doesn't fit or seems forced.
+
+**Ours, the same day.** No look was run: the one that would tell needs a rule her picture does not have
+yet (below). The arithmetic is by hand. Nothing changes in `HYPOTHESIS.md` or the story. The question
+stays open and is not to be pressed; nothing built, registered or decided depends on its answer.
+
+*What checks out.*
+- The idea itself is not forced. Lumps seeded on the seams where regions that formed apart come together
+  is a published kind of idea (below), so "the seams seed the galaxies" can stay as an open idea of hers.
+
+*What does not, or is not there yet.*
+- Reading the 100,000 as the width of a zipper cell is forced. The measured number is a strength (how much
+  denser one place was than another), not a width, and as a width it gives the right share of matter only
+  if each store is made to give about 33,000 particles of light, a number solved for (rule 13). Kind: *a
+  measurement* for what the number is; the cell width is *ours*, not hers. Our recommendation, hers to
+  decide: let that one reading go and keep the seams.
+- Chance alone in where the surplus sits is far too weak. *By hand:* things placed by chance are uneven
+  by about one over the square root of their number. A galaxy's worth of ordinary matter is about 10^68
+  particles (general knowledge, to verify), so chance gives an unevenness of about 10^-34 against the
+  measured 10^-5. So the seams would have to set a pattern, not only leave a scatter. Kind: *a
+  measurement*; it stops "a chance scatter" and does not stop the seams.
+- The published seam models met a measurement. The old light shows a sharp row of evenly spaced peaks
+  (the sound waves of the early universe), and seeds that keep forming along seams blur those peaks; they
+  are allowed as a small part of the lumps at most (general knowledge, to verify; the Planck satellite's
+  limits). Kind: *a measurement*. The arithmetic for her seams has not been done, so this does not stop
+  the idea. It says what the idea must face: seeds laid once, at the burp, and not kept being made.
+- What a look needs first, and the picture does not say: where in the daughter's space the matter of one
+  join ends up, and whether all the joins leave their matter at once. With that rule a look of seconds can
+  read the strength of the lumps against their size, for joins evenly and unevenly spaced, beside the
+  measured answer: nearly the same strength at every size, changing by a few percent for each factor of
+  ten in size (general knowledge, to verify).
+
+*Nearest published* (general knowledge, to verify; a search note is owed before any "we have not found",
+rule 15). Kibble's mechanism (1976): regions that settle separately leave defects on the seams where they
+meet. Cosmic strings and textures as the seeds of galaxies were worked on through the 1980s and 1990s and
+set aside as the main seed by the peaks in the old light. The standard account of the lumps is inflation's.
+
+## 26 December 2026, evening: three predictions, which way round the flip sits, "may as well be the same" (hers, chat)
+
+A chat session in which four pages and their comment threads were brought into one handoff,
+`docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md`. Her words of 20 to 26 December from the comment
+threads are in that file's last section, verbatim, and are not repeated here. Her words in the chat itself, in
+order, each after the question it answered:
+
+To "The burp on the one-sided tube. Does it still release a fixed amount per point?":
+
+> Yes I think so. Torus vs Klein bottles behave differently in this run? How/why?
+
+To which way round the flip sits in X, the long way (the tube's two ends joined with the ring mirrored) or
+round the curl (the first of the two as they were put to her being the long way):
+
+> The first but it releases the same amount because of the barrier energy size. Think tesselating pairs of
+> strips lots of versions, basically every area like this is the same in the multiverse. May as well be the
+> same. Every one same twist curl segment count, so small pressed so tiny, to a single point.
+
+To "whether your arrow rule will reproduce the stripes that red light really makes in a two-slit experiment":
+
+> Yes it will
+
+And then: "Can you push and run and kickoff the job".
+
+**Ours: the answers (rule 21).**
+
+- *Her question, "Torus vs Klein bottles behave differently in this run? How/why?"* A count of the wiring
+  alone, exact, on the tube four around at lengths 8, 16, 32, 64 (a scratch script in the chat, not in this
+  repository; to be rebuilt as a look). Glued straight: one square beyond the flat sheet's for every ring, 8,
+  16, 32, 64. The flip the long way: the same, 8, 16, 32, 64; every ring still closes. The flip round the
+  curl: 2 at every length; only the two mirror rows close into a ring. So the two Klein bottles differ, and
+  the look of 20 November (`sandbox/one_sided_slab_look.py`) used the second. Her choice is the first, which
+  answers the question asked of her on 20 November.
+- *Her predictions.* Three, each given before any run: the one-sided tube (the handoff's C2), the burp that
+  stops (C3, "it releases the same amount because of the barrier energy size"), and the two-path test (C1,
+  "Yes it will"). C1 is registered the same evening as T115, on a stand-in of ours for how a photon's
+  versions are out of step, which she has not confirmed.
+- *"May as well be the same."* What checks out: versions nobody can tell apart being one thing is her own
+  rule (the story version, "Versions do not stay alike"), and identical particles in one state are not
+  counted as separate arrangements in published physics (general knowledge, to verify). The nearest
+  published idea (from memory, to verify): Wheeler's remark to Feynman that every electron is the same
+  electron, told in Feynman's Nobel lecture. What does not, a theory's structure and one of her own targets:
+  if every area is the same in every way, nothing is left to say where the next burp starts (her pattern of
+  stores intact and snapped), and nothing to count for target 15. Recorded as our reading, hers to confirm:
+  the same kind of brick everywhere, the pattern still differing. Asked of her once, in chat.
+- *The push.* Refused: this session has no write access to the repository on GitHub. The work is committed
+  on a local branch and sent to her as a patch.
+
+## 26 December 2026, night: after T115 was read: the crowd is 10 to the hundredth, and what differs is the arrows' directions (hers, chat)
+
+T115 had been read to her: DEPENDS ON DISTANCE for two versions, 0.25 and 0.06 at the slow pulse's spacing for
+crowds of 8 and 32, and the question asked once, whether "slightly different turn lengths" is what she means by
+versions out of step, and if not, what differs between two versions of one photon. Her words:
+
+> With bigger crowds it washes out: 0.25 for 8 versions and 0.06 for 32. And we think there are 10 to the
+> hundredth power ie infinity to within a thousandth or more.
+>
+> Yes slightly different, arrow directions, Regge calc.
+
+**Ours: the reading, and the look (rule 21; `sandbox/two_path_crowd_look.py`, LOG of the same night).**
+
+- *How it is read, hers to confirm.* Three things in the second line: yes, versions are slightly different;
+  what differs is the directions of their arrows; and the lengths the arrows run along are Regge's, the link
+  lengths of her gravity picture. The first line gives the size of the crowd.
+- *What checks out (exact, the look).* The washing out is as she read it: the stripes at the slow pulse's
+  spacing are 2/n for n versions, to ten figures from 2 to 2048 versions. With her count of versions they are
+  gone, and with them the fault T115 found, stripes that come and go with the screen's distance.
+- *What does not (exact, the look; then a measurement).* The same crowd washes out more than the stripes. With
+  versions spread in turn length, the arrows along ONE route, with no second route at all, are in step only
+  at the source: the brightness is 0.40 of the source's a quarter of a slow pulse out, 0.016 at one and a
+  quarter, 0.00024 at ten, 0.0000024 at a hundred, never above 1 / (2 pi rho) squared at rho slow pulses,
+  and the same whether the slow pulse is 10 or 40 shortest waves long. An evenly spread crowd of n comes back
+  into step only every (n - 1) / 2 slow pulses. So a crowd of 10 to the hundredth spread in TURN LENGTH
+  sends no light anywhere, and light is measured to arrive (a measurement; the arithmetic is done). In
+  published physics a bundle of nearby wavelengths is also bunched in one place at any one moment, and the
+  bunch travels because each wave also turns as time passes (general knowledge, to verify); her arrow turns
+  with the route's length only, so the bunch stays at the source. Of our three written figures at a hundred
+  slow pulses one was off by 6 % (the large-crowd formula used by hand for 2048 versions); the closed form
+  for the crowd's own size was met to nine figures everywhere.
+- *What this does to T115's question.* The spread in turn length is what fails, twice over. A difference in
+  the arrows' DIRECTIONS is another thing, and it is the part of her answer that is new: T115 did not test
+  it. Versions whose arrows start out pointing slightly differently, all turning at the one tight rate, add
+  to a single arrow at the tight rate, with no slow pulse along a route; so a difference of direction from
+  version to version at one place cannot be the long wave either (by hand; one line).
+- *The nearest published, and the nearest thing already in this record.* (1) Feynman's sum over routes
+  (general knowledge, to verify; his "QED" uses these same arrows): the versions are the ROUTES, every route
+  from source to spot; one arrow turns along each at a rate set by the light's own color; the stripes, the
+  straight path and the mirror's law all come out of adding them. With Regge's lengths on the links the
+  same sum bends light toward a mass, because the shortest-time route moves (Fermat's rule; general
+  knowledge, to verify). Its cost to her picture, a theory's structure: the arrow's rate is the photon's
+  own, one turn for each of ITS wavelengths, and the tight turn is only the shortest wave there can be.
+  (2) In this record since 23 December: the rules on the web (`sandbox/network_of_links_look.py`, the two
+  arrow rules of `network_arrow_look.py` and `network_hand_look.py`; STATE, 23 and 24 December). There
+  the arrow sits on every link, the step from tick to tick is one fixed, tight rule, and a long wave is
+  arrows whose directions differ slightly FROM PLACE TO PLACE, link to neighboring link. Those rules are
+  lossless and add, so two routes interfere at the wave's own length at every distance (ours, by hand, from
+  their being linear; no two-slit run on the web exists). "Slightly different, arrow directions" may be
+  this, read as differing from place to place and not from version to version.
+- *Asked of her once, in chat.* Do the arrows differ slightly from one place to the next along the wave (the
+  web's rule, where the tight turn is the step of the rule and the long wave is the slow change of
+  direction across space), or from one version to the next at the same place?
+- *The test that would tell (not registered).* T115 again with the web's rule in place of the stand-in: two
+  openings on the web, a long wave sent through, the stripes read at several screen distances. What could
+  fail there: the web's speeds depend on direction for short waves, and the plainest arrow rule fails for
+  light on all three of her webs (23 December), so which rule is hers for light has to be fixed first.
+
+## 26 December 2026, night, later: "One version to the next at same place", and a Reddit link (hers, chat)
+
+To "do the arrows differ slightly from one place to the next along the wave, or from one version to the next
+at the same place?":
+
+> https://www.reddit.com/r/LLMPhysics/s/3HrQjztqwW can this help?
+>
+> One version to the next at same place
+
+**Ours (rule 21; `sandbox/two_path_directions_look.py`, LOG of the same night).**
+
+- *Her question, "can this help?"* Not answered: the page could not be opened from the chat session (the
+  site refuses the session's reader, and no way round it was tried). Asked of her: the post's text, or the
+  paper or code it points to.
+- *What checks out.* On the web's rules of 23 December the arrows that reach one place by different routes
+  do differ slightly in direction, and the rule at a point is those arrows added. If the versions are the
+  ROUTES, her answer is true of the rule already in this record (ours, by hand; nothing run on it tonight).
+- *What does not (exact, the look; then a measurement).* If the versions are copies of the SAME route: (A)
+  versions that each start out pointing their own way and all turn at the one tight rate add to a single
+  tight arrow; two routes then give the standard pattern at the tight spacing and nothing slow, to eleven
+  figures, whether the directions are within 0.3 of a turn or anywhere, and the crowd is only dimmer (0.74 to
+  1.00 of all-in-step for the narrow spread, 0.006 to 0.99 for the wide). (B) With turn lengths spread as
+  well, the term between the two routes has no slow part at all (under 4e-12), whatever the directions. The
+  reason is one line and holds for any crowd: every piece of the term between the routes turns, as the
+  routes' difference grows, at the mean of two versions' rates. **So two routes interfere at the spacing of
+  whatever turns along the route, and at no other.** Red light's stripes are at red's spacing (a
+  measurement; the arithmetic is done): something has to turn once for each red wavelength along the route,
+  and no crowd of tight-turning copies of one route can stand in for it.
+- *What survives, and what it costs.* The tight turn as the shortest wave and as the step of the rule. Long
+  waves as arrows that turn slowly ALONG the route, which on the web is the slow change of direction from
+  link to neighboring link. The cost, a theory's structure: "every version turns tightly, and blending
+  makes the long wave" (her decision of 21 December) cannot stand as written; it is hers to withdraw or to
+  reword, and nothing is changed in `HYPOTHESIS.md`.
+- *Nearest published.* Feynman's sum over routes (general knowledge, to verify). On a lattice with one fixed
+  rule a step, the node this record already found for its arrow rule: Johns 1987, the transmission-line
+  method for Maxwell's waves (`docs/reading/notes/2026-12-23_prior_work_arrow_node_on_diagonals.md`; owed a
+  reading in its own paper). There the versions are the routes, and a wave's length is set where the light
+  starts, by how the arrows' direction changes across the source.
+- *Asked of her once, in chat.* Whether the versions that differ at one place can be the routes that arrive
+  there, each having come a different way.
+- *The test that would tell (not registered; hers to ask for).* Two openings on the web under the second
+  arrow rule (`sandbox/network_hand_look.py`, sound for long waves by the audit of 23 December), a long wave
+  sent through, the stripes read at several screen distances and for two directions of the screen on the
+  web. What could fail: the speed depends on direction at shorter waves, so the stripes could be uneven by
+  direction; and that rule is ours, a candidate, not yet hers for light.
+
+## 26 December 2026, night, later still: "Yes proceed" (hers, chat)
+
+To "Can the versions that differ at one place be the routes that arrive there, each having come a different
+way? If yes, the next test is two openings on the web under your second arrow rule, with stripes read at
+several screen distances and two directions.":
+
+> Yes proceed
+
+**Ours.** Read as two things: yes, the versions that differ at one place can be the routes that arrive there;
+and a go-ahead for the test. She gave no prediction for it in words of her own. It is registered as T116 with
+her prediction marked *inferred* from "Yes it will" (T115, the same evening, to whether her arrow rule will
+reproduce the stripes red light really makes), hers to confirm. The rule the test runs on, the second arrow
+rule of 23 December, is ours and a candidate; she has not said it is her rule for light.
+
+## 26 December 2026, night, while T116 ran: her question about the handoff (hers, chat)
+
+> any updates going to be needed to the handoff, or should I pass it along as is?
+
+**Answered** (26 December, the same night; rule 21). Yes, it needed updating, and it has been: it stopped at
+T115's result and lacked the two looks after it, her words of the night and T116. The handoff page now
+opens with a "Start here" section (the eight commits and how to bring them in, both tests' words, T116's
+follow-ups, what is not done), her three later chat answers are in its list of her words, and one more
+question is in its list of questions owed. `docs/handoffs/HANDOFF_2026-12-26_tracks_in_one_place.md` is
+replaced by an export of the page as it stood after those changes. T116's result has its one home in
+`PREREGISTRATION.md`, T116, "Reading".
+
+## 27 December 2026 (UTC): the outside review of 24 to 27 December, read and answered (ours)
+
+She pasted the reviewer's report into the working session with no words of her own. It is kept as received
+in `docs/handoffs/REVIEW_REPORT_2026-12-27.md`; our check of it, claim by claim, is
+`docs/handoffs/REVIEW_RESPONSE_2026-12-27.md`, the one home. A look reran ten of its calculations with our
+code, expectations first (`sandbox/review_checks_dec27_look.py`; LOG).
+
+**What it found that is new** (exact; rerun here to the places it prints). Under our candidate arrow rule
+on her lane, a packet of light going along a cube's long diagonal slows as its wave shortens, stops at a
+wave of 7.008 cube edges, and runs backward below that; the winding's 4 root 3 is 6.928. Along a cube edge
+and a face diagonal the packet still goes forward at 4 root 3. The module had also been picking the wrong
+wave below 7.2 in that direction. T116 has no such direction and its scores stand.
+
+**Corrections to lines of ours in this notebook** (the entries stay as typed; the numbers are the lines of
+the copy the reviewer read; each is taken up in the response):
+
+- *24 December, the swinging ropes* (near line 7478): "Cassini therefore measures the speed of a rope's
+  swing to two parts in 100,000" does not follow. Cassini bounds a number in a stated theory of gravity;
+  a derivation from the rope to that number is not written, and the look's equal shares are its own
+  assumption handed back, to leading order.
+- *24 December, late night* (near 7731 and 8119): "every galaxy's field crossed them long ago" and "a flaw
+  blocks a gravitational wave" were called stopped by measurement. Neither is: the first is an argument
+  from age, the second rests on one wave on one route. "Where the field is weak" was our replacement and
+  changes her proposal. Both of hers are open, tabled with the flaws.
+- *24 December, late night* (near 7913 and 8135): "a machine with one definite value at every point
+  cannot give the measured quantum results" needs Bell's two conditions said (local; the hidden values
+  not tied to the choice of measurement).
+- *24 and 25 December* (near 8298 and 8330): "her 'the rules never change' is that condition" is wrong;
+  an unchanging rule can lock in its first coin flip for ever. Repeats stay put in.
+- *25 December, the sheet of stores* (near 8384 to 8428): "short by about 80 powers of ten, in the matter
+  and in the light" holds for the matter (a count over a count). For the light it divides a count of
+  photons by an energy with no rule between them, and is withdrawn. A bond worth 5,508 units is 5,508
+  times each of two one-unit loops (2,754 times the pair), not "about 2,750 times each". Twelve cubes
+  have 36 faces only when counted as a tiling that goes on for ever; a 2 by 2 by 3 block standing alone
+  has 52 faces and 104 face diagonals. The look's total of stores left out the unmatched row.
+- *26 December, night, the crowd made large* (near 8590): "sends no light anywhere" is wrong. One route's
+  brightness is 0.405 of its value at the source at a quarter of a slow pulse, small but not zero at 100,
+  and back to 1 at 1,023.5 slow pulses for 2,048 versions. The distances run were 10.25 and 100.25, not
+  10 and 100. What the look shows is a real loss of step for a still, evenly weighted spread of rates.
+- *26 December, night, later* (near 8617 and 8653): "two routes interfere at the spacing of whatever turns
+  along the route, and at no other" is too strong (rates 0.8 and 1 give a term at 0.9, which no version
+  has); and "those rules are lossless and add, so two routes interfere at the wave's own length at every
+  distance" does not follow from adding alone.
+- *Still not answered in the record* (rule 21; the reviewer's list, its 2.9): the linked discussion of
+  26 December; a particle, as against a wave, meeting a row end; a mechanism for one over the distance
+  squared; the starting energy of the sheet. Listed in `STATE.md`, 27 December.
+
+**Her words and the 28.** The reviewer went through `HYPOTHESIS.md` and the handoff of 26 December against
+her quoted words. Where a headline of ours said more than she did, it is reworded and marked there. None
+of the handoff's 28 decisions is in `HYPOTHESIS.md`, and none goes in until put to her in its exact words;
+the sort is in `STATE.md` and the response.
+
+## 27 December 2026 (UTC), later: "lean on their definitions and work where possible" (hers, chat)
+
+Her message, after the summary of the outside review and its three questions to her (clear typing slips
+corrected, wording kept):
+
+> Please read the nearest published, incorporating their approach, math, models, and analogies where
+> possible. If they do not align with what we are seeing, explain where. I would like to lean on their
+> definitions and work where possible and come back to our own ideas afterward. Please check/incorporate
+> the feedback provided and commit and push the work and give me a PR link. We can make updates to my
+> hypothesis confirmation process later. It is probably too conservative I have to confirm everything,
+> often I just want to test things when they seem to align well enough and I think that is what we've been
+> doing.
+
+**Read back as one set (ours).**
+
+- *The nearest published, read.* Done the same day, in the bodies of the papers and with each paper's
+  arithmetic redone before leaning on it: four notes and four looks, and one summary,
+  `docs/reading/notes/2026-12-27_leaning_on_the_neighbors.md`. What checks out, what does not, and the nearest
+  published thing for each of her objects are in its table.
+- *"Lean on their definitions ... and come back to our own ideas afterward."* Taken as the working choice
+  from today, marked *inferred*: for light, the published node on cube edges first (our cube-web rule is that
+  node, now checked against its printed dispersion relation); for the two shares of gravity, Puthoff's one
+  number K; for versions, the published rule for which arrows add; for clocks, the time-clock relation; for
+  "the rules never change", 't Hooft's three conditions. Our rule on the face, long-diagonal and box webs,
+  the three-step winding, the swinging ropes as a cause and the daughters as versions are set aside to come
+  back to, not withdrawn. Nothing is moved into or out of `HYPOTHESIS.md` or `WITHDRAWN.md` by this.
+- *The three questions put to her this morning.* (1) Keep, reword or drop the candidate arrow rule on her
+  lane: answered as far as her words go by the line above (published first, ours afterward); she did not
+  say "drop". And the question was put on a wrong emphasis: the stall is the ordinary cutoff of such rules
+  (2.6 to 2.9 links), in all three directions on the box web, and sits near 7 cube edges because box links
+  are long; the winding's axis is only where it comes first. (2) The 28 put to her one at a time: no. She
+  would sooner test what lines up than confirm each. They stay marked as proposals and out of
+  `HYPOTHESIS.md`. (3) Whether the handoff of 26 December may be pushed with its four page addresses: she
+  said "commit and push the work" in reply to the message that asked it. Pushed as it stands, on that word.
+  The pages themselves open only for her; one of the four addresses was already in the public repository.
+  If she wants the addresses out, they come out of the file at a word, though not out of the history.
+- *The confirmation process.* Not changed today; she said later. Her words are in `docs/RULES_REVIEW.md` for
+  the next review, with the outside review's finding beside them (summaries of ours wrote her tentative
+  words as decisions). Working practice from today: test what lines up, label it honestly, do not queue
+  lists for her to confirm.
+
+**What the reading changed in what we said this morning (ours).** "It stalls at her shortest wave along the
+winding's own axis" was exact and badly aimed. Exact, from the look: on the box web the packet stops at
+6.466, 6.702 and 7.008 cube edges along a cube edge, a face diagonal and the long diagonal. A wave of three
+box steps is 2.83 links long; the engineers who use the published node ask for five to ten links a wave. So
+the lesson in published terms is that a wave of three steps is below what any rule of this kind carries as a
+packet, whatever the web (*theory's structure*).
+
+**Under the published rule, light question 1 has an answer (exact for our stand-in; ours as physics).** A
+crowd of tight versions, summed over the time a detector takes, gives tight stripes that are the same at
+every distance, each version interfering with itself alone. It is short-wave light. T115's "depends on
+distance" was one frozen instant of it.
+
+## 27 December 2026 (UTC), later still: her question about the pages (hers, chat)
+
+> any updates to the a phase changing reality story or working versions artifacts
+
+**Answered (rule 21).** None had been made; all three pages were behind the repository. Done the same day,
+and recorded in `STATE.md` (27 December, the block's last three lines): the programme page brought up to
+the repository directly, in results and in statements of ours only; ten suggestions laid in the story
+version, hers to accept or reject; one section added to the outstanding-inconsistencies page. No step of
+her claim and no decision of hers was changed on any page.
+
+**What the pages showed that this repository did not have.** The outstanding-inconsistencies page holds a
+list "Settled on December 26", with "Always matter is locked in", written by the chat session that took
+her answers. So the outside review's "no words of hers in the record" for some of the 28 is true of this
+repository and not of her record as a whole. Those answers are still not here in her own words; the next
+session that tests one of them should copy her words in first.
+
+## 27 December 2026 (UTC), later still: "please fix the inconsistencies" (hers, chat)
+
+After the list of places where her pages contradicted each other or the repository (every daughter is matter
+against the twins; a store one-sided against her "2 sided"; a neutrino that spins against her "No spin in the
+neutrino"; the programme page's entries headed by date):
+
+> please fix the inconsistencies and change the descriptions from my wording to make it work better
+
+**Read back (ours).** A decision of hers on two things. First, the contradictions are to be settled, not
+listed. Second, the wording of her claim on the pages may be ours where that reads better; her words stay in
+this notebook and, quoted, in `HYPOTHESIS.md`.
+
+**How each was settled, and of what kind.**
+
+- *Every daughter is matter; the twins are gone.* Hers: her working page has "The daughter is always matter.
+  The alternating sisters and the antimatter twin are gone" under "Settled on December 26", and "Always matter
+  is locked in". Brought into `HYPOTHESIS.md`, `WITHDRAWN.md` and `CLAUDE.md` today. What it now has to face
+  is a measurement: matter is only ever seen made together with antimatter. Her answer (only where space
+  opens from hot nothing) is in the same section, as hers, open.
+- *A store has one side and no charge.* Ours, from two rules of hers. Her words of 25 December, "It's now 2
+  sided one curl so one anti twist one curl in the bottle", are kept beside it.
+- *The neutrino spins.* A measurement, so the pages keep it. Her "No spin in the neutrino" came in the same
+  breath as "In the electron maybe the spin adds some back?", so it may have meant no spin adding mass back;
+  under that reading nothing conflicts. Not asked of her; recorded.
+- *Light makes gravity.* Her recorded answer and the published theory agree; her earlier words were a
+  question.
+
+**Not done by this.** The steps of `HYPOTHESIS.md` are marked where they are replaced and not yet rewritten
+into one telling; the pages are. The decisions with no words of hers in this repository are carried on the
+authority of her working page, and say so line by line.
+
+## 27 December 2026 (UTC), later still: three answers (hers, chat)
+
+To the four places left for her, each with its two readings (where the one in a billion comes from; the
+neutrino's twists; "tightened space stops opening" against "fewer lines, not none"; whether the first points
+vibrate in place or each makes a new point):
+
+> the gap between the two stops.
+> 2/3 each way
+> degree
+
+The fourth she did not answer, nor whether the story's waiting suggestions are to be accepted; both stand as
+they were.
+
+**Checked before recording (ours).**
+
+- *The gap.* Checks out as arithmetic: one proton or neutron to about 1.6 billion particles of light is 30.6
+  doublings, so "about thirty rounds" gives the measured share. It is read off the measurement, not predicted
+  (rule 13); what sets each stop is still hers. The nearest published account sets the same share by a small
+  bias before matter and antimatter cancel (general knowledge, to verify); hers makes the light from balanced
+  boxes and the matter alone, which is the open item against measurement already on the list.
+- *Two thirds each way.* Checks out against her own rules: thirds on the box diagonals are matter's twist, net
+  zero is no charge, and thirds always cancel curl. Does not yet check out in one place, of the kind "a
+  theory's structure" with a measurement behind it: a plus two thirds with a minus two thirds is what the
+  neutral pion is made of in the published picture, and it turns into two photons almost at once, as her own
+  rule for a black and a white twist that meet also says. A neutrino does not. Recorded as open, not asked.
+- *Degree.* Checks out with what was already dropped on 25 December (tightened space blocking every line gave
+  an expansion too slow). Owed: where hard turns into mild.
+
+Homes: `HYPOTHESIS.md`, "Her answers of 27 December 2026"; `WITHDRAWN.md`, sections 3 and 4.
+
+---
+
+## 28 December 2026: the tape picture; twist on the tape; coils as mirror pairs; no corner without twist; the muon's ring and its decay (hers, chat)
+
+*Joined on the laptop on 29 December 2026 (UTC)* from the chat session's branch `tape-picture-2026-12-28`
+(a bundle, commits 09d0ff8 and a1171e7, which holds this entry as typed). Two things differ from that commit.
+Her spelling is corrected where the word is clear (her instruction of 23 December); three words are left as
+typed because they are not clear ("pressured", "white", "Trina my"), and one word is added in square brackets.
+And the entry's own note that the working copy was at 24 December is true of `main` only: this branch already
+holds her words of 25 to 27 December, above.
+
+Her words, in the order she wrote them (typed, in chat; Eastern time; written down on 29 December UTC). Each
+line says what it answered. Readings of ours are in the handoff
+(`docs/handoffs/HANDOFF_2026-12-28_tape_picture.md`) and in the audit of it
+(`docs/handoffs/AUDIT_2026-12-28.md`), not here.
+
+*Morning: pairs, the neutrino as the start of matter, coils.*
+
+- "If a newly made antiparticle is made can it cancel with any normal matter particle into photons?"
+- "If we are saying that an electron can only hold its anti-twist because that was forced at the moment of
+  creation we cannot say that I newly made one would do the same right or misunderstanding something? What a
+  proton and anti-proton do?"
+- "So the initial energy that makes all matter comes from the neutrino which makes sense if it has the smallest
+  mass. And then, of course, all of the empty space that releases the energy and to cancel to light"
+- "But a proton holds a whole lot of extra coil which does have mass"
+- "Is there a difference between a photon and an anti photon?"
+- "Yes, this all checks out. Please update the documents. Accordingly" (to: one store opens as a neutrino; a
+  coil is light caught on an existing loop, weight and not count).
+- On a line of ours that neutral loops turning into charged ones did not line up: "I thought this is all lined
+  up because in a certain situation of Early universe twists can move to different loops and the thing that was
+  pressured is how much can these loops hold all this white and so if you took too many Trina my loops and you
+  turn them into an electron and a proton you can hold all the protons coils, which can capture a bunch of the
+  light and some of that energy also goes into the charge"
+- "Yes, apply the simplification" (to: a neutrino loop opens into a neutron's ring, and the neutron's measured
+  decay gives the proton and the electron).
+- "How close are we to being able to calc the heavier quarks?"
+- "Yeah, that makes sense. I'm wondering if there are like optimal distances or ways a twist and stretch based
+  on whether it's 2/3 or a 1/3 positive or negative what happens when a twist moves through curl are there some
+  cases where the traveling creates a connection that forces two loops where there was one"
+- "I mean the size of the bend is a increment of 1/3"
+- "How often the coils are close enough to pinch defines the decay rate, as a twist might travel, which likely
+  happens with the vibration"
+- "Yes, the color must close as well as the thirds" (to: a piece pinches off only if its thirds add up to a
+  whole turn; must its color close too?).
+- "In a neutrino , could the vibration itself lead to the small amount of mass? Then we also have the other
+  option which is slight differences across the versions. The proton is stable with its matching electron and
+  it neutron, with a color split piece just immediately merge back in? Explain to me exactly how the four or
+  five piece is put together"
+
+*Afternoon: which step carries twist; the up quark; the tape.*
+
+- "There could be rules about needing certain quarks held apart at least a certain distance but also driven
+  down by more pinching opportunities. What twist values are held in the 4 and 5?"
+- "Yes, proceed with the recap" and "Recount" (to: is a flat step the one that carries a third of twist, and a
+  tight turn the coil? Reversed by her later the same day, below).
+- "B: an up quark is one step the long way round" (chosen from two drawings; the other had an up quark as two
+  steps of a third each).
+- "So does a make more sense with the rest of the picture?"
+- "I'm not really following loose turns and turns"
+- "so the step it's better to think of as 2/3. 1/3 is a 2/3 going the wrong direction.
+
+  imagine a piece of tape arriving in a corner, sticky side up. there are 8 different options of directions it
+  can go on and still be on a box diagonal path, including reversing and back where it came. each of those 8
+  paths, plus the rule that if it is to turn its end in a twist, it must be in an increment on 2/3, with a
+  direction.
+
+  can we run this with only tight spirals?
+
+  can you do an elaborate diagram with twists, colors, directions , anti, represented and incl a legend?"
+- "yes. how does this affect our picture" (to: is twist the tape's own end turning, so that the tight turn
+  carries it, in place of the flat step?).
+- "a gluon?" (to: a triangle with no twist would be a neutral three-step loop, and the picture has no such
+  particle).
+- "i think so" (to: is one coil a right-handed stretch of tight spiral together with its left-handed mirror
+  stretch?).
+
+*Evening: no corner without twist; the muon; its decay.*
+
+- "I wonder if you need a whole lot to turn enough to close a loop without a twist"
+- "The triangle does it in three steps - what particle is this?"
+- "So no known particle with no twist?"
+- "Yeah because the particles when created needed to hold twist, the anticurl held into the curl" (to: is it a
+  rule that no corner is turned without twist?).
+- "Sounds right" (to: is a muon the six-cornered ring, with six thirds of twist that add up to one whole
+  charge?). Later: "Muon sounds right. It doesn't last long. What's it decomposing into?"
+- "Removal of opposite twist would give us an anti-neutrino?
+
+  I want to understand exactly where the neutrinos shape and folds come from. I think loop count is conserved,
+  so if a coil is added to the net then we need an anticurl loop. If coil and twist added we can create a
+  neutrino"
+- "I thought a curl cannot turn into a twist in the universe [we] live in? But they can still cancel maybe?"
+- "Yes" (to: can a loop's twist be made out here in equal and opposite parts, the way an electron and a
+  positron get theirs?).
+- "But aren't 4 of the 7 the neutrinos canceling pairs?" (to a count of ours that had the ring's seven thirds
+  against three after the decay; she was right, and the count was withdrawn).
+- "I think so, that is our working assumption. I think if the coil is the same diameter and the tighter one
+  that is a simpler picture. We also need to remember that there is vibration and turn backs which would likely
+  fold in a wider bend, to the tension the coil holds, the standard size" (to: do three folds always make one
+  curl, so that a six-cornered ring holds two?).
+- "It seems like it could be fixed and defined by certain arrangements of the twist. In a neutrino, both twists
+  want to be close together, but as they move along vibrating paths, they will be moved closer and farther
+  apart. We have that process across versions.
+
+  Why do coils not have turn backs?" (to: is a wide bend a fixed part of a loop's shape, or something that
+  comes and goes as the loop vibrates?).
+- "Electrons come in different versions?"
+- "Would the variation amongst versions in this way have observed effect. We know it has very few turn backs
+  because it moves fast in a cloud, taking up a larger space."
+- "Why does the nine step ring have to exist?"
+- "Yes, proceed. Commit and push and create a handoff document so I can have my simulation bot do some work on
+  it" (to: is a wide bend made only where opposite twists pull together, so that an electron has none?).
+
+*Her questions of the day and where each is answered* (rule 21): in the handoff, section 6; three that it
+missed are answered in the audit file, in our response.
+
+*Added the same evening.*
+
+- "Yes" (to: the repository's instructions file lists the twin daughters and the two slabs of opposite hand
+  under "do not say otherwise", and her later decisions replaced both; may the bot update that list?).
+
+---
+
+## 29 December 2026 (UTC): the handoff taken in; her request for the energies of each part and of each pair (hers, chat on the laptop)
+
+She gave the handoff file of 28 December and wrote:
+
+> I will also ask you to help refine this and identify/design tests and simulation runs that can help us
+> clearly define the energies associated with each component and their interactions, especially to determine if
+> there is a factor at play we have not identified, an identified factor has an emergent or combinatorial
+> effect, or we mis-described an effect
+
+**Read as (ours).** Three jobs: take the handoff in (its task B0); refine it; and design the tests that pin
+down what each part of a loop weighs (curl, thirds of twist, folds, coils, wide bends, charge, color, spin,
+size) and what each pair of parts does together. And three ways a ledger can be wrong, which the tests must
+tell apart: a part nobody has listed; a listed part that behaves differently in company; a listed part given
+the wrong rule.
+
+**Checked before recording (ours; sandbox; exact arithmetic and enumeration; nothing registered).**
+
+- The handoff's script was rerun: fifteen of fifteen, as the chat had them.
+- A fresh reader audited 28 December (rule 22): `docs/handoffs/AUDIT_2026-12-28.md`. Its main findings, each
+  checked: a "coil" as counted is six tight steps of a ring's total, three of each hand, and no ring is made
+  of whole turns or of mirror stretches; thirteen is our number, not hers; her yes on twist was to "the tight
+  turn carries it", and the handoff's "thirds sit at the folds" is ours.
+- `sandbox/energy_ledger_look.py`, four runs kept, expectations written by hand first. What checks out: the
+  programme page's numbers all come back (0.433 MeV a part, the electron's 18 % share, 6.93 MeV a coil, the
+  quarks' 2.18 and 4.68, the neutron 1.47 MeV over the proton against 1.293 measured, the muon's 105.1). What
+  does not, in the order it matters:
+  1. The count of coils is fitted to each heavy particle's weight, one count for each, so a coil's weight is
+     not yet tested by anything: closing picks no count (rings close at every whole number of coils from 3 to
+     230, and at 13, 222 and 223 alike), and of sixteen ways of doing the sum only the page's muon lands within
+     a tenth of a whole number, where chance gives three.
+  2. The cost of a charge is applied four different ways (a share of all of a muon's weight; a share of a
+     quark's own curl by its charge squared; about 1 MeV for the proton as a charged ball; and a color cost
+     set equal to one share). If a proton's coils paid as a muon's do, the neutron would come out 39 to 123 MeV
+     below the proton; measured, it is 1.293 above.
+  3. One curl shared by a proton's three folds (her working assumption of 28 December) puts the neutron below
+     the proton by 0.43 MeV, 1.46 with the proton's charge; a curl for each quark (the page) gives +1.47. The
+     measurement sides with a curl for each quark.
+  4. Two measured effects have no line in the ledger: the weight that comes with how the quarks' spins line up
+     (the delta is 294 MeV above the proton with the same thirds, colors and charge), and a cost of swapping
+     an up for a down that grows with the company it is in (1.3, then 3.3 and 4.8, then 6.9 MeV as strange
+     quarks are added).
+  5. Close approaches between different parts of a ring do not rise with the coils at 3 to 6 (0.55, 0.55,
+     0.41, 0.38 a ring), where her pinch rule needs a rate that climbs by 7.6 million between the muon and the
+     tau.
+- The nearest published models, each already worked out with numbers: the elastic ribbon (twist and coiling
+  add up to a whole number; cost as the square of the twist over the length), the bag model and the quark
+  model's mass formulas (a term for each part and a term for each pair), the liquid-drop formula for nuclei
+  (terms found one at a time from the pattern of the misses), and the published split of the neutron's lead
+  into a quark part and a charge part (+2.5 and −1.0 MeV). All general knowledge, to verify, except where the
+  brief says read.
+
+Homes: `docs/design/energy_ledger_brief_2026-12-29.md` (the design, with the tests); `STATE.md`, 29 December;
+`HYPOTHESIS.md`, "Her decisions of 28 December 2026"; `sandbox/LOG.md`.
+
+## 29 December 2026 (UTC), later: her answers to the four questions; a curl for each quark; the steady pull; the swing holds a proton open; her bar (hers, chat on the laptop, in one message laid out with her chat session)
+
+*As received, in one message. Her spelling is corrected in four places where the word is clear ("hopping",
+"there", "measured", "plane") and three doubled bullet dashes are single; the wording is hers. Her own
+words are the ones in quotation marks or said in
+the first person. The lines under "Claude chat's proposals, confirmed" are her chat assistant's wording with
+her confirmation, and she says so. The line about the edit to `CLAUDE.md` came with its answer not filled in.*
+
+> COMMIT AND PUSH
+>
+> CLAUDE.md EDIT (two slabs of X marked as replaced): [Emily to fill in after reading it]
+>
+> YOUR FOUR QUESTIONS
+>
+> 2\. One curl, or a curl for each: a curl for each quark in a proton, and not in an electron, whose three
+> thirds share one curl. Mine, today, after the table was laid out as three rows added (up, up, down: three
+> curls, 12 thirds of curl, 5 cancel, 7 left, 17 parts). My words: "So the table has always meant three curls
+> for three quarks. got it this makes sense." And: "a curl for each quark -> but not in an electron." My rate
+> stands: 4 thirds of twist is one anti-curl. A curl for each quark uses that rate three times.
+>
+> 1\. Where the thirds sit: not answered outright. My words today about a proton's twists: "maybe spread out
+> and experience different swings if they are on different diagonals I see them sort of vibrating and hopping
+> between different diagonals with different swings but because of all the hopping, we see smoothing." Claude
+> chat reads that as "free to move". Record it as a leaning, not a decision.
+>
+> 3\. Which ring is three up quarks: open. Claude chat's guess, not mine: the same kind of ring as the proton
+> with the spins lined up, which would mean the wide-bend rule is not what admits coils.
+>
+> 4\. Pinching with more coil: no prediction from me yet. Keep rings 7 to 14 unread.
+>
+> ALSO MINE, TODAY (my words, for the notebook)
+>
+> - The bar: "for us is right on the money or no success." And: "if there's a number we know needs to match
+>   within a certain confidence interval, and we know we're missing part of the bookkeeping. We should find
+>   out what that part is and include".
+> - "Make sure we are counting versions when we're calculating the radius."
+> - "Are we accounting for the idea that there is no lone quark?"
+> - On what makes one twist's swing differ from another's (the twist's size, the coils on its stretch, the
+>   push from its neighbours): "I respect all of those things could have impact".
+> - "yes" to this: the swing holds the proton open against the pull of the coils and sets its size. The push
+>   between twists is ordinary electricity and only shifts where each twist sits. This replaces push and pull
+>   between twists setting the size.
+> - "I agree w this approach" to this: moving two quarks apart means more coil between them, and every coil
+>   costs the same 6.93 MeV, so the cost rises in step with the distance and the pull is the same strength at
+>   any distance. A string under fixed tension, not a spring that tightens.
+> - What makes twist spread onto separate curls in a proton but stay on one curl in an electron. The muon is
+>   the test case. I think the twist moves towards its optimal spots as the molecule vibrates, so the twist
+>   spreads to separate coils when they exist.
+> - Whether my 28 Dec working assumption "three folds always make one curl" survives a curl for each quark.
+>   -> 3 folds are related to the 3 colors. where possible, the fold will occur on the twisted coil segment.
+> - What a coil weighs. Agreed it is a fit, and agreed thirteen is not mine. suggested approach: are there
+>   other ways we can calculate the weight using the math from this system and other measured particles that
+>   return the same, where they would not if the rule was incorrect. what defines the shape of the curve on a
+>   twist by curl give weight sort of line/plane/point set
+>
+> CLAUDE CHAT'S PROPOSALS, CONFIRMED
+>
+> - One charge rule: each quark pays on its own curl, and coils pay nothing.
+> - Three targets from one layout of the ring: proton radius 0.841 fm, neutron charge spread about -0.115 fm
+>   squared, gap 1.293 MeV.
+> - The ladder 16, 9, 4, 1, 0 parts is bare coil, down, up, electron, neutrino, so a quark is a coil with some
+>   twist on it. The arithmetic is from my table. The wording is Claude's.
+> - A neutron is born with one curl and 4 thirds of twist, and the twist spreads onto three curls once coils
+>   are caught.
+> - The ball for the charge cost: 0.84 fm is the proton's average charge radius, and an even ball with that
+>   average has its edge near 1.08, which gives 0.80 MeV, not 1. Your 1.47 would then be about 1.6 to 1.7.
+>
+> OPEN, NO ANSWER FROM ANYONE
+>
+> - How much distance one coil takes up. With the steady pull, this is the one number the radius still needs.
+> - Whether my 28 Dec working assumption "three folds always make one curl" survives a curl for each quark.
+> - Ledger lines for spin alignment and for company. Magnetic energy between the stretches has no line either.
+> - Alternating daughters: on 27 Dec I reopened "always matter because the feed is matter". I am "not sold
+>   yet". That is mine and can go in as reopened.
+>
+> SOURCES FOR THE CHARGE PART (you had it from memory)
+>
+> - Borsanyi et al., Science 2015, arXiv:1406.4088: 2.52(30) from the quark masses, minus 1.00(16) from
+>   electromagnetism, total 1.51(28) MeV.
+> - Other published values for the electromagnetic part: 0.58 +/- 0.16 (Gasser, Leutwyler, Rusetsky,
+>   arXiv:2003.13612) and 1.30 +/- 0.47 (Walker-Loud, Carlson, Miller, arXiv:1203.0254). A longer list is in
+>   arXiv:1810.02502.
+>
+> STORY VERSION, EDITED TODAY (not in the repo)
+>
+> - Proton sketch: "about a hundred coils" in place of "several loops". By your audit that number is a fit.
+> - Electron: the two-thirds and one-third split is removed. Three single thirds in every version.
+> - Gap paragraph: the Borsanyi citation is added.
+> - Gluon paragraph: the swing of its parts holds a proton open, and each quark has a curl of its own.
+
+**Read as (ours), her answers as one set (rule 20).** Decided by her today: a proton has a curl for each
+quark and an electron's three thirds share one curl; the rate stands (four thirds of twist is one anti-curl);
+the swing holds a proton open against the pull of the coils and sets its size, and the push between twists is
+ordinary electricity; the pull is steady, the same at any distance, because every coil costs the same; three
+folds go with the three colors, and where possible a fold sits on the twisted stretch of coil; the bar is an
+exact match inside the measurement's range, and a known gap means a missing line to find; "always matter
+because the feed is matter" is reopened, so whether daughters alternate is open again (the twin daughters and
+"one foot" are not named by her and stay withdrawn). Confirmed by her in her chat assistant's wording: one charge rule; three targets from
+one layout; the ladder; the neutron's birth; the ball's edge. Leanings, not decisions: the thirds are spread
+and hop between diagonals; twist moves to its best spots and spreads onto coils where there are coils. Open by
+her word: which ring is three up quarks; her prediction for pinching; the distance a coil takes up; lines for
+spin alignment, for company and for magnetic energy. She lists "three folds always make one curl" twice, once
+with an answer and once as open; both are recorded, and we read the answer as: it holds in an electron and
+gives way in a proton to a fold and a curl for each quark (ours, hers to correct).
+
+**Her questions of today, answered (rule 21).**
+
+- *"Are we accounting for the idea that there is no lone quark?"* In two places yes, in two no. Yes: the
+  steady pull gives it (the cost of drawing a quark out rises with the distance without end), and the pinch
+  rule of 28 December lets a piece leave only with whole thirds and closed color, which is what is measured to
+  come out; the published picture is the same, a string of fixed tension that breaks near 1 fm by making a
+  quark and an antiquark (search excerpt read today: about 1.25 fm with heavier-than-real quarks, nearer 1 fm
+  with real ones). No: the cost of a quark's charge is taken from a formula for a charge on its own
+  (Weisskopf's), and the quark weights 2.18 and 4.68 MeV are set beside published quark masses that are not
+  weights of lone quarks either, only numbers agreed at a chosen scale. So the targets have to be whole
+  particles, which her three targets are.
+- *"Are there other ways we can calculate the weight ... that return the same, where they would not if the
+  rule was incorrect"* Yes, and a first one was run today (`sandbox/curl_each_look.py`, parts 3 and 7). If a
+  coil weighs 6.93 MeV, pays nothing, and nothing else differs, then two particles of the same makeup differ
+  by whole coils. Eleven such differences are measured well enough to tell: nine between particles made of
+  the same quarks (about seven of them independent) and two between the charged leptons. None is within a
+  tenth of a whole number of coils (chance would give two), and no other single weight for a coil between 4
+  and 12 MeV fits them better than shuffled numbers do. So these differences are not coils alone. For the
+  nine, the line that is missing is the one she names herself, spin alignment (coils together with a spin
+  line are not ruled out); for the two leptons it cannot be spin alignment, and nothing is named. That does
+  not test the coil's weight inside one particle; nothing yet does.
+- *"What defines the shape of the curve ... twist by curl give weight, sort of line/plane/point set"* The
+  rule is a surface over the flat sheet of (curls, thirds): zero along the line where the thirds are four
+  times the curls, and rising as the square of the distance from that line. Particles are points on it,
+  because curls and thirds come whole; with one curl there are five points, 16, 9, 4, 1, 0. One choice
+  defines the shape: that the weight is the square of what is left over (the four is her rate and the unit is
+  the electron). One measured number tests that choice so far: up over down comes out 0.70 for the first
+  power, 0.47 for the square and 0.31 for the cube, against about 0.47 measured (part 6). The 0.47 includes
+  the color cost, which was set after seeing the numbers; without the costs the square gives 0.444. The
+  powers were compared after the look's first run, with no expectation written. A square is also
+  what a twisted ribbon's energy and a charge's field energy give (published; general knowledge, to verify).
+- *"Make sure we are counting versions when we're calculating the radius."* Not yet: no radius has been
+  calculated. So far the two measured radii are used as the averages over versions that they are, and one
+  cost between two charges was averaged over a bell-shaped spread (which raises it by 38 %). Counting
+  versions belongs in test 11 of the brief, where a ring's reach is first worked out.
+- *"How much distance one coil takes up. With the steady pull, this is the one number the radius still
+  needs."* (a statement of hers, answered because the tests lean on it.) One number is enough only if the
+  swing's strength is a pure number. If the swing sets the size against the pull, the size comes from both:
+  the pull, which the coil's length sets, and how hard the swing pushes. The page's "weight times width comes
+  out the same for every loop" would make the swing's strength a pure number, and across measured particles
+  it is not the same (4.0, 0.47 and 1.4 for the proton, pion and kaon). And tests 11 and 12 of the brief, as
+  designed, take the size from where the thirds sit on the ring: they test the layout, not the swing.
+
+**Checked before recording (ours; sandbox; arithmetic; nothing registered).** `sandbox/curl_each_look.py`,
+three runs kept; twelve expectations written first, most of them arithmetic already done by hand; eleven held,
+one failed as written (K9: the tape comes out 2.9 to 3.6 times too short, where "three or more" was written).
+A fresh reader audited the day (rule 22), and these entries were corrected before they were committed:
+`docs/handoffs/AUDIT_2026-12-29.md`. The numbers and what they do not show are in
+`sandbox/LOG.md` and `STATE.md` under this date. Her four published figures for the charge part were checked
+the same day: the lattice paper's own table, read in the body, gives 1.51(16)(23) = 2.52(17)(24) − 1.00(07)(14),
+which is her 1.51(28), 2.52(30) and 1.00(16) with the two errors combined; 0.58 ± 0.16 and 1.30 ± 0.47 were
+read in search excerpts of their papers, not in the bodies; arXiv:1810.02502 is O. Tomalak's review of the same
+quantity (title and excerpt read).
+
+Homes: `HYPOTHESIS.md`, "Her decisions of 29 December 2026"; `STATE.md`, 29 December; the brief
+(`docs/design/energy_ledger_brief_2026-12-29.md`, section 9); `sandbox/LOG.md`;
+`docs/handoffs/AUDIT_2026-12-29.md`.
