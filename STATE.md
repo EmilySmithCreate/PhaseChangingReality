@@ -2133,11 +2133,18 @@ and a predicted weight further than that.
   picks no count. So no weight is predicted.
 - *Misses today (measurements):* the neutron's lead over the proton, 1.70 MeV against 1.2933; the
   differences between particles of one makeup are not whole coils (1 of 16 within a tenth, where
-  chance gives about 3); the tape a proton's weight buys at the published pull is too short for its
-  measured size (the energy ledger brief, K5, K7 and K9); her two counts let a muon turn into an
-  electron and light, unseen to 1.5 × 10⁻¹³ (the third response page).
+  chance gives about 3; each gap is laid out in the notebook, 2 January 2027, at her request, and
+  with her word of that day on a quark's curl the gaps would be even numbers of coils, 1 of 14
+  where chance gives 1.4); the tape a proton's weight buys at the published pull is too short for its
+  measured size (the energy ledger brief, K5, K7 and K9); a muon is measured to end as an electron
+  and two neutrinos, and her kept count of loops, with the second count beside it (ours), would
+  also let it end as an electron and light alone, unseen to 1.5 × 10⁻¹³ (the third response page;
+  *corrected 2 January 2027:* this line read "her two counts", and only the count of loops is
+  hers; her question of that day on what a muon turns into is answered in the notebook and is
+  item 18 below).
 - *Missing:* what one curl is on the tape; a rule for how much coil; a length; a strange quark; a rule
-  for a magnet.
+  for a magnet (*2 January 2027, at her request:* candidates built from charge, spin and weight,
+  ours, looked at and none adopted: notebook, "a rule for a magnet"; `sandbox/magnet_rule_look.py`).
 - *Changed by her leaning of the same day* (a loop in one 2 × 2 × 3 box, its seen spread the width of
   its shifting from box to box): if a particle's measured size is not the loop's own extent, the miss
   on the proton's size (K9) no longer tests her picture, and each size is put in until a rule gives
@@ -2191,7 +2198,8 @@ and a predicted weight further than that.
    **Answered in part by her, 31 December 2026:** a whole turn of one hand on the quark's half of a
    loop and one of the other hand on the antiquark's half are "two curls one for each", and a coil
    is "a curl without a twist". So a quark's curl is one whole turn of tight coil in one place, of
-   one hand (the wording ours). *Corrected the same day:* not every curl is that. The record's
+   one hand (the wording ours; **confirmed by her, 2 January 2027:** "confirmed"). *Corrected the
+   same day:* not every curl is that. The record's
    electron is the triangle of three folds, with no tight turn, and her working assumption of 28
    December is that three folds make one curl. *Asked of her the same day (ours):* whether a curl
    is one whole turn round a pole, which is three folds where the step lies across the pole (the
@@ -2199,6 +2207,13 @@ and a predicted weight further than that.
    geometry on the eight thirds of a turn. Still open beside it: what a triangle without twist
    weighs (by her word of this day a coil, 16 parts; by her ledger a fold weighs nothing); whether
    a quark's twist sits on its own curl; and item 16.
+   **Her words of 2 January 2027, later** (an expectation, not a decision): all of the other
+   hand's turn as twist would be four thirds, not three, and "i would expect the coil/folds to be
+   turned on the twists vs it having 3 folds and 3 separate twists". Exact
+   (`sandbox/folds_on_the_twists_look.py`): the lattice's only thirds of a turn are ways on (tight
+   turns, folds, wide bends); folds carry no sign; tight turns carry one, and the closing rule
+   balances three of each hand, so her fourth third has no home on the lattice yet. Asked: is
+   each of an electron's three thirds a fold, or a tight turn of coil of the other hand?
 3. *Her prediction for pinching:* does a ring with more coil pinch more often, less often, or the
    same? Until it is given, the census of rings of 7 to 14 coils stays unread and nothing fixes how
    much coil a particle holds.
@@ -2349,6 +2364,57 @@ and a predicted weight further than that.
     whole turns are 410 to 552 steps, the length of its tape set by its coil count to within a
     third. In print the steady pull is the string tension, "≃0.18 GeV²" (the source in
     `docs/design/energy_ledger_brief_2026-12-29.md`), 0.91 GeV for each femtometer.
+    **Her answer, 2 January 2027** (a leaning, "I think"): "I think that the coil reorganizes /
+    the twist moves through the coil so that the twist/curl dynamic balances the particle. lengths
+    of right hand left hand, separated by bend, fold, twist." (spelling fixed). Read, ours, hers
+    to correct: yes, the tape is lengths of coil of the two hands, and a bend, a fold or a twist
+    stands between one length and the next. Exact (`sandbox/gaps_and_separators_look.py`, a look):
+    on the 100 smallest rings with a whole turn of tight coil a fold or a wide bend is between
+    stretches in 80, the two hands meet with nothing between in 12, and a half turn or a quarter
+    turn, which her list does not name, is there in 86 and 50. Still open: what picks the coil
+    count, so what picks the size; "balances" has no number yet (notebook, 2 January 2027).
+18. *What tells a muon's neutrino from an electron's* (added 2 January 2027, from her question
+    "what does it turn to, or is it stable?"). Measured (Particle Data Group, 2026 edition, read
+    that day): a muon lasts 2.197 millionths of a second and ends as an electron, an antineutrino
+    and a neutrino; as an electron and light alone it is not seen, under 1.5 × 10⁻¹³; with the two
+    neutrinos' kinds exchanged, under 1.2 in 100. In print the neutrino carries off the muon's
+    kind, a count kept for each kind of lepton. Her picture has one neutrino, and her ladder gives
+    it no weight, so neither its thirds nor a coil (6.93 MeV against under 0.45 eV) can tell two
+    kinds apart. Hers: what does. It is one question with item 4 (her muon's thirds) and item 6
+    (a strange quark against a down): what a heavier copy holds that the lighter does not.
+    *Her words of the same day, later, to the older session* (`HYPOTHESIS.md`, "Her words of 2
+    January 2027"; notebook, "the hands as matter and antimatter"): her leaning that the two
+    hands cancel like matter and antimatter bears on item 1 (toward "only against"); her
+    definition of versions as the superposition, arrows that add, bears on items 14 and 17; her
+    first boxes bear on "always matter", which stays open. Asked of her, not yet answered: when a
+    quark's curl spins, does the coil near it go round with it; and where space opens, is
+    antimatter made and bound into the loops, or is matter made alone.
+    *Later still the same day:* her leaning on why an electron holds three thirds on one curl
+    (an average over versions of three colors), looked at (`sandbox/three_on_one_curl_look.py`,
+    7 of 7 held): a curl is three steps, one of each color; three like thirds close alone and
+    look the same from all three colors, one or two do neither. It bears on items 1, 2 and 5;
+    for item 1, a fold has no hand, so an electron's thirds have no coil hand to turn against.
+    *And the ratio of dark to ordinary:* she asked for ways of counting the diagonals to be drawn
+    without their counts, "I will tell you witch to count and why". Four are drawn on the page
+    of rules (A to D) with three ways of weighing; nothing was counted. It stays parked until she
+    picks; her pick and her reason go in the notebook in her words before any count is told.
+    *Her answers of the same day, later* (`HYPOTHESIS.md`, "Her words of 2 January 2027", the last
+    eight bullets; notebook, "antimatter is made where space opens"). Decided: where space opens,
+    antimatter is made too and bound into the loops, replacing matter made alone (26 December); with
+    it the record has no reason left for a sky of matter, which is hers. Her picks counted, each
+    diagonal as one: B 20 against 4, five to one; D 12 against 24, one to two; measured 5.36. Her
+    weighing by twist is not counted and is asked. Her assumption, one beat for each turn of the
+    arrow, run (`sandbox/beat_per_turn_look.py`, 4 of 4). Her lines on the electron's curl bear on
+    items 1 and 2: a hand for its curl has no home on the triangle of three folds. Asked of her:
+    what an electron's curl is on the tape; whether a box opens on two photons or four; the two
+    weights her count by twist needs; the end of her sentence "so space can only hold". Still
+    asked: when a quark's curl spins, does the coil near it go round with it.
+    *Later the same day* (notebook, "the other hand would be four thirds"): her yes to the two
+    bullets of `CLAUDE.md` and to the commit and push, both done; `docs/OWED.md` rewritten to this
+    day on her "update the bookkeeping doc" (our reading of which document); her expectation on
+    the electron's thirds (item 2); and her question whether dark matter is seen to collide,
+    answered: not seen, a ceiling and not a never, so her dark light from such meetings must be
+    rare (`HYPOTHESIS.md`, the last bullet of "Her words of 2 January 2027").
 
 Open and not in the way: always matter, or alternating daughters; her words for "the swing adds no
 weight" and "X holds one kind only"; her 67 coils against about 134 (*corrected 1

@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rules, math and particle chart</title>
+<meta name="claude:search" content="A reference sheet for a hypothesis in which particles are closed loops of twisted tape on a lattice. It lists the rules and who holds each one, the arithmetic of closing a loop and of weight, a chart of particles beside measured values, and diagrams of loops drawn from lattice coordinates. Read it top to bottom or jump by section. A physics rulebook, cheat sheet, particle table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* layout: a reference sheet. One reading column, figures on white panels, status chips on every claim. */
+  --bg: #f2f4f7;
+  --surface: #ffffff;
+  --ink: #17202a;
+  --ink-2: #566270;
+  --rule: #d2d9e2;
+  --accent: #0d5f86;
+  --chip-hers: #6b3fa0;
+  --chip-agreed: #8a3f7d;
+  --chip-exact: #0b6b5e;
+  --chip-measured: #1c57b5;
+  --chip-ours: #875200;
+  --chip-open: #ad2f45;
+  --chip-print: #475260;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --axis: #c2c2c2;
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Public Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0d1014;
+    --surface: #191919;
+    --ink: #e8ecf0;
+    --ink-2: #9ca7b3;
+    --rule: #2d343c;
+    --accent: #62b6dd;
+    --chip-hers: #bba0e6;
+    --chip-agreed: #dc9ad0;
+    --chip-exact: #56c4b2;
+    --chip-measured: #86b3f6;
+    --chip-ours: #dfa94f;
+    --chip-open: #f0909f;
+    --chip-print: #aab4bf;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --axis: #474747;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d1014;
+  --surface: #191919;
+  --ink: #e8ecf0;
+  --ink-2: #9ca7b3;
+  --rule: #2d343c;
+  --accent: #62b6dd;
+  --chip-hers: #bba0e6;
+  --chip-agreed: #dc9ad0;
+  --chip-exact: #56c4b2;
+  --chip-measured: #86b3f6;
+  --chip-ours: #dfa94f;
+  --chip-open: #f0909f;
+  --chip-print: #aab4bf;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --axis: #474747;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+header { padding: 40px 0 18px; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: 2.1rem; line-height: 1.15; margin: 0 0 10px; text-wrap: balance; }
+h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.2; margin: 0 0 12px; text-wrap: balance; }
+h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.08rem; margin: 26px 0 8px; text-wrap: balance; }
+p, li { max-width: 72ch; }
+p { margin: 0 0 12px; }
+.lede { font-size: 1.08rem; max-width: 66ch; }
+.asof { color: var(--ink-2); font-size: 0.92rem; }
+.notice { background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--chip-open); border-radius: 4px; padding: 12px 16px; margin: 18px 0; max-width: 72ch; }
+.notice strong { font-family: var(--font-display); }
+.legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 8px 20px; margin: 16px 0 0; padding: 0; list-style: none; }
+.legend li { display: flex; gap: 10px; align-items: baseline; font-size: 0.9rem; color: var(--ink-2); max-width: none; }
+.chip { display: inline-flex; align-items: center; gap: 6px; font: 600 0.7rem/1 var(--font-body); letter-spacing: 0.05em; text-transform: uppercase; padding: 4px 9px 4px 7px; border: 1px solid currentColor; border-radius: 999px; white-space: nowrap; flex: none; }
+.chip::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.hers { color: var(--chip-hers); } .agreed { color: var(--chip-agreed); } .exact { color: var(--chip-exact); }
+.measured { color: var(--chip-measured); } .ours { color: var(--chip-ours); } .open { color: var(--chip-open); }
+.print { color: var(--chip-print); }
+nav { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--rule); }
+nav .wrap { display: flex; gap: 18px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; }
+nav a { font: 600 0.88rem var(--font-body); text-decoration: none; white-space: nowrap; color: var(--ink-2); }
+nav a:hover { color: var(--accent); }
+section { padding: 30px 0 14px; border-top: 1px solid var(--rule); }
+section:first-of-type { border-top: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 14px; margin: 14px 0; }
+.card { background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--stripe); border-radius: 5px; padding: 12px 16px 6px; }
+.card h3 { margin: 0 0 8px; font-size: 0.82rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--stripe); }
+.card ul { margin: 0; padding-left: 18px; font-size: 0.93rem; }
+.card li { margin-bottom: 7px; }
+.stands { --stripe: var(--chip-exact); } .fit { --stripe: var(--chip-ours); }
+.misses { --stripe: var(--chip-open); } .missing { --stripe: var(--chip-print); }
+.terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 28px; margin: 0; }
+.terms div { border-bottom: 1px solid var(--rule); padding: 9px 0; }
+.terms dt { font-family: var(--font-display); font-weight: 600; }
+.terms dd { margin: 2px 0 0; font-size: 0.94rem; }
+ol.rules { list-style: none; counter-reset: rule; margin: 0; padding: 0; }
+ol.rules > li { counter-increment: rule; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); gap: 0 6px; padding: 13px 0; border-bottom: 1px solid var(--rule); max-width: none; }
+ol.rules > li::before { content: counter(rule); font: 700 1.25rem var(--font-display); color: var(--accent); font-variant-numeric: tabular-nums; }
+ol.rules h3 { margin: 0 0 4px; font-size: 1.04rem; }
+ol.rules p { margin: 0 0 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-top: 4px; }
+.when { font-size: 0.8rem; color: var(--ink-2); }
+q { quotes: "\201C" "\201D"; }
+.scroll { overflow-x: auto; margin: 12px 0 16px; background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+th, td { padding: 8px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+th { font: 600 0.78rem var(--font-body); letter-spacing: 0.03em; color: var(--ink-2); white-space: nowrap; vertical-align: bottom; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.name { font-weight: 600; white-space: nowrap; }
+tr.eight td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.note { font-size: 0.88rem; color: var(--ink-2); }
+figure { margin: 16px 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; padding: 14px 16px; }
+figure svg { display: block; max-width: 100%; height: auto; color: var(--ink); font-family: var(--font-body); }
+figcaption { font-size: 0.88rem; color: var(--ink-2); margin-top: 8px; max-width: 76ch; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 28px; align-items: start; }
+.pair > * { min-width: 0; }
+.pair figure svg { width: 100%; }
+.rings { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin: 14px 0; }
+figure.fan svg { max-width: 600px; margin: 0 auto; }
+figure.ring { margin: 0; }
+figure.ring svg { width: 100%; }
+figure.ring figcaption strong { color: var(--ink); }
+.turns, .steps { display: block; margin-top: 5px; }
+.steps { font-family: var(--font-mono); font-size: 0.72rem; overflow-wrap: anywhere; }
+.key { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.86rem; color: var(--ink-2); margin: 10px 0 0; padding: 0; list-style: none; }
+.key li { display: flex; align-items: center; gap: 7px; max-width: none; }
+.sw { width: 22px; height: 4px; border-radius: 2px; flex: none; }
+.key b { font-family: var(--font-mono); font-weight: 500; color: var(--ink); }
+.formula { font-family: var(--font-mono); font-size: 0.9rem; background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: 10px 14px; margin: 10px 0 14px; overflow-x: auto; max-width: 76ch; }
+.mono { font-family: var(--font-mono); font-size: 0.9em; }
+.heroes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 14px 0; }
+.hero { background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; padding: 14px 16px; }
+.hero .big { font: 700 1.9rem/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
+.hero .big small { font: 400 0.95rem var(--font-body); color: var(--ink-2); }
+.hero p { margin: 6px 0 0; font-size: 0.92rem; color: var(--ink-2); }
+ul.plain { padding-left: 20px; margin: 0 0 12px; }
+ul.plain li { margin-bottom: 6px; }
+ol.openlist { padding-left: 2.2rem; margin: 0 0 12px; }
+ol.openlist li { margin-bottom: 5px; }
+footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--ink-2); font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+  <h1>Rules, math and particle chart</h1>
+  <p class="lede">The particle part of A Phase-Changing Reality on one page: the rules, the arithmetic behind them, the particles set beside what is measured, and what does not fit.</p>
+  <p class="asof">As it stands on 2 January 2027 (UTC). It covers particles as loops of tape, with her words of this day on the first boxes; the wider claim about space is on the programme page.</p>
+  <div class="notice"><strong>Nothing here is a prediction yet.</strong> Every weight on this page is a fit or a target. The geometry is exact; the step from geometry to weights is not made.</div>
+  <ul class="legend" aria-label="What each label means">
+    <li><span class="chip hers">hers</span><span>the author's claim or decision, in her words where quoted</span></li>
+    <li><span class="chip agreed">agreed</span><span>our wording, her yes</span></li>
+    <li><span class="chip exact">exact</span><span>arithmetic or a complete count on the lattice, by script</span></li>
+    <li><span class="chip measured">measured</span><span>a number from the published tables</span></li>
+    <li><span class="chip ours">ours</span><span>the drafting assistant's reading or arithmetic, unverified</span></li>
+    <li><span class="chip open">open</span><span>hers to decide; nothing is assumed</span></li>
+    <li><span class="chip print">print</span><span>published physics, used as a target or a borrowed rule</span></li>
+  </ul>
+</div>
+</header>
+
+<nav aria-label="Sections">
+<div class="wrap">
+  <a href="#stands">Where it stands</a>
+  <a href="#objects">The objects</a>
+  <a href="#rules">The rules</a>
+  <a href="#first">Dark matter and gravity</a>
+  <a href="#count">Dark against ordinary</a>
+  <a href="#math">The math</a>
+  <a href="#rings">Loops, drawn</a>
+  <a href="#chart">Particle chart</a>
+  <a href="#print">Nearest in print</a>
+  <a href="#open">What is open</a>
+  <a href="#checked">How it was checked</a>
+</div>
+</nav>
+
+<main class="wrap">
+
+<section id="stands">
+  <h2>Where it stands</h2>
+  <div class="cards">
+    <div class="card stands">
+      <h3>Stands</h3>
+      <ul>
+        <li>The geometry. A loop of tape on the lattice closes under one exact rule, proved for every length and confirmed twice by an outside reviewer working blind.</li>
+        <li>Whole charges. Every loop that closes carries a whole charge.</li>
+        <li>Spin. A half spin for each curl that holds twist allows the measured spin of all fourteen particles tried. It could not have failed there: it is the quark model's own count.</li>
+      </ul>
+    </div>
+    <div class="card fit">
+      <h3>A fit, not a prediction</h3>
+      <ul>
+        <li>One part of weight is set from the electron: one calibration.</li>
+        <li>The amount of coil in each heavy particle is chosen to match its weight. Closing picks no count.</li>
+        <li>So no weight is predicted.</li>
+      </ul>
+    </div>
+    <div class="card misses">
+      <h3>Misses, against measurement</h3>
+      <ul>
+        <li>Neutron less proton: 1.70 MeV by the rules, 1.2933 measured.</li>
+        <li>Particles of one makeup do not differ by whole coils: 1 of 16 differences lands within a tenth of a whole coil, where chance gives about 3.</li>
+        <li>At the published pull between quarks, the tape a proton's weight buys is too short for its measured size.</li>
+        <li>A muon is measured to end as an electron and two neutrinos. Her kept count of loops, and a second count of ours beside it, would also let it end as an electron and light alone. That is unseen to 1.5 × 10<sup>−13</sup>.</li>
+      </ul>
+    </div>
+    <div class="card missing">
+      <h3>Missing</h3>
+      <ul>
+        <li>What an electron's curl is on the tape.</li>
+        <li>A rule for how much coil a particle holds.</li>
+        <li>What picks a loop's size.</li>
+        <li>A strange quark.</li>
+        <li>A rule for a magnet. Candidates are in the math; none is adopted.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="objects">
+  <h2>The objects</h2>
+  <dl class="terms">
+    <div><dt>Point</dt><dd>A whole-number point of the lattice.</dd></div>
+    <div><dt>Step</dt><dd>The long diagonal of a box two cubes long. There are 24: (±2, ±1, ±1) in any order.</dd></div>
+    <div><dt>Color of a step</dt><dd>Which way its box points: x, y or z. Her leaning: this is a quark's color.</dd></div>
+    <div><dt>Way on</dt><dd>The next step. Its kind goes by the bend between the old step and the new. Twelve kinds.</dd></div>
+    <div><dt>Tape</dt><dd>The path carries a flat tape. Round a loop, the tape has to come back matching itself.</dd></div>
+    <div><dt>Twist</dt><dd>A turn of the tape about its own length, in thirds of a turn, with a sign. A loop's charge is the sum of its twists.</dd></div>
+    <div><dt>Tight turn</dt><dd>The way on that bends the path 33.6°. It turns the tape's end 117°, to the right or to the left.</dd></div>
+    <div><dt>Coil</dt><dd>Tight turns in a row wind along one corner line of the cube, three steps a turn. One whole turn of one hand is a coil. It weighs 16 parts.</dd></div>
+    <div><dt>Curl</dt><dd>A coil that holds a quark's twist: for a quark, one whole turn of tight coil of one hand. A full curl is four thirds of twist. Her words: <q>I use the word coil to mean a curl without a twist.</q></dd></div>
+    <div><dt>Hand of a coil</dt><dd>Right or left. It is not the color, and every loop that closes holds as much of one hand as of the other. Her leaning: the two hands cancel each other the way matter and antimatter do.</dd></div>
+    <div><dt>Fold, wide bend</dt><dd>A fold bends the path 120° and leaves the tape's end unturned. A wide bend bends it 99.6° and drags the end 78°. Neither weighs anything in her ledger.</dd></div>
+    <div><dt>Loop, ring</dt><dd>A closed run of steps. A ring visits no point twice.</dd></div>
+    <div><dt>Part</dt><dd>The unit of weight: 0.4332 MeV, the electron's leftover curl.</dd></div>
+    <div><dt>Version</dt><dd>Her meaning: the superposition. All the arrangements of a structure that are not seen to differ from outside. Each is an amplitude, an arrow with a direction.</dd></div>
+  </dl>
+</section>
+
+<section id="rules">
+  <h2>The rules</h2>
+  <ol class="rules">
+    <li><div><h3>From a step, all 24 are ways on</h3>
+      <p><q>From a step all 24 are ways on.</q> Straight on and straight back are among them.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="when">31 December 2026</span></div></div></li>
+    <li><div><h3>A loop must close as tape</h3>
+      <p>Three nets must each be zero and the half turns even in number. Then the folds bring the tape back turned by exactly nothing, and the twists must add to a whole number of turns. True at every size.</p>
+      <div class="chips"><span class="chip exact">exact</span><span class="when">proved for every length; see the math</span></div></div></li>
+    <li><div><h3>Twist comes in thirds of a turn</h3>
+      <p>From a point, each of the eight directions holds three steps, one for X, one for Y and one for Z. They are a third of a turn apart round the corner line, and each tight turn of coil is that third. On the triangle of three folds this, with the closing, forces three equal twists into thirds and nothing finer. It is not shown for a proton's unequal twists; closing on its own would pass fifths or sevenths as well.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="when">the tie to X, Y and Z is exact on the triangle</span></div></div></li>
+    <li><div><h3>Charge is the sum of a loop's twists</h3>
+      <p>In thirds, with the sign going by the twist's own direction. Since the twists of a closing loop add to whole turns, every loop that closes carries a whole charge.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="when">31 December 2026</span></div></div></li>
+    <li><div><h3>The ladder: what a curl weighs</h3>
+      <p>A full curl is four thirds of twist. A curl holding <span class="mono">t</span> thirds weighs <span class="mono">(4 − t)²</span> parts: 16, 9, 4, 1, 0 for a bare coil, a down quark, an up quark, an electron, a neutrino. Her line for the electron: <q>-1/3,-1/3,-1/3 + 4/3 curl = 1/3 positive curl</q>. The twist cancels part of the coil, so the coil's hand is opposite to the charge.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="when">a fit; whether a twist turned with its coil adds instead is open (first item under What is open)</span></div></div></li>
+    <li><div><h3>A curl for each quark, and not in an electron</h3>
+      <p><q>a curl for each quark -&gt; but not in an electron.</q> A proton has three curls. An electron's three thirds share one. Her leaning on why: an electron is an average over three versions of different colors, <q>and it is over versions that the twist closes</q>. On the lattice a curl is three steps, one of each color. Three like thirds, one to a step, add to a whole turn by themselves and look the same from all three colors. One third or two do neither, and come in three layouts, one for each color left odd; reading those as a quark's three colors is ours. Her expectation for the electron: <q>the coil/folds to be turned on the twists vs it having 3 folds and 3 separate twists</q>. The lattice offers just that: its only thirds of a turn are a tight turn of coil, a fold and a wide bend, and a fold is a third of a turn and nothing else.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="chip ours">ours</span><span class="when">2 January 2027</span></div></div></li>
+    <li><div><h3>A coil is a curl without a twist</h3>
+      <p>A quark's curl is one whole turn of tight coil of one hand. A coil weighs 16 parts, 6.93 MeV, and nearly all of a heavy particle's weight is coil. What an electron's curl is on the tape is not settled.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip open">open</span><span class="when">2 January 2027</span></div></div></li>
+    <li><div><h3>The two hands balance</h3>
+      <p>On every loop that closes, right-handed and left-handed tight turns are equal in number. So a whole turn of tight coil cannot sit alone on a loop.</p>
+      <div class="chips"><span class="chip exact">exact</span></div></div></li>
+    <li><div><h3>An antiparticle is the mirror image of its particle</h3>
+      <p>Every twist turned the other way and every coil of the other hand. A mirror reverses a twist and its coil's hand together, so a particle and its antiparticle weigh the same.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="when">31 December 2026</span></div></div></li>
+    <li><div><h3>Spin: a half spin for each curl that holds twist</h3>
+      <p>Spins may cancel in pairs. In the lightest three-quark particles, two of the same kind never cancel each other's spin. That last part is borrowed from print, and why it holds in this picture is open.</p>
+      <div class="chips"><span class="chip agreed">agreed</span><span class="chip print">print</span></div></div></li>
+    <li><div><h3>A quark and an antiquark on one loop is a meson</h3>
+      <p><q>yes this makes sense</q>. The geometry exists: every loop that is its own image through its middle point closes as tape, at any size. The family of loops is ours.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="chip ours">ours</span></div></div></li>
+    <li><div><h3>Color is which way a step's box points</h3>
+      <p>Three values. <q>3 folds are related to the 3 colors.</q> Three steps close only with one of each color, and no loop's shape tells which color is which.</p>
+      <div class="chips"><span class="chip hers">her leaning</span><span class="chip exact">exact</span></div></div></li>
+    <li><div><h3>The pull is steady</h3>
+      <p>Drawing two quarks apart puts more coil between them, and every coil costs the same: a string under fixed tension, not a spring that tightens.</p>
+      <div class="chips"><span class="chip agreed">agreed</span><span class="when">29 December 2026</span></div></div></li>
+    <li><div><h3>Coils and twists repel, and hold a proton open</h3>
+      <p><q>The coils and twists keep proton open, they repel, and a plank space can maybe hold just one coil per box</q>. No number is attached to the push yet.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="when">30 December 2026</span></div></div></li>
+    <li><div><h3>Opposites cancel</h3>
+      <p>Her leaning: <q>coil handedness and twist handedness cancel their opposites like matter and antimatter</q>. <q>Coils set together and cancel</q>: a right-handed coil with a left-handed one. A matter twist and an antimatter twist that meet cancel into two photons. By the ladder's fit of its weight a proton holds 68 or 69 whole turns' worth of each hand, and it is not seen to break down, so something keeps its two hands apart; her answer is the bend, fold or twist between one length of coil and the next. No rule yet says when coils cancel as an event.</p>
+      <div class="chips"><span class="chip hers">her leaning</span><span class="chip exact">exact</span><span class="chip measured">measured</span><span class="when">2 January 2027</span></div></div></li>
+    <li><div><h3>Versions</h3>
+      <p><q>by versions I mean the superposition effect, all the versions of the structure that are not observed to be different from the macro perspective. versions are amplitudes, arrows with direction.</q> Loops with the same twists and the same coil are versions of one particle. The arrows of versions not told apart are added, which is print's rule for a sum over paths. Borrowed from print, hers to adopt: each arrow turns at a steady pace set by the version's weight, one full turn for each stretch of the loop's own time equal to Planck's constant divided by the weight. That is 1.24 × 10<sup>20</sup> turns a second for an electron, 1.05 × 10<sup>20</sup> for each part and 1.68 × 10<sup>21</sup> for each coil. Versions of one particle weigh the same, so their arrows keep one pace and differ by route and by time. In plain words: each version carries a clock hand. Print says how fast the hand goes round, faster the heavier the particle, and does not say what the hand is. Her assumption: the hand is the vibration of mass, one beat for each turn.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip print">print</span><span class="chip open">open</span><span class="when">the pace is borrowed</span></div></div></li>
+    <li><div><h3>The count of loops is kept</h3>
+      <p>It is a signed count: <q>if a coil is added to the net then we need an anticurl loop</q>. A neutron's decay reads 1 = 1 + 1 − 1.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="when">her words: "I think"</span></div></div></li>
+    <li><div><h3>Light with nowhere to go becomes loops, and that opens a box</h3>
+      <p><q>a photon is half curl full spin, and it needs to move, so in the absence of space, it creates the set of twists and curls that represent the travel the photons want to do (1/2 curl on the box diagonal), in loop form, and by extracting those curls from the box, the curls were actually what keeps the box shut, so the box opens to 3d space.</q> A box has four long diagonals, two of each color, so a half curl on each is one whole curl's worth on each color. Reading the two colors as curl and anti-curl is the flat sheet's rule; whether it holds on the tape is open. Whether a box opens on two photons or on four is hers to say.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="chip open">open</span><span class="when">2 January 2027</span></div></div></li>
+    <li><div><h3>Where space opens, matter and antimatter are made one to one, and both stay in the loops</h3>
+      <p><q>a whole particle always has matter and antimatter components, the curl and uncurl that are made in equal proportions as space expands.</q> In print, and as measured, light makes matter only as a particle with its antiparticle. What this must face: the sky holds protons and electrons and almost none of their mirror images, and nothing here yet says why.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip print">print</span><span class="chip measured">measured</span><span class="when">2 January 2027</span></div></div></li>
+    <li><div><h3>One curl to a box, and the other hand becomes twist</h3>
+      <p><q>one curl perhaps takes the space of one box. so all the other handed curl needs to become twist, so a single box can hold 4 diagonals instead of 2.</q> The ladder then reads as how much of the other hand stayed as twist: none for a bare coil, one third for a down quark, two for an up quark, three for an electron, all four for a neutrino.</p>
+      <div class="chips"><span class="chip hers">her leaning</span><span class="chip ours">ours</span><span class="when">the reading of the ladder is ours</span></div></div></li>
+    <li><div><h3>Space grows two points at a time</h3>
+      <p><q>a box is the minimum growth area: 2 points are always added at a time, a black and a white, which forms its part of a new box.</q> A box has twelve points, six of each color, in six linked pairs.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span></div></div></li>
+    <li><div><h3>Mass vibrates: one beat for each turn of the arrow</h3>
+      <p>Her assumption, to run with. The pace is print's, weight over Planck's constant: 1.24 × 10<sup>20</sup> beats a second for an electron and 2.27 × 10<sup>23</sup> for a proton. Carried along, the beat is a wave, 1.67 ångström for electrons of 54 eV. Counting beats along every path between two events, a raised clock fast and a moving clock slow, the path of most beats is free fall, the same for every weight. For a neutron's wave the formula gives a shift by gravity of 9.5 beats of 8.7 × 10<sup>18</sup>; the first measurement found 8.6, give or take 0.3, and later ones 0.93 to 0.99 of their formulas. These sums are print's and could not have failed; nothing yet tests the assumption. What the beat is in a loop is open.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip print">print</span><span class="chip exact">exact</span><span class="chip measured">measured</span><span class="chip open">open</span></div></div></li>
+    <li><div><h3>Steps can be compacted</h3>
+      <p><q>the steps are compacted by the energy that cannot escape the box.</q> At full length a loop of three steps spans two cubes each way. At half length it is one cube wide each way, its corners between the lattice's points.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span></div></div></li>
+  </ol>
+</section>
+
+<section id="first">
+  <h2>Dark matter and gravity</h2>
+  <p>Her words of 2 January 2027. The count of dark against ordinary is in the next section; gravity has no number yet. <span class="chip hers">hers</span></p>
+  <ul class="plain">
+    <li><strong>Dark matter lives on the faces.</strong> <q>one sided twist and curl that moves on the diagonals of the faces of the cubes</q>, the two cubes that make up a box. It carries no charge. Dark light is half a curl on a face diagonal, released when dark matter particles collide; ordinary light moves in the bodies and meets matter. Such collisions have to be rare: where two clusters of galaxies went through each other, the dark matter went on and was not seen to collide. Her figure for dark to ordinary is <q>about 5:1</q>; the measured figure is 5.36. Her picks and their counts are in the next section. <span class="chip measured">measured</span></li>
+    <li><strong>Gravity is the swing of the diagonals.</strong> <q>mass, vibrates, which makes the box diagonals vibrate and swing, effectively shortening the lengths and reducing the size of the boxes</q>. <q>only same color diagonals matter</q>; the links from a black point to a white one only keep track of measurement. The lengths shorten, and the swing effectively widens them. No number yet.</li>
+  </ul>
+</section>
+
+<section id="count">
+  <h2>Counting dark against ordinary</h2>
+  <p>Her figure is about 5:1 and the measured figure is 5.36. She picked two ways of counting, each diagonal counting as one. Her reason: <q>a box is the minimum growth area: 2 points are always added at a time, a black and a white, which forms its part of a new box.</q> Each drawing shows one example of each kind. <span class="chip hers">hers</span></p>
+  <div class="rings">
+<figure class="ring"><svg viewBox="0 0 320 190" role="img" aria-label="A box of two cubes. Counted: the diagonals on the outside square faces only, the wall between the cubes left out, against the long diagonals of the box">
+<line x1="44.0" y1="150.0" x2="208.0" y2="150.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="80.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="80.0" y1="126.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="80.0" y1="56.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="150.0" x2="80.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="80.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="150.0" x2="44.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="80.0" y1="126.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="208.0" y1="150.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="208.0" y1="80.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="208.0" y1="150.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="244.0" y1="126.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<polygon points="126.0,150.0 162.0,126.0 162.0,56.0 126.0,80.0" fill="none" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<line x1="44.0" y1="150.0" x2="126.0" y2="80.0" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="44.0" y1="80.0" x2="244.0" y2="126.0" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round"/>
+</svg><figcaption><strong>B. One box, outside faces only.</strong> Dark: the diagonals on the square faces on the outside of the box; the wall between the cubes is left out (dashed). Ordinary: the long diagonals of the box. <strong>20 face diagonals against 4 long diagonals: five to one.</strong></figcaption></figure>
+<figure class="ring"><svg viewBox="0 0 320 190" role="img" aria-label="One point. Counted: the face diagonals that leave it against the box diagonals that leave it">
+<line x1="44.0" y1="150.0" x2="208.0" y2="150.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="80.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="80.0" y1="126.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="80.0" y1="56.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="150.0" x2="80.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="80.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="150.0" x2="44.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="80.0" y1="126.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="208.0" y1="150.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="208.0" y1="80.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="208.0" y1="150.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="244.0" y1="126.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<polygon points="126.0,150.0 162.0,126.0 162.0,56.0 126.0,80.0" fill="none" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="150.0" x2="126.0" y2="80.0" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="44.0" y1="150.0" x2="244.0" y2="56.0" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="44" y1="150" x2="24" y2="156" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<line x1="44" y1="150" x2="30" y2="134" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<line x1="44" y1="150" x2="40" y2="172" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<line x1="44" y1="150" x2="22" y2="144" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<circle cx="44" cy="150" r="6" fill="currentColor"/>
+</svg><figcaption><strong>D. From one point.</strong> Dark: the face diagonals that leave one point. Ordinary: the box diagonals, the steps, that leave it. Every diagonal has two ends, so this is the same ratio as sharing out all of space. <strong>12 against 24: one to two.</strong></figcaption></figure>
+  </div>
+  <ul class="key" aria-label="Key to the drawings">
+    <li><span class="sw" style="background: var(--series-2)"></span>dark: a diagonal on a face</li>
+    <li><span class="sw" style="background: var(--series-1)"></span>ordinary: a diagonal through the body</li>
+  </ul>
+  <ul class="plain" style="margin-top: 14px">
+    <li>The two counts are ten times apart because they count different things. B counts one box standing alone with its own outside faces. D counts everything that leaves one point, where the boxes through it overlap and every face is shared. <span class="chip exact">exact</span></li>
+    <li>Against the measured 5.36: B is 7% under, about five times the measurement's error. D is under by 10.7 times. A close number is not a result. <span class="chip measured">measured</span></li>
+    <li>Her second weighing, by the energy of the twist each diagonal holds: <q>1/2 twist is full face diagonal curl, because we need a face to hold as much energy as the regular and anti curl, if it were to follow the same structure requirements as the bodies</q>. Not counted yet. It needs two weights in parts: one face diagonal holding its half twist, and what one box holds. <span class="chip hers">hers</span> <span class="chip open">open</span></li>
+  </ul>
+</section>
+
+<section id="math">
+  <h2>The math</h2>
+
+  <h3>1. Steps</h3>
+  <div class="pair">
+    <div>
+      <p>A point is the corner of eight cubes. Each cube belongs to three boxes two cubes long, one along each axis. The long diagonal of such a box is a step: 8 × 3 = 24 of them, the vectors (±2, ±1, ±1) in any order. <span class="chip exact">exact</span></p>
+      <p>Every step has the same length, √6. Its color is the axis its box lies along.</p>
+    </div>
+    <figure>
+<svg viewBox="0 0 320 190" role="img" aria-label="One step is the long diagonal of a box two cubes long, from one corner to the corner farthest from it">
+<defs><marker id="arr-step" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker></defs>
+<line x1="44.0" y1="150.0" x2="208.0" y2="150.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="80.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="80.0" y1="126.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="80.0" y1="56.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="150.0" x2="80.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="80.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="150.0" x2="44.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="80.0" y1="126.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="126.0" y1="150.0" x2="162.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="126.0" y1="80.0" x2="162.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="126.0" y1="150.0" x2="126.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="162.0" y1="126.0" x2="162.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="208.0" y1="150.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="208.0" y1="80.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="208.0" y1="150.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="244.0" y1="126.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44" y1="150" x2="239.0" y2="59.0" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" marker-end="url(#arr-step)"/>
+<circle cx="44" cy="150" r="4" fill="currentColor"/>
+<circle cx="244" cy="56" r="4" fill="currentColor"/>
+<text x="126" y="167" text-anchor="middle" font-size="12" fill="currentColor">2</text>
+<text x="236.0" y="144.0" text-anchor="start" font-size="12" fill="currentColor">1</text>
+<text x="253" y="95.0" text-anchor="start" font-size="12" fill="currentColor">1</text>
+<text x="130.0" y="93.0" text-anchor="end" font-size="12" fill="currentColor">the step (2, 1, 1)</text>
+</svg>
+      <figcaption>One step: from a corner of a box two cubes long to the corner farthest from it.</figcaption>
+    </figure>
+  </div>
+
+  <h3>2. The twelve kinds of way on</h3>
+  <p>For any two steps, exactly one of the cube's 24 rotations takes the first to the second. The kind of a way on goes by <span class="mono">d</span>, the dot product of the old step with the new. Carry the tape by the least rotation that takes the old step to the new (the plain fold), and each way on leaves the tape's end turned about its own length by one of five amounts. <span class="chip exact">exact</span></p>
+  <figure class="fan">
+<svg viewBox="0 0 540 300" role="img" aria-label="The twelve kinds of way on, drawn as the bend between the old step and the new, from 0 degrees for straight on to 180 degrees for straight back">
+<defs><marker id="arr-fan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<line x1="60" y1="262" x2="264" y2="262" stroke="currentColor" stroke-width="3" stroke-linecap="round" marker-end="url(#arr-fan)"/>
+<text x="64" y="282" font-size="12" fill="currentColor">the old step</text>
+<line x1="270" y1="262" x2="420.0" y2="262.0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"><title>straight on: the path bends 0.0 degrees; 1 of the 24</title></line>
+<text x="428.0" y="266" font-size="12" fill="currentColor">6 straight on</text>
+<line x1="270" y1="262" x2="395.0" y2="179.1" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" opacity="1"><title>tight turn: the path bends 33.6 degrees; 2 of the 24</title></line>
+<text x="409.2" y="173.7" font-size="12" text-anchor="middle" fill="currentColor">5</text>
+<text x="444.3" y="161.0" font-size="12.5" font-weight="600" text-anchor="start" fill="currentColor">tight turn, 33.6°</text>
+<line x1="270" y1="262" x2="370.0" y2="150.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"><title>quarter turn, color kept: the path bends 48.2 degrees; 2 of the 24</title></line>
+<text x="381.3" y="141.5" font-size="12" text-anchor="middle" fill="currentColor">4</text>
+<line x1="270" y1="262" x2="345.0" y2="132.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"><title>half turn: the path bends 60.0 degrees; 2 of the 24</title></line>
+<text x="353.5" y="121.4" font-size="12" text-anchor="middle" fill="currentColor">3</text>
+<line x1="270" y1="262" x2="320.0" y2="120.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"><title>half turn, color kept: the path bends 70.5 degrees; 1 of the 24</title></line>
+<text x="325.7" y="108.6" font-size="12" text-anchor="middle" fill="currentColor">2</text>
+<line x1="270" y1="262" x2="295.0" y2="114.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"><title>quarter turn, color changed: the path bends 80.4 degrees; 4 of the 24</title></line>
+<text x="297.8" y="101.3" font-size="12" text-anchor="middle" fill="currentColor">1</text>
+<line x1="270" y1="262" x2="245.0" y2="114.1" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" opacity="1"><title>wide bend: the path bends 99.6 degrees; 4 of the 24</title></line>
+<text x="242.2" y="101.3" font-size="12" text-anchor="middle" fill="currentColor">−1</text>
+<text x="238.3" y="66.7" font-size="12.5" font-weight="600" text-anchor="middle" fill="currentColor">wide bend, 99.6°</text>
+<line x1="270" y1="262" x2="220.0" y2="120.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"><title>half turn, color kept: the path bends 109.5 degrees; 1 of the 24</title></line>
+<text x="214.3" y="108.6" font-size="12" text-anchor="middle" fill="currentColor">−2</text>
+<line x1="270" y1="262" x2="195.0" y2="132.1" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" opacity="1"><title>fold: the path bends 120.0 degrees; 2 of the 24</title></line>
+<text x="186.5" y="121.4" font-size="12" text-anchor="middle" fill="currentColor">−3</text>
+<text x="165.0" y="95.5" font-size="12.5" font-weight="600" text-anchor="end" fill="currentColor">fold, 120.0°</text>
+<line x1="270" y1="262" x2="170.0" y2="150.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"><title>half turn, color kept: the path bends 131.8 degrees; 2 of the 24</title></line>
+<text x="158.7" y="141.5" font-size="12" text-anchor="middle" fill="currentColor">−4</text>
+<line x1="270" y1="262" x2="145.0" y2="179.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"><title>half turn: the path bends 146.4 degrees; 2 of the 24</title></line>
+<text x="130.8" y="173.7" font-size="12" text-anchor="middle" fill="currentColor">−5</text>
+<path d="M270 253 L120 253" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4" fill="none" opacity="0.7"/>
+<text x="120" y="246" font-size="12" fill="currentColor" text-anchor="start">−6 straight back</text>
+<circle cx="270" cy="262" r="4.5" fill="currentColor"/>
+</svg>
+    <figcaption>The bend between the old step and the new, for each kind, labeled by <span class="mono">d</span>. The three drawn heavy are the tight turn, the wide bend and the fold. Twelve of the 24 ways on have a hand and twelve have none.</figcaption>
+  </figure>
+  <div class="scroll">
+  <table>
+    <thead><tr><th class="n">d</th><th>Kind</th><th class="n">Bend</th><th>The tape's end is turned by</th><th class="n">Ways</th></tr></thead>
+    <tbody>
+<tr><td class="n">6</td><td>straight on</td><td class="n">0.0°</td><td>nothing</td><td class="n">1</td></tr>
+<tr class="eight"><td class="n">5</td><td>tight turn</td><td class="n">33.6°</td><td>117.036°, either hand (size A)</td><td class="n">2</td></tr>
+<tr><td class="n">4</td><td>quarter turn, color kept</td><td class="n">48.2°</td><td>78.463°, either hand (size B)</td><td class="n">2</td></tr>
+<tr><td class="n">3</td><td>half turn</td><td class="n">60.0°</td><td>half a turn</td><td class="n">2</td></tr>
+<tr><td class="n">2</td><td>half turn, color kept</td><td class="n">70.5°</td><td>half a turn</td><td class="n">1</td></tr>
+<tr><td class="n">1</td><td>quarter turn, color changed</td><td class="n">80.4°</td><td>44.415°, either hand (size C)</td><td class="n">4</td></tr>
+<tr class="eight"><td class="n">−1</td><td>wide bend</td><td class="n">99.6°</td><td>78.463°, either hand (size B)</td><td class="n">4</td></tr>
+<tr><td class="n">−2</td><td>half turn, color kept</td><td class="n">109.5°</td><td>half a turn</td><td class="n">1</td></tr>
+<tr class="eight"><td class="n">−3</td><td>fold</td><td class="n">120.0°</td><td>nothing</td><td class="n">2</td></tr>
+<tr><td class="n">−4</td><td>half turn, color kept</td><td class="n">131.8°</td><td>half a turn</td><td class="n">2</td></tr>
+<tr><td class="n">−5</td><td>half turn</td><td class="n">146.4°</td><td>half a turn</td><td class="n">2</td></tr>
+<tr><td class="n">−6</td><td>straight back</td><td class="n">180.0°</td><td>by convention (see the closing rule)</td><td class="n">1</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">The names "quarter turn" and "half turn" are ours. A mirror keeps every kind and reverses every hand; a rotation keeps both.</p>
+
+  <h3>3. The closing rule</h3>
+  <p>Round a closed run of steps, the plain folds bring the tape back turned by</p>
+  <div class="formula">−( a·A + b·B + c·C + h half turns )<br>A = 117.036°,&nbsp; B = 78.463°,&nbsp; C = 44.415°</div>
+  <p>where <span class="mono">a</span>, <span class="mono">b</span>, <span class="mono">c</span> count right-handed less left-handed end turns of each size and <span class="mono">h</span> counts the half turns. With twists in thirds, the tape matches itself only when</p>
+  <div class="formula">a = b = c = 0 &nbsp;and&nbsp; h is even &nbsp;&nbsp;⇒&nbsp;&nbsp; t₁ + t₂ + … ≡ 0 (mod 3), in thirds</div>
+  <p>Why nothing else works: the three angles belong to the numbers z<sub>A</sub> = (−5 + 4s)/11, z<sub>B</sub> = (1 + 2s)/5 and z<sub>C</sub> = (5 + 2s)/7 with s² = −6. No product of their whole powers is 1 or −1 unless every power is zero; remainders by 11, by 5 and by 7 show it. <span class="chip exact">exact</span></p>
+  <p class="note">A convention: at a straight back the tape is carried by the cube's own half turn. No ring of three or more steps holds a straight back, so no count on this page depends on that choice. Closing does not depend on where on the loop the twists sit.</p>
+
+  <h3>4. The balance of hands</h3>
+  <p>Tight turns are the only way on whose end turn has size A. So <span class="mono">a = 0</span> says that on every closing loop the tight turns of the two hands are equal in number. Count whole turns <span class="mono">R</span> and <span class="mono">L</span> (three tight turns of one hand in a row) and loose tight turns <span class="mono">r</span> and <span class="mono">l</span>:</p>
+  <div class="formula">3·(R − L) = l − r</div>
+  <p>With no loose tight turn, <span class="mono">R = L</span>: the whole turns are even in number. A proton's three curls then ask for an odd number of untwisted coils, 133 or 135 and never 134. The smallest ring that holds three whole turns of tight coil has 16 steps. <span class="chip exact">exact</span></p>
+
+  <h3>5. Weight</h3>
+  <div class="pair">
+    <div>
+      <p>A curl holding <span class="mono">t</span> thirds of twist weighs <span class="mono">(4 − t)²</span> parts, and a coil 16. <span class="chip hers">hers</span></p>
+      <div class="formula">weight = Σ (4 − tᵢ)² parts over the curls + 16 parts × coils</div>
+      <p>One part is 0.4332 MeV if the electron's charge is 18% of its weight; that split is ours, borrowed from Weisskopf (1939). A coil is then 6.9315 MeV. <span class="chip ours">ours</span></p>
+      <p>The rule is a square, so the most even split is always the lightest: five thirds on three curls sit 2, 2, 1 (up, up, down) and four sit 2, 1, 1. That is arithmetic, not a result: the three curls and the totals were put in. <span class="chip exact">exact</span></p>
+    </div>
+    <figure>
+<svg viewBox="0 0 470 232" role="img" aria-label="The ladder: a curl holding 0, 1, 2, 3 or 4 thirds of twist weighs 16, 9, 4, 1 or 0 parts">
+<line x1="30" y1="168" x2="450" y2="168" stroke="var(--axis)" stroke-width="1"/>
+<path d="M58.0 168 V50.400000000000006 Q58.0 46.400000000000006 62.0 46.400000000000006 H78.0 Q82.0 46.400000000000006 82.0 50.400000000000006 V168 z" fill="var(--series-1)"><title>0 thirds of twist (bare coil): 16 parts, 6.93 MeV</title></path>
+<text x="70" y="38.400000000000006" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">16</text>
+<text x="70" y="187" text-anchor="middle" font-size="12" fill="currentColor">0 thirds</text>
+<text x="70" y="204" text-anchor="middle" font-size="12" fill="var(--ink-2)">bare coil</text>
+<path d="M144.0 168 V103.60000000000001 Q144.0 99.60000000000001 148.0 99.60000000000001 H164.0 Q168.0 99.60000000000001 168.0 103.60000000000001 V168 z" fill="var(--series-1)"><title>1 thirds of twist (down quark): 9 parts, 3.90 MeV</title></path>
+<text x="156" y="91.60000000000001" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">9</text>
+<text x="156" y="187" text-anchor="middle" font-size="12" fill="currentColor">1 third</text>
+<text x="156" y="204" text-anchor="middle" font-size="12" fill="var(--ink-2)">down quark</text>
+<path d="M230.0 168 V141.6 Q230.0 137.6 234.0 137.6 H250.0 Q254.0 137.6 254.0 141.6 V168 z" fill="var(--series-1)"><title>2 thirds of twist (up quark): 4 parts, 1.73 MeV</title></path>
+<text x="242" y="129.6" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">4</text>
+<text x="242" y="187" text-anchor="middle" font-size="12" fill="currentColor">2 thirds</text>
+<text x="242" y="204" text-anchor="middle" font-size="12" fill="var(--ink-2)">up quark</text>
+<path d="M316.0 168 V164.20000000000002 Q316.0 160.4 319.8 160.4 H336.2 Q340.0 160.4 340.0 164.20000000000002 V168 z" fill="var(--series-1)"><title>3 thirds of twist (electron): 1 parts, 0.43 MeV</title></path>
+<text x="328" y="152.4" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">1</text>
+<text x="328" y="187" text-anchor="middle" font-size="12" fill="currentColor">3 thirds</text>
+<text x="328" y="204" text-anchor="middle" font-size="12" fill="var(--ink-2)">electron</text>
+<text x="414" y="160.0" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">0</text>
+<text x="414" y="187" text-anchor="middle" font-size="12" fill="currentColor">4 thirds</text>
+<text x="414" y="204" text-anchor="middle" font-size="12" fill="var(--ink-2)">neutrino</text>
+<text x="30" y="22" font-size="12" fill="var(--ink-2)">parts of weight</text>
+</svg>
+      <figcaption>The ladder. A curl that holds more twist weighs less; a full four thirds cancels it to nothing.</figcaption>
+    </figure>
+  </div>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Particle</th><th>Curls, in parts</th><th class="n">Curls, MeV</th><th class="n">Measured, MeV</th><th class="n">Coils to match</th><th>Nearest allowed counts give</th></tr></thead>
+    <tbody>
+      <tr><td class="name">proton</td><td>4 + 4 + 9 = 17</td><td class="n">7.36</td><td class="n">938.27</td><td class="n">134.30</td><td>133 or 135 coils: 929.25 or 943.12 MeV</td></tr>
+      <tr><td class="name">neutron</td><td>4 + 9 + 9 = 22</td><td class="n">9.53</td><td class="n">939.57</td><td class="n">134.18</td><td></td></tr>
+      <tr><td class="name">charged pion</td><td>4 + 9 = 13</td><td class="n">5.63</td><td class="n">139.57</td><td class="n">19.32</td><td>18 or 20 coils: 130.40 or 144.26 MeV</td></tr>
+      <tr><td class="name">rho</td><td>4 + 9 = 13</td><td class="n">5.63</td><td class="n">775.26</td><td class="n">about 111</td><td></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">No allowed count gives a weight by the ladder alone. Neutron less proton is 5 parts, 2.17 MeV, by the curls; 1.70 with the cost of the charge; 1.2933 measured.</p>
+
+  <h3>6. The loop of two steps</h3>
+  <p>Out along one diagonal and back. With twists <span class="mono">t₁</span> and <span class="mono">t₂</span> on its two legs: <span class="chip exact">exact</span></p>
+  <div class="formula">both turn-backs about one line:&nbsp; closes when t₁ + t₂ ≡ 0 (mod 3). A quark with an antiquark; whole charge.<br>tape folded flat over itself:&nbsp; closes when t₁ − t₂ ≡ 0 (mod 3). Two quarks; charges in thirds.</div>
+  <p>The scripts use the first. No measurement picks between them as the rules stand: the bare loop holds no curl, so it holds no quark either way, and the ladder gives it no weight. <span class="chip ours">ours</span></p>
+
+  <h3>7. Counts</h3>
+  <p>Rings through one given step, each counted once, a ring run backward counted separately. <span class="chip exact">exact</span></p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th class="n">Steps</th><th class="n">Rings</th><th class="n">Close as tape</th><th class="n">By tight turns, wide bends and folds alone</th><th class="n">Closing, with a tight turn</th><th class="n">Closing, crossing themselves</th></tr></thead>
+    <tbody>
+      <tr><td class="n">3</td><td class="n">2</td><td class="n">2</td><td class="n">2</td><td class="n">0</td><td class="n">0</td></tr>
+      <tr><td class="n">4</td><td class="n">52</td><td class="n">52</td><td class="n">4</td><td class="n">4</td><td class="n">0</td></tr>
+      <tr><td class="n">5</td><td class="n">692</td><td class="n">58</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+      <tr><td class="n">6</td><td class="n">13,242</td><td class="n">1,976</td><td class="n">0</td><td class="n">218</td><td class="n">324</td></tr>
+      <tr><td class="n">7</td><td class="n">223,760</td><td class="n">8,750</td><td class="n">0</td><td class="n">680</td><td class="n">1,110</td></tr>
+      <tr><td class="n">8</td><td class="n">4,124,178</td><td class="n">154,134</td><td class="n">102</td><td class="n">17,330</td><td class="n">24,054</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">As shapes, to eight steps: 7,187 that close by the cube's symmetries, 7,154 told apart by distances alone. One box of 2 × 2 × 3 holds 26,154 loops that close, and no tight turn fits in it. Through one whole turn of tight coil: no closing ring of nine steps or fewer, 26 of ten steps, 74 of eleven, 3,126 of twelve.</p>
+
+  <h3>8. Size</h3>
+  <p>Take each step of a ring <span class="mono">k</span> times running. The result is a ring <span class="mono">k</span> times the size with the same turns, joined by straight steps, and it closes when the first does. More widely, rings with no coil close at every length looked at, with or without straight steps, and one family of them grows without end. <span class="chip exact">exact</span></p>
+  <p>Her ledger weighs curl and coil, so tape with no coil on it is free at any length. The one exception found: a ring made of folds alone is the triangle and nothing else, to 20 steps. <span class="chip exact">exact</span></p>
+  <p>Her leaning: <q>lengths of right hand left hand, separated by bend, fold, twist</q>, the twist moving through the coil until twist and curl balance. With every length of a proton's tape coil, its 136 or 138 whole turns are 410 to 552 steps: the length set by the coil count to within a third. <span class="chip hers">her leaning</span> <span class="chip ours">ours</span></p>
+  <p>In print, length weighs: the pull between a quark and an antiquark is steady at about 0.18 GeV², which is 0.91 GeV for each femtometer. <span class="chip print">print</span></p>
+
+  <h3>9. A magnet: candidates</h3>
+  <p>Her picture for it: <q>the coils of copper with charge creating a super magnet</q>. In print a magnet is charge in motion or a charge with spin, and a twist moving through a turn of coil is the first of these in small. A bar magnet is its electrons' spins lined up by the crystal: an electron's magnet is 658 times a proton's, by the rule below. <span class="chip hers">hers</span> <span class="chip agreed">agreed</span> <span class="chip print">print</span> <span class="chip measured">measured</span></p>
+  <p>Print's rule in this picture's objects: each curl that holds twist is a small magnet, its charge over the weight it carries round, along its spin. With the shares of spin for two alike and one odd (2/3, 2/3 and −1/3), neutron over proton is −2/3 whatever the weight. Measured: −0.685. <span class="chip exact">exact</span> <span class="chip print">print</span></p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>A curl carries round</th><th class="n">Proton</th><th class="n">Neutron</th><th>Against the measured 2.793 and −1.913</th></tr></thead>
+    <tbody>
+      <tr><td class="name">its own curl only</td><td class="n">508</td><td class="n">−227</td><td>stopped: 182 times too large</td></tr>
+      <tr><td class="name">a third of the whole particle</td><td class="n">3.000</td><td class="n">−1.997</td><td>7.4% and 4.4% high</td></tr>
+      <tr><td class="name">its own curl and a third of the coil</td><td class="n">3.005</td><td class="n">−1.997</td><td>7.6% and 4.4% high</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">The unit is the magnet of one spinning charge of a proton's weight. None of these is adopted. Nothing is fitted in the last two rows; print's simple rule fits one weight, 336 MeV, to the proton and is then 2.8% low on the neutron. The doubling in print's rule is borrowed, not explained here. <span class="chip ours">ours</span></p>
+</section>
+
+<section id="rings">
+  <h2>Loops, drawn from their points</h2>
+  <p>Each drawing is made from the lattice's own coordinates, looked at along the direction in which the loop is thinnest. Every turn is named by the script from the steps, not by eye. Lines that cross in a drawing do not cross in space.</p>
+  <div class="rings">
+<figure class="ring"><svg viewBox="0 0 240 200" role="img" aria-label="Three folds: 3 folds">
+<line x1="43.8" y1="166.0" x2="196.2" y2="166.0" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 1: (2, 1, 1), color x</title></line>
+<line x1="196.2" y1="166.0" x2="120.0" y2="34.0" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 2: (−1, −2, 1), color y</title></line>
+<line x1="120.0" y1="34.0" x2="43.8" y2="166.0" stroke="var(--series-3)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 3: (−1, 1, −2), color z</title></line>
+<circle cx="43.8" cy="166.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="196.2" cy="166.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="120.0" cy="34.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<text x="31.7" y="177.0" text-anchor="middle" font-size="12" fill="currentColor">F</text>
+<text x="208.3" y="177.0" text-anchor="middle" font-size="12" fill="currentColor">F</text>
+<text x="120.0" y="24.0" text-anchor="middle" font-size="12" fill="currentColor">F</text>
+</svg><figcaption><strong>Three folds.</strong> The record's ring for an electron. Three steps, flat, and no coil in it. <span class="turns">Turns: 3 folds.</span><span class="steps">(2, 1, 1) (−1, −2, 1) (−1, 1, −2)</span></figcaption></figure>
+<figure class="ring"><svg viewBox="0 0 240 200" role="img" aria-label="The same ring, each step taken twice: 3 folds, 3 straight steps">
+<line x1="43.8" y1="34.0" x2="120.0" y2="34.0" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 1: (2, 1, 1), color x</title></line>
+<line x1="120.0" y1="34.0" x2="196.2" y2="34.0" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 2: (2, 1, 1), color x</title></line>
+<line x1="196.2" y1="34.0" x2="158.1" y2="100.0" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 3: (−1, −2, 1), color y</title></line>
+<line x1="158.1" y1="100.0" x2="120.0" y2="166.0" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 4: (−1, −2, 1), color y</title></line>
+<line x1="120.0" y1="166.0" x2="81.9" y2="100.0" stroke="var(--series-3)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 5: (−1, 1, −2), color z</title></line>
+<line x1="81.9" y1="100.0" x2="43.8" y2="34.0" stroke="var(--series-3)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 6: (−1, 1, −2), color z</title></line>
+<circle cx="43.8" cy="34.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="120.0" cy="34.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="196.2" cy="34.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="158.1" cy="100.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="120.0" cy="166.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="81.9" cy="100.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<text x="31.7" y="31.0" text-anchor="middle" font-size="12" fill="currentColor">F</text>
+<text x="120.0" y="24.0" text-anchor="middle" font-size="12" fill="currentColor">S</text>
+<text x="208.3" y="31.0" text-anchor="middle" font-size="12" fill="currentColor">F</text>
+<text x="170.2" y="111.0" text-anchor="middle" font-size="12" fill="currentColor">S</text>
+<text x="120.0" y="184.0" text-anchor="middle" font-size="12" fill="currentColor">F</text>
+<text x="69.8" y="111.0" text-anchor="middle" font-size="12" fill="currentColor">S</text>
+</svg><figcaption><strong>The same ring, each step taken twice.</strong> Twice the size, the same three folds, three straight steps between them. The ledger gives both the same weight: nothing in the rules picks the size. <span class="turns">Turns: 3 folds, 3 straight steps.</span><span class="steps">(2, 1, 1) (2, 1, 1) (−1, −2, 1) (−1, −2, 1) (−1, 1, −2) (−1, 1, −2)</span></figcaption></figure>
+<figure class="ring"><svg viewBox="0 0 240 200" role="img" aria-label="Four wide bends: 4 wide bends">
+<line x1="186.0" y1="122.0" x2="142.0" y2="34.0" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 1: (2, 1, 1), color x</title></line>
+<line x1="142.0" y1="34.0" x2="54.0" y2="78.0" stroke="var(--series-3)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 2: (−1, −1, 2), color z</title></line>
+<line x1="54.0" y1="78.0" x2="98.0" y2="166.0" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 3: (−2, 1, −1), color x</title></line>
+<line x1="98.0" y1="166.0" x2="186.0" y2="122.0" stroke="var(--series-3)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 4: (1, −1, −2), color z</title></line>
+<circle cx="186.0" cy="122.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="142.0" cy="34.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="54.0" cy="78.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="98.0" cy="166.0" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<text x="199.3" y="130.4" text-anchor="middle" font-size="12" fill="currentColor">W</text>
+<text x="146.4" y="24.7" text-anchor="middle" font-size="12" fill="currentColor">W</text>
+<text x="40.7" y="77.6" text-anchor="middle" font-size="12" fill="currentColor">W</text>
+<text x="93.6" y="183.3" text-anchor="middle" font-size="12" fill="currentColor">W</text>
+</svg><figcaption><strong>Four wide bends.</strong> The record's ring for a neutrino: four steps, the bends alternating in hand. <span class="turns">Turns: 4 wide bends.</span><span class="steps">(2, 1, 1) (−1, −1, 2) (−2, 1, −1) (1, −1, −2)</span></figcaption></figure>
+<figure class="ring"><svg viewBox="0 0 240 200" role="img" aria-label="Two whole turns of tight coil, one hand: 6 right-handed tight turns">
+<line x1="58.7" y1="94.9" x2="83.2" y2="99.5" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round" opacity="0.77"><title>step 2: (1, 2, 1), color y</title></line>
+<line x1="83.2" y1="99.5" x2="107.7" y2="104.2" stroke="var(--series-3)" stroke-width="3.5" stroke-linecap="round" opacity="0.77"><title>step 3: (1, 1, 2), color z</title></line>
+<line x1="132.3" y1="95.8" x2="156.8" y2="100.5" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 5: (1, 2, 1), color y</title></line>
+<line x1="156.8" y1="100.5" x2="181.3" y2="105.1" stroke="var(--series-3)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 6: (1, 1, 2), color z</title></line>
+<line x1="34.0" y1="103.3" x2="58.7" y2="94.9" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="1.00"><title>step 1: (2, 1, 1), color x</title></line>
+<line x1="107.7" y1="104.2" x2="132.3" y2="95.8" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="1.00"><title>step 4: (2, 1, 1), color x</title></line>
+<line x1="181.3" y1="105.1" x2="206.0" y2="96.7" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="1.00"><title>step 7: (2, 1, 1), color x</title></line>
+<circle cx="34.0" cy="103.3" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="58.7" cy="94.9" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="83.2" cy="99.5" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="107.7" cy="104.2" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="132.3" cy="95.8" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="156.8" cy="100.5" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="181.3" cy="105.1" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="206.0" cy="96.7" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<text x="57.7" y="84.9" text-anchor="middle" font-size="12" fill="currentColor">R</text>
+<text x="69.2" y="103.4" text-anchor="middle" font-size="12" fill="currentColor">R</text>
+<text x="108.6" y="122.2" text-anchor="middle" font-size="12" fill="currentColor">R</text>
+<text x="131.4" y="85.8" text-anchor="middle" font-size="12" fill="currentColor">R</text>
+<text x="170.8" y="104.6" text-anchor="middle" font-size="12" fill="currentColor">R</text>
+<text x="182.3" y="123.1" text-anchor="middle" font-size="12" fill="currentColor">R</text>
+</svg><figcaption><strong>Two whole turns of tight coil, one hand.</strong> Not a loop. Tight turns wind along one corner line of the cube, three steps a turn, and never turn back. One whole turn is a coil; holding a quark's twist it is that quark's curl. <span class="turns">Turns: 6 right-handed tight turns.</span><span class="steps">(2, 1, 1) (1, 2, 1) (1, 1, 2) (2, 1, 1) (1, 2, 1) (1, 1, 2) (2, 1, 1)</span></figcaption></figure>
+<figure class="ring"><svg viewBox="0 0 240 200" role="img" aria-label="One whole turn of each hand: 3 right-handed tight turns, 3 left-handed tight turns, 2 half turns, 2 quarter turns">
+<line x1="131.6" y1="124.6" x2="167.7" y2="108.2" stroke="var(--series-3)" stroke-width="3.5" stroke-linecap="round" opacity="0.60"><title>step 5: (−1, −1, −2), color z</title></line>
+<line x1="34.0" y1="86.3" x2="56.1" y2="119.2" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.68"><title>step 2: (−2, −1, 1), color x</title></line>
+<line x1="183.9" y1="80.8" x2="145.6" y2="75.4" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.69"><title>step 8: (2, 1, 1), color x</title></line>
+<line x1="145.6" y1="75.4" x2="108.4" y2="75.4" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round" opacity="0.77"><title>step 9: (1, 2, 1), color y</title></line>
+<line x1="167.7" y1="108.2" x2="206.0" y2="113.7" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.77"><title>step 6: (−2, −1, −1), color x</title></line>
+<line x1="72.3" y1="91.8" x2="34.0" y2="86.3" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 1: (2, 1, 1), color x</title></line>
+<line x1="94.4" y1="124.6" x2="131.6" y2="124.6" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round" opacity="0.78"><title>step 4: (−1, −2, −1), color y</title></line>
+<line x1="56.1" y1="119.2" x2="94.4" y2="124.6" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.86"><title>step 3: (−2, −1, −1), color x</title></line>
+<line x1="206.0" y1="113.7" x2="183.9" y2="80.8" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round" opacity="0.87"><title>step 7: (2, 1, −1), color x</title></line>
+<line x1="108.4" y1="75.4" x2="72.3" y2="91.8" stroke="var(--series-3)" stroke-width="3.5" stroke-linecap="round" opacity="0.95"><title>step 10: (1, 1, 2), color z</title></line>
+<circle cx="72.3" cy="91.8" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="34.0" cy="86.3" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="56.1" cy="119.2" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="94.4" cy="124.6" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="131.6" cy="124.6" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="167.7" cy="108.2" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="206.0" cy="113.7" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="183.9" cy="80.8" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="145.6" cy="75.4" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<circle cx="108.4" cy="75.4" r="4" fill="currentColor" stroke="var(--surface)" stroke-width="2"/>
+<text x="74.3" y="109.6" text-anchor="middle" font-size="12" fill="currentColor">R</text>
+<text x="22.1" y="82.9" text-anchor="middle" font-size="12" fill="currentColor">h</text>
+<text x="48.6" y="135.0" text-anchor="middle" font-size="12" fill="currentColor">q</text>
+<text x="84.3" y="138.3" text-anchor="middle" font-size="12" fill="currentColor">L</text>
+<text x="134.6" y="142.3" text-anchor="middle" font-size="12" fill="currentColor">L</text>
+<text x="165.7" y="98.4" text-anchor="middle" font-size="12" fill="currentColor">L</text>
+<text x="217.9" y="125.1" text-anchor="middle" font-size="12" fill="currentColor">h</text>
+<text x="191.4" y="73.0" text-anchor="middle" font-size="12" fill="currentColor">q</text>
+<text x="155.7" y="69.7" text-anchor="middle" font-size="12" fill="currentColor">R</text>
+<text x="105.4" y="65.7" text-anchor="middle" font-size="12" fill="currentColor">R</text>
+</svg><figcaption><strong>One whole turn of each hand.</strong> Ten steps. The smallest loop that is its own image through its middle point with a whole turn of tight coil on each half: a place for a quark and an antiquark. <span class="turns">Turns: 3 right-handed tight turns, 3 left-handed tight turns, 2 half turns, 2 quarter turns.</span><span class="steps">(2, 1, 1) (−2, −1, 1) (−2, −1, −1) (−1, −2, −1) (−1, −1, −2) (−2, −1, −1) (2, 1, −1) (2, 1, 1) (1, 2, 1) (1, 1, 2)</span></figcaption></figure>
+  </div>
+  <ul class="key" aria-label="Key to the drawings">
+    <li><span class="sw" style="background: var(--series-1)"></span>step of color x</li>
+    <li><span class="sw" style="background: var(--series-2)"></span>color y</li>
+    <li><span class="sw" style="background: var(--series-3)"></span>color z</li>
+    <li><b>R</b><b>L</b> tight turn, right or left hand</li>
+    <li><b>F</b> fold</li>
+    <li><b>W</b> wide bend</li>
+    <li><b>h</b> half turn</li>
+    <li><b>q</b> quarter turn</li>
+    <li><b>S</b> straight step</li>
+  </ul>
+  <p class="note">Fainter lines are farther from the eye. The steps under each drawing are its table: a step's color is the axis of its 2.</p>
+</section>
+
+<section id="chart">
+  <h2>Particle chart</h2>
+  <div class="heroes">
+    <div class="hero"><div class="big">7.4 <small>of 938 MeV</small></div><p>A proton's three curls. The rest is about 134 coils, a number chosen to match its weight.</p></div>
+    <div class="hero"><div class="big">5.6 <small>of 139.57 MeV</small></div><p>A charged pion's two curls. The rest is about 19 coils, chosen the same way.</p></div>
+    <div class="hero"><div class="big">14 <small>of 14</small></div><p>Particles whose measured spin the count by curls allows. Counting by thirds of twist fails for eight of them.</p></div>
+  </div>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Particle</th><th>Twists, in thirds</th><th class="n">Charge</th><th class="n">Curls</th><th class="n">Parts</th><th>Spin allowed</th><th>Spin found</th><th class="n">Weight, MeV</th><th>Coil to match (a fit)</th></tr></thead>
+    <tbody>
+      <tr><td class="name">electron</td><td>−1, −1, −1 on one curl</td><td class="n">−1</td><td class="n">1</td><td class="n">1</td><td>1/2</td><td>1/2</td><td class="n">0.511</td><td>none; it sets the part</td></tr>
+      <tr><td class="name">neutrino</td><td>+2 and −2 on one curl (our reading)</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td>1/2</td><td>1/2</td><td class="n">below 0.00000045</td><td>none</td></tr>
+      <tr><td class="name">muon</td><td>layout open</td><td class="n">−1</td><td class="n"></td><td class="n"></td><td></td><td>1/2</td><td class="n">105.66</td><td>15.17 coils over an electron: not a whole number</td></tr>
+      <tr><td class="name">proton</td><td>+2, +2, −1</td><td class="n">+1</td><td class="n">3</td><td class="n">17</td><td>1/2 or 3/2</td><td>1/2</td><td class="n">938.27</td><td>134.30</td></tr>
+      <tr><td class="name">neutron</td><td>+2, −1, −1</td><td class="n">0</td><td class="n">3</td><td class="n">22</td><td>1/2 or 3/2</td><td>1/2</td><td class="n">939.57</td><td>134.18</td></tr>
+      <tr><td class="name">delta, four charges</td><td>+2, +2, +2 down to −1, −1, −1</td><td class="n">+2 to −1</td><td class="n">3</td><td class="n">12 to 27</td><td>1/2 or 3/2</td><td>3/2</td><td class="n">about 1,232</td><td>42.4 coils over a proton</td></tr>
+      <tr><td class="name">lambda</td><td>up, down, strange</td><td class="n">0</td><td class="n">3</td><td class="n"></td><td>1/2 or 3/2</td><td>1/2</td><td class="n">1,115.68</td><td>a strange quark is open</td></tr>
+      <tr><td class="name">omega minus</td><td>three strange</td><td class="n">−1</td><td class="n">3</td><td class="n"></td><td>1/2 or 3/2</td><td>3/2</td><td class="n">1,672.45</td><td>a strange quark is open</td></tr>
+      <tr><td class="name">charged pion</td><td>2 and 1 of one sign: a quark and an antiquark</td><td class="n">±1</td><td class="n">2</td><td class="n">13</td><td>0 or 1</td><td>0</td><td class="n">139.57</td><td>19.32</td></tr>
+      <tr><td class="name">neutral pion</td><td>a quark and its own antiquark: opposite twists</td><td class="n">0</td><td class="n">2</td><td class="n"></td><td>0 or 1</td><td>0</td><td class="n">134.98</td><td>turns into two photons</td></tr>
+      <tr><td class="name">charged kaon</td><td>an up and a strange, one of them anti</td><td class="n">±1</td><td class="n">2</td><td class="n"></td><td>0 or 1</td><td>0</td><td class="n">493.68</td><td>a strange quark is open</td></tr>
+      <tr><td class="name">rho</td><td>the pion's pair</td><td class="n">±1, 0</td><td class="n">2</td><td class="n">13</td><td>0 or 1</td><td>1</td><td class="n">775.26</td><td>about 111</td></tr>
+      <tr><td class="name">photon</td><td>half a curl with a full spin (her line)</td><td class="n">0</td><td class="n"></td><td class="n"></td><td>no count of curls</td><td>1</td><td class="n">0</td><td></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Parts are what the curls weigh by the ladder. Spin allowed is what the rule lets through; spin found and the weights are measured (Particle Data Group, rounded here). Twists and charges are hers. The coil column is a fit and predicts nothing. The rule says which spins are allowed, not which is found: three alike are found only at 3/2 by the rule borrowed from print. A particle with no spin can carry charge, as the charged pion does: its two curls each hold a half spin and the two cancel.</p>
+
+  <h3>A target: the same pair with spin 1 and with spin 0</h3>
+  <p>Her idea for the rho: <q>I think that the twist on it and anti twist are held on the opposite side of the particle. They each take half of a spin and there would have to be a lot more coils to support that</q>. Any rule for it has to meet these. <span class="chip measured">measured</span></p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Pair</th><th class="n">Heavier, MeV</th><th class="n">Lighter, MeV</th><th class="n">Difference, MeV</th><th class="n">In coils</th><th class="n">Difference of the squares, GeV²</th></tr></thead>
+    <tbody>
+      <tr><td class="name">rho and pion</td><td class="n">775.26</td><td class="n">139.57</td><td class="n">635.69</td><td class="n">91.7</td><td class="n">0.582</td></tr>
+      <tr><td class="name">K* and K</td><td class="n">891.88</td><td class="n">493.68</td><td class="n">398.20</td><td class="n">57.4</td><td class="n">0.552</td></tr>
+      <tr><td class="name">D* and D</td><td class="n">2,006.86</td><td class="n">1,864.84</td><td class="n">142.02</td><td class="n">20.5</td><td class="n">0.550</td></tr>
+      <tr><td class="name">B* and B</td><td class="n">5,324.75</td><td class="n">5,279.41</td><td class="n">45.34</td><td class="n">6.5</td><td class="n">0.481</td></tr>
+      <tr><td class="name">delta and proton</td><td class="n">1,232.0</td><td class="n">938.27</td><td class="n">293.73</td><td class="n">42.4</td><td class="n">0.637</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">The differences are not whole coils. The near-constant step in the squares is a published regularity (named by an outside reviewer; the paper's body is still to be read). By her mirror rule a neutral pion's two twists sit on opposite sides as well, so in a still picture that cannot be what tells a rho from a pion.</p>
+</section>
+
+<section id="print">
+  <h2>Nearest in print</h2>
+  <p>Published models that stand close to parts of this picture. Their rules and structures are theirs, not hers, and each is labeled so. None is a confirmation: each is a target to compare against. <span class="chip print">print</span></p>
+  <ul class="plain">
+    <li><strong>Braided ribbons</strong> (Bilson-Thompson, 2005). A particle is three ribbons braided. A full twist of a ribbon is a third of a charge. Three twisted ribbons are an electron or a positron; two twisted and one not, an up quark; the three places the odd ribbon can sit are the three colors; quarks must group into sets with no color and a whole charge. <span class="chip print">print</span><br>Her view: <q>i think this gives same results as my approach to visualizing and calculating twist and quark and color</q>. On the lattice the same count appears: 1, 3, 3 and 1 layouts for none, one, two and three thirds on a curl. <span class="chip hers">her leaning</span> <span class="chip exact">exact</span></li>
+    <li><strong>Color.</strong> A particle of three quarks holds one of each color, and the three together have none: they cancel. A quark with an antiquark cancels the same way. An electron has no color at all. <span class="chip print">print</span><br>On the lattice, every loop of three steps holds one step of each color and is three folds. An electron's three like thirds sit one on each color, so turning the colors round changes nothing: all colors at once. At full length a loop of three steps spans two cubes each way, one step along each axis; at half length it is one cube wide each way. <span class="chip exact">exact</span></li>
+    <li><strong>The rishon model</strong> (Harari; Shupe; 1979). Two building blocks, one with a third of a charge and one with none. A hydrogen atom holds equal numbers of building blocks and of their antis, so antimatter is bound inside ordinary matter. Read in a summary only. <span class="chip print">print</span></li>
+    <li><strong>Quark nuggets</strong> (Lawson and Zhitnitsky, 2013). Matter and antimatter are made equal, three shares of each. One share of matter stays as ordinary matter. Two shares of matter and all three of antimatter are squeezed into nuggets. A nugget is a lump of quarks, or of antiquarks, as dense as the middle of an atom. The nuggets of both kinds are the dark matter: 2 + 3 against 1. <span class="chip print">print</span></li>
+    <li><strong>The quark model's magnets</strong> (the Particle Data Group's review). The rule and the shares of spin used in the magnet candidates. <span class="chip print">print</span></li>
+    <li><strong>The sum over paths and the inner beat.</strong> Arrows that add, and an arrow's pace set by weight. A beat at weight over Planck's constant inside every particle is de Broglie's, 1924; carried along, it is the matter wave. <span class="chip print">print</span></li>
+    <li><strong>Light into matter.</strong> Light makes matter only as a particle together with its antiparticle, and light shut in a box has weight. <span class="chip print">print</span></li>
+  </ul>
+</section>
+
+<section id="open">
+  <h2>What is open</h2>
+  <p><strong>Asked, not yet answered:</strong> when a quark's curl spins, does the coil near it go round with it? Is each of an electron's three thirds a fold, which carries no sign, or a tight turn of coil of the other hand, which the lattice counts three to a whole turn where the ladder has four? Does a box open on two photons or on four? For the count by twist: what does one face diagonal holding its half twist weigh, and what does one box hold? With matter no longer made alone, what picks protons over their mirror images?</p>
+  <p>Hers to decide, in the order they unblock work. The numbers are the record's. <span class="chip open">open</span></p>
+  <ol class="openlist">
+    <li value="1">How a twist cancels thirds of its curl: whichever way it turns, or only against the coil it sits on. Two pointers, opposite ways. Her leaning that the hands cancel their opposites suits the second, and a neutrino's curl would then be in two halves of opposite hand. An electron's curl of three folds has no hand to turn against, which suits the first.</li>
+    <li value="2">What an electron's curl is on the tape.</li>
+    <li value="3">Her prediction for pinching: does a ring with more coil pinch more often, less often, or the same. A census of larger rings is held back, unread, until she gives it.</li>
+    <li value="4">Her muon's thirds: which of the five layouts that survive.</li>
+    <li value="5">Where on its coil a twist sits, and which ring is three up quarks.</li>
+    <li value="6">What makes a strange quark differ from a down.</li>
+    <li value="7">Whether "the sign is the color of the diagonal" stays as the flat sheet's rule alone.</li>
+    <li value="11">What shifts when a particle vibrates from box to box: the whole loop, or each quark.</li>
+    <li value="12">Whether tape may lie doubled on itself, as the loop of two steps does.</li>
+    <li value="13">Whether two steps of one loop may cross. They can on the lattice; her "one coil per box" leans to no.</li>
+    <li value="14">What makes two loops the same particle, and what the turns that are not coil weigh.</li>
+    <li value="15">Whether a loop that holds a quark and an antiquark counts as no loops in her kept count.</li>
+    <li value="16">What a tight turn on its own is and weighs.</li>
+    <li value="17">What picks a loop's size, and how much coil a particle holds.</li>
+    <li value="18">What tells a muon's neutrino from an electron's.</li>
+  </ol>
+  <h3>What the mirror rule must face</h3>
+  <ul class="plain">
+    <li>Print has a plain mirror that keeps a charge, and this picture now has none. What print calls the mirror image of an electron has to be the same loop with its spin turned. <span class="chip ours">ours</span></li>
+    <li>A particle and its mirror-image antiparticle are measured to behave nearly alike and not exactly. The lattice's rules are the same in a mirror, so that difference needs something that is not. <span class="chip exact">exact</span> <span class="chip print">print</span></li>
+  </ul>
+</section>
+
+<section id="checked">
+  <h2>How it was checked</h2>
+  <ul class="plain">
+    <li>Every count here comes from a script whose checks were written before it ran. The record calls these looks: they can kill an idea and cannot crown one.</li>
+    <li>The ring counts were made three independent ways. An outside reviewer, working blind, rebuilt them with its own program and confirmed the closing rule twice.</li>
+    <li>No fresh reader of ours has yet audited the looks of 30 December to 2 January. That is owed.</li>
+    <li>The diagrams on this page are generated from the same lattice code as the counts.</li>
+  </ul>
+  <h3>Sources</h3>
+  <ul class="plain">
+    <li>Measured weights, widths and lifetimes: <a href="https://pdg.lbl.gov/">Particle Data Group</a>, 2026 edition.</li>
+    <li>The steady pull between quarks: the figure as given on <a href="https://en.wikipedia.org/wiki/Cornell_potential">Wikipedia's page on the Cornell potential</a>, which takes it from Deur, Brodsky and de Téramond (2016). The paper itself has not been opened.</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+  <p>Drafted with Claude (Anthropic) in conversation with the author. The hypothesis is hers; the wording, the scripts and the checks are drafted with the assistant. Built from the working record at its state of 2 January 2027.</p>
+</div>
+</footer>
+</body>
+</html>

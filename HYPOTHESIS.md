@@ -120,7 +120,7 @@ in a billion of the squares in the daughter, the stores' barrier energy counted 
 to one by rule; the surplus is the stores' inside layer turned to curl, a count of stores against pairs, and
 there are other factors at play. *(Replaced 27 December 2026, hers: the one in a billion is the gap between the two stops, not a count on the sheet. See "Her answers of 27 December 2026" below.)* Every daughter calls her own surplus matter. *(26 December 2026, hers: every
 daughter is matter outright, made without antimatter where space opens from hot nothing; the one-to-one rule is
-set aside there and nowhere else. Below.)*
+set aside there and nowhere else. Below.)* *(Replaced 2 January 2027, hers: where space opens, antimatter is made too and bound into the loops; the one-to-one rule holds there as well. See "Her words of 2 January 2027".)*
 
 While the light has nowhere to go it is pressed back into matter, and matter is curved space: tiny loops that
 are only a relationship, no points, metastable, which build quarks and then protons; once there is room, the
@@ -836,7 +836,9 @@ measured. Where these and an earlier line of this file disagree, these are later
   to give are 207 for the muon, about 20 for the strange quark and about 590 for charm (the working page; to
   verify).
 - Dark light corkscrews round four faces, and speed means forward progress (page). The ratio of dark matter to
-  ordinary matter is parked; nothing is to be run toward it.
+  ordinary matter is parked; nothing is to be run toward it. *(2 January 2027, hers: she asked for ways of
+  counting to be drawn without their counts, picked two, and had them counted; "Her words of 2 January 2027".
+  Nothing else is run toward it.)*
 
 **Space, time and gravity**
 
@@ -1644,7 +1646,9 @@ antiparticle fits if charge goes by the twist's own direction.", and answered: "
   neutral kaons (Particle Data Group, review of CP violation, 2020 edition, in a search excerpt; the
   current edition not checked). The lattice's rules are the same in a mirror (exact), so that small
   difference needs something that is not; the one such thing in her picture is matter made alone in a
-  newborn daughter (hers, 26 December, open against measurement). It does not stop the line. (3) *On
+  newborn daughter (hers, 26 December, open against measurement). It does not stop the line. *(2 January
+  2027: that line of hers is replaced, "Her words of 2 January 2027" below, so nothing in her picture is
+  now named as unlike its mirror image.)* (3) *On
   the tape the sign is not the color of the points* (exact: a mirror through a plane of points keeps
   every color and reverses every twist). "The sign is the color of the diagonal" and "matter and
   antimatter are the two colors of twist" (Part 2, `GLOSSARY.md`, `CLAUDE.md`) are the flat sheet's
@@ -1902,7 +1906,8 @@ same day** (hers)
   coil: "that is two curls one for each I use the word coil to mean a curl without a twist".
 - *What a curl is on the tape* (hers by that answer, for a quark; the wording is our reading, hers
   to correct): one whole turn of tight coil of one hand, three tight turns of one hand in a row, is
-  a quark's curl, and a coil is a curl that holds no twist. It replaces the count of a coil as six tight steps of a
+  a quark's curl, and a coil is a curl that holds no twist. *(Confirmed by her, 2 January 2027, to
+  that wording: "confirmed"; "Her words of 2 January 2027", below.)* It replaces the count of a coil as six tight steps of a
   ring's total, three of each hand, to which she had said "i think so" on 28 December: what was
   counted as one coil is two (`WITHDRAWN.md`, section 4; `GLOSSARY.md`, "coil"). The held-out
   census keeps its name and its rings ("7 to 14 coils" as counted then, 42 to 84 tight steps).
@@ -2024,6 +2029,242 @@ daughters.
   electron's and a positron's charges add to less than 4 × 10⁻⁸ of a charge, so the mirror image
   is the antiparticle only if a mirror reverses whatever the sign goes by. *(Answered by her later the
   same day: the twist's own direction, which a mirror reverses; above.)*
+
+### Her words of 2 January 2027: a quark's curl is one whole turn of tight coil of one hand; the tape as lengths of coil of the two hands (hers where her words are quoted; given in chat on the laptop to a fresh session; verbatim in the notebook; **the steps and the definitions of Part 2 are not rewritten**)
+
+- **A quark's curl is one whole turn of tight coil of one hand** (hers, a decision: "confirmed", to our
+  sentence "a quark's curl is one whole turn of tight coil of one hand"). Until this day the wording
+  was our reading of her "that is two curls one for each" of 31 December. Said of a quark: what an
+  electron's curl is on the tape, and whether one sentence covers both, stays open (`STATE.md`, "Owed by
+  the owner for a particle prediction", item 2).
+- **The tape is lengths of coil of the two hands** (her leaning: "I think"; her answer to our question
+  of the same day, whether every length of a proton's tape is coil apart from the bends and folds that
+  join the stretches). "I think that the coil reorganizes / the twist moves through the coil so that
+  the twist/curl dynamic balances the particle. lengths of right hand left hand, separated by bend,
+  fold, twist." (spelling fixed). *Read (ours, hers to correct):* a particle's tape is lengths of
+  right-handed and of left-handed coil; what stands between one length and the next is a bend, a fold
+  or a twist; the coil rearranges and the twist moves along it until twist and curl balance. *Not said
+  by it:* what the balance is in numbers, and whether it picks how much coil a particle holds.
+- *What the lattice says* (exact; `sandbox/gaps_and_separators_look.py`, a look, ours, unaudited). A
+  twist may sit anywhere on a loop that closes (the closing proof). On the 100 smallest rings that hold
+  one whole turn of tight coil, a fold or a wide bend is among what stands between two stretches in 80
+  (our guess of fewer than a quarter failed); the two hands meet with nothing between in 12, the one
+  place a twist alone could stand between them; a half turn is there in 86 and a quarter turn in 50,
+  which her list does not name. *What it must face* is in the notebook entry of this day: it does not
+  yet pick a size, and with every length coil the brief's K9 applies.
+- **Versions are the superposition** (hers, a definition; given the same day to the older session,
+  beside the sentence "Loops with the same twists and the same coil: versions of one particle"): "by
+  versions I mean the superposition effect, the all the versions of the structure that are not
+  observed to be different from the macro perspective. versions are applitudes, arrows with
+  direction." (as typed; amplitudes). It is the story's word of 24 December (`GLOSSARY.md`,
+  "versions"), now said of one particle's loops, and it settles a caveat of ours of 31 December:
+  versions are one state spread over arrangements, not separate states. *Not said:* what turns an
+  arrow. *(Her assumption of the same day, one beat for each turn, is the bullet "Mass vibrates"
+  below.)*
+- **The two hands cancel like matter and antimatter** (her leaning: "i think it kinda is", written
+  beside our sentence "It is not the color, and it is not matter against antimatter"): "coil
+  handedness and twist handedness cancel their opposites like matter and antimatter." That the hand
+  is not matter against antimatter was a step of ours; it is not to be written as settled. *Exact,
+  unchanged:* the hand is not the color, and every loop that closes holds the two hands in equal
+  number, so the hand cannot mark a whole particle as matter or as antimatter; her words do not say
+  it does. *What it must face:* by the ladder's fit of its weight (a fit, not a measurement) a proton
+  holds 68 or 69 whole turns' worth of each hand, and (measured) it
+  is not seen to break down in more than 9 × 10²⁹ years, so its two hands must be kept apart; her
+  leaning above (a bend, a fold or a twist between one length and the next) is the candidate.
+  *Bears on* `STATE.md`, "Owed by the owner for a particle prediction", item 1: "cancel their
+  opposites" points to a twist cancelling thirds only against the coil it sits on, which the record
+  has as surviving only if a neutrino's curl is in two halves of opposite hand (exact).
+- **How the first boxes opened** (hers, an idea of the same message, one sentence of it unfinished;
+  verbatim in the notebook; spelling fixed here): "when the first boxes opened from points into 3d
+  1x1x2 boxes, there was nowhere for the matter and antimatter to cancel, nowhere for the light to
+  go. so the antimatter handed curl and twist, which at this stage is interchangeable with 4/3 twist
+  of (the same? opposite?) handedness." Some loops of that time last, some break down at once or find
+  a partner. The store's energy comes out as "a set of photons that simultaneously appear. a photon
+  is half curl full spin, and it needs to move, so in the absence of space, it creates the set of
+  twists and curls that represent the travel the photons want to do (1/2 curl on the box diagonal),
+  in loop form, and by extracting those curls from the box, the curls were actually what keeps the
+  box shut, so the box opens to 3d space." *Read (ours, hers to correct):* the antimatter-handed
+  curl and twist could not cancel and stayed, bound into loops. *Bears on* the question she reopened,
+  always matter or not ("Her decisions of 29 December 2026"): her line of 26 December has matter
+  made without antimatter where space opens, and these words have antimatter-handed curl and twist
+  there, unable to cancel. Neither is written as standing. *(Her answer came the same day, below:
+  yes, antimatter is made there and bound into the loops.)*
+- *Said again in the same message, with what is new in it* (verbatim in the notebook). Dark matter
+  as one-sided twist and curl on the diagonals of the cubes' faces, carrying no charge, and dark
+  light as a half curl on a face diagonal, released when dark matter particles collide (as 22 and 23
+  December); new, a figure of hers for dark to ordinary, "about 5:1" (measured 5.36; parked when this was written; later the same day she picked two
+  ways of counting and had them counted, the bullet "The ratio of dark to ordinary" below). Gravity as the swing of the box diagonals (as 24 and 29 December); new,
+  "only same color diagonals matter", the links from black to white "not relevant except for
+  tracking measurement", and "the swing effectively widens them".
+- **Why three thirds sit on one curl in an electron** (her leaning: "I think"; the same day, to the
+  older session, beside the page's rule "A curl for each quark, and not in an electron"): "I think
+  it has to do with versions and an electron average ofver three versions (or sets of versions) of
+  different quark colors, and it is over versions that the twist closes" (as typed). *What the
+  lattice says* (exact; `sandbox/three_on_one_curl_look.py`, a look, ours; read by a fresh reader,
+  `docs/handoffs/AUDIT_2027-01-02.md`): a curl is
+  three steps, one of each color, whether it is the triangle of three folds or one whole turn of
+  tight coil (for the coil a way of counting: its three tight turns join four steps, the fourth
+  repeating the first), and a third of a turn about its pole carries each step to the next. With
+  none or one third to a step, three like thirds add to a whole turn by themselves and are left as
+  they were by that turn; one third or two do neither, and come in three layouts, one for each
+  color left odd. *Not tested:* her mechanism. The look holds no versions. What it finds, three
+  like thirds closing on one curl in one layout, stands in place of "over versions" and does not
+  support it. The end of her sentence, "thinks that need to catch a twist to do, spin and charge"
+  (as typed), is not taken up. *Ours, not hers:*
+  reading those three layouts as a quark's three colors (print has the same count in a model of
+  braided ribbons, arXiv:hep-ph/0503213, in the reading notes of 31 December). *Her question in the
+  same message,* "a non spinning particle can't have charge can it?": it can, a charged pion has no
+  spin and a whole charge (measured); what her rules keep is that every twist sits on a curl that
+  has a half spin. *Beside* `STATE.md`, item 1 (exact): a fold has no hand, so an electron's curl of
+  three folds gives its thirds no coil hand to turn with or against.
+- **Where space opens, antimatter is made too, and bound into the loops** (hers, a decision: "yes";
+  the same day, to the older session, in answer to our question "Where space opens, is antimatter
+  made and bound into the loops, or is matter made alone?"). With it, beside our line that the hand
+  cannot mark a whole particle as matter or antimatter: "no a whole particle always has matter and
+  antimatter components, the curl and uncurl that are made in equal proprtions as space expands" (as
+  typed). **It replaces her line of 26 December 2026** ("every daughter is matter outright, made
+  without antimatter where space opens from hot nothing; the one-to-one rule is set aside there and
+  nowhere else"; `WITHDRAWN.md`, section 3): the one-to-one rule holds where space opens too.
+  Whether successive daughters alternate is not touched by it and stays hers. *In print and in
+  measurement:* light makes matter only as a particle with its antiparticle (general knowledge, to
+  verify). *What it must face (a measurement):* the sky holds protons and electrons and almost none
+  of their mirror images, about one proton for each billion and a half photons (general knowledge,
+  to verify). Matter made alone was the record's one reason for that; with it replaced, nothing here
+  yet says why the loops that lasted are these and not their mirror images. Hers. *Nearest in
+  print:* the rishon model, where a hydrogen atom holds as many building blocks as anti building
+  blocks (read in a summary only).
+- **An electron's curl and its twist** (hers, the same message): "even an electron, the twist cancels
+  part of the coil, so we know the coil is positive handed, which corresponds to the negative charge.
+  -1/3,-1/3,-1/3 + 4/3 curl = 1/3 positive curl, spin 1/2, spread on a wider area because no
+  turnbacks, high charge per mass so a natural vessal for crystal magnetism." (as typed). *Exact*
+  (`sandbox/box_holds_four_look.py`, a look, ours, unaudited): the arithmetic is her ladder's one
+  part, and an electron with its mirror image adds to no curl and no twist; the record's electron,
+  the triangle of three folds, has no turn back and no tight turn, and no hand at any of its three
+  ways on, so "positive handed" has no home on the triangle. Every loop that closes as tape holds
+  tight turns of the two hands in equal number whatever thirds of twist it carries (exact, 30
+  December), so an electron whose curl is a whole turn of one hand holds three tight turns of the
+  other hand as well, not always in a row. On her ladder a bare whole turn weighs sixteen parts
+  (6.93 MeV, 13.6 times an electron's weight) and nothing if it holds four thirds of twist; four
+  thirds close only as two each way, as in her neutrino, since four of one sign do not add to a
+  whole number of turns (*corrected on the audit of this day:* this read "a whole turn of the other
+  hand" and "sixteen electrons"). *Ours, by her
+  inference and not her words:* a twist and the curl it cancels against have opposite signs, so an
+  up's curl is of one sign and a down's and an electron's of the other; a hydrogen atom with no
+  neutron then holds two curls of each sign and twists that add to nothing. It is the one atom
+  that balances so: a neutron adds one curl of one sign and two of the other, so heavy hydrogen
+  holds three and four, and helium six and eight. *Measured:* the half spin, and the
+  electron's magnet at 658 times a proton's. *What her "spread on a wider area" must face (a
+  measurement):* an electron shows no size in collisions, down to far below a proton's (general
+  knowledge, to verify). *Bears on* `STATE.md`, "Owed by the owner for a
+  particle prediction", items 1 and 2. What an electron's curl is on the tape stays hers; asked.
+- **One curl to a box; the other hand becomes twist** (hers, "perhaps"; the same message): "one curl
+  perhaps takes the space of one box. so all the other handed curl needs to become twist, so a
+  single box can hold 4 diagonals instead of 2. which is importnt bacause the energetic way is the
+  only way space is expanding, so space can only hold" (as typed; the sentence is unfinished). As
+  her "maybe" of 30 December, "One coil to a box". *Exact* (the same look): a box of two cubes has
+  four long diagonals, two joining points of one color and two of the other. *Ours, a reading of her
+  ladder:* the thirds a curl holds are how much of the other hand stayed as twist, none for a bare
+  coil and all four for a neutrino.
+- **A box is the least growth** (hers, the same message, given as her reason for the count below):
+  "a box is the minimum growth area: 2 points are always added at a time, a black and a white, which
+  forms its part of a new box." *Exact:* a box has twelve points, six of each color, in six linked
+  pairs of one black and one white.
+- **The ratio of dark to ordinary: her picks, and the two counts** (hers; the look is ours, read by a
+  fresh reader the same day). Of the four ways drawn for her without counts she picked two, "B. The same, with the
+  wall between the two cubes left out." and "D. From one point.", with "each counts as one". (The words quoted are the page's, pasted
+  back as her picks; her own words are her reason, in the bullet above. The pick was not made
+  blind: the 12 and the 24 of D were in the record from 23 December, and she was told so.) *The
+  counts* (exact; `sandbox/dark_ordinary_count_look.py`, two runs kept, the first with one check of
+  ours failing for a reason said in the file): B, one box standing alone, 20 face diagonals against
+  4 long diagonals, five to one; D, from one point, 12 against 24, one to two, which is also the
+  ratio over all of space. They are ten times apart because they count different things: B one box standing alone with
+  its own outside faces, D everything that leaves one point, where the boxes through it overlap
+  and every face is shared. (The fuller arithmetic would give away the counts of the ways she did
+  not pick, and is held back with them.) *Against the measurement* (5.36, known to about
+  0.07; the error from memory, to verify): B is 7% under, five times the error; D is under by 10.7
+  times. A close number is not a result (rule 13): her own figure was "about 5:1", the ways not
+  picked (A and C) are not counted, and neither count holds any weight or energy. *Her second
+  weighing,* by the twist each diagonal holds, with her rule for a face: "1/2 twist is full face
+  diagonal curl, because we need a face to hold as much energy as the regular and anti curl, if it
+  were to folloe the same structure requirements as the vodies" (as typed). Not counted: it reads
+  more than one way in parts, and she is asked which.
+- **Mass vibrates: one beat for each turn of the arrow** (hers, an assumption to run with: "yes lets
+  run some with this assumption", to our line "her own line 'mass, vibrates' is a candidate: one
+  beat for each turn of the hand"). The pace is print's, weight over Planck's constant. *Looked at*
+  (`sandbox/beat_per_turn_look.py`, 4 of 4 held; arithmetic with print's rules, no ring read): an
+  electron beats 1.236 x 10^20 times a second and a proton 2.269 x 10^23; light goes 2.426
+  trillionths of a meter in one beat of an electron and 1,836 times less in a proton's; carried
+  along, the beat is a wave of length Planck's constant over weight times speed, 1.669 angstrom at
+  54 eV; and counting beats along every path between two events, a raised clock fast and a moving
+  clock slow, the path of most beats is free fall at g, the same for every weight. With the look of
+  30 December (`sandbox/wave_gravity_look.py`): for a neutron's wave the formula gives a shift by
+  gravity of 9.5 beats of 8.7 x 10^18; the first measurement, of 1975, was 8.6, give or take 0.3,
+  and later ones 0.93 to 0.99 of their formulas (*corrected on the audit of this day:* this line
+  gave the 9.5 as measured). That look notes that reading the shift as the inner beat is argued
+  against in print (Wolf and others 2011). *None of the four checks can fail on her assumption:*
+  they are print's arithmetic, and no weight enters the path of most beats, so nothing here tests
+  it yet. *Nearest in print:* de Broglie's inner clock, 1924 (general knowledge, to
+  verify). What the beat is in a loop, a swing of which diagonals, is still hers.
+- **The steps are compacted** (hers, to our exact line that no loop of three steps fits in one cube):
+  "the steps are compacted by the energy that cannot escape ther box." (as typed). Our line is about
+  the lattice's steps at full length, a structure of the toy and not a measurement, so it does not
+  stop hers. *Exact:* at half length the electron's triangle is one cube edge wide each way; its corners then
+  fall between the lattice's points, so as placed it is not inside one cube (*corrected on the
+  audit of this day:* this read "spans exactly one cube").
+- **The first boxes, as rules** (hers, asked of us: "add/adjust rules. see if this sharpens or
+  clarifies anything", beside her line above on the light's travel becoming loops). In Part 2
+  already: the photon as half a curl with a full spin; "two photons closing an open diagonal make a
+  matter and an antimatter loop". *The rules, in her words where quoted, ours to number:* (1) a
+  photon is half a curl with a full spin, and "it needs to move"; (2) "in the absence of space, it
+  creates the set of twists and curls that represent the travel the photons want to do (1/2 curl on
+  the box diagonal), in loop form"; (3) "the curls were actually what keeps the box shut", so drawing
+  them out as loops opens the box. *What it sharpens.* Exact (the same look): a half curl on each of
+  a box's four long diagonals is one whole curl's worth on the diagonals of each color. *Ours, and
+  open:* reading the two colors as curl and anti-curl is the flat sheet's rule carried to the box;
+  on the tape the sign is not the color of the points (exact, 31 December), and whether the color
+  rule stays is item 7 of `STATE.md`'s list for a particle prediction. If it stays, a box that
+  opens this way makes matter and antimatter one to one, and her "yes" above, her "a single box
+  can hold 4 diagonals" and this line fit as one rule (our reading). It does not pick four
+  diagonals over two: one of each color gives one to one as well. (*Corrected on the audit of this
+  day:* this had the whole of it as exact.) *What it must face (a measurement):* light is
+  given off with no curl spent (a shaken electron stays an electron; general knowledge), so a
+  photon's half curl cannot be a debit from a particle's ledger each time. *Asked of her:* whether a
+  box opens on two photons (Part 2's line) or on four (a half curl on every diagonal).
+- **The other hand would be four thirds; the coil and the folds turned on the twists** (hers, the
+  same day, later: a correction to our option and an expectation, "i would expect"; not a
+  decision). To our question whether an electron's curl is the triangle of three folds or one whole
+  turn of tight coil with the other hand's turn all twist: "this is interesting. it has 3 -1/3
+  whole turn of tight coil with the other hand and the other hand would be -4/3 not -3/3. i would
+  expect the coil/folds to be turned on the twists vs it having 3 folds and 3 separate twists" (as
+  typed). *Exact* (`sandbox/folds_on_the_twists_look.py`, a look, ours): on her ladder four thirds
+  weigh nothing, the neutrino's rung, so our option described a neutrino and her "-4/3 not -3/3"
+  is her ladder. The lattice's only thirds of a turn are the eight about its four poles, and each
+  is a way on: a tight turn of coil, a fold or a wide bend; a fold is a third of a turn and
+  nothing else, and the triangle's three folds make one whole turn; a third of a turn of the tape
+  about its own length is not one of the lattice's turns. So her expectation is what the lattice
+  itself offers. And like thirds on one loop add to a whole number of turns for none and for
+  three, not for four: four of one sign do not close, and her neutrino's four are two each way,
+  so three is the most like thirds a curl can take. *What it must face.* If the three thirds are the folds they carry no sign (the
+  triangle turned over runs the other way, exact), and an electron's charge has one (a
+  measurement). If they are tight turns of the other hand they carry a sign, but three tight turns
+  are a whole turn and the closing rule asks three of each hand, so on the lattice the other hand
+  is three thirds and her ladder's fourth third has no home yet (a structure of the lattice, not
+  a measurement). *Ours, a match of counts and not a reason:* the lattice has a four beside a
+  three in its four poles (three taken by a curl's steps, the fourth the one it goes round) and in
+  the four steps that three tight turns join. *Nearest in print:* a closed ribbon trades twist for
+  the coiling of its path (the reading note of 31 December). *Bears on* `STATE.md`, "Owed by the
+  owner for a particle prediction", items 1, 2 and 5. Asked of her: whether each third is a fold
+  or a tight turn of the other hand.
+- **Dark light and collisions** (her question, the same day, beside the page's line "Dark light is
+  half a curl on a face diagonal, released when dark matter particles collide": "i thought u said
+  this wasnt observed to happen, these collisions?", as typed). She remembers rightly. *Measured:*
+  dark matter has not been seen to collide with itself; where two clusters of galaxies went
+  through each other the gas collided and the dark matter went on (the Bullet Cluster; ceilings
+  of 1.25 and 0.47 square centimeters for each gram, arXiv:0704.0261 and arXiv:1503.07675, their
+  summaries), and no more than 3.8 in 100 of it has turned into anything that flies off since
+  the early light (arXiv:1606.02073, its summary). These are ceilings, not a never. So her line
+  of 22 December is not stopped: a dark and an antidark loop that meet may release dark light,
+  rarely. Her dark light does not spill into ordinary light, so only the two ceilings test it.
 
 ### Her refinements of 4 November 2026 (hers; Update 157 and its addendum; folded into steps 1, 2, 3 and 8 on 6 November; kept here with their dates)
 

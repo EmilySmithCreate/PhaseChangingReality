@@ -55,9 +55,12 @@ written "nothing here comes in opposites" more than once. The list, so that it i
   opposite kinds".
 - **Twist handedness**: twist is signed; the sign is the colour of the diagonal (black +, white −); a diagonal
   runs black to black, an anti-diagonal white to white.
-- **Matter and antimatter**: the two colours of twist; made as equal pairs by rule (one to one), except where
-  space opens from hot nothing in a newborn daughter, where matter is made alone (hers, 26 December 2026; open
-  against measurement); a black and a white twist that meet cancel into two photons.
+- **Matter and antimatter**: the two colours of twist; made as equal pairs by rule (one to one), and where
+  space opens too: antimatter is made there as well and bound into the loops (hers, 2 January 2027, "yes"; it
+  replaces her line of 26 December 2026 that matter is made alone there, `WITHDRAWN.md`, section 3). In her
+  words of the same day, "a whole particle always has matter and antimatter components". What then picks
+  protons over their mirror images is open and hers: never write matter made alone as standing, and never
+  write a reason for a sky of matter as hers. A black and a white twist that meet cancel into two photons.
 - **The hand of a coil** (added 30 December 2026 on her word, "Yes add hand of coil."): a stretch of coil winds
   right-handed or left-handed (our reading, hers to correct, of her words of 30 December 2026: "I accept
   multiple kinds/ curl handedness"). A loop
@@ -65,9 +68,13 @@ written "nothing here comes in opposites" more than once. The list, so that it i
   `sandbox/tape_closing_proof_look.py`, a look). A mirror through a plane of points reverses every hand and
   keeps the color of the points; a mirror through a plane halfway between two such planes reverses every
   hand and swaps the two colors (exact; reworded 31 December 2026 on her word). So the hand is not the
-  color. Since a twist's sign goes by that color, the two hands are
-  not curl against anti-curl and not matter against antimatter: that step is ours, never to be written as
-  hers. Whether the two hands differ in anything is open and hers. Never write "all matter coil is of one
+  color. **Her leaning of 2 January 2027** ("i think it kinda is", beside our sentence that the hand is not
+  matter against antimatter): "coil handedness and twist handedness cancel their opposites like matter and
+  antimatter". So do not write that the two hands are *not* matter against antimatter: that step was ours
+  (from a twist's sign going by the color) and is not settled; and do not write her leaning as a decision.
+  Exact and unchanged: every loop that closes holds tight turns of the two hands in equal number, so the hand
+  cannot mark a whole particle as matter or as antimatter, and her words do not say it does. Whether the two
+  hands differ in anything else is open and hers. Never write "all matter coil is of one
   hand" (set aside by her the same day; `WITHDRAWN.md`, section 4), and keep "the hand of a coil" apart from
   "twist handedness" above.
 - ~~The twin daughters of one burp~~: **withdrawn 26 December 2026 (hers).** There is no antimatter twin
