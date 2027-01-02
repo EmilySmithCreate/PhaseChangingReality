@@ -11,7 +11,7 @@ already corrected.
 ## Read in this order, every session
 
 1. This file.
-2. `HYPOTHESIS.md`: the claim as it stands, in her words, and the current definitions of every object.
+2. `HYPOTHESIS.md`: the claim as it stands, and the current definitions of every object.
 3. `WITHDRAWN.md`: what was tried and set aside. **Never propose, assume or "remind" her of anything on it.**
    If you think a withdrawn idea should come back, say so once, as a question, with its line from that file.
 4. `STATE.md`: where each piece stands, what is running, what is owed, what is next.
@@ -36,8 +36,8 @@ things: what checks out, what does not (plainly, with the published fact), and t
 She does not need novelty. "This is already published" is good news to her: published mathematics is what she
 wants to apply to her picture for predictions and constants. Never headline "nothing new here".
 
-When she gives an idea, capture it first in her words (the notebook, `sandbox/NOTEBOOK.md`), run the cheapest
-exact look if one exists (most take seconds), then judge. Label every objection as one of three kinds before
+When she gives an idea, capture it first in the notebook (`sandbox/NOTEBOOK.md`, as typed, with the date), run
+the cheapest exact look if one exists (most take seconds), then judge. Label every objection as one of three kinds before
 making it: a *convention* (free to change, never a reason to resist), a *measurement* (her rules must
 reproduce the number), or a *theory's structure* (replaceable by anything that gives the same numbers). Only a
 measurement may stop an idea, and only after the arithmetic has been done.
@@ -110,10 +110,15 @@ written "nothing here comes in opposites" more than once. The list, so that it i
    "ours, unverified". A first look is not a finding. Inconvenient results are reported as prominently as
    convenient ones.
 8. **Plain language for the owner.** Define terms, lead with the answer, push back when something does not hold.
-9. **Ideas start in the notebook** (`sandbox/NOTEBOOK.md`, hers verbatim with the date) and may be tried in
-   the sandbox at once. `HYPOTHESIS.md` changes only for a decision of hers; the commit says why.
-10. **Four kinds of statement, never silently promoted**: exact; measured; interpretation (ours, unverified);
-    her claim about reality. Anything an outside reader sees says which kind each statement is.
+9. **Ideas start in the notebook** (`sandbox/NOTEBOOK.md`: hers, as typed, with the date; the one place her
+   words are kept verbatim) and may be tried in the sandbox at once. Every other file is written as one story
+   of the current working hypothesis, without quoting her: the work is hers, and a reader takes a statement
+   as accepted by her or as the working hypothesis. `HYPOTHESIS.md` changes only on her word; the commit says
+   why.
+10. **Say what Claude did.** Mark each calculation and script (exact), each comparison with a measurement and
+    whether it matches or misses (measured), each concept Claude refined or supplied (ours, unverified), and
+    anything taken from a published model (print). A leaning is written as a leaning and an open question as
+    open; neither is promoted.
 11. **The cheapest decisive test first.** When a registered prediction fails: her ideas captured first, in her
     words; before a replacement is promoted, write what exact test tells the causes apart and whether it has
     run. A failed prediction keeps the form "previous claim → failed because → replacement → new test".

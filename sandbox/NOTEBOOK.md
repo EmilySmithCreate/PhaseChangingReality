@@ -14899,3 +14899,414 @@ item 18; the table, row 84; `sandbox/LOG.md`, one line; `docs/OWED.md`, question
 matter (a dark diagonal holds a curl; the tightening of a box; the weighings) are in the record and not
 on the new page: at her word the particle table comes first. The loops under "Loops, drawn from their
 points" are still drawn as lines, not as tape.
+
+## 2 January 2027 (UTC), the measured size and a proton's moving about; three thirds against four; spin and the coil that turns with it; four curls on one box; stars on the page (hers, chat, to the older session)
+
+Her words, as typed: six messages, in the order they came. In the first, fourth and fifth the words
+before her arrow are lines of the page of rules; the first paragraph of the sixth is the page's caption
+under hydrogen on one box, pasted. The rest is hers.
+
+> yes run the tests, commit and push
+>
+> too short for its measured size. -> but does the measured size account for how the proton is spread by its vibrations/movement/travel and turnbacks, jumping through an area, where the area not the one tick spread is measured?
+>
+> * * *
+>
+> if a 3/3  twist cancels a curl, how does that change things? and why?
+>
+> * * *
+>
+> (instead of the 4/3 we have been working with)
+>
+> * * *
+>
+> The three neutrinos have the same half spin and three different weights -> spin interacting with the coil, assuming connected coil turns with the spin. a photon moves in a line of root 6 diagonals with no turn. so what if the spin is 1 where there is no angular momentum. but 2 photons together make 1 curl, where half the spin is converted to angular momentum oriented on the quark and the other half can still me separately measured. (I have a weak understanding of angular momentum and I'll learn if you can correct this idea thoughtfully)
+>
+> * * *
+>
+> A spin that turns slowly. By her rule of one beat for each turn, a neutrino of 0.05 eV beats 1.2 × 1013 times a second, ten million times slower than an electron -> spin speed is realted to mass.
+>
+> * * *
+>
+> On one box. A box two cubes long has four long diagonals: two join black points (solid lines) and two join white points (dashed lines). The two ups (u) are drawn on one color and the down (d) and the electron (e) on the other, since a curl has the sign opposite to its twist and that gives two curls of each sign. Which color is which is not said.
+>
+> so what if each of the 4 diagonals makes a curl and antitwist or an anticurl and a twist. that contradicts the idea in the start of the universe matter had to stay inside the box it is born with.
+>
+> in the artifact, can you star anything a scientist may find interesting or useful, any idea novel to this program that holds up in a meaningful way to analysis?
+
+**What is hers.** A direct yes to commit and push the batch named to her (the record since the last
+commit, five looks, the page files). A question on the page's miss: does the measured size of a proton
+take in its moving about. A question: what changes, and why, if three thirds of twist cancel a curl and
+not four. An idea on spin, with her note that her grasp of angular momentum is weak and that she will
+learn from a thoughtful correction: a neutrino's three weights from "spin interacting with the coil,
+assuming connected coil turns with the spin"; a photon as a straight line of long diagonals with no
+turn and a spin of one; two photons making one curl, half the spin "converted to angular momentum
+oriented on the quark", the other half still measured. A statement: "spin speed is related to mass"
+(spelling corrected). A what-if that she sets against an idea of her own: each of a box's four long
+diagonals makes a curl and an anti-twist, or an anti-curl and a twist, which "contradicts the idea in
+the start of the universe matter had to stay inside the box it is born with". And a request for the
+page: a star on anything a scientist may find interesting or useful, "any idea novel to this program
+that holds up in a meaningful way to analysis".
+
+**Her yes, done.** The suite was run (1629 passed, 74 skipped, 1 expected failure) and the batch through row 84 of the table was
+committed and pushed to the branch, with `results/ashley-run-outputs-2026-11-07/` left out as always.
+
+**The looks** (four, each with its checks written first, all held; ours, unaudited; `sandbox/LOG.md`).
+
+- `measured_size_look.py`, 9 of 9. On every closed run of two to six of her steps (24,952 runs from one
+  first step), with the weight even along the tape, no point is farther from the middle of the weight
+  than a quarter of the tape's length; a run straight out and back reaches a quarter. (For any closed
+  loop: a point at distance s along the loop from a given point is no farther from it than s, or than
+  the length less s; average that over the loop.) So charges of +2/3, +2/3 and -1/3 anywhere on the
+  tape spread over at most 0.2887 of its length, at every tick and for every shape; wherever the weight
+  sits, at most 0.5774. At 0.8 to 1.0 GeV per fm a proton's weight buys 0.94 to 1.17 fm of tape: at
+  most 0.27 to 0.34 fm of spread against 0.8409 measured, short 2.5 to 3.1 times. The whole proton's
+  own jitter is 0.21 fm across, 0.033 fm squared against a measured 0.707. The measured size needs
+  2.9 to 5.3 fm of tape, a pull 2.8 to 5.1 times weaker than print's. A neutron is short the same way.
+  A rough rule from print: jitter against tape balances at 0.44 to 0.50 fm.
+- `three_thirds_look.py`, 7 of 7. With a curl worth three thirds and the square kept: 9, 4, 1, 0; an
+  electron's leftover curl is nothing; no equal pair of thirds adds to three; a down is 4 ups. On four
+  thirds a down is 2.25 ups; print's ratio is 2.07 to 2.26; of nine neighbors (worth 3, 4, 5; power 1,
+  2, 3) only four with the square is inside. An up and a down are 1.73 and 3.90 MeV with one part as
+  0.4332 MeV, and 2.04 and 4.60 with one part as an electron's whole weight; print's are 2.16 and 4.70,
+  each give or take 0.07, at a convention of its own. Three tight turns along a corner line are one
+  whole turn (exact).
+- `spin_and_coil_look.py`, 6 of 6. Two spins of one add to 0, 1 or 2 and stay whole with any going
+  round; one half alone never totals a whole number, a pair of halves always does. By her beat rule the
+  rate of turning over the weight is one number for every particle. One half spin sits on a circle of
+  193 fm for an electron, 0.105 fm for a proton, 1.97 and 11.3 micrometers for neutrinos of 0.0500 and
+  0.0087 eV. One coil is 1.5e7 times the most a neutrino can weigh. At one fixed spin the lighter
+  neutrino carries 5.75 times more. A step is the square root of 6 long and a step repeated has no turn.
+- `box_curls_look.py`, 5 of 5. A box two cubes long: 8 corners, 4 long diagonals, each corner on exactly
+  one, two black and two white, all crossing at the middle, which is not a point. The only closed runs
+  that stay on one box's long diagonals go out and back along one of them (and such a run closes as
+  tape). A whole turn of tight coil, and the triangle of three folds, each take their three steps from
+  three boxes, one lying along each of x, y and z. Four curls with twists +2, +2, -1, -3: curls two of
+  each sign, twists adding to nothing, four thirds each way.
+
+**Read (ours, hers to correct).**
+
+- *The measured size.* What checks out: the measured size is not a picture of one tick; it is the
+  spread of charge about the proton's own middle, averaged over all it does inside. What does not: that
+  this rescues the tape's length. The bound was already over every shape at every tick, so no average
+  passes it; and the proton's travel as a whole is not in the measured number. Nearest in print: a
+  proton's size as the room its light quarks move through, and a cloud of pions reaching 1.4 fm. What
+  gives is an assumption of ours, that all weight past the quarks is coil at rest; if part of the
+  weight is the curls' moving, a proton holds fewer than 134 coils. Kinds: the radius is a measurement;
+  the pull's number is print's theory, fitted to heavy quarks far apart.
+- *Three thirds.* What checks out: three is the lattice's own count of turn. What does not: three with
+  no fourth leaves an electron with no weight and the ladder with no unit (a measurement), and puts a
+  down at 4 ups against print's 2.07 to 2.26 (a fitted number of print's theory). Nearest in print:
+  the four thirds of a charge held together (Poincare), already in the record. Her idea of earlier the
+  same day keeps both: three of turn, a fourth of holding.
+- *Spin.* What checks out: spin and going round add and trade, and only the sum is kept; in a proton the
+  quarks' own spins are measured to be about a third of its half; two photons are seen to make matter;
+  and "spin speed is related to mass" is exact under her own beat rule. What does not: a half split
+  off a photon's one. A particle's own spin is fixed for its kind, going round comes in whole units,
+  and two ones add to 0, 1 or 2. Two photons make a pair, a half each: her own rule of equal pairs.
+  And "spin is 1 where there is no angular momentum" is a slip of words: spin is one of the two kinds
+  of angular momentum; "no going round" is what she means. Nearest in print: a knot in a field of whole
+  spin that carries a half because it stays joined to its surroundings (Finkelstein and Rubinstein,
+  1968; Skyrme's proton). What her coil-that-turns must face: it cannot be coil at its weight at rest
+  for a free neutrino, and at one fixed spin more carried means lighter, where her ledger has more coil
+  heavier.
+- *Four curls on one box.* She is right that the two ideas pull against each other. Exactly: the count
+  works on one box, but only a run out and back stays inside one, a curl of coil takes three boxes, and
+  a proton's coil is not in the box. They stand together only if what is born on a diagonal is not yet
+  a curl of coil. Neither idea is withdrawn: both are hers of one day and she has not chosen.
+- *Stars.* Our reading of "novel to this program", hers to correct: ideas that began in this programme.
+  Starred: the rule for when a loop of tape closes, the balance of the two hands, and whole charges out
+  of thirds. Each is exact, each could have failed (the first was checked twice by a reviewer working
+  blind). The page's key says a star does not claim the piece is unpublished: no written search of
+  the literature stands behind that (rule 15). Not starred: any weight (all fits), the spin rule (the
+  quark model's own count), the ladder's down-to-up ratio (one number, compared after the fact; rule
+  13).
+- *Asked of her:* whether all of a proton's weight is coil at rest or part of it is its curls' moving;
+  whether two photons make one curl or a curl and an anti-curl; what coil turns with a free neutrino's
+  spin; whether what is born on a box's diagonal is already a curl of coil.
+
+**Done on the page.** The page of rules, its thirteenth version: a star and its key; a short list of
+the three starred pieces under "Where it stands", with what is not starred and why; under "The pull
+is steady", her question on the measured size with what holds and what does not; in the math of the
+ladder, what three thirds with no fourth would give; under a neutrino's small weight, her two lines on
+spin and what they must face; under the spin rule, where a half comes from; two items of print where
+they apply; under hydrogen on one box, her what-if and what it pulls against; four questions added to
+those asked of her; the sources. The page of dark matter is unchanged.
+
+**In the record.** `HYPOTHESIS.md`, "Her words of 2 January 2027", four bullets added; `STATE.md`,
+under item 18; the table, rows 85 to 89; `sandbox/LOG.md`, four lines; `docs/OWED.md`, questions 6, 7
+and 10 noted and 11 to 13 added.
+
+**Not done.** The work for these six messages is not committed (her yes covered the batch before it).
+No fresh reader for these four looks. Published facts read in search summaries only, and three marked
+"general knowledge, to verify": print's rule for adding spins, the rough rule for a proton's size, and
+the order in which quarks, protons and atoms form. The belt-like test, whether a curl joined to its
+coil needs two whole turns to come back, is not a seconds look and has not been run.
+
+## 2 January 2027 (UTC), a proton's coils pulled straight; "can we test?"; the fourth of holding again; an electron in a single cube; must a curl be a full unit; made instead of the photons; her quotes on the page (hers, chat, to the older session)
+
+Her words, as typed: four messages, in the order they came. In the first and the third the words
+before each arrow are lines of the page of rules, or of our reply; what follows the arrow is hers.
+
+> No point of a closed loop is ever farther from the loop's middle than a quarter of its length -> i dont understand: so its got ~130 coils, half of each hand. how big would the proton be if those slinky's fully stretched out?
+>
+> Nearest in print: a knot in whole-spin stuff can carry a half spin if it stays joined to its surroundings, because it then needs two whole turns to come back (Finkelstein and Rubinstein, 1968). The half comes from being joined, which is close to your connected coil. This is not tested on the tape. -> can we test?
+>
+> yes the electron is why I was thinking we did the 4/3, and the nuetrino, it just seemed logically sound.  a fourth of holding. -> explain this again?
+>
+> takes its three steps from three boxes, one along each of x, y and z. -> but consider an electron, yes the steps are from 3 boxes, 3 colors, but compressed we can think of them being in a single cube of no color/all the 3 colors
+>
+> * * *
+>
+> was there a reason a curl needs to be a full unit, vs a partial surl with a twist? how about a coil?
+>
+> * * *
+>
+> A half cannot be split off a photon's one. The amount of a particle's own spin is fixed for its kind, and only its direction changes. Going round comes in whole units. Two spins of one add to 0, 1 or 2, so no half comes out of two photons however the turning is shared. print -> the particle is made instead of the photons, so it's not split off.
+>
+> * * *
+>
+> why is so much attention paid to my quotes? I would think that we can just say this is the best balance we see right now if we were to be trying to put pieces together into a cohesive story.
+
+**What is hers.** Three questions (how big a proton is with its coils pulled straight; whether the
+line from print about two whole turns can be tested; whether a curl has to be a full unit, and a
+coil). Her reason for four thirds: the electron and the neutrino, "it just seemed logically sound".
+A line for the electron: its three steps come from three boxes and three colors, "but compressed we
+can think of them being in a single cube of no color/all the 3 colors". A note on two photons: "the
+particle is made instead of the photons, so it's not split off". And a wish about the page: less
+attention to her quotations, "we can just say this is the best balance we see right now", one
+cohesive story. None of these is a decision that changes a definition.
+
+**What was run** (four looks, checks written first; ours, unaudited):
+
+- `sandbox/slinky_and_cube_look.py`, 6 of 6 held. A whole turn of tight coil is 7.348 units of tape
+  and moves 6.928 along its corner line, so a wound coil is already 0.9428 as long as its tape.
+  At pulls of 0.800, 0.912 and 1.000 GeV per fm a coil is 0.0087, 0.0076 and 0.0069 fm of tape; her
+  134.3 coils are 1.16, 1.02 and 0.93 fm; each slinky of 67 is 0.58, 0.51 and 0.46 fm. A loop has to
+  close, so pulled out as far as it goes it is 0.58, 0.51 and 0.47 fm from end to end, each end 0.29,
+  0.26 and 0.23 fm from the middle. Measured: 0.8409 fm. Coils needed to reach that at this tape to
+  a coil: 336, 383 and 420 pulled straight, or 610, 695 and 762 as a round ring. The triangle of
+  three folds, steps (1,1,2), (1,-2,-1), (-2,1,-1): its three boxes lie along z, y and x, sit inside
+  one cube two units on a side, fill six of its eight small cubes, meet face to face, and a third of
+  a turn about the cube's corner-to-corner line carries each step to the next. A whole turn of tight
+  coil spans four units each way and does not fit.
+- `sandbox/two_turns_look.py`, 6 of 6 held. The tape's end carried with a finer count in which one
+  whole turn is not nothing and two are. It agrees with the closing rule on every closed run of three
+  to six steps and is the same from every start and both ways round. The triangle with a third of
+  twist on each step holds one whole turn; bare it holds none. One whole turn of twist flips the
+  count and two leave it. What makes a loop odd or even there is its charge and its shape: of nine
+  particles "odd means a half spin" fits five and "even" fits four, so the count alone is not the
+  half spin. It does not test whether a whole turn can be undone by the tape moving.
+- `sandbox/partial_curl_look.py`, 4 of 5 held as first written. What did not hold was a side guess
+  of ours inside the first check, that some closed run of four steps is left unfinished by its
+  shape: all 52 close (run 2 prints the check's three parts; the other two held). Round a closed
+  path the shape leaves the tape's end turned by nothing, by exactly half a turn, or by an amount
+  that is no whole-number part of a turn (tested to twelfths): at 3, 4, 5 and 6 steps 2, 52, 60 and
+  2,198 runs close, 0, 0, 20 and 372 are left by half a turn, 0, 0, 650 and 11,406 by another amount.
+  None is left by a third. One tight turn against one third of twist misses by 2.964 degrees. A tight
+  turn is a third of a turn about one corner line; a loop that closes holds tight turns of the two
+  hands in equal number, and the number need not be a multiple of three (smallest: four steps, one of
+  each hand). Her ladder with a curl of any size from one to six thirds: only four thirds for both
+  quarks puts down over up inside print's range (2.250 against 2.075 to 2.262); an electron on a
+  curl of three thirds weighs nothing.
+
+**What was answered** (rule 21; in full in `HYPOTHESIS.md`, "Her words of 2 January 2027", the last
+five bullets). Pulled straight, a proton of 134 coils is half a femtometer from end to end, against
+0.84 measured from the middle to where the charge sits. "Can we test?": a first piece, yes, and it
+ran; the test that would settle it needs a rule for how tape moves, and she is asked whether a
+twist may slide along the tape past a curl. The fourth of holding, explained again: a curl is three
+thirds of turn and one third more for the energy that holds it; each third of twist cancels one
+third's worth; an electron's one part is the holding alone. Her single cube holds exactly for the
+triangle of three folds. A curl: the closing rule is for a whole loop and does not say one curl is
+a whole turn, but thirds of twist can never finish a shape on the lattice, which is why charges
+come out whole; on the ladder only the full four thirds for each quark fits print's ratio (compared
+after the fact). A coil: it comes in thirds of a turn. "Made instead of the photons": right, and
+print says the same; what is made must still carry a whole amount of turning and no charge, so it
+is a pair. Why so much attention to her quotes: the project's rules keep her words apart from ours
+so that nothing is put in her mouth; that belongs in this notebook, and the page can be one story.
+
+**The page, at her word.** Its fourteenth version is written as one story with no quotations (46
+places reworded; the small labels stay), with two new drawings (a proton's tape pulled straight, to
+scale; an electron's three boxes in one cube) and the pieces above. The page was found to be public
+on this day; the sharing is hers.
+
+**Not done.** None of this is committed. No fresh reader for these looks or for the page's new text.
+Published facts read in search summaries only: a closed ribbon's twist and the curl of its path add
+to a whole number (Calugareanu's theorem; arXiv math-ph/0503012), and no free particle with a third
+of a charge has been found (Particle Data Group, review of free quark searches). The other record
+files still quote her throughout; whether they change is hers to say.
+
+## 2 January 2027 (UTC), a drawing asked for: from one point to a particle (hers, chat, to the older session)
+
+Her words, as typed:
+
+> can you create a visual diagram of the two points opening from one, the box expanding through those and the other corner points, but only show the black to black and white to white diagonal, then show the diagonals curling, twisting, and closing, in the cube, the extra twist particles if that makes sense, the twist-twist canceling to 2 photons on some of the particles, coil forming in another, show a visual representation of spin too
+
+**What was drawn** (ours, at her asking; `docs/pages/build_story_page.py` and
+`docs/pages/story_page_template.html`, built to `docs/pages/from_one_point_to_a_particle.html`; put up
+as a Claude page private to her, "From one point to a particle, drawn"). Thirteen drawings in four
+rows. *Space opens:* one point; the point opens into two, a black and a white, joined by a link; pair
+by pair a box two cubes long, twelve points, six of each color; then the links left out and only the
+lines that join like to like kept, the box's four long diagonals, two black to black (solid) and two
+white to white (dashed), crossing at the middle. *On the diagonals:* a half curl on each diagonal;
+then one of them as tape, curling (tight coil); a twist (the tape's end turned by a third of a turn);
+closing (the triangle of three folds with a third on each step). *What comes out:* the ladder of what
+a curl keeps (16, 9, 4, 1, 0); a neutrino as the particle of "extra twist", drawn as a ring of four
+wide bends with two thirds of twist one way on one step and two thirds the other way on the step
+across (it closes; exact); a twist meeting its opposite and leaving as two photons; and coil, a curl
+with no twist, two whole turns. *Spin:* a photon going straight with a spin of one, a curl with twist
+with a half, and one beat for each turn of the arrow. The builder checks the box's geometry before
+it draws (twelve points, six black; six linked pairs of one black and one white; four long diagonals,
+each a step of the lattice joining like colors, two of each color, each corner on exactly one, all
+crossing at the middle). Each drawing carries a mark, holds or not settled. The page says at its head
+that the order of events is the story and not a result, and ends with what the drawing does not say:
+whether a box opens on two photons or four; which diagonals carry curl and which anti-curl in a box;
+how a half curl on one diagonal becomes a curl of coil, which is wider than one box; what keeps a
+neutrino's two twists apart; what a half spin is on the tape. Looked at in light and dark. No fresh
+reader. Not committed.
+
+## 2 January 2027 (UTC), her three answers (a twist may slide; a curl of one or two tight turns; the record's voice) and a green P for print (hers, chat, to the older session)
+
+Her words, as typed: two messages, in the order they came. In the first the words before each arrow
+are our questions to her; what follows the arrow is hers.
+
+> May a twist slide along the tape past a curl, or is it held where it sits? This is the rule the two-turns test needs. -> yes
+> Is a quark's curl always one whole turn of tight coil, or may it be one or two tight turns? -> I am not sure. If possible, one or 2 turns, that also allows non whole curl count particles.
+> Should the other record files drop your quotes too? -> I think so. we are representing this as my work so the statements the reader should assume i've accepted or are the current working hypothesis. we should note what claude did, especially the calcs and coding and concept refining/finding where it matches or doesnt w an observation.
+>
+> * * *
+>
+> are there examples where while or particle calc'd mass is not right on the money, it is within the confidence interval of a published models estimate? if so, add a green p for pront next to the warning simbol
+
+**What is hers.** An answer: a twist may slide along the tape past a curl ("yes", to a question that
+offered that or "held where it sits"; that yes means it may slide is our reading, hers to correct). A
+leaning: she is not sure whether a quark's curl is always one whole turn of tight coil; "If possible,
+one or 2 turns", which "also allows non whole curl count particles". An instruction on the record:
+the other record files should drop her quotations too ("I think so"); the work is presented as hers,
+so a reader should take a statement as one she has accepted or as the current working hypothesis;
+and what Claude did should be noted, "especially the calcs and coding and concept refining/finding
+where it matches or doesnt w an observation". A question and a request: are there weights that are
+not on the measured value but inside the range of a published model's estimate, and if so a green P
+for print beside the warning mark.
+
+**What follows from "a twist may slide"** (ours, unverified; reasoning from exact checks already in
+the record, no new look). *Spin.* A curl turned once about the tape's line puts a whole turn of
+twist on the tape at one of its joins and takes one out at the other. If a twist passes through a
+curl the two meet and cancel, and the finer count of `sandbox/two_turns_look.py` cannot tell that it
+happened (its check D4: where the thirds sit does not matter). So a curl joined to its coil is back
+after one whole turn, not two, and print's route to a half spin by being joined does not apply to a
+curl on the tape as it stands. Where a half spin comes from on the tape is open. *Moving.* By her
+use of the words a coil is a curl with no twist, so a twist that slides from one turn to the next
+is a quark moving along its loop; print needs quarks to move, and this is a way for them to. *The
+ladder.* With twist free to move, the ladder alone does not hold an up quark's two thirds on one
+curl: five thirds spread one to a curl weigh 45 parts against 49 for two, two and one with two bare
+coils (`sandbox/curl_each_look.py`, K3, of 29 December). That point was already standing; sliding
+removes "they cannot move" as an answer to it. *A neutrino.* Its two thirds each way could slide
+together; what keeps them apart was already asked.
+
+**What was run** (one look, checks written first; ours, unaudited): `sandbox/inside_print_look.py`,
+5 of 5 held, each a check of arithmetic first done by hand from kept outputs. The page's lead of a
+neutron over a proton, 1.70 MeV, is built of four pieces: the curls alone, 5 parts, 2.166; the share
+each quark pays for showing a color, +0.389; the share each pays for its own charge, -0.060 (2.495
+before the ball); and the proton's charge as an even ball of the measured size, -0.796. Print
+(Borsanyi and others 2015, Table 1): 1.51(16)(23) in all, 2.52(17)(24) from the quarks' weights,
+1.00(07)(14) taken off by the charge. With a figure's two errors put together in quadrature, and in
+brackets added straight: the lead 1.698 is inside 1.23 to 1.79 (1.12 to 1.90), as are the shell's
+1.638 and the measured shape's 1.567; 2.495 before the ball is inside 2.23 to 2.81; the even ball
+0.796 is just outside 0.84 to 1.16 (inside 0.79 to 1.21), the shell 0.856 and the measured shape
+0.927 inside. Against it: with no ball the lead is 2.495 and by pairs of charges 2.02 to 2.20, all
+outside by either way of adding; the color share was set after seeing the numbers
+(`docs/design/energy_ledger_brief_2026-12-29.md`), so the 2.50 is a fit; print's range holds the
+measured 1.2933 too; and of the three other published values of the charge part (0.58 +- 0.16, 1.30
++- 0.47, 1.04 +- 0.11) the three balls are inside none, two and none. The quark weights by the curls
+alone, 1.733 and 3.899, are outside print's 2.16 +- 0.07 and 4.70 +- 0.07; their ratio 2.250 is
+inside 2.075 to 2.262; with each quark's shares they are 2.182 and 4.677, inside both, a fit.
+
+**What was answered.** Yes, one figure and one ratio: neutron less proton, and down over up. Both
+carry a green P on the page; the legend says a close number is not a result. The neutron's mark is
+"misses", not a warning, so the P sits beside whichever mark the line has. A proton's and a pion's
+whole weights do not count: their coil is chosen to match. The leaning on part curls is recorded as
+a leaning and nothing is counted for it until she says what a part of a curl weighs. The record's
+voice: the new entries of this day are written without quoting her back; the older text is not
+rewritten yet, because rules 9 and 10 of `CLAUDE.md` ask for her words and for each statement's
+kind, and that file changes only on her yes to the wording; wording was put to her in chat.
+
+**The page.** Fifteenth version: the P, its legend line, a paragraph "Not on the money, but inside
+print's range", her answer on sliding and what follows, her leaning on part curls. **A mistake of
+ours in it, corrected in the sixteenth within the hour:** the fifteenth split the lead as 2.17 from
+the quarks and 0.47 from the charge and called them "just outside" and "about half"; that lumped
+each quark's own shares with the charge. The record's own split is 2.50 before the ball and 0.80
+for the ball, and the sixteenth says so, with the ways of figuring the charge's cost that land
+outside. The page was public for both versions.
+
+**Not done.** None of this is committed. No fresh reader for the look, the drawings or the page's
+new text. The older record files still quote her.
+
+## 2 January 2027 (UTC), her yes to the commit and to the wording for rules 9 and 10; an intro in her voice for the page (hers, chat, to the older session)
+
+Her words, as typed: two messages. The first carried a pasted paragraph between its two lines;
+where the paragraph comes from she does not say, and it is kept here as pasted. The second came
+while the first was being worked on: its first three sentences are the warning at the head of the
+page of rules, and the last line is hers.
+
+> yes commit and push, and yes to the CLAUDE.md wording
+>
+> [pasted]
+>
+> This project is rooted in a philosophy of learning through exploration rather than instruction alone. For some minds, knowledge is most meaningful when understood through relationships, patterns and contradictions rather than as a collection of isolated facts. Constructing a hypothetical model of reality creates a framework in which established physics becomes something to actively investigate, question and understand. AI makes this form of inquiry more accessible, allowing curiosity to guide the acquisition of mathematical and scientific knowledge. The value of the exercise does not depend on the hypothesis being correct; discovering precisely where and why it fails can be equally illuminating. Scientific rigor and imaginative freedom need not be opposing forces. One gives us the courage to ask interesting questions, and the other gives us the means to learn from the answers.
+>
+> [end of the pasted paragraph]
+>
+> add an intro something like this in my voice?
+>
+> * * *
+>
+> Nothing here is a prediction yet. Every weight on this page is a fit or a target. The geometry is exact; the step from geometry to weights is not made.
+>
+> before or after this warning
+
+**What is hers.** A yes to committing and pushing everything since the last commit. A yes to the
+wording put to her for rules 9 and 10 of `CLAUDE.md`. A request: an intro "something like" the
+pasted paragraph, in her voice, on the page of rules, before or after its warning (the place left
+to us).
+
+**What was done.** `CLAUDE.md`, rules 9 and 10, now carry the wording put to her in chat on this
+day, word for word, with the notebook's file name kept in rule 9's bracket: ideas start in the
+notebook, the one place her words are kept verbatim; every other file is written as one story of
+the current working hypothesis without quoting her; and what Claude did is marked (each
+calculation and script, each comparison with a measurement and whether it matches or misses, each
+concept Claude refined or supplied, anything taken from a published model). No other line of that
+file was touched. The intro: seven sentences in the first person, made from the pasted paragraph
+(learning by exploring; knowledge as relationships, patterns and contradictions; a hypothetical
+model as a frame for established physics; AI making the inquiry open to her; the worth of it not
+depending on the hypothesis being right; rigor and imagination working together), set at the head
+of the page before the warning, under the line "From the author: why this exists". The wording is
+ours from her paragraph, hers to change. It is on the page's seventeenth version (the page is
+public). The commit and push follow the test suite.
+
+**Not done.** The older text of the record is not rewritten in the new voice yet: owed, one file
+at a time, `HYPOTHESIS.md` first, each in a commit of its own on her word, with a fresh reader
+checking that no fact is lost (`docs/OWED.md`, section 4). Other lines of `CLAUDE.md` still speak
+of her words (the reading order's "in her words", "capture it first in her words"); they were not
+part of her yes and stand as they are.
+
+## 2 January 2027 (UTC), two more lines of `CLAUDE.md` (hers, chat, to the older session)
+
+Her words, as typed, after being told that two other lines of that file still said "in her words":
+
+> change the other two "in her words" lines too
+
+**What was done.** The reading order's second line now reads "the claim as it stands, and the
+current definitions of every object" (the words "in her words" taken out; nothing put in their
+place, so the line is true of the file both before and after it is rewritten). The line on
+capturing an idea now reads "capture it first in the notebook (`sandbox/NOTEBOOK.md`, as typed,
+with the date)". The wording of the two changes is ours, on her word to change them; shown to her
+in chat.
+
+**What we had told her wrongly, and put right in the same reply.** There are more than two. Still
+as they were, because her word covered two: rule 4 (a registered test carries "her prediction
+recorded in her words"), rule 11 ("her ideas captured first, in her words"), and the section on
+things that come in two opposite kinds, which quotes her in five places to pin down what may and
+may not be written. Rule 11 is the same kind of line as the one changed; rule 4 is a different
+matter, since a prediction written before a run has to be hers and not our paraphrase. Asked of
+her.

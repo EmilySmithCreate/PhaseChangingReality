@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From one point to a particle, drawn</title>
+<meta name="claude:search" content="A storyboard in thirteen drawings for a hypothesis in which particles are loops of twisted tape on a lattice: one point opens into two, pairs of points build a box two cubes long, the box's four long diagonals carry curl and twist, loops close as tape, and what comes out is quarks and electrons, neutrinos, light and coil, with spin drawn last. Each drawing is marked as checked geometry or as story not yet tested. A physics note, diagram, explainer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* layout: a reference sheet. One reading column, figures on white panels, status chips on every claim. */
+  --bg: #f2f4f7;
+  --surface: #ffffff;
+  --ink: #17202a;
+  --ink-2: #566270;
+  --rule: #d2d9e2;
+  --accent: #0d5f86;
+  --chip-hers: #6b3fa0;
+  --chip-agreed: #8a3f7d;
+  --chip-exact: #0b6b5e;
+  --chip-measured: #1c57b5;
+  --chip-ours: #875200;
+  --chip-open: #ad2f45;
+  --chip-print: #475260;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --axis: #c2c2c2;
+  --tape-back: #b5c3d1;
+  --star: #8a5a00;
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Public Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0d1014;
+    --surface: #191919;
+    --ink: #e8ecf0;
+    --ink-2: #9ca7b3;
+    --rule: #2d343c;
+    --accent: #62b6dd;
+    --chip-hers: #bba0e6;
+    --chip-agreed: #dc9ad0;
+    --chip-exact: #56c4b2;
+    --chip-measured: #86b3f6;
+    --chip-ours: #dfa94f;
+    --chip-open: #f0909f;
+    --chip-print: #aab4bf;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --axis: #474747;
+  --tape-back: #5a6b7d;
+  --star: #e3b341;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d1014;
+  --surface: #191919;
+  --ink: #e8ecf0;
+  --ink-2: #9ca7b3;
+  --rule: #2d343c;
+  --accent: #62b6dd;
+  --chip-hers: #bba0e6;
+  --chip-agreed: #dc9ad0;
+  --chip-exact: #56c4b2;
+  --chip-measured: #86b3f6;
+  --chip-ours: #dfa94f;
+  --chip-open: #f0909f;
+  --chip-print: #aab4bf;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --axis: #474747;
+  --tape-back: #5a6b7d;
+  --star: #e3b341;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+header { padding: 40px 0 18px; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: 2.1rem; line-height: 1.15; margin: 0 0 10px; text-wrap: balance; }
+h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.2; margin: 0 0 12px; text-wrap: balance; }
+h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.08rem; margin: 26px 0 8px; text-wrap: balance; }
+p, li { max-width: 72ch; }
+p { margin: 0 0 12px; }
+.lede { font-size: 1.08rem; max-width: 66ch; }
+.asof { color: var(--ink-2); font-size: 0.92rem; }
+.notice { background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--chip-open); border-radius: 4px; padding: 12px 16px; margin: 18px 0; max-width: 72ch; }
+.notice strong { font-family: var(--font-display); }
+.legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 8px 20px; margin: 16px 0 0; padding: 0; list-style: none; }
+.legend li { display: flex; gap: 10px; align-items: baseline; font-size: 0.9rem; color: var(--ink-2); max-width: none; }
+.chip { display: inline-flex; align-items: center; gap: 6px; font: 600 0.7rem/1 var(--font-body); letter-spacing: 0.05em; text-transform: uppercase; padding: 4px 9px 4px 7px; border: 1px solid currentColor; border-radius: 999px; white-space: nowrap; flex: none; }
+.chip::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.hers { color: var(--chip-hers); } .agreed { color: var(--chip-agreed); } .exact { color: var(--chip-exact); }
+.measured { color: var(--chip-measured); } .ours { color: var(--chip-ours); } .open { color: var(--chip-open); }
+.print { color: var(--chip-print); }
+.st { display: inline-flex; align-items: center; gap: 6px; font: 700 0.72rem/1 var(--font-body); letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; flex: none; vertical-align: 1px; margin-right: 4px; }
+.st::before { display: inline-grid; place-items: center; width: 17px; height: 17px; color: var(--surface); font: 800 11px/1 var(--font-body); box-sizing: border-box; }
+.st.ok { color: var(--chip-exact); }
+.st.ok::before { content: "\2713"; background: var(--chip-exact); border-radius: 50%; }
+.st.warn { color: var(--chip-ours); }
+.st.warn::before { content: "!"; background: var(--chip-ours); clip-path: polygon(50% 0, 100% 100%, 0 100%); padding-top: 5px; }
+.st.stop { color: var(--chip-open); }
+.st.stop::before { content: "\2715"; background: var(--chip-open); clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); }
+.standing { margin: 2px 0 8px; font-size: 0.9rem; color: var(--ink-2); max-width: 76ch; }
+.star { display: inline-flex; align-items: center; gap: 5px; font: 700 0.72rem/1 var(--font-body); letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; flex: none; color: var(--star); vertical-align: 1px; }
+.star::before { content: "\2605"; font-size: 15px; line-height: 1; }
+td .st { margin-right: 6px; }
+td.stand { min-width: 215px; }
+nav { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--rule); }
+nav .wrap { display: flex; gap: 18px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; }
+nav a { font: 600 0.88rem var(--font-body); text-decoration: none; white-space: nowrap; color: var(--ink-2); }
+nav a:hover { color: var(--accent); }
+section { padding: 30px 0 14px; border-top: 1px solid var(--rule); }
+section:first-of-type { border-top: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 14px; margin: 14px 0; }
+.card { background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--stripe); border-radius: 5px; padding: 12px 16px 6px; }
+.card h3 { margin: 0 0 8px; font-size: 0.82rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--stripe); }
+.card ul { margin: 0; padding-left: 18px; font-size: 0.93rem; }
+.card li { margin-bottom: 7px; }
+.stands { --stripe: var(--chip-exact); } .fit { --stripe: var(--chip-ours); }
+.misses { --stripe: var(--chip-open); } .missing { --stripe: var(--chip-print); }
+.terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 28px; margin: 0; }
+.terms div { border-bottom: 1px solid var(--rule); padding: 9px 0; }
+.terms dt { font-family: var(--font-display); font-weight: 600; }
+.terms dd { margin: 2px 0 0; font-size: 0.94rem; }
+ol.rules { list-style: none; counter-reset: rule; margin: 0; padding: 0; }
+ol.rules > li { counter-increment: rule; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); gap: 0 6px; padding: 13px 0; border-bottom: 1px solid var(--rule); max-width: none; }
+ol.rules > li::before { content: counter(rule); font: 700 1.25rem var(--font-display); color: var(--accent); font-variant-numeric: tabular-nums; }
+ol.rules h3 { margin: 0 0 4px; font-size: 1.04rem; }
+ol.rules p { margin: 0 0 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-top: 4px; }
+.when { font-size: 0.8rem; color: var(--ink-2); }
+q { quotes: "\201C" "\201D"; }
+.scroll { overflow-x: auto; margin: 12px 0 16px; background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+th, td { padding: 8px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+th { font: 600 0.78rem var(--font-body); letter-spacing: 0.03em; color: var(--ink-2); white-space: nowrap; vertical-align: bottom; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.name { font-weight: 600; white-space: nowrap; }
+tr.eight td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.note { font-size: 0.88rem; color: var(--ink-2); }
+figure { margin: 16px 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; padding: 14px 16px; }
+figure svg { display: block; max-width: 100%; height: auto; color: var(--ink); font-family: var(--font-body); }
+figcaption { font-size: 0.88rem; color: var(--ink-2); margin-top: 8px; max-width: 76ch; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 28px; align-items: start; }
+.pair > * { min-width: 0; }
+.pair figure svg { width: 100%; }
+.rings { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin: 14px 0; }
+figure.fan svg { max-width: 600px; margin: 0 auto; }
+figure.ring { margin: 0; }
+figure.ring svg { width: 100%; }
+figure.ring figcaption strong { color: var(--ink); }
+.turns, .steps { display: block; margin-top: 5px; }
+.steps { font-family: var(--font-mono); font-size: 0.72rem; overflow-wrap: anywhere; }
+.key { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.86rem; color: var(--ink-2); margin: 10px 0 0; padding: 0; list-style: none; }
+.key li { display: flex; align-items: center; gap: 7px; max-width: none; }
+.sw { width: 22px; height: 4px; border-radius: 2px; flex: none; }
+.key b { font-family: var(--font-mono); font-weight: 500; color: var(--ink); }
+.formula { font-family: var(--font-mono); font-size: 0.9rem; background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: 10px 14px; margin: 10px 0 14px; overflow-x: auto; max-width: 76ch; }
+.mono { font-family: var(--font-mono); font-size: 0.9em; }
+.heroes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 14px 0; }
+.hero { background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; padding: 14px 16px; }
+.hero .big { font: 700 1.9rem/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
+.hero .big small { font: 400 0.95rem var(--font-body); color: var(--ink-2); }
+.hero p { margin: 6px 0 0; font-size: 0.92rem; color: var(--ink-2); }
+ul.plain { padding-left: 20px; margin: 0 0 12px; }
+ul.plain li { margin-bottom: 6px; }
+ol.openlist { padding-left: 2.2rem; margin: 0 0 12px; }
+ol.openlist li { margin-bottom: 5px; }
+footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--ink-2); font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+  <h1>From one point to a particle, drawn</h1>
+  <p class="lede">A Phase-Changing Reality as a storyboard: a point opens, a box grows, its diagonals curl, twist and close, and particles come out.</p>
+  <p class="asof">As it stands on 2 January 2027 (UTC): the best balance we see right now, put together as one story in thirteen drawings. The rules and the arithmetic behind each drawing are on <a href="https://claude.ai/artifact/SXiJYkBViMxED1AkZysKpF">Rules, math and particle chart</a>.</p>
+  <div class="notice"><strong>The order of events is a story, not a result.</strong> The shapes in the drawings marked "holds" are exact geometry, checked by script. Which shape follows which, and why, is not tested yet.</div>
+  <ul class="legend" aria-label="What each label means">
+    <li><span class="chip hers">hers</span><span>the author's own idea or decision</span></li>
+    <li><span class="chip exact">exact</span><span>arithmetic or a complete count on the lattice, by script</span></li>
+    <li><span class="chip measured">measured</span><span>a number or a fact from the published tables</span></li>
+    <li><span class="chip ours">ours</span><span>the drafting assistant's reading, unverified</span></li>
+  </ul>
+  <ul class="legend" aria-label="Where each piece stands">
+    <li><span class="st ok">holds</span><span>proved, or it matches what is measured</span></li>
+    <li><span class="st warn">not settled</span><span>no number yet, a fit, or nothing tests it yet</span></li>
+  </ul>
+</div>
+</header>
+
+<nav aria-label="Sections">
+<div class="wrap">
+  <a href="#opens">Space opens</a>
+  <a href="#tape">Curl, twist, close</a>
+  <a href="#comes">What comes out</a>
+  <a href="#spin">Spin</a>
+  <a href="#not">What it does not say</a>
+</div>
+</nav>
+
+<main class="wrap">
+
+<section id="opens">
+  <h2>Space opens</h2>
+  <p>Points come in two colors, black and white. Black points are drawn black and white points white, on every drawing.</p>
+  <div class="rings" style="grid-template-columns: repeat(auto-fit, minmax(225px, 1fr))">
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="One point, before any space has opened">
+<circle cx="130" cy="107" r="6.5" fill="var(--ink-2)"/>
+</svg>
+      <figcaption><span class="st warn">not settled</span> <strong>1. One point.</strong> The story starts before there is room for anything to move: a single point. <span class="chip hers">hers</span></figcaption>
+    </figure>
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="The one point opens into two, a black point and a white point, joined by a link">
+<circle cx="130" cy="107" r="6.5" fill="none" stroke="var(--ink-2)" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="92" y1="107" x2="168" y2="107" stroke="currentColor" stroke-width="2"/>
+<circle cx="92" cy="107" r="6" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="168" cy="107" r="6" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<line x1="120" y1="84" x2="100" y2="84" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="96.0,84.0 102.0,80.7 102.0,87.3" fill="currentColor"/>
+<line x1="140" y1="84" x2="160" y2="84" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="164.0,84.0 158.0,87.3 158.0,80.7" fill="currentColor"/>
+<text x="92" y="136" text-anchor="middle" font-size="12.5" fill="currentColor">black</text>
+<text x="168" y="136" text-anchor="middle" font-size="12.5" fill="currentColor">white</text>
+</svg>
+      <figcaption><span class="st warn">not settled</span> <strong>2. Two from one.</strong> The point opens into two, a black and a white, joined by a link. Space always grows this way: two points at a time, one of each color. <span class="chip hers">hers</span></figcaption>
+    </figure>
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="A box two cubes long: twelve points, six black and six white, in six linked pairs of one black and one white">
+<line x1="88.0" y1="176.0" x2="114.1" y2="158.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="176.0" x2="88.0" y2="118.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="176.0" x2="172.1" y2="158.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="176.0" x2="146.0" y2="118.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="158.6" x2="114.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="172.1" y1="158.6" x2="172.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="118.0" x2="114.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="118.0" x2="88.0" y2="60.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="118.0" x2="172.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="118.0" x2="146.0" y2="60.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="100.6" x2="114.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="172.1" y1="100.6" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="60.0" x2="114.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="60.0" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="176.0" x2="146.0" y2="176.0" stroke="var(--accent)" stroke-width="2.4"/>
+<line x1="114.1" y1="158.6" x2="172.1" y2="158.6" stroke="currentColor" stroke-width="2.4"/>
+<line x1="88.0" y1="118.0" x2="146.0" y2="118.0" stroke="currentColor" stroke-width="2.4"/>
+<line x1="114.1" y1="100.6" x2="172.1" y2="100.6" stroke="currentColor" stroke-width="2.4"/>
+<line x1="88.0" y1="60.0" x2="146.0" y2="60.0" stroke="currentColor" stroke-width="2.4"/>
+<line x1="114.1" y1="42.6" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="2.4"/>
+<circle cx="88.0" cy="176.0" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="146.0" cy="176.0" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="114.1" cy="158.6" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="172.1" cy="158.6" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="88.0" cy="118.0" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="146.0" cy="118.0" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="114.1" cy="100.6" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="172.1" cy="100.6" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="88.0" cy="60.0" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="146.0" cy="60.0" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="114.1" cy="42.6" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="172.1" cy="42.6" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+</svg>
+      <figcaption><span class="st ok">holds</span> <strong>3. Pair by pair, a box.</strong> Six such pairs (heavy lines, the first one blue) make a box two cubes long: twelve points, six black and six white. Every link joins a black point to a white one. The count is exact. That a box is the least space grows by is the story. <span class="chip exact">exact</span> <span class="chip hers">hers</span></figcaption>
+    </figure>
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="The same box with only its four long diagonals drawn: two join black points, drawn solid, and two join white points, drawn dashed; all four cross at the middle of the box">
+<line x1="88.0" y1="176.0" x2="146.0" y2="176.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="176.0" x2="114.1" y2="158.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="176.0" x2="88.0" y2="118.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="176.0" x2="172.1" y2="158.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="176.0" x2="146.0" y2="118.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="158.6" x2="172.1" y2="158.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="158.6" x2="114.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="172.1" y1="158.6" x2="172.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="118.0" x2="146.0" y2="118.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="118.0" x2="114.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="118.0" x2="88.0" y2="60.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="118.0" x2="172.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="118.0" x2="146.0" y2="60.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="100.6" x2="172.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="100.6" x2="114.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="172.1" y1="100.6" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="60.0" x2="146.0" y2="60.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="60.0" x2="114.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="60.0" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="42.6" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="176.0" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<line x1="172.1" y1="158.6" x2="88.0" y2="60.0" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<line x1="146.0" y1="176.0" x2="114.1" y2="42.6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="114.1" y1="158.6" x2="146.0" y2="60.0" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 5"/>
+<circle cx="88.0" cy="176.0" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="146.0" cy="176.0" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="114.1" cy="158.6" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="172.1" cy="158.6" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="88.0" cy="118.0" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="146.0" cy="118.0" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="114.1" cy="100.6" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="172.1" cy="100.6" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="88.0" cy="60.0" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="146.0" cy="60.0" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="114.1" cy="42.6" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="172.1" cy="42.6" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+</svg>
+      <figcaption><span class="st ok">holds</span> <strong>4. Only like to like.</strong> Leave the links out and keep the lines that join a point to one of its own color through the body of the box. There are four, the box's long diagonals: two join black points (solid) and two join white points (dashed). Each corner lies on exactly one of them, and all four cross at the middle. Each is one step of the lattice. The diagonals on the faces also join like to like; they are dark matter's, on a page of their own. <span class="chip exact">exact</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="tape">
+  <h2>On the diagonals: curl, twist, close</h2>
+  <p>From here the path is drawn as tape. Blue is its sticky side and gray its other side, so a turn of the tape about its own length shows.</p>
+  <div class="rings" style="grid-template-columns: repeat(auto-fit, minmax(225px, 1fr))">
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="The box's four long diagonals, each with a small hook round it near one end: half a curl on each diagonal">
+<line x1="88.0" y1="176.0" x2="146.0" y2="176.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="176.0" x2="114.1" y2="158.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="176.0" x2="88.0" y2="118.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="176.0" x2="172.1" y2="158.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="176.0" x2="146.0" y2="118.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="158.6" x2="172.1" y2="158.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="158.6" x2="114.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="172.1" y1="158.6" x2="172.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="118.0" x2="146.0" y2="118.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="118.0" x2="114.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="118.0" x2="88.0" y2="60.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="118.0" x2="172.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="118.0" x2="146.0" y2="60.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="100.6" x2="172.1" y2="100.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="100.6" x2="114.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="172.1" y1="100.6" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="60.0" x2="146.0" y2="60.0" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="60.0" x2="114.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="146.0" y1="60.0" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="114.1" y1="42.6" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+<line x1="88.0" y1="176.0" x2="172.1" y2="42.6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<line x1="172.1" y1="158.6" x2="88.0" y2="60.0" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<line x1="146.0" y1="176.0" x2="114.1" y2="42.6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="114.1" y1="158.6" x2="146.0" y2="60.0" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M107.4 160.3Q108.1 144.1 93.8 151.7" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="93.8,151.7 97.6,146.0 100.7,151.8" fill="var(--accent)"/>
+<path d="M165.6 138.6Q150.4 133.2 153.4 149.0" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="153.4,149.0 149.0,143.7 155.5,142.5" fill="var(--accent)"/>
+<path d="M126.7 60.7Q115.6 49.0 111.1 64.5" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="111.1,64.5 109.6,57.8 116.0,59.6" fill="var(--accent)"/>
+<path d="M148.8 77.3Q145.5 61.5 133.6 72.3" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="133.6,72.3 135.8,65.8 140.3,70.7" fill="var(--accent)"/>
+<circle cx="88.0" cy="176.0" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="146.0" cy="176.0" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="114.1" cy="158.6" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="172.1" cy="158.6" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="88.0" cy="118.0" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="146.0" cy="118.0" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="114.1" cy="100.6" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="172.1" cy="100.6" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="88.0" cy="60.0" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="146.0" cy="60.0" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="114.1" cy="42.6" r="5.0" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<circle cx="172.1" cy="42.6" r="5.0" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>
+</svg>
+      <figcaption><span class="st warn">not settled</span> <strong>5. Light with nowhere to go.</strong> A photon is half a curl with a full spin, and it needs to move. With no space to move through, its travel is stored as half a curl on a diagonal (the blue hooks). Half a curl on each of the four is one whole curl's worth on the diagonals of each color. Whether a box opens on two photons or on four is asked. <span class="chip hers">hers</span> <span class="chip exact">exact</span></figcaption>
+    </figure>
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="One whole turn of tight coil, right-handed: three tight turns winding round a corner line of the cube">
+<line x1="16.9" y1="102.3" x2="251.6" y2="102.3" stroke="var(--ink-2)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polygon points="80.1,83.0 88.0,108.9 29.9,106.0 22.0,80.1" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="59.0,107.4 88.0,108.9 82.4,106.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="59.0,107.4 29.9,106.0 35.6,108.9" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="82.4,106.0 174.5,131.8 127.7,134.7 35.6,108.9" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="151.1,133.3 174.5,131.8 178.1,131.2" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="151.1,133.3 127.7,134.7 124.0,135.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="178.1,131.2 228.1,79.4 174.1,83.7 124.0,135.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="201.1,81.6 228.1,79.4 230.1,78.6" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="201.1,81.6 174.1,83.7 172.1,84.6" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="230.1,78.6 238.0,104.4 180.1,110.4 172.1,84.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="51.0" y1="81.6" x2="59.0" y2="107.4" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 1: (2, 1, 1)</title></line>
+<line x1="59.0" y1="107.4" x2="151.1" y2="133.3" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 2: (1, 2, 1)</title></line>
+<line x1="151.1" y1="133.3" x2="201.1" y2="81.6" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 3: (1, 1, 2)</title></line>
+<line x1="201.1" y1="81.6" x2="209.0" y2="107.4" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 4: (2, 1, 1)</title></line>
+<circle cx="51.0" cy="81.6" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="59.0" cy="107.4" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="151.1" cy="133.3" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="201.1" cy="81.6" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="209.0" cy="107.4" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+</svg>
+      <figcaption><span class="st warn">not settled</span> <strong>6. Curling.</strong> The half curls come out of the box as loops, and that opens it into space: the curls were what kept it shut. A curl is one whole turn of tight coil, three tight turns of one hand winding round a corner line of the cube (dashed), seen here partly end-on. One curl perhaps takes the space of one box. As drawn it is wider than one box, and how a half curl on one diagonal becomes this is asked. <span class="chip hers">hers</span> <span class="chip exact">exact</span></figcaption>
+    </figure>
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="A straight stretch of tape with a third of a turn of twist on it: the end is turned 120 degrees">
+<polygon points="130.0,88.0 130.0,78.9 130.0,78.9" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="34.0,68.0 40.0,68.6 40.0,107.4 34.0,108.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="64.0,73.2 70.0,75.0 70.0,101.0 64.0,102.8" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="22.0,67.8 28.0,67.8 28.0,108.2 22.0,108.2" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="28.0,67.8 34.0,68.0 34.0,108.0 28.0,108.2" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="58.0,71.7 64.0,73.2 64.0,102.8 58.0,104.3" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="94.0,83.3 100.0,85.6 100.0,90.4 94.0,92.7" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="52.0,70.4 58.0,71.7 58.0,104.3 52.0,105.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="40.0,68.6 46.0,69.4 46.0,106.6 40.0,107.4" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="70.0,75.0 76.0,76.9 76.0,99.1 70.0,101.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="76.0,76.9 82.0,78.9 82.0,97.1 76.0,99.1" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="82.0,78.9 88.0,81.1 88.0,94.9 82.0,97.1" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="88.0,81.1 94.0,83.3 94.0,92.7 88.0,94.9" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="46.0,69.4 52.0,70.4 52.0,105.6 46.0,106.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="112.0,90.4 118.0,92.7 118.0,83.3 112.0,85.6" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="118.0,92.7 124.0,94.9 124.0,81.1 118.0,83.3" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="124.0,94.9 130.0,97.1 130.0,78.9 124.0,81.1" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="100.0,85.6 106.0,88.0 106.0,88.0 100.0,90.4" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="106.0,88.0 112.0,90.4 112.0,85.6 106.0,88.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="130.0,97.1 238.0,97.1 238.0,78.9 130.0,78.9" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="130.0,88.0 130.0,97.1 130.0,97.1" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="22.0" y1="88.0" x2="130.0" y2="88.0" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 1: (2, 1, 1)</title></line>
+<line x1="130.0" y1="88.0" x2="238.0" y2="88.0" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 2: (2, 1, 1)</title></line>
+<circle cx="22.0" cy="88.0" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="130.0" cy="88.0" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="238.0" cy="88.0" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<text x="214" y="199" text-anchor="end" font-size="12" fill="currentColor">end turned 120°</text>
+<circle cx="236" cy="195" r="12" fill="none" stroke="var(--ink-2)" stroke-width="1"/><line x1="236" y1="179" x2="236" y2="184" stroke="var(--ink-2)" stroke-width="1"/><g transform="rotate(120.0 236 195)"><line x1="227" y1="195" x2="245" y2="195" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/><line x1="236" y1="195" x2="236" y2="187.5" stroke="var(--accent)" stroke-width="2"/></g>
+</svg>
+      <figcaption><span class="st warn">not settled</span> <strong>7. Twisting.</strong> With one curl to a box, the curl of the other hand has nowhere to sit, so it becomes twist: the tape turned about its own length, in thirds of a turn. Here one third, and the tape's end is turned 120°. A loop's charge is the sum of its twists. <span class="chip hers">hers</span></figcaption>
+    </figure>
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="Three folds with a third of a turn of twist on each step: the tape comes back by one whole turn and matches itself">
+<polygon points="134.0,25.7 142.1,22.0 126.0,22.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="197.5,135.4 197.5,127.0 189.4,141.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="126.0,22.0 124.1,29.1 136.9,34.5 142.1,29.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="147.2,27.1 142.1,22.0 126.0,29.4 127.9,36.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="124.1,29.1 122.4,36.3 131.6,39.5 136.9,34.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="152.2,32.3 147.2,27.1 127.9,36.5 130.0,43.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="157.0,37.6 152.2,32.3 130.0,43.5 132.2,50.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="122.4,36.3 120.7,43.4 126.3,44.5 131.6,39.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="161.6,42.9 157.0,37.6 132.2,50.4 134.6,57.3" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="120.7,43.4 119.0,50.6 120.9,49.5 126.3,44.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="166.1,48.3 161.6,42.9 134.6,57.3 137.2,64.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="119.0,50.6 117.4,57.8 115.5,54.6 120.9,49.5" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="117.4,57.8 115.7,65.0 110.1,59.6 115.5,54.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="170.4,53.9 166.1,48.3 137.2,64.0 140.0,70.6" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="115.7,65.0 114.0,72.1 104.7,64.7 110.1,59.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="174.4,59.6 170.4,53.9 140.0,70.6 143.0,77.2" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="114.0,72.1 112.2,79.1 99.5,69.8 104.7,64.7" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="178.3,65.3 174.4,59.6 143.0,77.2 146.2,83.6" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="112.2,79.1 110.4,86.1 94.2,75.0 99.5,69.8" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="181.9,71.2 178.3,65.3 146.2,83.6 149.6,89.9" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="110.4,86.1 108.4,93.1 89.2,80.2 94.2,75.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="185.3,77.3 181.9,71.2 149.6,89.9 153.2,96.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="108.4,93.1 106.4,99.9 84.2,85.6 89.2,80.2" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="188.5,83.4 185.3,77.3 153.2,96.0 157.1,102.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="106.4,99.9 104.1,106.7 79.4,91.0 84.2,85.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="191.5,89.7 188.5,83.4 157.1,102.0 161.1,107.9" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="104.1,106.7 101.7,113.3 74.7,96.6 79.4,91.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="194.3,96.1 191.5,89.7 161.1,107.9 165.4,113.7" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="101.7,113.3 99.1,119.8 70.3,102.2 74.7,96.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="196.9,102.6 194.3,96.1 165.4,113.7 169.9,119.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="199.3,109.3 196.9,102.6 169.9,119.4 174.5,124.9" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="99.1,119.8 96.4,126.2 66.0,108.0 70.3,102.2" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="201.5,116.0 199.3,109.3 174.5,124.9 179.3,130.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="96.4,126.2 93.4,132.5 61.9,113.9 66.0,108.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="93.4,132.5 90.2,138.7 58.1,119.9 61.9,113.9" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="203.6,122.9 201.5,116.0 179.3,130.4 184.3,135.7" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="90.2,138.7 86.8,144.7 54.5,126.1 58.1,119.9" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="205.5,129.8 203.6,122.9 184.3,135.7 189.4,141.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="70.6,116.8 77.7,116.8 77.7,154.0 70.6,154.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="77.7,116.8 84.7,117.0 84.7,153.7 77.7,154.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="84.7,117.0 91.8,117.5 91.8,153.2 84.7,153.7" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="112.9,120.4 119.9,121.8 119.9,148.9 112.9,150.3" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="91.8,117.5 98.8,118.3 98.8,152.5 91.8,153.2" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="105.8,119.2 112.9,120.4 112.9,150.3 105.8,151.5" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="98.8,118.3 105.8,119.2 105.8,151.5 98.8,152.5" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="119.9,121.8 127.0,123.4 127.0,147.4 119.9,148.9" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="134.0,125.1 141.1,127.0 141.1,143.8 134.0,145.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="162.2,133.2 169.3,135.4 169.3,135.4 162.2,137.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="183.4,139.7 190.4,141.8 190.4,129.0 183.4,131.1" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="127.0,123.4 134.0,125.1 134.0,145.6 127.0,147.4" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="141.1,127.0 148.1,129.0 148.1,141.8 141.1,143.8" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="148.1,129.0 155.2,131.1 155.2,139.7 148.1,141.8" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="155.2,131.1 162.2,133.2 162.2,137.6 155.2,139.7" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="169.3,135.4 176.3,137.6 176.3,133.2 169.3,135.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="176.3,137.6 183.4,139.7 183.4,131.1 176.3,133.2" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="190.4,141.8 197.5,143.8 197.5,127.0 190.4,129.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="134.0,25.7 126.0,29.4 142.1,29.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="197.5,135.4 197.5,143.8 205.5,129.8" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="70.6" y1="135.4" x2="197.5" y2="135.4" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 1: (2, 1, 1)</title></line>
+<line x1="197.5" y1="135.4" x2="134.0" y2="25.7" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 2: (−1, −2, 1)</title></line>
+<line x1="134.0" y1="25.7" x2="70.6" y2="135.4" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 3: (−1, 1, −2)</title></line>
+<circle cx="70.6" cy="135.4" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="197.5" cy="135.4" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="134.0" cy="25.7" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<text x="214" y="199" text-anchor="end" font-size="12" fill="currentColor">back by one whole turn</text>
+<circle cx="236" cy="195" r="12" fill="none" stroke="var(--ink-2)" stroke-width="1"/><line x1="236" y1="179" x2="236" y2="184" stroke="var(--ink-2)" stroke-width="1"/><g transform="rotate(0.0 236 195)"><line x1="227" y1="195" x2="245" y2="195" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/><line x1="236" y1="195" x2="236" y2="187.5" stroke="var(--accent)" stroke-width="2"/></g>
+</svg>
+      <figcaption><span class="st ok">holds</span> <strong>8. Closing, in one cube.</strong> A loop has to close as tape: going round, the tape must come back matching itself. Three steps with a third of twist on each come back by one whole turn and match, so the loop closes and carries one whole charge. Its three steps fit inside a single cube two units on a side. This is the drawing for an electron; whether an electron is this loop is not settled. <span class="chip exact">exact</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="comes">
+  <h2>What comes out</h2>
+  <p>A curl and the twist it holds can end four ways. Which way is the bookkeeping on the rules page; here each is drawn.</p>
+  <div class="rings" style="grid-template-columns: repeat(auto-fit, minmax(225px, 1fr))">
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="Five rows, each a curl of four thirds. The thirds cancelled by twist are drawn empty: none for a bare coil, one for a down quark, two for an up quark, three for an electron, four for a neutrino. Beside each, its weight in parts: 16, 9, 4, 1, 0">
+<text x="100" y="22" font-size="11.5" fill="currentColor" opacity="0.8">thirds of curl left</text>
+<text x="246" y="22" text-anchor="end" font-size="11.5" fill="currentColor" opacity="0.8">parts</text>
+<text x="12" y="52" font-size="12.5" fill="currentColor">bare coil</text>
+<rect x="100" y="38" width="19" height="19" rx="3" fill="var(--accent)"/>
+<rect x="124" y="38" width="19" height="19" rx="3" fill="var(--accent)"/>
+<rect x="148" y="38" width="19" height="19" rx="3" fill="var(--accent)"/>
+<rect x="172" y="38" width="19" height="19" rx="3" fill="var(--accent)"/>
+<text x="246" y="52" text-anchor="end" font-size="13" font-weight="600" fill="currentColor">16</text>
+<text x="12" y="86" font-size="12.5" fill="currentColor">down quark</text>
+<rect x="100" y="72" width="19" height="19" rx="3" fill="var(--accent)"/>
+<rect x="124" y="72" width="19" height="19" rx="3" fill="var(--accent)"/>
+<rect x="148" y="72" width="19" height="19" rx="3" fill="var(--accent)"/>
+<rect x="172" y="72" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="176" y1="87" x2="187" y2="76" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<text x="246" y="86" text-anchor="end" font-size="13" font-weight="600" fill="currentColor">9</text>
+<text x="12" y="120" font-size="12.5" fill="currentColor">up quark</text>
+<rect x="100" y="106" width="19" height="19" rx="3" fill="var(--accent)"/>
+<rect x="124" y="106" width="19" height="19" rx="3" fill="var(--accent)"/>
+<rect x="148" y="106" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="152" y1="121" x2="163" y2="110" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<rect x="172" y="106" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="176" y1="121" x2="187" y2="110" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<text x="246" y="120" text-anchor="end" font-size="13" font-weight="600" fill="currentColor">4</text>
+<text x="12" y="154" font-size="12.5" fill="currentColor">electron</text>
+<rect x="100" y="140" width="19" height="19" rx="3" fill="var(--accent)"/>
+<rect x="124" y="140" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="128" y1="155" x2="139" y2="144" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<rect x="148" y="140" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="152" y1="155" x2="163" y2="144" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<rect x="172" y="140" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="176" y1="155" x2="187" y2="144" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<text x="246" y="154" text-anchor="end" font-size="13" font-weight="600" fill="currentColor">1</text>
+<text x="12" y="188" font-size="12.5" fill="currentColor">neutrino</text>
+<rect x="100" y="174" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="104" y1="189" x2="115" y2="178" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<rect x="124" y="174" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="128" y1="189" x2="139" y2="178" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<rect x="148" y="174" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="152" y1="189" x2="163" y2="178" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<rect x="172" y="174" width="19" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<line x1="176" y1="189" x2="187" y2="178" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
+<text x="246" y="188" text-anchor="end" font-size="13" font-weight="600" fill="currentColor">0</text>
+</svg>
+      <figcaption><span class="st warn">not settled</span> <strong>9. A curl that keeps some twist: quarks and the electron.</strong> A full curl is four thirds. Each third of twist on it cancels one, and what is left weighs its own square in parts: a down quark keeps three thirds, an up quark two, an electron one. Every weight here is a fit. <span class="chip hers">hers</span></figcaption>
+    </figure>
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="A ring of four wide bends with two thirds of twist one way on one step and two thirds the other way on another: the tape comes back matching itself">
+<polygon points="67.2,123.0 72.5,123.0 74.5,132.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="71.6,116.5 72.5,123.0 62.0,123.0 67.1,119.3" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="70.5,110.1 71.6,116.5 67.1,119.3 72.4,115.6" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="69.5,103.9 70.5,110.1 72.4,115.6 77.6,111.7" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="68.8,97.9 69.5,103.9 77.6,111.7 82.6,107.6" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="68.4,92.1 68.8,97.9 82.6,107.6 87.2,103.2" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="68.5,86.7 68.4,92.1 87.2,103.2 91.3,98.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="69.2,81.5 68.5,86.7 91.3,98.5 94.8,93.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="70.7,76.7 69.2,81.5 94.8,93.5 97.7,88.2" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="72.8,72.2 70.7,76.7 97.7,88.2 99.7,82.6" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="67.2,123.0 62.0,123.0 59.9,113.4" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="75.7,68.0 72.8,72.2 99.7,82.6 101.1,76.7" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="79.2,64.0 75.7,68.0 101.1,76.7 101.8,70.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="83.4,60.2 79.2,64.0 101.8,70.5 101.8,64.2" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="88.1,56.5 83.4,60.2 101.8,64.2 101.4,57.8" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="93.1,52.8 88.1,56.5 101.4,57.8 100.6,51.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="98.3,49.1 93.1,52.8 100.6,51.4 99.6,44.9" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="103.6,45.3 98.3,49.1 99.6,44.9 98.6,38.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="108.7,41.3 103.6,45.3 98.6,38.6 97.7,32.5" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="113.5,37.0 108.7,41.3 97.7,32.5 97.1,26.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="182.2,95.8 98.4,41.6 112.3,22.0 196.0,76.2" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="189.1,86.0 200.1,95.5 196.0,76.2" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="176.0,78.2 178.1,76.5 200.1,95.5 195.5,100.1" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="189.1,86.0 178.1,76.5 182.2,95.8" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="174.4,80.5 176.0,78.2 195.5,100.1 190.4,104.1" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="173.2,83.4 174.4,80.5 190.4,104.1 184.8,107.5" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="172.3,86.9 173.2,83.4 184.8,107.5 179.0,110.3" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="171.6,91.1 172.3,86.9 179.0,110.3 173.0,112.4" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="171.0,95.9 171.6,91.1 173.0,112.4 166.9,113.9" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="74.5,132.6 135.9,152.4 121.4,133.1 59.9,113.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="170.2,101.2 171.0,95.9 166.9,113.9 160.9,115.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="169.2,106.8 170.2,101.2 160.9,115.0 155.2,115.7" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="167.8,112.6 169.2,106.8 155.2,115.7 149.9,116.1" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="166.0,118.6 167.8,112.6 149.9,116.1 145.1,116.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="163.5,124.5 166.0,118.6 145.1,116.5 140.8,116.9" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="160.5,130.2 163.5,124.5 140.8,116.9 137.1,117.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="156.8,135.6 160.5,130.2 137.1,117.5 134.1,118.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="152.5,140.5 156.8,135.6 134.1,118.4 131.6,119.9" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="147.7,144.8 152.5,140.5 131.6,119.9 129.8,121.8" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="142.3,148.5 147.7,144.8 129.8,121.8 128.4,124.4" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="128.7,142.8 135.9,152.4 130.7,154.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="136.6,151.6 142.3,148.5 128.4,124.4 127.4,127.7" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="130.7,154.0 136.6,151.6 127.4,127.7 126.7,131.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="128.7,142.8 121.4,133.1 126.7,131.5" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="105.3" y1="31.8" x2="67.2" y2="123.0" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 1: (−2, −1, −1)</title></line>
+<line x1="67.2" y1="123.0" x2="128.7" y2="142.8" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 2: (−1, 1, 2)</title></line>
+<line x1="128.7" y1="142.8" x2="189.1" y2="86.0" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 3: (2, −1, 1)</title></line>
+<line x1="189.1" y1="86.0" x2="105.3" y2="31.8" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 4: (1, 1, −2)</title></line>
+<circle cx="105.3" cy="31.8" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="67.2" cy="123.0" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="128.7" cy="142.8" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="189.1" cy="86.0" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<text x="214" y="199" text-anchor="end" font-size="12" fill="currentColor">comes back matching</text>
+<circle cx="236" cy="195" r="12" fill="none" stroke="var(--ink-2)" stroke-width="1"/><line x1="236" y1="179" x2="236" y2="184" stroke="var(--ink-2)" stroke-width="1"/><g transform="rotate(0.0 236 195)"><line x1="227" y1="195" x2="245" y2="195" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/><line x1="236" y1="195" x2="236" y2="187.5" stroke="var(--accent)" stroke-width="2"/></g>
+</svg>
+      <figcaption><span class="st warn">not settled</span> <strong>10. Twist with no curl left to weigh: the neutrino.</strong> When the twist cancels all four thirds, two each way, nothing of the curl is left to weigh. Drawn: a ring of four wide bends with two thirds of twist one way on one step and two thirds the other way on the step across from it. It closes. What keeps its two twists from cancelling into light is asked. <span class="chip hers">hers</span> <span class="chip exact">exact</span></figcaption>
+    </figure>
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="Two twists of a third of a turn, one each way, meet and cancel; two photons leave in opposite directions">
+<text x="84" y="30" text-anchor="middle" font-size="12.5" fill="currentColor">a third one way</text>
+<text x="186" y="30" text-anchor="middle" font-size="12.5" fill="currentColor">a third the other</text>
+<circle cx="84" cy="62" r="15" fill="none" stroke="var(--ink-2)" stroke-width="1"/><line x1="84" y1="43" x2="84" y2="48" stroke="var(--ink-2)" stroke-width="1"/><g transform="rotate(120.0 84 62)"><line x1="72" y1="62" x2="96" y2="62" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/><line x1="84" y1="62" x2="84" y2="51.5" stroke="var(--accent)" stroke-width="2"/></g>
+<circle cx="186" cy="62" r="15" fill="none" stroke="var(--ink-2)" stroke-width="1"/><line x1="186" y1="43" x2="186" y2="48" stroke="var(--ink-2)" stroke-width="1"/><g transform="rotate(-120.0 186 62)"><line x1="174" y1="62" x2="198" y2="62" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/><line x1="186" y1="62" x2="186" y2="51.5" stroke="var(--accent)" stroke-width="2"/></g>
+<line x1="108" y1="62" x2="124" y2="62" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="128.0,62.0 122.0,65.3 122.0,58.7" fill="currentColor"/>
+<line x1="162" y1="62" x2="146" y2="62" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="142.0,62.0 148.0,58.7 148.0,65.3" fill="currentColor"/>
+<line x1="135" y1="88" x2="135" y2="112" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="135.0,118.0 131.7,112.0 138.3,112.0" fill="currentColor"/>
+<polyline points="118.0,150.0 116.0,153.5 114.0,155.0 112.0,153.5 110.0,150.0 108.0,146.5 106.0,145.0 104.0,146.5 102.0,150.0 100.0,153.5 98.0,155.0 96.0,153.5 94.0,150.0 92.0,146.5 90.0,145.0 88.0,146.5 86.0,150.0 84.0,153.5 82.0,155.0 80.0,153.5 78.0,150.0 76.0,146.5 74.0,145.0 72.0,146.5 70.0,150.0 68.0,153.5 66.0,155.0 64.0,153.5 62.0,150.0 60.0,146.5 58.0,145.0 56.0,146.5 54.0,150.0 52.0,153.5 50.0,155.0 48.0,153.5 46.0,150.0 44.0,146.5 42.0,145.0 40.0,146.5 38.0,150.0 36.0,153.5 34.0,155.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="26.0,150.0 34.0,145.6 34.0,154.4" fill="currentColor"/>
+<polyline points="152.0,150.0 154.0,153.5 156.0,155.0 158.0,153.5 160.0,150.0 162.0,146.5 164.0,145.0 166.0,146.5 168.0,150.0 170.0,153.5 172.0,155.0 174.0,153.5 176.0,150.0 178.0,146.5 180.0,145.0 182.0,146.5 184.0,150.0 186.0,153.5 188.0,155.0 190.0,153.5 192.0,150.0 194.0,146.5 196.0,145.0 198.0,146.5 200.0,150.0 202.0,153.5 204.0,155.0 206.0,153.5 208.0,150.0 210.0,146.5 212.0,145.0 214.0,146.5 216.0,150.0 218.0,153.5 220.0,155.0 222.0,153.5 224.0,150.0 226.0,146.5 228.0,145.0 230.0,146.5 232.0,150.0 234.0,153.5 236.0,155.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="244.0,150.0 236.0,154.4 236.0,145.6" fill="currentColor"/>
+<text x="72" y="184" text-anchor="middle" font-size="12.5" fill="currentColor">photon</text>
+<text x="198" y="184" text-anchor="middle" font-size="12.5" fill="currentColor">photon</text>
+</svg>
+      <figcaption><span class="st ok">holds</span> <strong>11. Twist meets its opposite: two photons.</strong> A twist and a twist of the other sign that meet cancel, and what they held leaves as two photons. Measured: a neutral pion, a quark with its own antiquark, ends as two photons. <span class="chip hers">hers</span> <span class="chip measured">measured</span></figcaption>
+    </figure>
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="Two whole turns of tight coil, right-handed, with no twist on it">
+<line x1="16.6" y1="106.0" x2="246.9" y2="106.0" stroke="var(--ink-2)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polygon points="41.7,98.5 58.5,107.7 38.8,106.7 22.0,97.4" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="48.7,107.2 58.5,107.7 55.2,106.7" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="48.7,107.2 38.8,106.7 42.2,107.7" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="55.2,106.7 98.2,115.9 85.3,116.9 42.2,107.7" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="91.7,116.4 98.2,115.9 100.1,115.7" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="91.7,116.4 85.3,116.9 83.4,117.2" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="100.1,115.7 130.0,97.2 113.3,98.7 83.4,117.2" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="121.7,98.0 130.0,97.2 131.5,96.9" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="121.7,98.0 113.3,98.7 111.8,99.0" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="131.5,96.9 148.4,106.1 128.6,108.3 111.8,99.0" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="138.5,107.2 148.4,106.1 145.0,105.1" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="138.5,107.2 128.6,108.3 132.0,109.3" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="145.0,105.1 188.1,114.3 175.0,118.5 132.0,109.3" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="181.5,116.4 188.1,114.3 189.4,114.1" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="181.5,116.4 175.0,118.5 173.7,118.7" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="189.4,114.1 219.3,95.7 203.6,100.2 173.7,118.7" fill="var(--tape-back)" stroke="var(--tape-back)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="211.5,98.0 219.3,95.7 221.2,95.3" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="211.5,98.0 203.6,100.2 201.8,100.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="221.2,95.3 238.0,104.6 218.6,109.8 201.8,100.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="31.8" y1="98.0" x2="48.7" y2="107.2" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 1: (2, 1, 1)</title></line>
+<line x1="48.7" y1="107.2" x2="91.7" y2="116.4" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 2: (1, 2, 1)</title></line>
+<line x1="91.7" y1="116.4" x2="121.7" y2="98.0" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 3: (1, 1, 2)</title></line>
+<line x1="121.7" y1="98.0" x2="138.5" y2="107.2" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 4: (2, 1, 1)</title></line>
+<line x1="138.5" y1="107.2" x2="181.5" y2="116.4" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 5: (1, 2, 1)</title></line>
+<line x1="181.5" y1="116.4" x2="211.5" y2="98.0" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 6: (1, 1, 2)</title></line>
+<line x1="211.5" y1="98.0" x2="228.3" y2="107.2" stroke="currentColor" stroke-width="1" opacity="0.6"><title>step 7: (2, 1, 1)</title></line>
+<circle cx="31.8" cy="98.0" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="48.7" cy="107.2" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="91.7" cy="116.4" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="121.7" cy="98.0" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="138.5" cy="107.2" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="181.5" cy="116.4" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="211.5" cy="98.0" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+<circle cx="228.3" cy="107.2" r="3" fill="currentColor" stroke="var(--surface)" stroke-width="1"/>
+</svg>
+      <figcaption><span class="st ok">holds</span> <strong>12. Coil: a curl with no twist.</strong> Where a curl holds no twist it stays as coil: tight turns winding on along one corner line, three steps a turn. Two whole turns are drawn, right-handed, seen partly end-on so the winding shows. Coil carries no charge. It comes in two hands, and every loop that closes holds as much of one as of the other. On the bookkeeping nearly all of a proton's weight is coil, which is a fit. <span class="chip exact">exact</span> <span class="chip hers">hers</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="spin">
+  <h2>Spin</h2>
+  <div class="rings" style="grid-template-columns: minmax(0, 340px)">
+    <figure class="ring">
+<svg viewBox="0 0 260 214" role="img" aria-label="Spin, drawn three ways. A photon: a straight arrow with one whole turn marked round it. A curl that holds twist: a closed loop with half a turn marked round it. And four dials whose arrow has turned by nothing, a quarter, a half and three quarters: one beat for each turn">
+<line x1="20" y1="86" x2="104" y2="44" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="110.0,41.0 104.8,48.5 100.9,40.6" fill="currentColor"/>
+<path d="M64.5 51.3A9 17 0 1 1 56.9 50.0" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/><polygon points="58.6,48.9 55.0,56.0 50.7,49.7" fill="var(--accent)"/>
+<text x="64" y="112" text-anchor="middle" font-size="12.5" fill="currentColor">photon: spin 1</text>
+<polygon points="168,48 222,60 186,92" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="192" y1="28" x2="192" y2="102" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.7"/>
+<path d="M179.0 41.0A15 6 0 0 1 205.0 35.0" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/><polygon points="206.5,36.0 198.5,35.2 202.9,28.9" fill="var(--accent)"/>
+<text x="194" y="112" text-anchor="middle" font-size="12.5" fill="currentColor">curl with twist: spin ½</text>
+<circle cx="52" cy="158" r="14" fill="none" stroke="var(--ink-2)" stroke-width="1"/><line x1="52" y1="140" x2="52" y2="145" stroke="var(--ink-2)" stroke-width="1"/><g transform="rotate(0.0 52 158)"><line x1="41" y1="158" x2="63" y2="158" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/><line x1="52" y1="158" x2="52" y2="148.5" stroke="var(--accent)" stroke-width="2"/></g>
+<line x1="72" y1="158" x2="82" y2="158" stroke="currentColor" stroke-width="1.2"/>
+<polygon points="86.0,158.0 81.0,160.8 81.0,155.2" fill="currentColor"/>
+<circle cx="104" cy="158" r="14" fill="none" stroke="var(--ink-2)" stroke-width="1"/><line x1="104" y1="140" x2="104" y2="145" stroke="var(--ink-2)" stroke-width="1"/><g transform="rotate(90.0 104 158)"><line x1="93" y1="158" x2="115" y2="158" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/><line x1="104" y1="158" x2="104" y2="148.5" stroke="var(--accent)" stroke-width="2"/></g>
+<line x1="124" y1="158" x2="134" y2="158" stroke="currentColor" stroke-width="1.2"/>
+<polygon points="138.0,158.0 133.0,160.8 133.0,155.2" fill="currentColor"/>
+<circle cx="156" cy="158" r="14" fill="none" stroke="var(--ink-2)" stroke-width="1"/><line x1="156" y1="140" x2="156" y2="145" stroke="var(--ink-2)" stroke-width="1"/><g transform="rotate(180.0 156 158)"><line x1="145" y1="158" x2="167" y2="158" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/><line x1="156" y1="158" x2="156" y2="148.5" stroke="var(--accent)" stroke-width="2"/></g>
+<line x1="176" y1="158" x2="186" y2="158" stroke="currentColor" stroke-width="1.2"/>
+<polygon points="190.0,158.0 185.0,160.8 185.0,155.2" fill="currentColor"/>
+<circle cx="208" cy="158" r="14" fill="none" stroke="var(--ink-2)" stroke-width="1"/><line x1="208" y1="140" x2="208" y2="145" stroke="var(--ink-2)" stroke-width="1"/><g transform="rotate(270.0 208 158)"><line x1="197" y1="158" x2="219" y2="158" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/><line x1="208" y1="158" x2="208" y2="148.5" stroke="var(--accent)" stroke-width="2"/></g>
+<text x="130" y="200" text-anchor="middle" font-size="12.5" fill="currentColor">one beat for each turn of the arrow</text>
+</svg>
+      <figcaption><span class="st warn">not settled</span> <strong>13. Spin.</strong> A photon goes straight and has a spin of one. A curl that holds twist has a half spin, one for each such curl. Mass vibrates, one beat for each turn of the arrow, so a heavier particle beats faster. What a half spin is on the tape is not drawn yet: a first test ran and did not settle it. <span class="chip hers">hers</span> <span class="chip measured">measured</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="not">
+  <h2>What this drawing does not say</h2>
+  <ul class="plain">
+    <li>The order of events is the story. Nothing tests it yet. The drawings marked "holds" are shapes and counts that a script has checked.</li>
+    <li>Whether a box opens on two photons or on four.</li>
+    <li>Which diagonals carry curl and which anti-curl. Reading black as curl and white as anti-curl comes from the flat sheet and is not settled for the box. Matter and antimatter are made one to one and both stay in the loops; what then picks protons over their mirror images is open.</li>
+    <li>How a half curl on one diagonal becomes a curl of coil, which is wider than one box.</li>
+    <li>What keeps a neutrino's two twists apart, and what a half spin is on the tape.</li>
+    <li>No weight here is a prediction.</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+  <p>Drafted with Claude (Anthropic) in conversation with the author. The hypothesis is hers; the drawings, the scripts and the checks are drafted with the assistant. Built from the working record at its state of 2 January 2027.</p>
+</div>
+</footer>
+</body>
+</html>

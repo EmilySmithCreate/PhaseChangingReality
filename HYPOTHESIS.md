@@ -2414,6 +2414,245 @@ daughters.
   half spin as a circling at the particle's own beat (Schroedinger, 1930; Hestenes's reading, not
   standard physics; seen in summary). *Open, hers:* what sets the pace; whether an antineutrino is
   the same loop.
+- **Does the measured size take in a proton's moving about? (her question, 2 January 2027.)** Beside
+  "the tape a proton's weight buys is too short for its measured size": "but does the measured size
+  account for how the proton is spread by its vibrations/movement/travel and turnbacks, jumping
+  through an area, where the area not the one tick spread is measured?" *Published:* yes for what
+  goes on inside: the measured radius is the spread of charge about the proton's own middle, averaged
+  over all it does inside, not a picture of one tick; no for its travel as a whole (the jitter of
+  the whole proton, 0.21 fm across, is booked apart as recoil and left out of the quoted radius;
+  Jentschura, arXiv 1012.4029, its summary). *Exact* (`sandbox/measured_size_look.py`, a look, 9 of
+  9, ours, unaudited): on a closed loop with the weight even along the tape, no point is farther
+  from the middle of the weight than a quarter of the loop's length (true of any closed loop;
+  checked on 24,952 closed runs of two to six of her steps), so charges of +2/3, +2/3 and -1/3
+  anywhere on the tape spread over at most 0.2887 of its length, at every tick and for every shape.
+  An average over ticks or versions of one tape cannot pass what no tick passes. So vibrations and
+  turn-backs were already inside the record's bound: at most 0.27 to 0.34 fm against 0.8409
+  measured, short 2.5 to 3.1 times, unchanged. *Arithmetic:* the whole proton's jitter would add
+  0.033 fm squared to a measured 0.707; wherever the weight sits on the tape the spread is at most
+  0.58 of the length, 0.54 to 0.68 fm; the measured size needs 2.9 fm of tape (straight out and
+  back) to 5.3 fm (a round ring), a pull 2.8 to 5.1 times weaker than print's; a neutron is short
+  the same way (at lowest -0.037 to -0.057 fm squared against -0.1155 measured). *What her thought
+  does reach (print):* there a proton's size is the room its light quarks move through: keeping a
+  nearly weightless quark within a distance costs about hbar c over the distance, the pull times
+  the distance is the cost of reaching it, and the two are equal near 0.44 to 0.50 fm at print's
+  pull (a rough rule, factors of two not controlled; general knowledge, to verify), the right order
+  where tape at rest is not; and part of the time a proton is a neutron and a pion, whose reach is
+  1.41 fm (general knowledge, to verify). *So what gives is an assumption of ours,* "all weight
+  past the quarks is coil at rest", not her picture: if part of a proton's weight is its curls'
+  moving, a proton holds fewer than 134 coils. *Kinds:* the radius is a measurement; the pull's
+  number is print's theory, fitted to measured spectra of heavy quarks far apart. *Asked of her:*
+  whether all of a proton's weight is coil at rest, or part of it is its curls' moving.
+- **Three thirds against four (her question, 2 January 2027; a question, not a change of her
+  rate).** "if a 3/3 twist cancels a curl, how does that change things? and why?" "(instead of the
+  4/3 we have been working with)". *Exact* (`sandbox/three_thirds_look.py`, a look, 7 of 7, ours,
+  unaudited), with her rule of weight kept (the square of what is left): the ladder becomes 9, 4, 1,
+  0 for a bare coil, a down, an up, an electron, and no rung is left for a neutrino. *What does not
+  change:* charge (thirds of twist), closing as tape, which loops close: none uses the number.
+  *What changes:* (1) an electron's three thirds leave nothing of its curl: no weight by the ladder
+  and nothing "for spin" by her line; its weight and its half spin are measured; and one part, the
+  ladder's unit, is the electron's leftover curl, so every weight in MeV loses its footing. (2) A
+  neutrino with no charge needs as many thirds one way as the other, and no such pair adds to
+  three; one each way leaves a third, the up's rung. (3) A down is 4 ups where four thirds give
+  9/4; print's ratio is 2.07 to 2.26 (Particle Data Group, light quarks, up over down 0.462 give or
+  take 0.020, seen in summary; fitted inside print's theory, not weighed). Of nine neighbors (a
+  curl worth 3, 4 or 5 thirds; weight as the first, second or third power of what is left) only
+  four thirds with the square falls inside. (4) Neutron less proton is 3 parts where it was 5; a
+  proton's three curls are 6 parts where they were 17. *Why three is the lattice's number (exact):*
+  three tight turns along a corner line are one whole turn, and three thirds of twist are one whole
+  turn; four are one and a third. *How both stand together:* her idea of earlier the same day,
+  three thirds of turn and a fourth of holding energy on the curl's side ("The fourth third as the
+  energy of holding", above). *Not a result (rule 13):* the ratio is one number, print's side of it
+  is fitted, and it was set beside the ladder after the ladder was known. With one part as 0.4332
+  MeV an up and a down are 1.73 and 3.90 MeV; with one part as an electron's whole weight, 2.04 and
+  4.60; print's are 2.16 and 4.70, each give or take 0.07, at a convention of its own (the two
+  weights move with that convention; their ratio does not). *Asked of her:* as before, which side
+  the fourth third sits on.
+- **Spin, the coil that turns with it, and two photons to a curl (her idea, 2 January 2027; an
+  idea, not a decision; in her words "I'll learn if you can correct this idea thoughtfully").**
+  Beside "The three neutrinos have the same half spin and three different weights": "spin
+  interacting with the coil, assuming connected coil turns with the spin. a photon moves in a line
+  of root 6 diagonals with no turn. so what if the spin is 1 where there is no angular momentum.
+  but 2 photons together make 1 curl, where half the spin is converted to angular momentum oriented
+  on the quark and the other half can still be separately measured." And beside "A spin that turns
+  slowly": "spin speed is related to mass." (Spelling corrected in both; as typed in the notebook.)
+  *Words:* angular momentum is the amount of turning a thing carries; it comes as going round
+  something and as the thing's own spin, and only their sum is kept; so "spin 1 where there is no
+  angular momentum" reads as "spin 1 with no going round". *What checks out:* a photon's spin is
+  one, and on a straight line it has no going round about that line (general knowledge, to verify);
+  on her lattice a step is the square root of 6 long and a step repeated has no turn (exact,
+  `sandbox/spin_and_coil_look.py`, a look, 6 of 6, ours, unaudited); spin and going round do trade,
+  and in a proton the quarks' own spins are measured to carry about a third of its half spin, 0.30
+  give or take 0.04 and 0.09, the rest being going round and the glue (HERMES, in arXiv
+  hep-ex/0106021, its summary): print's form of "connected coil turns with the spin"; two photons
+  are seen to make matter (STAR, arXiv 1910.12400, its summary); and by her rule of one beat for
+  each turn the rate of turning goes exactly in step with the weight, so "spin speed is related to
+  mass" holds for every particle, one half spin sitting on a circle whose radius times the weight
+  is the same for all (193 fm for an electron, 0.105 fm for a proton, 1.97 micrometers for a
+  neutrino of 0.0500 eV). *What does not hold (print's rule for adding turning, a theory's
+  structure that reproduces the counted lines of spectra; general knowledge, to verify):* the
+  amount of a particle's own spin is fixed for its kind and only its direction changes, going
+  round comes in whole units, and two spins of one add to 0, 1 or 2; so no half comes out of two
+  photons however the turning is shared. Two photons are seen to make a pair, a particle and its
+  antiparticle, a half each, which balances: her own rule of equal pairs, a curl and an anti-curl.
+  *Measured, beside her first line:* the three weights are not one each for the electron's, the
+  muon's and the tau's neutrino; each of those is a blend of the three (the NuFIT fit, above).
+  *What the coil that turns must face:* carried round with a free neutrino's spin it cannot be coil
+  at its weight at rest (one coil is 6.93 MeV, fifteen million times the most a neutrino can
+  weigh); and at one fixed spin, the more is carried round the slower the turning and the less it
+  weighs, so the lighter neutrino is the one joined to more, where in her ledger more coil is more
+  weight. *Nearest in print:* a knot in a field of whole spin can carry a half if it stays joined
+  to its surroundings, a thing so joined coming back the same only after two whole turns
+  (Finkelstein and Rubinstein, Journal of Mathematical Physics 9, 1762, 1968, its abstract;
+  Skyrme's proton): a half out of whole-spin stuff by being joined, not by splitting. Whether a
+  curl joined to its coil on the tape does that is not tested, and it is not a seconds look.
+  *Open, hers:* one curl from two photons, or a curl and an anti-curl; what coil turns with a free
+  neutrino's spin.
+- **Four curls on one box's four long diagonals (her what-if, 2 January 2027; an idea, not a
+  decision; she names the contradiction herself).** Under the caption of the page's drawing of
+  hydrogen on one box: "so what if each of the 4 diagonals makes a curl and antitwist or an anticurl
+  and a twist. that contradicts the idea in the start of the universe matter had to stay inside the
+  box it is born with." *The idea it is set against, hers of the same day:* "one curl perhaps takes
+  the space of one box"; "if each box forms independently, this works and makes sense. matter being
+  able to leave its box comes later". *Exact* (`sandbox/box_curls_look.py`, a look, 5 of 5, ours,
+  unaudited): the count works on one box: two of its long diagonals join black points and two join
+  white, so two curls of each sign, holding twists of +2, +2, -1 and -3 thirds that add to nothing,
+  four thirds each way. What can stay inside one box is less: each corner lies on exactly one long
+  diagonal, so the four never join end to end, and the only closed run that stays on them goes out
+  and back along one diagonal (it closes as tape). A curl as the record draws it, a whole turn of
+  tight coil or the triangle of three folds, takes its three steps from three boxes, one lying
+  along each of x, y and z. And a proton's 134 coils are not in the box. *Read (ours):* she is
+  right that the two pull against each other; they stand together only if what is born on a
+  diagonal is not yet a curl of coil and becomes one when boxes open; otherwise one of them gives.
+  Neither is withdrawn here: both are hers of one day and she has not chosen. *Nearest in print:*
+  the pieces come first and the wholes later, quarks and electrons before protons and protons
+  before atoms; and early on nothing has had time to travel beyond a small patch (general
+  knowledge, to verify). *Asked of her:* on one box, is what is born on a diagonal already a curl
+  of coil?
+- **A proton with its coils pulled straight (her question, 2 January 2027.)** Beside our line that
+  no point of a closed loop is farther from its middle than a quarter of its length: "i dont
+  understand: so its got ~130 coils, half of each hand. how big would the proton be if those
+  slinky's fully stretched out?" *Exact and measured* (`sandbox/slinky_and_cube_look.py`, a look;
+  ours, unaudited): a wound coil is already 0.9428 as long as its tape, so pulling it straight adds
+  6 in 100. At the published pull (0.912 GeV per fm) one coil is 0.0076 fm of tape and each slinky
+  of 67 coils is 0.51 fm. A loop has to close, so pulled out as far as it goes the tape runs out
+  along one slinky and back along the other: 0.51 fm from end to end, each end 0.26 fm from the
+  middle. That is the quarter of the length. The charge is measured to sit 0.8409 fm from the
+  middle on average. To reach that at this tape to a coil a proton would need 336 to 420 coils
+  pulled straight, or 610 to 762 as a round ring (the three pulls tried). So the miss on size
+  stands, as in the bullet on the measured size above; nothing here is new but the picture.
+- **One whole turn or two: a first test (her question, 2 January 2027.)** Beside our line from
+  print, that a knot in whole-spin stuff can carry a half spin if it stays joined to its
+  surroundings (Finkelstein and Rubinstein, 1968), "This is not tested on the tape": "-> can we
+  test?" *A first piece, run* (`sandbox/two_turns_look.py`, a look; ours, unaudited): the tape's
+  end can be carried with a finer count in which one whole turn is not nothing and two are. That
+  count is well defined and agrees with the closing rule on every closed run of three to six
+  steps. On it the triangle of three folds with a third of twist on each step holds one whole
+  turn, and bare it holds none. But what makes a loop odd or even there is its charge and its
+  shape, not its spin: a proton and a neutron come out different. So the count alone is not the
+  half spin. *Not tested, and why:* print's argument needs to know whether a whole turn can be
+  undone by the tape moving, and the record has no rule for how tape moves. *Asked of her:* may a
+  twist slide along the tape past a curl, or is it held where it sits? *Read (ours, unverified):*
+  if it is held, a curl turned once about itself is left with a whole turn it cannot shed, and
+  after two it can, which would be the half spin.
+- **Her reason for four thirds, and the fourth of holding again (hers, 2 January 2027; an idea,
+  not a decision).** "yes the electron is why I was thinking we did the 4/3, and the nuetrino, it
+  just seemed logically sound." She asked for "a fourth of holding" to be explained again. *As
+  explained:* a curl is two things. One is turn: three thirds, a whole turn, which is all the
+  lattice offers (three tight turns to a turn). The other is the energy that holds the curl
+  together, worth one third more. Each third of twist cancels one third's worth: a down cancels
+  one third of the turn, an up two, an electron all three, and what an electron has left, its
+  one part, is the holding alone; a neutrino's four cancel the holding too. The rungs are the
+  ladder's own five (`sandbox/fourth_third_look.py`). *Nearest in print:* a charge held together
+  against itself carries four thirds in the same way, three parts field and one part the stress
+  that holds it (Poincare's stresses; read in summary). What the holding is on the tape is not
+  drawn.
+- **An electron's three steps in a single cube (her line, 2 January 2027; an idea, not a
+  decision).** Beside our line that a curl takes its three steps from three boxes, one along
+  each of x, y and z: "but consider an electron, yes the steps are from 3 boxes, 3 colors, but
+  compressed we can think of them being in a single cube of no color/all the 3 colors". *Exact
+  for the triangle of three folds* (`sandbox/slinky_and_cube_look.py`): its three boxes sit
+  inside one cube two units on a side, fill six of its eight small cubes, meet face to face
+  round the cube's corner-to-corner line, and a third of a turn about that line carries each
+  step to the next; each step color is there once. A whole turn of tight coil spans four units
+  each way and does not fit. *Nearest in print:* an electron carries no color. It eases her
+  what-if above for an electron (one cube two units on a side, not one box two cubes long);
+  for a quark's curl the question stands. Whether an electron is this triangle is open and hers.
+- **Must a curl be a full unit? And a coil? (her question, 2 January 2027.)** "was there a reason
+  a curl needs to be a full unit, vs a partial surl with a twist? how about a coil?" *On the tape,
+  exact* (`sandbox/partial_curl_look.py`, a look; ours, unaudited; 4 of 5 checks held as first
+  written, the miss being a side guess of ours that some closed run of four steps is left
+  unfinished, where all 52 close): round a closed path the shape leaves the tape's end turned by
+  nothing, by exactly half a turn, or by an amount made of 117.04, 78.46 and 44.42 degrees that is
+  no whole-number part of a turn. It never leaves a third; one tight turn against one third of
+  twist misses by 2.96 degrees. So thirds of twist cannot finish a shape: a loop's shape closes
+  by itself and its thirds add to whole turns by themselves, which is the rule that gives whole
+  charges. That rule is for a whole loop; it does not say that one curl inside a loop is a whole
+  turn. *On her ladder* (compared after the fact, a fit): the measured charges fix the thirds of
+  twist (down 1, up 2, electron 3); with curls of any size from one to six thirds only four
+  thirds for both quarks puts down over up inside print's range (2.25 against 2.08 to 2.26), and
+  an electron on a curl of three thirds weighs nothing. *A coil:* on the lattice it comes in
+  thirds of a turn, one tight turn each; a loop needs tight turns of the two hands in equal
+  number, not whole turns (smallest: four steps, one of each hand). *Nearest in print:* for a
+  closed ribbon in smooth space twist and the curl of its path add to a whole number and either
+  alone may be any amount (Calugareanu's theorem; read in summary); there, part of a curl made up
+  by a twist is the ordinary case, and it is the lattice's fixed angles that rule it out here.
+  *Asked of her:* is a quark's curl always one whole turn of tight coil, or may it be one or two
+  tight turns?
+- **Made instead of the photons (her note, 2 January 2027; an idea, not a decision).** Beside the
+  page's line that a half cannot be split off a photon's one: "the particle is made instead of the
+  photons, so it's not split off." *Checks out:* print says the same; the two photons are gone and
+  what is made is new. *What it must still face* (a measurement; exact arithmetic in
+  `sandbox/spin_and_coil_look.py`): the turning is kept across the change, two photons carry a
+  whole amount of it and no charge, one half spin is never a whole amount and two always are. So
+  what is made is a pair, an electron and a positron, as is seen; and that is her own rule of
+  equal pairs. *Still asked:* do two photons make one curl, or a curl and an anti-curl?
+- **A twist may slide along the tape, past a curl (her answer, 2 January 2027, to the question as
+  we put it; that her yes means it may slide is our reading, hers to correct).** *What follows
+  (ours, unverified; reasoning from exact checks already here, no new look).* A curl turned once
+  about the tape's line puts a whole turn of twist on the tape at one of its joins and takes one
+  out at the other; if a twist passes through a curl the two meet and cancel, and the finer count
+  of `sandbox/two_turns_look.py` cannot tell that it happened (its check D4). So a curl joined to
+  its coil is back after one whole turn, not two, and print's route to a half spin by being joined
+  (Finkelstein and Rubinstein) does not apply to a curl on the tape as it stands. Where a half
+  spin comes from on the tape is open. It also gives a quark a way to move: a coil is a curl with
+  no twist, so a twist sliding from one turn to the next is a quark moving along its loop. And it
+  sharpens a standing point: with twist free to move, the ladder alone does not hold an up
+  quark's two thirds on one curl (five thirds spread one to a curl weigh 45 parts against 49;
+  `sandbox/curl_each_look.py`, K3), and a neutrino's two thirds each way could slide together.
+  Asked of her in `docs/OWED.md`, question 17.
+- **A curl of one or two tight turns (her leaning, 2 January 2027; a leaning, not a decision).**
+  She is not sure whether a quark's curl is always one whole turn of tight coil; if it is
+  possible she leans to one or two tight turns, which would also allow particles whose count of
+  curls is not whole. *Nothing is counted for it:* what a part of a curl weighs is hers to say
+  first (`docs/OWED.md`, question 16). *What it must face* (exact,
+  `sandbox/partial_curl_look.py`): a loop still needs its tight turns of the two hands in equal
+  number, and a third of twist never makes up a missing tight turn (it misses by 2.96 degrees);
+  on the ladder as it stands only four thirds for each quark fits print's ratio of down to up (a
+  fit).
+- **Inside print's range (her question, 2 January 2027; the arithmetic is ours,
+  `sandbox/inside_print_look.py`, a look, 5 of 5 checks, each a check of arithmetic done by hand
+  first).** Is any weight here, not on the measured value, inside the range of a published
+  calculation of the same thing? *One figure and one ratio.* Neutron less proton: the 1.70 MeV
+  that stands here (2.17 by the curls alone; 2.50 once each quark pays its shares for color and
+  for its own charge; less 0.80 for the proton's charge as an even ball of the measured size) is
+  inside the published 1.51(16)(23) (Borsanyi and others, Science 347, 1452 (2015),
+  arXiv:1406.4088, Table 1, read in the body), and so are the two other ball shapes tried (1.64,
+  1.57). By pieces: 2.50 against 2.52(17)(24) is inside; the ball's 0.80 against 1.00(07)(14) is
+  just outside with the two errors in quadrature (0.84) and inside with them added straight
+  (0.79); a shell's 0.86 and the measured shape's 0.93 are inside. Down over up by the curls
+  alone, 2.25, is inside print's 2.075 to 2.262. *What stands against it (rule 13).* The color
+  share in the 2.50 was set after seeing the numbers
+  (`docs/design/energy_ledger_brief_2026-12-29.md`), so that piece is a fit. How the charge's
+  cost is figured is not settled: with no ball the lead is 2.50, and by pairs of charges, the way
+  that goes with a curl for each quark, 2.02 to 2.20; all outside. Print's range holds the
+  measured 1.2933 too, so sitting inside it is a weak test. Of the three other published values
+  of the charge part (0.58 +- 0.16, 1.30 +- 0.47, 1.04 +- 0.11; the brief) the three balls are
+  inside none, two and none. The quark weights by the curls alone, 1.73 and 3.90, are outside
+  print's 2.16 +- 0.07 and 4.70 +- 0.07; with each quark's shares, 2.18 and 4.68, they are inside,
+  a fit for the same reason. A proton's and a pion's whole weights do not count: their coil is
+  chosen to match. *On the page:* a green P beside the mark, with a line in the legend that a
+  close number is not a result.
 
 ### Her refinements of 4 November 2026 (hers; Update 157 and its addendum; folded into steps 1, 2, 3 and 8 on 6 November; kept here with their dates)
 

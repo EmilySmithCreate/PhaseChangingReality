@@ -2451,6 +2451,82 @@ and a predicted weight further than that.
     by her beat rule such a neutrino beats ten million times slower than an electron, and what
     sets that pace is not said; her bookkeeping does not tell a neutrino from its antiparticle
     (`HYPOTHESIS.md`, "Her words of 2 January 2027", the last bullet).
+    *Later still* (notebook, "the measured size and a proton's moving about"; six messages; the
+    work for them not committed). **Her yes**, "yes run the tests, commit and push": the suite ran
+    (1629 passed, 74 skipped, 1 expected failure) and the batch through row 84 was committed and pushed.
+    Three questions, two ideas and a request for the page; a look for each of the first five, all
+    checks held (ours, unaudited). *The measured size* (`sandbox/measured_size_look.py`, 9 of 9):
+    the measured radius does take in what a proton does inside, and not its travel as a whole; it
+    does not lengthen the tape's reach, since no point of a closed loop is farther from its middle
+    than a quarter of its length at any tick (exact), so the proton stays short 2.5 to 3.1 times;
+    in print the size is the room the light quarks move through, which on the tape means our
+    assumption "all weight past the quarks is coil at rest" gives, and a proton then holds fewer
+    than 134 coils. *Three thirds against four* (`sandbox/three_thirds_look.py`, 7 of 7): charge
+    and closing do not use the number; with three and no fourth the ladder is 9, 4, 1, 0, an
+    electron weighs nothing and the unit is lost, a neutrino has no rung, and a down is 4 ups
+    where four thirds give 2.25 and print has 2.07 to 2.26 (one ratio, not a result); her idea of
+    a fourth third of holding keeps both. *Spin* (`sandbox/spin_and_coil_look.py`, 6 of 6): "spin
+    speed is related to mass" is exact under her beat rule; spin and going round do trade
+    (measured in a proton); a half cannot be split off a photon's one (print's rule for adding
+    turning), and two photons are seen to make a pair, which is her rule of equal pairs; coil
+    carried with a free neutrino's spin cannot be coil at its weight at rest. *Four curls on one
+    box* (`sandbox/box_curls_look.py`, 5 of 5): the count works; only a run out and back stays
+    inside one box, and a curl of coil takes three boxes; her what-if and "matter stays in its
+    box" stand together only if what is born on a diagonal is not yet a curl of coil. *Stars on
+    the page,* at her word: three pieces that began here and held under a check (the closing
+    rule, the balance of the two hands, whole charges out of thirds), with a key saying a star
+    does not claim the piece is unpublished. All in `HYPOTHESIS.md`, "Her words of 2 January
+    2027", the last four bullets; asked of her in `docs/OWED.md`, questions 6, 7 and 10 to 13.
+    *And later again* (notebook, "a proton's coils pulled straight"; four messages; not
+    committed). Three questions, a reason, two notes and a wish about the page; three looks
+    (ours, unaudited). *Pulled straight* (`sandbox/slinky_and_cube_look.py`, 6 of 6): two
+    slinkies of 67 coils, half a femtometer each; a closed loop pulled out is half a femtometer
+    from end to end, against 0.84 measured from the middle; the miss on size stands. *"Can we
+    test?"* (`sandbox/two_turns_look.py`, 6 of 6): a finer count of whole turns is well defined
+    and agrees with the closing rule, but it follows charge and shape, not spin; the test that
+    would settle it needs a rule for how tape moves. *Her reason for four thirds* is the electron
+    and the neutrino; the fourth of holding was explained again. *An electron in a single cube:*
+    exact for the triangle of three folds. *Must a curl be a full unit*
+    (`sandbox/partial_curl_look.py`, 4 of 5 as first written; the miss was a side guess of ours):
+    thirds of twist can never finish a shape on the lattice, which is why charges come out whole;
+    the rule is for a whole loop; a coil comes in thirds of a turn; on the ladder only four
+    thirds for each quark fits print's ratio (a fit). *Made instead of the photons:* right, and
+    what is made is a pair. *Her quotes:* the page's fourteenth version is one story with no
+    quotations, the labels kept; the other record files still quote her, which is hers to change.
+    The page was found public on this day (the sharing is hers). All in `HYPOTHESIS.md`, "Her
+    words of 2 January 2027", the last six bullets; asked of her in `docs/OWED.md`, questions 7
+    and 12 to 15.
+    *And later still* (notebook, "a drawing asked for" and "her three answers"; three messages;
+    not committed). *A drawing,* at her asking: "From one point to a particle, drawn", thirteen
+    drawings (a point opens into two; a box grows pair by pair; only the lines that join like to
+    like; a half curl on each; curl, twist, close; the ladder, a neutrino, a twist meeting its
+    opposite as two photons, coil; spin), a Claude page private to her, built by
+    `docs/pages/build_story_page.py`; the order of events is the story and the page says so. *A
+    twist may slide along the tape past a curl* (her answer; that yes means it may slide is our
+    reading): then a curl joined to its coil is back after one whole turn, and print's half spin
+    by being joined does not apply on the tape as it stands (ours, unverified); it gives a quark
+    a way to move along its loop; and it sharpens the standing point that the ladder alone does
+    not hold two thirds on one curl. *A curl of one or two tight turns:* her leaning, not a
+    decision; nothing is counted until she says what a part of a curl weighs. *The record's
+    voice:* she thinks the record files should drop her quotations as the page did, the work
+    presented as hers, a statement read as accepted by her or as the current working hypothesis,
+    and what Claude did noted; not applied to the older text, because rules 9 and 10 of
+    `CLAUDE.md` are hers to change and wording is put to her. *Inside print's range*
+    (`sandbox/inside_print_look.py`, 5 of 5; ours, unaudited): neutron less proton, 1.70 here, is
+    inside the published 1.51(16)(23), and down over up by the curls alone, 2.25, inside 2.075 to
+    2.262; against it, the color share was set after seeing the numbers, the other ways of
+    figuring the charge's cost land outside (2.50 with no ball; 2.0 to 2.2 by pairs), and print's
+    range holds the measured value too. A green P marks these on the page, now its sixteenth
+    version (the fifteenth split the lead's pieces wrongly, a mistake of ours, corrected within
+    the hour). In `HYPOTHESIS.md`, "Her words of 2 January 2027", the last three bullets;
+    `docs/OWED.md`, questions 14 to 17 and section 4.
+    *Her yes, later again* (notebook, "her yes to the commit and to the wording"): to the commit
+    and push, and to the wording for rules 9 and 10 of `CLAUDE.md`, which now carry it: ideas
+    start in the notebook, the one place her words are kept verbatim; every other file is one
+    story of the working hypothesis without quoting her; and what Claude did is marked. The older
+    text of the record is not rewritten yet (owed; `docs/OWED.md`, section 4). An intro in her
+    voice, made from a paragraph she gave, stands at the head of the page of rules before its
+    warning (the seventeenth version).
 
 Open and not in the way: always matter, or alternating daughters; her words for "the swing adds no
 weight" and "X holds one kind only"; her 67 coils against about 134 (*corrected 1

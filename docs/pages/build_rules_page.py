@@ -560,6 +560,133 @@ for d, name, bend, end, ways, order in kinds:
                      f'<td class="n">{bend:.1f}\u00b0</td><td>{end}</td><td class="n">{ways}</td></tr>')
 KINDS_ROWS = "\n".join(rows_html)
 
+def stretched_svg():
+    """A proton's tape pulled out as far as a closed loop goes, and as a round ring, beside the distance at which
+    its charge is measured to sit. To scale, 180 pixels to a femtometer; the ledger's 134.30 coils of 6.9315 MeV
+    at the page's pull of 0.18 GeV squared."""
+    scale = 180.0
+    pull = 180000.0 / 197.3269804
+    tape = 134.30 * 6.9315 / pull
+    r_meas = 0.8409
+    assert 1.01 < tape < 1.03
+    cx, cy = 170.0, 170.0
+    half = tape / 2 * scale
+    ring_r = tape / (2 * math.pi) * scale
+    blue = 'stroke="var(--series-1)" stroke-width="3" fill="none"'
+    text = 'font-size="13" fill="currentColor"'
+    out = ['<svg viewBox="0 0 560 340" role="img" aria-label="To scale: a proton\u2019s tape pulled out as far as a '
+           'closed loop goes, and as a round ring, beside the distance from the middle at which its charge is '
+           'measured to sit">']
+    out.append(f'<circle cx="{cx}" cy="{cy}" r="{r_meas * scale:.1f}" fill="none" stroke="currentColor" '
+               'stroke-width="1.5" stroke-dasharray="6 5" opacity="0.7"/>')
+    ax, ay = cx + r_meas * scale * math.cos(-0.95), cy + r_meas * scale * math.sin(-0.95)
+    out.append(f'<line x1="{cx}" y1="{cy - 12}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="currentColor" stroke-width="1" '
+               'opacity="0.6"/>')
+    out.append(f'<text x="{(cx + ax) / 2 - 10:.1f}" y="{(cy + ay) / 2 - 6:.1f}" text-anchor="end" {text}>0.84 fm, measured</text>')
+    out.append(f'<rect x="{cx - half / 2:.1f}" y="{cy - 5}" width="{half:.1f}" height="10" rx="5" {blue}/>')
+    for dx, letter in ((-half / 2, "u"), (0.0, "d"), (half / 2, "u")):
+        out.append(f'<text x="{cx + dx:.1f}" y="{cy + 24}" text-anchor="middle" font-size="13" font-weight="600" '
+                   f'fill="currentColor">{letter}</text>')
+    out.append(f'<text x="{cx}" y="{cy + 44}" text-anchor="middle" {text}>pulled out: {tape / 2:.2f} fm end to end</text>')
+    rx, ry = 450.0, 90.0
+    out.append(f'<circle cx="{rx}" cy="{ry}" r="{ring_r:.1f}" {blue}/>')
+    out.append(f'<text x="{rx}" y="{ry + ring_r + 22:.1f}" text-anchor="middle" {text}>as a round ring: '
+               f'{tape / math.pi:.2f} fm across</text>')
+    bx, by = 360.0, 280.0
+    out.append(f'<path d="M{bx} {by - 5}V{by + 5}M{bx} {by}H{bx + scale}M{bx + scale} {by - 5}V{by + 5}" '
+               'stroke="currentColor" stroke-width="1.5" fill="none"/>')
+    out.append(f'<text x="{bx + scale / 2}" y="{by + 22}" text-anchor="middle" {text}>1 femtometer</text>')
+    out.append("</svg>")
+    return "\n".join(out)
+
+
+def cube_svg():
+    """An electron's triangle of three folds: each step is the long diagonal of a box two cubes long, one box
+    lying along each of x, y and z, and all three sit inside one cube two units on a side."""
+    tri = [(1, 1, 2), (1, -2, -1), (-2, 1, -1)]
+    assert all(s in T.V for s in tri) and tuple(sum(s[k] for s in tri) for k in range(3)) == (0, 0, 0)
+    pts = [(0, 1, 0)]
+    for s in tri[:-1]:
+        pts.append(T.add(pts[-1], s))
+    assert all(0 <= c <= 2 for q in pts for c in q) and all(sum(q) % 2 == 1 for q in pts)  # white points, by the page's rule that a point is black when x + y + z is even
+    boxes = []
+    for a, s in zip(pts, tri):
+        b = T.add(a, s)
+        boxes.append(tuple((min(a[k], b[k]), max(a[k], b[k])) for k in range(3)))
+    axes = ["xyz"[[abs(c) for c in s].index(2)] for s in tri]
+    assert sorted(axes) == ["x", "y", "z"]
+    size = 44.0
+
+    def p(q, ox):
+        return ox + size * (q[0] + 0.45 * q[1]), 132 - size * (q[2] + 0.3 * q[1])
+
+    def box_edges(box, ox, style):
+        lines = []
+        for k in range(3):
+            i, j = [m for m in range(3) if m != k]
+            for u in box[i]:
+                for w in box[j]:
+                    a, b = [0, 0, 0], [0, 0, 0]
+                    a[k], b[k] = box[k]
+                    a[i] = b[i] = u
+                    a[j] = b[j] = w
+                    (x1, y1), (x2, y2) = p(a, ox), p(b, ox)
+                    lines.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" {style}/>')
+        return lines
+
+    def step(a, s, ox):
+        (x1, y1), (x2, y2) = p(a, ox), p(T.add(a, s), ox)
+        return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="currentColor" '
+                'stroke-width="3" stroke-linecap="round"/>')
+
+    def dot(q, ox):
+        x, y = p(q, ox)
+        return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>'
+
+    cube = ((0, 2), (0, 2), (0, 2))
+    thin = 'stroke="currentColor" stroke-width="1" opacity="0.35"'
+    out = ['<svg viewBox="0 0 650 170" role="img" aria-label="Four views of one cube two units on a side. Three '
+           'show a box two cubes long lying along z, y and x with one step of the triangle as its long diagonal; '
+           'the fourth shows the three steps together, closing as a triangle inside the cube">']
+    starts = (8, 168, 328, 488)
+    for i in range(3):
+        ox = starts[i]
+        out += box_edges(cube, ox, thin)
+        out += box_edges(boxes[i], ox, f'stroke="var(--series-{i + 1})" stroke-width="1.8"')
+        out.append(step(pts[i], tri[i], ox))
+        out += [dot(pts[i], ox), dot(T.add(pts[i], tri[i]), ox)]
+        out.append(f'<text x="{ox + 64}" y="158" text-anchor="middle" font-size="13" fill="currentColor">a box '
+                   f'along {axes[i]}</text>')
+    ox = starts[3]
+    out += box_edges(cube, ox, thin)
+    (x1, y1), (x2, y2) = p((0, 0, 2), ox), p((2, 2, 0), ox)
+    out.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="currentColor" '
+               'stroke-width="1" stroke-dasharray="4 4" opacity="0.7"/>')
+    for i in range(3):
+        out.append(step(pts[i], tri[i], ox))
+    out += [dot(q, ox) for q in pts]
+    out.append(f'<text x="{ox + 64}" y="158" text-anchor="middle" font-size="13" fill="currentColor">the three '
+               'together</text>')
+    out.append("</svg>")
+    return "\n".join(out)
+
+
+FIG_STRETCHED = (
+    '<figure class="ring">' + stretched_svg() +
+    '<figcaption><strong>A proton\u2019s tape pulled straight, to scale.</strong> Two slinkies of 67 coils, one of '
+    'each hand, joined at both ends. Pulled out as far as a closed loop goes, the tape runs out along one and back '
+    'along the other (blue, left): half a femtometer from end to end, with the two ups at the ends and the down in '
+    'the middle. The dashed circle is the distance from the middle at which the charge is measured to sit, on '
+    'average. The same tape as a round ring is on the right.</figcaption></figure>')
+FIG_CUBE = (
+    '<figure class="ring">' + cube_svg() +
+    '<figcaption><strong>An electron\u2019s three steps in a single cube.</strong> Each step of the triangle of three '
+    'folds is the long diagonal of a box two cubes long. The three boxes lie along z, y and x, one of each step '
+    'color, and all three sit inside one cube two units on a side. Together they fill six of its eight small '
+    'cubes, round the corner-to-corner line (dashed) that is the triangle\u2019s own axis. Its three points are of one color, '
+    'as a step always joins points of one color: white here, with the cube\u2019s corner taken as a black point.'
+    '</figcaption></figure>')
+
 # the two pages point to each other (her pages on claude.ai; private to her unless she shares them)
 RULES_URL = "https://claude.ai/artifact/SXiJYkBViMxED1AkZysKpF"
 DARK_URL = "https://claude.ai/artifact/SFG5fcp7icNiXbzsx2AThZ"
@@ -572,6 +699,8 @@ for key, value in {
     "@@FIG_LADDER@@": ladder_svg(),
     "@@FIG_RINGS@@": FIG_RINGS,
     "@@FIG_HYDROGEN@@": FIG_HYDROGEN,
+    "@@FIG_STRETCHED@@": FIG_STRETCHED,
+    "@@FIG_CUBE@@": FIG_CUBE,
     "@@KINDS_ROWS@@": KINDS_ROWS,
     "@@DARK_URL@@": DARK_URL,
     **TF.FIGURES,

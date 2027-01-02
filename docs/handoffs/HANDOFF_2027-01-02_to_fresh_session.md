@@ -10,15 +10,26 @@ this page and the record disagree, the record stands.
 - Branch `numbers-on-the-links-2026-12-23`, commit `5a03f7e`, level with GitHub. The full suite at that
   commit: 1629 passed, 74 skipped, 1 expected failure. It takes 27 minutes on the laptop. This repository
   has no tests workflow on GitHub, so nothing runs there after a push.
-- Not committed: this page, the files of `docs/pages/` (six since later on 2 January: the drawings of the tape, and the page of dark matter with its template), and what was added after that commit to
+- Committed and pushed later on 2 January, on her yes ("yes run the tests, commit and push"; the suite: 1629 passed, 74 skipped, 1 expected failure): this page, the files of `docs/pages/` (six since later on 2 January: the drawings of the tape, and the page of dark matter with its template), and what was added after that commit to
   the notebook and to the table of her messages in `HANDOFF_2026-12-30_to_chat_session.md` (rows 62
   to 84; the old session went on answering her on 2 January beside the fresh one: a muon's ending,
   candidates for a rule for a magnet, `sandbox/magnet_rule_look.py`, and her words on the two hands,
-  the first boxes and versions, which are in `HYPOTHESIS.md`, "Her words of 2 January 2027"). Left out of every commit on purpose: `results/ashley-run-outputs-2026-11-07/`.
+  the first boxes and versions, which are in `HYPOTHESIS.md`, "Her words of 2 January 2027"). Committed and pushed later again on 2 January, on her yes ("yes commit and push, and yes to the CLAUDE.md wording"; the suite: 1629 passed, 74 skipped, 1 expected failure): rows 85 to 98 of that table and what came with them (eight looks: on the measured size, three thirds against four, spin and the coil, a box's four diagonals, a proton's coils pulled straight and an electron in one cube, one whole turn or two, part of a curl made up by a twist, and which figures sit inside a published calculation's range; the page's seventeenth version, written at her word as one story with no quotations, with a green P where a figure sits inside print's range and an intro in her voice at its head; a second page of thirteen drawings; rules 9 and 10 of `CLAUDE.md` in the wording she said yes to, and two more of its lines changed on her word; the page of rules was found public on 2 January 2027, the sharing hers). Not committed: a draft of `HYPOTHESIS.md` rewritten as one story, `HYPOTHESIS.draft.md`, begun the same day; it replaces nothing until she has seen it. Left out of every commit on purpose: `results/ashley-run-outputs-2026-11-07/`.
 - A page for her, made 2 January at her request: "Rules, math and particle chart", a Claude page private
   to her (slug `cebe3bb2-a058-4df5-b319-ca4c6d6851cc`). It is built by `docs/pages/build_rules_page.py`
   from the record and holds no fact of its own. It is a picture of 2 January: rebuild it and put the new
   version up only when she asks. Her programme page is a different page and is not ours to edit.
+  *Since then:* she has shared it, and it is public (found 2 January 2027); a save to it has to say so.
+- A second page, made 2 January at her request: "From one point to a particle, drawn", thirteen drawings
+  from one point to a particle, a Claude page private to her (slug
+  `96eb28b9-3528-4708-9421-584a67d4f6ae`), built by `docs/pages/build_story_page.py` from
+  `docs/pages/story_page_template.html`. The same rule: rebuild it only when she asks.
+- On the record's voice (hers, 2 January): the record files should drop her quotations as the page did,
+  the work presented as hers, and what Claude did noted. Her yes to new wording for rules 9 and 10 of
+  `CLAUDE.md` came the same day and the file carries it. Owed: the older text of `HYPOTHESIS.md`,
+  `STATE.md` and the handoffs rewritten in that voice, one file at a time, each in a commit of its own on
+  her word, with a fresh reader checking that no fact is lost. Until a file is rewritten its older text
+  stays as it is. The notebook keeps her words as typed.
 - Her last message on the physics (2 January) is answered in the notebook, under "what evidence is there of
   straight stretches". One question is with her (section 4).
 
