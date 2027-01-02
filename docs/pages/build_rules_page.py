@@ -7,6 +7,11 @@ corrections of 1 and 2 January). The diagrams of rings are drawn from the lattic
 `sandbox/tape24.py`, and every turn named on them is read from that module, not from memory. The
 arithmetic shown is recomputed here and must agree with the record's figures, or the script stops.
 
+On her word of 2 January 2027 ("just focused on the body, dark should mostly be a dif artifact") the two
+sections on dark matter are built as a page of their own, `docs/pages/dark_matter_on_the_faces.html`, from
+`dark_page_template.html` with this page's style sheet. The drawings of the tape as a ribbon are in
+`tape_figures.py`, beside this script.
+
 usage: python -B docs/pages/build_rules_page.py
 """
 from __future__ import annotations
@@ -19,7 +24,9 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent.parent / "sandbox"))
+sys.path.insert(0, str(HERE))
 import tape24 as T  # noqa: E402
+import tape_figures as TF  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
 U = (2, 1, 1)
@@ -71,8 +78,16 @@ for d in sorted(SHORT, reverse=True):
             end = "half a turn"
         else:
             end = "nothing"
-    kinds.append((d, SHORT[d], bend, end, len(ws)))
+    orders = {T.rot_order(T.CARRY[(U, w)]) for w in ws}
+    assert len(orders) == 1
+    kinds.append((d, SHORT[d], bend, end, len(ws), orders.pop()))
 assert sum(k[4] for k in kinds) == 24
+# the cube's 24 turns: 1 that moves nothing, 8 thirds, 6 quarters, 9 halves; the thirds are the three kinds
+# drawn heavy (tight turn, wide bend, fold)
+CUBE_TURN = {1: "nothing", 3: "a third", 4: "a quarter", 2: "a half"}
+assert {o: sum(k[4] for k in kinds if k[5] == o) for o in CUBE_TURN} == {1: 1, 3: 8, 4: 6, 2: 9}
+assert sorted(k[0] for k in kinds if k[5] == 3) == [-3, -1, 5]
+assert {o: sum(1 for k in kinds if k[5] == o) for o in CUBE_TURN} == {1: 1, 3: 3, 4: 2, 2: 6}
 assert [k[4] for k in kinds] == [1, 2, 2, 2, 1, 4, 4, 1, 2, 2, 2, 1]
 
 # ------------------------------------------------------------------ rings for the drawings, read from the module
@@ -356,7 +371,8 @@ FIG_COUNT = "\n".join(
 def fan_svg():
     cx, cy, R = 270, 262, 150
     out = ['<svg viewBox="0 0 540 300" role="img" aria-label="The twelve kinds of way on, drawn as the bend '
-           'between the old step and the new, from 0 degrees for straight on to 180 degrees for straight back">']
+           'between the old step and the new, from 0 degrees for straight on to 180 degrees for straight back. '
+           'The three kinds drawn heavy and blue are the ones where the cube turns by a third of a turn">']
     out.append('<defs><marker id="arr-fan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="12" '
                'markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" '
                'fill="currentColor"/></marker></defs>')
@@ -364,7 +380,7 @@ def fan_svg():
                f'stroke-linecap="round" marker-end="url(#arr-fan)"/>')
     out.append(f'<text x="{cx - 206}" y="{cy + 20}" font-size="12" fill="currentColor">the old step</text>')
     named = {5: ("tight turn", "start", 16, 4), -1: ("wide bend", "middle", 0, -8), -3: ("fold", "end", -10, -2)}
-    for d, name, bend, _, ways in kinds:
+    for d, name, bend, _, ways, _order in kinds:
         a = math.radians(bend)
         ex, ey = cx + R * math.cos(a), cy - R * math.sin(a)
         if d == -6:
@@ -421,22 +437,144 @@ def ladder_svg():
     return "\n".join(out)
 
 
+# ------------------------------------------------------------------ figures: a hydrogen atom on her bookkeeping
+# Her words of 2 January 2027: "box has four long diagonals and a hydrogen atom has four curls: draw the
+# hydrogen using my book keeping?" The numbers are checked in sandbox/hydrogen_ledger_look.py (their home).
+HYDROGEN = [("up", "u", 2), ("up", "u", 2), ("down", "d", -1), ("electron", "e", -3)]  # thirds of twist, signed
+assert sum(t for _, _, t in HYDROGEN) == 0
+assert [(4 - abs(t)) ** 2 for _, _, t in HYDROGEN] == [4, 4, 9, 1]
+assert f"{18 * PART:.2f}" == "7.80"
+
+
+def hydrogen_ledger_svg():
+    x0, seg, gap, top, pitch, h = 96, 30, 3, 34, 42, 22
+    out = ['<svg viewBox="0 0 340 228" role="img" aria-label="A hydrogen atom on the bookkeeping: four curls of '
+           'four thirds each. The two ups hold two thirds of twist and weigh 4 parts each, the down holds one '
+           'third and weighs 9, the electron holds three and weighs 1: 18 parts in all">']
+    ink2 = 'font-size="11" fill="var(--ink-2)"'
+    out.append(f'<text x="12" y="20" {ink2}>curl</text>')
+    out.append(f'<text x="{x0}" y="20" {ink2}>its four thirds</text>')
+    out.append(f'<text x="240" y="20" {ink2}>left</text>')
+    out.append(f'<text x="326" y="20" text-anchor="end" {ink2}>parts</text>')
+    for i, (name, letter, t) in enumerate(HYDROGEN):
+        y = top + i * pitch
+        left = 4 - abs(t)
+        sign = "+" if t > 0 else MINUS
+        out.append(f'<g><title>{name}: {sign}{abs(t)}/3 of twist cancels {abs(t)} of its four thirds; {left} left, '
+                   f'{left * left} parts, {left * left * PART:.2f} MeV</title>')
+        out.append(f'<text x="12" y="{y + 10}" font-size="13" font-weight="600" fill="currentColor">{name} '
+                   f'({letter})</text>')
+        out.append(f'<text x="12" y="{y + 25}" {ink2}>twist {sign}{abs(t)}/3</text>')
+        for k in range(4):
+            x = x0 + k * (seg + gap)
+            if k < left:
+                out.append(f'<rect x="{x}" y="{y}" width="{seg}" height="{h}" rx="3" fill="var(--series-1)"/>')
+            else:
+                out.append(f'<rect x="{x + 0.75}" y="{y + 0.75}" width="{seg - 1.5}" height="{h - 1.5}" rx="3" '
+                           f'fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>')
+                out.append(f'<text x="{x + seg / 2}" y="{y + 16}" text-anchor="middle" font-size="14" '
+                           f'font-weight="600" fill="currentColor">{sign}</text>')
+        out.append(f'<text x="240" y="{y + 16}" font-size="12" fill="var(--ink-2)">{left} left</text>')
+        out.append(f'<text x="326" y="{y + 16}" text-anchor="end" font-size="14" font-weight="600" '
+                   f'fill="currentColor">{left * left}</text>')
+        out.append('</g>')
+    y = top + 4 * pitch
+    out.append(f'<line x1="12" y1="{y - 4}" x2="328" y2="{y - 4}" stroke="var(--axis)" stroke-width="1"/>')
+    out.append(f'<text x="12" y="{y + 14}" font-size="12" fill="var(--ink-2)">the atom</text>')
+    out.append(f'<text x="{x0}" y="{y + 14}" font-size="12" fill="var(--ink-2)">8 of 16 cancelled</text>')
+    out.append(f'<text x="240" y="{y + 14}" font-size="12" fill="var(--ink-2)">8 left</text>')
+    out.append(f'<text x="326" y="{y + 14}" text-anchor="end" font-size="14" font-weight="600" '
+               f'fill="currentColor">18</text>')
+    out.append("</svg>")
+    return "\n".join(out)
+
+
+def hydrogen_box_svg():
+    def p(x, y, z):
+        return (40 + 82 * x + 36 * y, 156 - 70 * z - 24 * y)
+
+    def line(a, b, style):
+        (x1, y1), (x2, y2) = p(*a), p(*b)
+        return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" {style}/>'
+
+    thin = 'stroke="currentColor" stroke-width="1" opacity="0.5"'
+    faint = 'stroke="currentColor" stroke-width="1" opacity="0.25"'
+    out = ['<svg viewBox="0 0 320 200" role="img" aria-label="A box two cubes long with its four long diagonals. '
+           'Two join black points and carry the two ups; two join white points and carry the down and the '
+           'electron">']
+    for y in (0, 1):
+        for z in (0, 1):
+            out.append(line((0, y, z), (2, y, z), thin))
+    for x in (0, 1, 2):
+        style = faint if x == 1 else thin
+        for z in (0, 1):
+            out.append(line((x, 0, z), (x, 1, z), style))
+        for y in (0, 1):
+            out.append(line((x, y, 0), (x, y, 1), style))
+    # the four long diagonals, read by the color of their ends (a point is black when x + y + z is even)
+    diagonals = [((0, 0, 0), (2, 1, 1), "u", (8, -2, "start")), ((0, 1, 1), (2, 0, 0), "u", (-8, -5, "end")),
+                 ((0, 0, 1), (2, 1, 0), "d", (8, 6, "start")), ((0, 1, 0), (2, 0, 1), "e", (9, 16, "start"))]
+    seen = []
+    for a, b, letter, (dx, dy, anchor) in diagonals:
+        black = sum(a) % 2 == 0
+        assert (sum(b) % 2 == 0) == black and tuple(2 * c - v for c, v in zip((1, 0.5, 0.5), a)) == b
+        seen.append((letter, black))
+        dash = "" if black else ' stroke-dasharray="7 5"'
+        out.append(line(a, b, f'stroke="var(--series-1)" stroke-width="3" stroke-linecap="round"{dash}'))
+    assert seen == [("u", True), ("u", True), ("d", False), ("e", False)]
+    for a, b, letter, (dx, dy, anchor) in diagonals:
+        black = sum(a) % 2 == 0
+        for q in (a, b):
+            cx, cy = p(*q)
+            if black:
+                out.append(f'<circle cx="{cx}" cy="{cy}" r="4.5" fill="#0b0d10" stroke="var(--ink)" stroke-width="1.5"/>')
+            else:
+                out.append(f'<circle cx="{cx}" cy="{cy}" r="4.5" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>')
+        where = a if letter == "u" and anchor == "end" else b
+        tx, ty = p(*where)
+        out.append(f'<text x="{tx + dx}" y="{ty + dy}" text-anchor="{anchor}" font-size="14" font-weight="600" '
+                   f'fill="currentColor">{letter}</text>')
+    out.append("</svg>")
+    return "\n".join(out)
+
+
+FIG_HYDROGEN = (
+    '<figure class="ring">' + hydrogen_ledger_svg() +
+    '<figcaption><strong>The bookkeeping.</strong> Each curl is four thirds. A third cancelled by twist is marked '
+    'with the twist\u2019s sign; a solid third is curl left over, and the weight is the square of what is left. '
+    '18 parts, 7.80 MeV. The twists add to nothing, so the atom has no charge.</figcaption></figure>\n'
+    '<figure class="ring">' + hydrogen_box_svg() +
+    '<figcaption><strong>On one box.</strong> A box two cubes long has four long diagonals: two join black points '
+    '(solid lines) and two join white points (dashed lines). The two ups (u) are '
+    'drawn on one color and the down (d) and the '
+    'electron (e) on the other, since a curl has the sign opposite to its twist and that gives two curls of each '
+    'sign. Which color is which is not said.</figcaption></figure>')
+
+
 # ------------------------------------------------------------------ the table of kinds
 rows_html = []
-for d, name, bend, end, ways in kinds:
-    mark = ' class="eight"' if d in (5, -1, -3) else ""
+for d, name, bend, end, ways, order in kinds:
+    mark = ' class="eight"' if order == 3 else ""
     rows_html.append(f'<tr{mark}><td class="n">{str(d).replace("-", MINUS)}</td><td>{name}</td>'
+                     f'<td>{CUBE_TURN[order]}</td>'
                      f'<td class="n">{bend:.1f}\u00b0</td><td>{end}</td><td class="n">{ways}</td></tr>')
 KINDS_ROWS = "\n".join(rows_html)
 
-PAGE = (HERE / "rules_page_template.html").read_bytes().decode("utf-8")
+# the two pages point to each other (her pages on claude.ai; private to her unless she shares them)
+RULES_URL = "https://claude.ai/artifact/SXiJYkBViMxED1AkZysKpF"
+DARK_URL = "https://claude.ai/artifact/SFG5fcp7icNiXbzsx2AThZ"
+
+TEMPLATE = (HERE / "rules_page_template.html").read_bytes().decode("utf-8")
+PAGE = TEMPLATE
 for key, value in {
     "@@FIG_STEP@@": box_svg(),
     "@@FIG_FAN@@": fan_svg(),
     "@@FIG_LADDER@@": ladder_svg(),
     "@@FIG_RINGS@@": FIG_RINGS,
-    "@@FIG_COUNT@@": FIG_COUNT,
+    "@@FIG_HYDROGEN@@": FIG_HYDROGEN,
     "@@KINDS_ROWS@@": KINDS_ROWS,
+    "@@DARK_URL@@": DARK_URL,
+    **TF.FIGURES,
 }.items():
     assert PAGE.count(key) == 1, key
     PAGE = PAGE.replace(key, value)
@@ -444,5 +582,16 @@ assert "@@" not in PAGE
 out = HERE / "rules_math_particle_chart.html"
 out.write_bytes(PAGE.encode("utf-8"))
 print(f"wrote {out.name}: {len(PAGE):,} characters")
+
+# the page of dark matter: its own template, this page's style sheet
+STYLE = TEMPLATE[TEMPLATE.index("<style>"):TEMPLATE.index("</style>") + len("</style>")]
+DARK = (HERE / "dark_page_template.html").read_bytes().decode("utf-8")
+for key, value in {"@@STYLE@@": STYLE, "@@FIG_COUNT@@": FIG_COUNT, "@@RULES_URL@@": RULES_URL}.items():
+    assert DARK.count(key) == 1, key
+    DARK = DARK.replace(key, value)
+assert "@@" not in DARK
+out = HERE / "dark_matter_on_the_faces.html"
+out.write_bytes(DARK.encode("utf-8"))
+print(f"wrote {out.name}: {len(DARK):,} characters")
 for steps, closed, title, _ in PANELS:
     print(f"  {title}: {describe(steps, closed)}")

@@ -2265,6 +2265,155 @@ daughters.
   the early light (arXiv:1606.02073, its summary). These are ceilings, not a never. So her line
   of 22 December is not stopped: a dark and an antidark loop that meet may release dark light,
   rarely. Her dark light does not spill into ordinary light, so only the two ceilings test it.
+- **Each box forms independently; a dark loop stays in its face** (hers, the same day, later still;
+  an idea, "I had imagined" and "if each box forms independently, this works and makes sense";
+  written beside our line that way B counts one box standing alone, of which she says "this is
+  important"). "I had imagined the white dots coming together in an antimatter curl and the black
+  coming in a curl, but because the dark matter loop cannot go outside the box cubs face, it needs
+  to transform to a twist and join the inside and stay in the single box face. . if each box forms
+  independently, this works and makes sense. matter being able to leave its box comes later, one
+  light can travel and leaves boxes open." (as typed; "one light" read as "once light"). *It is her
+  reason for way B:* at the forming a face belongs to one box. Our objection, that boxes filling
+  space share their faces, is a structure of the lattice as we laid it and not a measurement; it
+  does not stop hers. *In line with measurement:* the ratio of dark to ordinary is read from the
+  early light and later measures agree with it (general knowledge, to verify), so a ratio set at
+  the forming and kept is what is seen. *Bears on* `STATE.md`, "Owed by the owner for a particle
+  prediction", item 7: in her words the black points make the curl and the white the antimatter
+  curl in a box. *Asked of her:* which it is that turns into a twist, the white points' antimatter
+  curl or the dark loop on its face.
+- **A half twist against a third: the weighing, run at her word** (hers, a wondering and a request:
+  "i wonder if a half twist holds more energy than a third, which would bump the dark mass up a bit
+  to represent 5.38. 1 half twist in a diagonal vs 1/3. except the electron has a whole twist? ...
+  can you try to run the energy / weight calc? what else should we consider?"). The record's
+  measured figure is 5.36, give or take 0.07. *Run* (`sandbox/dark_weight_look.py`, a look, ours,
+  unaudited; the ways of weighing fixed before the run and every one reported; none picked blind):
+  from 5 to 5.36 a dark diagonal must weigh 1.073 times an ordinary one. A half twist on each of
+  B's 20 face diagonals against a third on each of its 4 long ones gives 7.5 to one with energy in
+  step with the twist and 11.25 by its square: both overshoot. *Her doubt is right:* an electron
+  holds a whole twist and an up two thirds; a hydrogen atom's four curls hold 8 thirds, two thirds
+  each on average, more than a half, and weighed against those the two ways give 3.75 and 2.5. None
+  lands on the measured figure. *Not weighed, hers to pick:* her ladder, on which a curl weighs
+  less the more twist it holds (9, 6.25, 4 and 1 parts for one third, a half, two thirds and three
+  thirds), the other way from "a half twist holds more energy than a third"; her rule for a face;
+  and the coil, which is 99.2 in 100 of a proton's weight, so that on the ordinary side twist is a
+  small part of what is weighed. *Nearest in print:* the ratio as how many times how heavy:
+  asymmetric dark matter (equal numbers, a dark particle about five times a proton's weight;
+  arXiv:0901.4117, its summary) and the nuggets (the same quarks on both sides, a count of shares;
+  above). *Asked of her:* how a twist's energy goes with its size, and what a dark diagonal holds
+  in place of coil.
+- **The fourth third as the energy of holding** (hers, the same day, later again; an idea, "it could
+  be"; beside our line "The fourth third has no home on the lattice yet"): "why we decided that curl
+  is 4/3 twist? so 10 regular loops and 40 -1/3 twists/ anti twist. it could be that the twist energy
+  being held together accounts for the extra 1/3 of energy per 3 1/3 to fully cancel a curl." (as
+  typed). *Where the rate came from (her question):* it is hers, carried from the programme page of
+  27 December ("A full curl is worth four thirds of twist", above, with no words of hers in this
+  record), kept by her on 29 December ("Her rate stands") and used in her lines "4/3 cancel, 1/3
+  remains for spin" and "-1/3,-1/3,-1/3 + 4/3 curl = 1/3 positive curl". No reason for four over
+  three is in the record before this day. *Exact* (`sandbox/fourth_third_look.py`, a look, ours,
+  unaudited): her sentence read two ways. With the holding third on the curl's side (a curl is one
+  whole turn, three thirds, and a third more of holding energy) her ladder comes back rung for rung,
+  and an electron's one part is the holding. With it on the twists' side (three like thirds held
+  together are worth four) an electron lands on the neutrino's rung. *What the second must face (a
+  measurement):* an electron has weight, and it is her ladder's unit. *What the first fits:* the
+  lattice, where three tight turns are a whole turn (exact, above). Ten curls and forty thirds are
+  then thirty of turn and ten of holding: a fourth of the whole, a third of the turn. *Nearest in
+  print:* the weight a charged ball's own field shows when the ball moves is four thirds of the
+  weight of the field's energy, and the stresses that hold the charge together make up the
+  difference, a fourth of the whole or a third of the electric part (Poincaré, 1906; Feynman's
+  lectures, volume II, chapter 28; summaries seen 2 January 2027, the chapter not read through). The
+  same two shares. *A match of fractions, not a derivation (rule 13):* print's third comes from a
+  field's pressure in three directions (general knowledge, to verify); nothing yet says a curl's
+  holding is that. *Bears on* `STATE.md`, "Owed by the owner for a particle prediction", items 1 and
+  2. *Asked of her:* which side the fourth third sits on.
+- **Twists with no curl left: the neutrino** (her question, the same message: "twists can also go
+  together w/o a curl, right? that is the nuetrino?", as typed). *In the record, yes, in this
+  sense:* her neutrino is the rung where the twist cancels the whole curl, four thirds, two each way
+  ("2/3 each way", above), so nothing of the curl is left to weigh. *Exact (the same look):* of the
+  ways to split four thirds between the two signs, only two each way adds to a whole number of
+  turns. *What "no curl at all" must face (a measurement):* a neutrino's half spin is measured, and
+  her rule gives a half spin to each curl that holds twist; so the curl stays as what carries the
+  spin even where it weighs nothing (ours, a reading). And neutrinos are measured to have a little
+  weight, far below one part (general knowledge, to verify), so the ladder's nothing is not exact.
+  Standing beside it, unchanged: what keeps its two twists from cancelling into light.
+- **One side** (her question, the same message, beside our line "A half twist against a third,
+  energy in step with the twist": "have we accounted for the idea it is one sided? how would that
+  affect things?"). *In one sense yes:* a half twist is the one-sidedness. A loop is one-sided
+  exactly when its total twist is an odd number of halves, and no loop of thirds is one-sided
+  (`TOY.md`, exact for the flat toy), so "a half against a third" was already one-sided against
+  two-sided. *In another, no:* nothing else that follows from one side was put into the weighing.
+  *Exact on her 24 ways on (the same look):* closed runs with an odd number of half turns exist, the
+  smallest of five steps; each comes back turned by exactly half a turn and matches itself after two
+  rounds; no number of thirds closes one, and a half twist does. *How it would change a weight is
+  not fixed by her rules.* The ways we see, with no ratio formed for any (her word of this day on
+  counts: she picks which, and why): a one-sided loop goes round twice to match itself; it has one
+  side where tape has two; a face with one side has no other side to share with the next box, which
+  is her reason for counting a box alone and changes no number; and it carries no charge (hers, 27
+  December), so none of a charge's cost. *Asked of her, when she returns to dark matter:* which of
+  these, if any, she means.
+- **A dark diagonal holds a curl; weight as how much the swing tightens a box; two thirds left
+  over** (hers, the same day, later again; her answer to our question what a dark diagonal holds in
+  place of coil, and an idea that ends on a question mark): "I would have thought a dark diagonal
+  holds a curl." And: "also mass is related to how much vibration, how much that vibraion increases
+  the swing of the diagonals. so if the 10 diagonals each with a half twist have a predicted
+  vibration change the mass contained in a box, the dimensions of the box. tightening all those
+  sides has a greater effect than tightening the 2 box diagonals eith 3/3 twist each and the extra
+  anti -2/3 meets a regular 2/3 (from a box, when they finally meet, that gave anti curl and regular
+  twist, that could be a nutrino?" (as typed). *Our reading of the layout, hers to correct:* one box
+  holds ten dark curls, one to a face, each with a half twist; two curls on two of its long
+  diagonals, each with three thirds of twist; and two thirds of twist left over, which meet two
+  thirds of the other sign from a box of the other kind, one that gave anti-curl and regular twist.
+  *Exact* (`sandbox/box_tightening_look.py`, a look, ours, unaudited): the box has ten outside
+  faces; two curls ask eight thirds, six sit on the two diagonals and two are left over, one from
+  each curl. They are the two fourth thirds, for which the lattice has no place on a curl (the
+  bullet on the fourth third, above). Two thirds each way is her neutrino and the only split of four
+  thirds that closes. A swing pulls a string's two ends together by the square of its reach (twice
+  the reach, four times the shortening), so if a twist sets the reach, tightening goes by the
+  twist's square. *Run, with the two laws fixed for the earlier weighing, every one reported:* her
+  box as given, ten halves against two wholes, is 2.5 to one in step and 1.25 by the square; with
+  way B's twenty face diagonals, 5 and 2.5. Dark is the greater in each, as she says. None is the
+  measured 5.36, and none was picked blind. *Not weighed, hers to pick (no ratio formed):* the
+  shortening shared out by a diagonal's length; how a shorter face diagonal tightens the box beside
+  a shorter long one; her ladder, with a dark curl against a step of a proton's coil. *Scale, for
+  "holds a curl":* on her ladder a curl alone weighs at most 16 parts and a proton 2,166, nearly all
+  of it coil, in 137 whole turns. *What the neutrino must face:* standing, above (her own rule that
+  a black and a white twist that meet cancel into two photons). *This adds a second kind of box to
+  the record,* one giving curl and anti twist and one giving anti-curl and regular twist; that it is
+  her answer to which turns into a twist in a box is our reading. *Bears on* `STATE.md`, "Owed by
+  the owner for a particle prediction", item 7. *Asked of her, when she returns to dark matter:* how
+  big a swing a half twist makes beside a whole one, and which two long diagonals hold the curls.
+  *Held back at her word of the same day* ("we want to focus on the particles table first before
+  adding any notes on dark matter"): none of this is on the page of rules.
+- **A hydrogen atom on her bookkeeping, drawn** (her request, the same day: "box has four long
+  diagonals and a hydrogen atom has four curls: draw the hydrogen using my book keeping?"; the first
+  half is a line of ours). Drawn on the page of rules, under the particle table. *Exact*
+  (`sandbox/hydrogen_ledger_look.py`, a look, ours, unaudited): the four curls hold 2, 2, 1 and 3
+  thirds, 8 of their 16; what is left weighs 4, 4, 9 and 1 parts, 18 in all, 7.80 MeV; the twists,
+  signed, add to nothing; with a curl of the sign opposite to its twist (ours, by her inference,
+  above) there are two curls of each sign; a box's four long diagonals join black points twice and
+  white points twice. *Ours:* setting the four curls on the four long diagonals of one box, the two
+  ups on one color; her own words of the day are "one curl perhaps takes the space of one box".
+  *Measured, and what the drawing must face:* the curls are 0.83 in 100 of the atom's weight, the
+  rest the proton's coil (134.31 coils to match; no rule gives it); the electron is found some
+  63,000 proton radii from the proton (general knowledge, to verify), so one box is a way of keeping
+  the books and not a place. Spin: four half spins; the proton's three leave a half, and with the
+  electron's the atom is 0 or 1, both measured (general knowledge, to verify); the count is the
+  quark model's and could not have failed.
+- **Could a spin weigh what a neutrino weighs? (her question, 2 January 2027; an idea, not a
+  decision.)** Under our line that a neutrino's curl stays and weighs nothing: "can a spin weigh that
+  minor amount measured? could it have a small effect on the diagonal swings?" (spelling corrected;
+  as typed in the notebook). *Measured:* the heaviest neutrino weighs between 0.050 and 0.45 eV
+  (KATRIN, 2025; the NuFIT 6.0 fit, 2024; both seen in summary), which is 1.15e-7 to 1.04e-6 of a
+  part. *Arithmetic* (`sandbox/neutrino_spin_weight_look.py`, a look, 6 of 6, ours, unaudited): on
+  her ladder that is a curl with 0.00034 to 0.0010 of a third left; by her rule of one beat for each
+  turn a neutrino of 0.050 eV beats 1.21e13 times a second, ten million times slower than an
+  electron. *What it must face (a measurement):* a half spin cannot weigh one fixed amount, since
+  the three neutrinos have one half spin and three weights and a photon's whole spin weighs nothing;
+  the weight would have to go with how the spin turns. *Exact:* under her mirror rule a neutrino's
+  twists, two thirds each way, are the same pair, and the ring of four wide bends is its own mirror
+  image, so her bookkeeping does not tell a neutrino from its antiparticle. *Nearest in print:* a
+  half spin as a circling at the particle's own beat (Schroedinger, 1930; Hestenes's reading, not
+  standard physics; seen in summary). *Open, hers:* what sets the pace; whether an antineutrino is
+  the same loop.
 
 ### Her refinements of 4 November 2026 (hers; Update 157 and its addendum; folded into steps 1, 2, 3 and 8 on 6 November; kept here with their dates)
 

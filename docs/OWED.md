@@ -5,8 +5,11 @@ each list is `STATE.md`, under the headings named below, with what has been said
 an item is decided it goes to `HYPOTHESIS.md` and leaves this page. Everything marked *ours* is a reading,
 never her claim.
 
-Rewritten 2 January 2027 on her word ("update the bookkeeping doc if not done yet"; that she meant this page
-is our reading, hers to correct). The page it replaces was of 6 and 7 November 2026 and is in the
+Rewritten 2 January 2027 on her word ("update the bookkeeping doc if not done yet"). That she meant this
+page was our reading, and it was wrong: by her words later the same day ("this document should represent
+our current best idea of bookkeeping") the bookkeeping document is the page of rules (`docs/pages/`),
+which was brought up to date at the same time. This page stays as the short list of what is asked of
+her. The page it replaces was of 6 and 7 November 2026 and is in the
 repository's history. Its items were decided that month or are carried in the older list at the foot of
 this page; some of what was decided then has since been replaced (`WITHDRAWN.md`).
 
@@ -18,13 +21,27 @@ Each is in the notebook under its date, with the look that was run for it.
    January. Exact: a fold carries no sign; tight turns carry one, and the lattice balances three of each
    hand where the ladder has four thirds.)
 2. **How a box opens.** On two photons, or on four, a half curl on every long diagonal? (2 January.)
-3. **The count of dark against ordinary, weighed by twist.** What one face diagonal holding its half twist
-   weighs, in parts; and whether a box holds one curl, or a curl and an anti-curl. Also: whether any of
-   the ways of counting not yet picked should be counted. (2 January. Two ways are counted, B and D.)
+3. **The weight of dark against ordinary.** Waiting, at her word of 2 January: the particle table comes
+   first. (What the page of rules held on dark matter now has a page of its own,
+   `docs/pages/dark_matter_on_the_faces.html`; nothing new was added to it.) Answered that day: a dark diagonal holds a curl; weight goes by how much the swing tightens
+   the box. Still to ask when she returns to it: how big a swing a half twist makes beside a whole one;
+   which two of a box's four long diagonals hold its curls; what one-sidedness does to a weight.
+   (Counted: B, 5 to 1; measured 5.36. Her box by the two simplest laws: 1.25 to 5 to one.)
 4. **"so space can only hold".** How that sentence of hers ends. (2 January.)
 5. **A sky of matter.** With antimatter made where space opens too, what picks protons over their mirror
    images? (2 January. Nothing in the record says why yet.)
 6. **A spinning curl.** When a quark's curl spins, does the coil near it go round with it? (2 January.)
+7. **The fourth third of a curl.** Does it sit with the curl, as the energy that holds it (her ladder
+   unchanged; an electron's one part is then the holding), or with the twists (an electron then weighs
+   nothing, which a measurement stops)? (2 January.)
+8. **A neutrino's two thirds each way.** What keeps them from cancelling into light, as a black and a
+   white twist that meet do by her own rule? (Standing since 28 December; asked again 2 January.)
+9. **"in the diagram,".** How that sentence of hers ends: what she wants in the diagram. (2 January. Our
+   reading, hers to correct: the questions asked of her, drawn.)
+10. **A neutrino and its mirror image.** Her bookkeeping gives a neutrino twists of two thirds each way,
+    the same pair in a mirror, on a ring that is its own mirror image. Is an antineutrino the same
+    loop, or does something else mark it? And if a neutrino's small weight is its spin turning, what
+    sets how slowly it turns? (2 January. Measured: 0.050 to 0.45 eV for the heaviest.)
 
 ## 2. For a particle prediction
 

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dark matter on the faces</title>
+<meta name="claude:search" content="A reference sheet for one part of a hypothesis in which particles are loops of twisted tape on a lattice: dark matter as loops on the faces of the cubes. It gives the author's words, two ways of counting dark against ordinary matter with drawings, the measured figure beside them, the nearest published model and what is still asked. Read it top to bottom. A physics note, cheat sheet, dark matter count.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* layout: a reference sheet. One reading column, figures on white panels, status chips on every claim. */
+  --bg: #f2f4f7;
+  --surface: #ffffff;
+  --ink: #17202a;
+  --ink-2: #566270;
+  --rule: #d2d9e2;
+  --accent: #0d5f86;
+  --chip-hers: #6b3fa0;
+  --chip-agreed: #8a3f7d;
+  --chip-exact: #0b6b5e;
+  --chip-measured: #1c57b5;
+  --chip-ours: #875200;
+  --chip-open: #ad2f45;
+  --chip-print: #475260;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --axis: #c2c2c2;
+  --tape-back: #b5c3d1;
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Public Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0d1014;
+    --surface: #191919;
+    --ink: #e8ecf0;
+    --ink-2: #9ca7b3;
+    --rule: #2d343c;
+    --accent: #62b6dd;
+    --chip-hers: #bba0e6;
+    --chip-agreed: #dc9ad0;
+    --chip-exact: #56c4b2;
+    --chip-measured: #86b3f6;
+    --chip-ours: #dfa94f;
+    --chip-open: #f0909f;
+    --chip-print: #aab4bf;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --axis: #474747;
+  --tape-back: #5a6b7d;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d1014;
+  --surface: #191919;
+  --ink: #e8ecf0;
+  --ink-2: #9ca7b3;
+  --rule: #2d343c;
+  --accent: #62b6dd;
+  --chip-hers: #bba0e6;
+  --chip-agreed: #dc9ad0;
+  --chip-exact: #56c4b2;
+  --chip-measured: #86b3f6;
+  --chip-ours: #dfa94f;
+  --chip-open: #f0909f;
+  --chip-print: #aab4bf;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --axis: #474747;
+  --tape-back: #5a6b7d;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+header { padding: 40px 0 18px; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: 2.1rem; line-height: 1.15; margin: 0 0 10px; text-wrap: balance; }
+h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.2; margin: 0 0 12px; text-wrap: balance; }
+h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.08rem; margin: 26px 0 8px; text-wrap: balance; }
+p, li { max-width: 72ch; }
+p { margin: 0 0 12px; }
+.lede { font-size: 1.08rem; max-width: 66ch; }
+.asof { color: var(--ink-2); font-size: 0.92rem; }
+.notice { background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--chip-open); border-radius: 4px; padding: 12px 16px; margin: 18px 0; max-width: 72ch; }
+.notice strong { font-family: var(--font-display); }
+.legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 8px 20px; margin: 16px 0 0; padding: 0; list-style: none; }
+.legend li { display: flex; gap: 10px; align-items: baseline; font-size: 0.9rem; color: var(--ink-2); max-width: none; }
+.chip { display: inline-flex; align-items: center; gap: 6px; font: 600 0.7rem/1 var(--font-body); letter-spacing: 0.05em; text-transform: uppercase; padding: 4px 9px 4px 7px; border: 1px solid currentColor; border-radius: 999px; white-space: nowrap; flex: none; }
+.chip::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.hers { color: var(--chip-hers); } .agreed { color: var(--chip-agreed); } .exact { color: var(--chip-exact); }
+.measured { color: var(--chip-measured); } .ours { color: var(--chip-ours); } .open { color: var(--chip-open); }
+.print { color: var(--chip-print); }
+.st { display: inline-flex; align-items: center; gap: 6px; font: 700 0.72rem/1 var(--font-body); letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; flex: none; vertical-align: 1px; margin-right: 4px; }
+.st::before { display: inline-grid; place-items: center; width: 17px; height: 17px; color: var(--surface); font: 800 11px/1 var(--font-body); box-sizing: border-box; }
+.st.ok { color: var(--chip-exact); }
+.st.ok::before { content: "\2713"; background: var(--chip-exact); border-radius: 50%; }
+.st.warn { color: var(--chip-ours); }
+.st.warn::before { content: "!"; background: var(--chip-ours); clip-path: polygon(50% 0, 100% 100%, 0 100%); padding-top: 5px; }
+.st.stop { color: var(--chip-open); }
+.st.stop::before { content: "\2715"; background: var(--chip-open); clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); }
+.standing { margin: 2px 0 8px; font-size: 0.9rem; color: var(--ink-2); max-width: 76ch; }
+td .st { margin-right: 6px; }
+td.stand { min-width: 215px; }
+nav { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--rule); }
+nav .wrap { display: flex; gap: 18px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; }
+nav a { font: 600 0.88rem var(--font-body); text-decoration: none; white-space: nowrap; color: var(--ink-2); }
+nav a:hover { color: var(--accent); }
+section { padding: 30px 0 14px; border-top: 1px solid var(--rule); }
+section:first-of-type { border-top: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 14px; margin: 14px 0; }
+.card { background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--stripe); border-radius: 5px; padding: 12px 16px 6px; }
+.card h3 { margin: 0 0 8px; font-size: 0.82rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--stripe); }
+.card ul { margin: 0; padding-left: 18px; font-size: 0.93rem; }
+.card li { margin-bottom: 7px; }
+.stands { --stripe: var(--chip-exact); } .fit { --stripe: var(--chip-ours); }
+.misses { --stripe: var(--chip-open); } .missing { --stripe: var(--chip-print); }
+.terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 28px; margin: 0; }
+.terms div { border-bottom: 1px solid var(--rule); padding: 9px 0; }
+.terms dt { font-family: var(--font-display); font-weight: 600; }
+.terms dd { margin: 2px 0 0; font-size: 0.94rem; }
+ol.rules { list-style: none; counter-reset: rule; margin: 0; padding: 0; }
+ol.rules > li { counter-increment: rule; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); gap: 0 6px; padding: 13px 0; border-bottom: 1px solid var(--rule); max-width: none; }
+ol.rules > li::before { content: counter(rule); font: 700 1.25rem var(--font-display); color: var(--accent); font-variant-numeric: tabular-nums; }
+ol.rules h3 { margin: 0 0 4px; font-size: 1.04rem; }
+ol.rules p { margin: 0 0 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-top: 4px; }
+.when { font-size: 0.8rem; color: var(--ink-2); }
+q { quotes: "\201C" "\201D"; }
+.scroll { overflow-x: auto; margin: 12px 0 16px; background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+th, td { padding: 8px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+th { font: 600 0.78rem var(--font-body); letter-spacing: 0.03em; color: var(--ink-2); white-space: nowrap; vertical-align: bottom; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.name { font-weight: 600; white-space: nowrap; }
+tr.eight td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.note { font-size: 0.88rem; color: var(--ink-2); }
+figure { margin: 16px 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; padding: 14px 16px; }
+figure svg { display: block; max-width: 100%; height: auto; color: var(--ink); font-family: var(--font-body); }
+figcaption { font-size: 0.88rem; color: var(--ink-2); margin-top: 8px; max-width: 76ch; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 28px; align-items: start; }
+.pair > * { min-width: 0; }
+.pair figure svg { width: 100%; }
+.rings { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin: 14px 0; }
+figure.fan svg { max-width: 600px; margin: 0 auto; }
+figure.ring { margin: 0; }
+figure.ring svg { width: 100%; }
+figure.ring figcaption strong { color: var(--ink); }
+.turns, .steps { display: block; margin-top: 5px; }
+.steps { font-family: var(--font-mono); font-size: 0.72rem; overflow-wrap: anywhere; }
+.key { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.86rem; color: var(--ink-2); margin: 10px 0 0; padding: 0; list-style: none; }
+.key li { display: flex; align-items: center; gap: 7px; max-width: none; }
+.sw { width: 22px; height: 4px; border-radius: 2px; flex: none; }
+.key b { font-family: var(--font-mono); font-weight: 500; color: var(--ink); }
+.formula { font-family: var(--font-mono); font-size: 0.9rem; background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: 10px 14px; margin: 10px 0 14px; overflow-x: auto; max-width: 76ch; }
+.mono { font-family: var(--font-mono); font-size: 0.9em; }
+.heroes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 14px 0; }
+.hero { background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; padding: 14px 16px; }
+.hero .big { font: 700 1.9rem/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
+.hero .big small { font: 400 0.95rem var(--font-body); color: var(--ink-2); }
+.hero p { margin: 6px 0 0; font-size: 0.92rem; color: var(--ink-2); }
+ul.plain { padding-left: 20px; margin: 0 0 12px; }
+ul.plain li { margin-bottom: 6px; }
+ol.openlist { padding-left: 2.2rem; margin: 0 0 12px; }
+ol.openlist li { margin-bottom: 5px; }
+footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--ink-2); font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+  <h1>Dark matter on the faces</h1>
+  <p class="lede">The dark-matter part of A Phase-Changing Reality on one page: her words, her two counts of dark against ordinary, and what is measured.</p>
+  <p class="asof">As it stands on 2 January 2027 (UTC). Particles, which run through the body of a box, are on their own page: <a href="https://claude.ai/artifact/SXiJYkBViMxED1AkZysKpF">Rules, math and particle chart</a>.</p>
+  <div class="notice"><strong>Nothing here is a prediction yet.</strong> One count lands near the measured figure and one does not. A close number is not a result.</div>
+  <ul class="legend" aria-label="What each label means">
+    <li><span class="chip hers">hers</span><span>the author's claim or decision, in her words where quoted</span></li>
+    <li><span class="chip exact">exact</span><span>arithmetic or a complete count on the lattice, by script</span></li>
+    <li><span class="chip measured">measured</span><span>a number from the published tables</span></li>
+    <li><span class="chip open">open</span><span>hers to decide; nothing is assumed</span></li>
+    <li><span class="chip print">print</span><span>published physics, used as a target or a borrowed rule</span></li>
+  </ul>
+  <ul class="legend" aria-label="Where each piece stands">
+    <li><span class="st ok">holds</span><span>proved, or it matches what is measured</span></li>
+    <li><span class="st warn">not settled</span><span>no number yet, a fit, or nothing tests it yet</span></li>
+    <li><span class="st stop">misses</span><span>a measurement stands against it as written</span></li>
+  </ul>
+</div>
+</header>
+
+<nav aria-label="Sections">
+<div class="wrap">
+  <a href="#faces">On the faces</a>
+  <a href="#count">Dark against ordinary</a>
+  <a href="#print">Nearest in print</a>
+  <a href="#open">What is open</a>
+  <a href="#checked">How it was checked</a>
+</div>
+</nav>
+
+<main class="wrap">
+
+<section id="faces">
+  <h2>Dark matter lives on the faces</h2>
+  <p class="standing"><span class="st warn">not settled</span> Her picture. The count is in the next section; nothing else tests it yet.</p>
+  <p><q>one sided twist and curl that moves on the diagonals of the faces of the cubes</q>, the two cubes that make up a box. It carries no charge, and <q>the dark matter loop cannot go outside the box cube's face</q>. <span class="chip hers">hers</span></p>
+  <p>Dark light is half a curl on a face diagonal, released when dark matter particles collide; ordinary light moves in the bodies and meets matter. Such collisions have to be rare: where two clusters of galaxies went through each other, the dark matter went on and was not seen to collide. <span class="chip hers">hers</span> <span class="chip measured">measured</span></p>
+  <p>Her figure for dark to ordinary is <q>about 5:1</q>; the measured figure is 5.36. <span class="chip hers">hers</span> <span class="chip measured">measured</span></p>
+</section>
+
+<section id="count">
+  <h2>Counting dark against ordinary</h2>
+  <p>Her figure is about 5:1 and the measured figure is 5.36. She picked two ways of counting, each diagonal counting as one. Her reason: <q>a box is the minimum growth area: 2 points are always added at a time, a black and a white, which forms its part of a new box.</q> And why a box is counted alone: <q>if each box forms independently, this works and makes sense. matter being able to leave its box comes later, once light can travel and leaves boxes open.</q> Each drawing shows one example of each kind. <span class="chip hers">hers</span></p>
+  <div class="rings">
+<figure class="ring"><svg viewBox="0 0 320 190" role="img" aria-label="A box of two cubes. Counted: the diagonals on the outside square faces only, the wall between the cubes left out, against the long diagonals of the box">
+<line x1="44.0" y1="150.0" x2="208.0" y2="150.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="80.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="80.0" y1="126.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="80.0" y1="56.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="150.0" x2="80.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="80.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="44.0" y1="150.0" x2="44.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="80.0" y1="126.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="208.0" y1="150.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="208.0" y1="80.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="208.0" y1="150.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<line x1="244.0" y1="126.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.55"/>
+<polygon points="126.0,150.0 162.0,126.0 162.0,56.0 126.0,80.0" fill="none" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<line x1="44.0" y1="150.0" x2="126.0" y2="80.0" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="44.0" y1="80.0" x2="244.0" y2="126.0" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round"/>
+</svg><figcaption><strong>B. One box, outside faces only.</strong> Dark: the diagonals on the square faces on the outside of the box; the wall between the cubes is left out (dashed). Ordinary: the long diagonals of the box. <strong>20 face diagonals against 4 long diagonals: five to one.</strong></figcaption></figure>
+<figure class="ring"><svg viewBox="0 0 320 190" role="img" aria-label="One point. Counted: the face diagonals that leave it against the box diagonals that leave it">
+<line x1="44.0" y1="150.0" x2="208.0" y2="150.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="80.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="80.0" y1="126.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="80.0" y1="56.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="150.0" x2="80.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="80.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="150.0" x2="44.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="80.0" y1="126.0" x2="80.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="208.0" y1="150.0" x2="244.0" y2="126.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="208.0" y1="80.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="208.0" y1="150.0" x2="208.0" y2="80.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="244.0" y1="126.0" x2="244.0" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<polygon points="126.0,150.0 162.0,126.0 162.0,56.0 126.0,80.0" fill="none" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+<line x1="44.0" y1="150.0" x2="126.0" y2="80.0" stroke="var(--series-2)" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="44.0" y1="150.0" x2="244.0" y2="56.0" stroke="var(--series-1)" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="44" y1="150" x2="24" y2="156" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<line x1="44" y1="150" x2="30" y2="134" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<line x1="44" y1="150" x2="40" y2="172" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<line x1="44" y1="150" x2="22" y2="144" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-dasharray="4 4"/>
+<circle cx="44" cy="150" r="6" fill="currentColor"/>
+</svg><figcaption><strong>D. From one point.</strong> Dark: the face diagonals that leave one point. Ordinary: the box diagonals, the steps, that leave it. Every diagonal has two ends, so this is the same ratio as sharing out all of space. <strong>12 against 24: one to two.</strong></figcaption></figure>
+  </div>
+  <ul class="key" aria-label="Key to the drawings">
+    <li><span class="sw" style="background: var(--series-2)"></span>dark: a diagonal on a face</li>
+    <li><span class="sw" style="background: var(--series-1)"></span>ordinary: a diagonal through the body</li>
+  </ul>
+  <ul class="plain" style="margin-top: 14px">
+    <li>The two counts are ten times apart because they count different things. B counts one box standing alone with its own outside faces. D counts everything that leaves one point, where the boxes through it overlap and every face is shared. <span class="chip exact">exact</span></li>
+    <li><span class="st stop">misses</span> Against the measured 5.36: B is 7% under, about five times the measurement's error. D is under by 10.7 times. A close number is not a result. <span class="chip measured">measured</span></li>
+  </ul>
+</section>
+
+<section id="print">
+  <h2>Nearest in print</h2>
+  <p>A published model that stands close to this part of the picture. Its rules and structures are its own, not hers. It is a target to compare against, not a confirmation. <span class="chip print">print</span></p>
+  <ul class="plain">
+    <li><strong>Quark nuggets</strong> (Lawson and Zhitnitsky, 2013). Matter and antimatter are made equal, three shares of each. One share of matter stays as ordinary matter. Two shares of matter and all three of antimatter are squeezed into nuggets. A nugget is a lump of quarks, or of antiquarks, as dense as the middle of an atom. The nuggets of both kinds are the dark matter: 2 + 3 against 1. <span class="chip print">print</span></li>
+  </ul>
+</section>
+
+<section id="open">
+  <h2>What is open</h2>
+  <p><strong>Asked, not yet answered:</strong> in a box, which turns into a twist: the white points' antimatter curl, or the dark loop on its face? <span class="chip open">open</span></p>
+</section>
+
+<section id="checked">
+  <h2>How it was checked</h2>
+  <ul class="plain">
+    <li>The two counts come from a script whose checks were written before it ran. The record calls these looks: they can kill an idea and cannot crown one.</li>
+    <li>The drawings are generated from the same lattice code as the counts.</li>
+    <li>The measured figure, 5.36, is the ratio of the densities of dark and ordinary matter from the Planck satellite's results of 2018. It has not yet been checked against the paper.</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+  <p>Drafted with Claude (Anthropic) in conversation with the author. The hypothesis is hers; the wording, the scripts and the checks are drafted with the assistant. Built from the working record at its state of 2 January 2027.</p>
+</div>
+</footer>
+</body>
+</html>

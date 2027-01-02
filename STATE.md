@@ -2414,7 +2414,43 @@ and a predicted weight further than that.
     day on her "update the bookkeeping doc" (our reading of which document); her expectation on
     the electron's thirds (item 2); and her question whether dark matter is seen to collide,
     answered: not seen, a ceiling and not a never, so her dark light from such meetings must be
-    rare (`HYPOTHESIS.md`, the last bullet of "Her words of 2 January 2027").
+    rare (`HYPOTHESIS.md`, "Her words of 2 January 2027", the bullet "Dark light and collisions").
+    *Later still* (notebook, "a half twist against a third"; not committed): her reason for way B,
+    each box forms independently and a dark loop stays in its face; and at her word the count B
+    weighed by twist (`sandbox/dark_weight_look.py`, 5 of 5): a half against a third gives 7.5 or
+    11.25 where 5.36 needs a dark diagonal 7 in 100 heavier, and against what hydrogen's curls
+    hold, 3.75 or 2.5. None lands. Asked: how a twist's energy goes with its size; what a dark
+    diagonal holds in place of coil; which turns into a twist in a box.
+    *Later again* (notebook, "later again: the fourth third as the energy of holding"; six
+    messages; not committed). Her idea that the energy of the twists held together is the fourth
+    third: with the holding on the curl's side her ladder is unchanged and an electron's one part
+    is the holding; on the twists' side an electron weighs nothing, which a measurement stops
+    (`sandbox/fourth_third_look.py`, 7 of 7); nearest in print, the four thirds of a charge held
+    together (Poincaré). Her neutrino as twists with no curl left: as the record has it, two
+    thirds each way. One side: a half twist is the one-sidedness; how it enters a weight is hers
+    to pick. A hydrogen atom drawn on her bookkeeping (`sandbox/hydrogen_ledger_look.py`, 6 of
+    6). Her answer that a dark diagonal holds a curl, and her box: ten dark curls with a half
+    twist, two curls with three thirds, two thirds left over that "could be a nutrino", weighed
+    by how much the swing tightens the box (`sandbox/box_tightening_look.py`, 6 of 6: 2.5 and
+    1.25 to one by the two laws, 5 and 2.5 with B's twenty; not 5.36). **Her word for the page of
+    rules, which is her "bookkeeping doc":** the current best idea, why it is an option, a
+    diagram, where it matches or misses; a check, a warning or a stop on each piece; the particle
+    table first, before any notes on dark matter. Done in the page's tenth version; the dark
+    questions wait for her (`HYPOTHESIS.md`, "Her words of 2 January 2027", the last five
+    bullets).
+    *Later once more* (notebook, "the why of the tape, drawn"; one message; not committed). **Her
+    word for the page of rules:** "much more the why behind the geometry and diagrams of the tape,
+    twisting, just focused on the body"; dark matter "mostly" a different page, with a teaser at
+    the end. Done in the page's eleventh version: a section of eight whys, each with a drawing of
+    the tape as a ribbon made from the lattice's own steps (`docs/pages/tape_figures.py`), and a
+    second page, "Dark matter on the faces", holding what the page of rules had on dark matter
+    and nothing new. Her sentence "in the diagram," is unfinished and is asked of her. Her
+    question whether a spin could weigh the small amount measured for a neutrino
+    (`sandbox/neutrino_spin_weight_look.py`, 6 of 6): there is a small weight to explain, a
+    ten-millionth of a part; one fixed weight for every half spin is stopped by a measurement;
+    by her beat rule such a neutrino beats ten million times slower than an electron, and what
+    sets that pace is not said; her bookkeeping does not tell a neutrino from its antiparticle
+    (`HYPOTHESIS.md`, "Her words of 2 January 2027", the last bullet).
 
 Open and not in the way: always matter, or alternating daughters; her words for "the swing adds no
 weight" and "X holds one kind only"; her 67 coils against about 134 (*corrected 1

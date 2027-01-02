@@ -10,9 +10,9 @@ this page and the record disagree, the record stands.
 - Branch `numbers-on-the-links-2026-12-23`, commit `5a03f7e`, level with GitHub. The full suite at that
   commit: 1629 passed, 74 skipped, 1 expected failure. It takes 27 minutes on the laptop. This repository
   has no tests workflow on GitHub, so nothing runs there after a push.
-- Not committed: this page, the three files of `docs/pages/`, and what was added after that commit to
+- Not committed: this page, the files of `docs/pages/` (six since later on 2 January: the drawings of the tape, and the page of dark matter with its template), and what was added after that commit to
   the notebook and to the table of her messages in `HANDOFF_2026-12-30_to_chat_session.md` (rows 62
-  to 76; the old session went on answering her on 2 January beside the fresh one: a muon's ending,
+  to 84; the old session went on answering her on 2 January beside the fresh one: a muon's ending,
   candidates for a rule for a magnet, `sandbox/magnet_rule_look.py`, and her words on the two hands,
   the first boxes and versions, which are in `HYPOTHESIS.md`, "Her words of 2 January 2027"). Left out of every commit on purpose: `results/ashley-run-outputs-2026-11-07/`.
 - A page for her, made 2 January at her request: "Rules, math and particle chart", a Claude page private

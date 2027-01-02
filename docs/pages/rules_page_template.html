@@ -28,6 +28,7 @@
   --series-2: #f47230;
   --series-3: #00b894;
   --axis: #c2c2c2;
+  --tape-back: #b5c3d1;
   --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --font-body: "Public Sans", "Segoe UI", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
@@ -52,6 +53,7 @@
     --series-2: #e76624;
     --series-3: #00a888;
     --axis: #474747;
+  --tape-back: #5a6b7d;
   }
 }
 :root[data-theme="dark"] {
@@ -73,6 +75,7 @@
   --series-2: #e76624;
   --series-3: #00a888;
   --axis: #474747;
+  --tape-back: #5a6b7d;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -98,6 +101,17 @@ p { margin: 0 0 12px; }
 .hers { color: var(--chip-hers); } .agreed { color: var(--chip-agreed); } .exact { color: var(--chip-exact); }
 .measured { color: var(--chip-measured); } .ours { color: var(--chip-ours); } .open { color: var(--chip-open); }
 .print { color: var(--chip-print); }
+.st { display: inline-flex; align-items: center; gap: 6px; font: 700 0.72rem/1 var(--font-body); letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; flex: none; vertical-align: 1px; margin-right: 4px; }
+.st::before { display: inline-grid; place-items: center; width: 17px; height: 17px; color: var(--surface); font: 800 11px/1 var(--font-body); box-sizing: border-box; }
+.st.ok { color: var(--chip-exact); }
+.st.ok::before { content: "\2713"; background: var(--chip-exact); border-radius: 50%; }
+.st.warn { color: var(--chip-ours); }
+.st.warn::before { content: "!"; background: var(--chip-ours); clip-path: polygon(50% 0, 100% 100%, 0 100%); padding-top: 5px; }
+.st.stop { color: var(--chip-open); }
+.st.stop::before { content: "\2715"; background: var(--chip-open); clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); }
+.standing { margin: 2px 0 8px; font-size: 0.9rem; color: var(--ink-2); max-width: 76ch; }
+td .st { margin-right: 6px; }
+td.stand { min-width: 215px; }
 nav { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--rule); }
 nav .wrap { display: flex; gap: 18px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; }
 nav a { font: 600 0.88rem var(--font-body); text-decoration: none; white-space: nowrap; color: var(--ink-2); }
@@ -168,16 +182,21 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--i
 <div class="wrap">
   <h1>Rules, math and particle chart</h1>
   <p class="lede">The particle part of A Phase-Changing Reality on one page: the rules, the arithmetic behind them, the particles set beside what is measured, and what does not fit.</p>
-  <p class="asof">As it stands on 2 January 2027 (UTC). It covers particles as loops of tape, with her words of this day on the first boxes; the wider claim about space is on the programme page.</p>
+  <p class="asof">As it stands on 2 January 2027 (UTC). It covers particles as loops of tape through the body of the lattice. Dark matter, which lives on the faces, has a page of its own (the last section points to it); the wider claim about space is on the programme page.</p>
   <div class="notice"><strong>Nothing here is a prediction yet.</strong> Every weight on this page is a fit or a target. The geometry is exact; the step from geometry to weights is not made.</div>
   <ul class="legend" aria-label="What each label means">
     <li><span class="chip hers">hers</span><span>the author's claim or decision, in her words where quoted</span></li>
-    <li><span class="chip agreed">agreed</span><span>our wording, her yes</span></li>
+    <li><span class="chip agreed">her yes</span><span>a sentence the drafting assistant worded and she said yes to; the wording is not hers</span></li>
     <li><span class="chip exact">exact</span><span>arithmetic or a complete count on the lattice, by script</span></li>
     <li><span class="chip measured">measured</span><span>a number from the published tables</span></li>
     <li><span class="chip ours">ours</span><span>the drafting assistant's reading or arithmetic, unverified</span></li>
     <li><span class="chip open">open</span><span>hers to decide; nothing is assumed</span></li>
     <li><span class="chip print">print</span><span>published physics, used as a target or a borrowed rule</span></li>
+  </ul>
+  <ul class="legend" aria-label="Where each piece stands">
+    <li><span class="st ok">holds</span><span>proved, or it matches what is measured</span></li>
+    <li><span class="st warn">not settled</span><span>no number yet, a fit, or nothing tests it yet</span></li>
+    <li><span class="st stop">misses</span><span>a measurement stands against it as written</span></li>
   </ul>
 </div>
 </header>
@@ -185,15 +204,15 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--i
 <nav aria-label="Sections">
 <div class="wrap">
   <a href="#stands">Where it stands</a>
+  <a href="#chart">Particle chart</a>
+  <a href="#why">Why the tape</a>
   <a href="#objects">The objects</a>
   <a href="#rules">The rules</a>
-  <a href="#first">Dark matter and gravity</a>
-  <a href="#count">Dark against ordinary</a>
   <a href="#math">The math</a>
   <a href="#rings">Loops, drawn</a>
-  <a href="#chart">Particle chart</a>
   <a href="#print">Nearest in print</a>
   <a href="#open">What is open</a>
+  <a href="#dark">Dark matter</a>
   <a href="#checked">How it was checked</a>
 </div>
 </nav>
@@ -241,6 +260,175 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--i
   </div>
 </section>
 
+<section id="chart">
+  <h2>Particle chart</h2>
+  <p class="standing"><span class="st warn">not settled</span> Every charge and every spin found is allowed by the rules. No weight is predicted: each is a fit or a miss.</p>
+
+  <h3>The bookkeeping</h3>
+  <p>A particle is a loop that holds curls, and every curl is four thirds. Twist on a curl cancels thirds of it. The twist's sign is the charge, a third of a charge for each third of twist. What is left of the curl, squared, is its weight in parts, and each coil with no twist adds 16. Each curl that holds twist carries a half spin. <span class="chip hers">hers</span> <span class="chip agreed">her yes</span></p>
+
+  <h3>Why it is an option</h3>
+  <ul class="plain">
+    <li>Charge is found in thirds: two thirds for an up quark, one third for a down, three thirds for an electron. <span class="chip print">print</span></li>
+    <li>The lattice has thirds of its own. Round a corner line of the cube three steps make a whole turn, and a tight turn of coil is one third of it. <span class="chip exact">exact</span></li>
+    <li>One number for each curl, the thirds of twist it holds, names all five: none is a bare coil, one a down quark, two an up quark, three an electron, four a neutrino. <span class="chip hers">hers</span></li>
+    <li>The weight goes by a square, so the most even split is the lightest: five thirds on three curls sit 2, 2, 1, which is a proton, and four sit 2, 1, 1, a neutron. <span class="chip exact">exact</span></li>
+  </ul>
+
+  <h3>The particles</h3>
+  <div class="heroes">
+    <div class="hero"><div class="big">7.4 <small>of 938 MeV</small></div><p>A proton's three curls. The rest is about 134 coils, a number chosen to match its weight.</p></div>
+    <div class="hero"><div class="big">5.6 <small>of 139.57 MeV</small></div><p>A charged pion's two curls. The rest is about 19 coils, chosen the same way.</p></div>
+    <div class="hero"><div class="big">14 <small>of 14</small></div><p>Particles whose measured spin the count by curls allows. Counting by thirds of twist fails for eight of them.</p></div>
+  </div>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Particle</th><th>Where it stands</th><th>Twists, in thirds</th><th class="n">Charge</th><th class="n">Curls</th><th class="n">Parts</th><th>Spin allowed</th><th>Spin found</th><th class="n">Weight, MeV</th><th>Coil to match (a fit)</th></tr></thead>
+    <tbody>
+      <tr><td class="name">electron</td><td class="stand"><span class="st warn">not settled</span>sets the unit; its curl on the tape is open</td><td>−1, −1, −1 on one curl</td><td class="n">−1</td><td class="n">1</td><td class="n">1</td><td>1/2</td><td>1/2</td><td class="n">0.511</td><td>none; it sets the part</td></tr>
+      <tr><td class="name">neutrino</td><td class="stand"><span class="st warn">not settled</span>what keeps its two twists apart</td><td>+2 and −2 on one curl (our reading)</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td>1/2</td><td>1/2</td><td class="n">below 0.00000045</td><td>none</td></tr>
+      <tr><td class="name">muon</td><td class="stand"><span class="st stop">misses</span>15.17 coils over an electron: not whole</td><td>layout open</td><td class="n">−1</td><td class="n"></td><td class="n"></td><td></td><td>1/2</td><td class="n">105.66</td><td>15.17 coils over an electron: not a whole number</td></tr>
+      <tr><td class="name">proton</td><td class="stand"><span class="st stop">misses</span>133 or 135 coils give 929.25 or 943.12</td><td>+2, +2, −1</td><td class="n">+1</td><td class="n">3</td><td class="n">17</td><td>1/2 or 3/2</td><td>1/2</td><td class="n">938.27</td><td>134.30</td></tr>
+      <tr><td class="name">neutron</td><td class="stand"><span class="st stop">misses</span>less a proton: 1.70 by the rules, 1.2933 found</td><td>+2, −1, −1</td><td class="n">0</td><td class="n">3</td><td class="n">22</td><td>1/2 or 3/2</td><td>1/2</td><td class="n">939.57</td><td>134.18</td></tr>
+      <tr><td class="name">delta, four charges</td><td class="stand"><span class="st warn">not settled</span>its weight is a fit</td><td>+2, +2, +2 down to −1, −1, −1</td><td class="n">+2 to −1</td><td class="n">3</td><td class="n">12 to 27</td><td>1/2 or 3/2</td><td>3/2</td><td class="n">about 1,232</td><td>42.4 coils over a proton</td></tr>
+      <tr><td class="name">lambda</td><td class="stand"><span class="st warn">not settled</span>a strange quark is open</td><td>up, down, strange</td><td class="n">0</td><td class="n">3</td><td class="n"></td><td>1/2 or 3/2</td><td>1/2</td><td class="n">1,115.68</td><td>a strange quark is open</td></tr>
+      <tr><td class="name">omega minus</td><td class="stand"><span class="st warn">not settled</span>a strange quark is open</td><td>three strange</td><td class="n">−1</td><td class="n">3</td><td class="n"></td><td>1/2 or 3/2</td><td>3/2</td><td class="n">1,672.45</td><td>a strange quark is open</td></tr>
+      <tr><td class="name">charged pion</td><td class="stand"><span class="st stop">misses</span>18 or 20 coils give 130.40 or 144.26</td><td>2 and 1 of one sign: a quark and an antiquark</td><td class="n">±1</td><td class="n">2</td><td class="n">13</td><td>0 or 1</td><td>0</td><td class="n">139.57</td><td>19.32</td></tr>
+      <tr><td class="name">neutral pion</td><td class="stand"><span class="st ok">holds</span>ends as two photons, as opposite twists do</td><td>a quark and its own antiquark: opposite twists</td><td class="n">0</td><td class="n">2</td><td class="n"></td><td>0 or 1</td><td>0</td><td class="n">134.98</td><td>turns into two photons</td></tr>
+      <tr><td class="name">charged kaon</td><td class="stand"><span class="st warn">not settled</span>a strange quark is open</td><td>an up and a strange, one of them anti</td><td class="n">±1</td><td class="n">2</td><td class="n"></td><td>0 or 1</td><td>0</td><td class="n">493.68</td><td>a strange quark is open</td></tr>
+      <tr><td class="name">rho</td><td class="stand"><span class="st warn">not settled</span>what tells it from a pion</td><td>the pion's pair</td><td class="n">±1, 0</td><td class="n">2</td><td class="n">13</td><td>0 or 1</td><td>1</td><td class="n">775.26</td><td>about 111</td></tr>
+      <tr><td class="name">photon</td><td class="stand"><span class="st warn">not settled</span>no count of curls</td><td>half a curl with a full spin (her line)</td><td class="n">0</td><td class="n"></td><td class="n"></td><td>no count of curls</td><td>1</td><td class="n">0</td><td></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Parts are what the curls weigh by the ladder. Spin allowed is what the rule lets through; spin found and the weights are measured (Particle Data Group, rounded here). Twists and charges are hers. The coil column is a fit and predicts nothing. The rule says which spins are allowed, not which is found: three alike are found only at 3/2 by the rule borrowed from print. A particle with no spin can carry charge, as the charged pion does: its two curls each hold a half spin and the two cancel.</p>
+
+  <h3 id="neutrino">A neutrino's small weight</h3>
+  <p class="standing"><span class="st warn">not settled</span> The ladder gives a neutrino no weight. Measured, it has a little. Nothing here gives the amount.</p>
+  <p>Her idea: the curl that stays, with all four of its thirds cancelled, still carries its half spin. Could the spin weigh the small amount measured, through <q>a small effect on the diagonal swings</q>? <span class="chip hers">hers</span></p>
+  <ul class="plain">
+    <li><span class="st ok">holds</span> <strong>There is a small weight to explain.</strong> The heaviest neutrino weighs between 0.05 and 0.45 eV, about a ten-millionth of a part. On the ladder that is a curl with a thousandth of a third left, or less: the square makes a curl that is nearly cancelled weigh almost nothing. <span class="chip measured">measured</span> <span class="chip exact">exact</span></li>
+    <li><span class="st stop">misses</span> <strong>Not as one fixed weight for every half spin.</strong> The three neutrinos have the same half spin and three different weights, and a photon's whole spin weighs nothing. So the weight has to go with how the spin turns, not with the spin alone. <span class="chip measured">measured</span></li>
+    <li><span class="st warn">not settled</span> <strong>A spin that turns slowly.</strong> By her rule of one beat for each turn, a neutrino of 0.05 eV beats 1.2 × 10<sup>13</sup> times a second, ten million times slower than an electron. In print's picture of a half spin as a circling at the particle's own beat, the same half spin then sits on a circle 2 micrometers in radius, against 193 femtometers for an electron. What sets so slow a pace is not said. <span class="chip hers">hers</span> <span class="chip print">print</span> <span class="chip exact">exact</span></li>
+    <li><span class="st warn">not settled</span> <strong>Its own mirror image.</strong> A neutrino's twists, two thirds each way, are the same pair in a mirror, and its ring of four wide bends is its own mirror image. So the bookkeeping does not tell a neutrino from its antiparticle. Whether the two are one particle is an open question in print, under test now. <span class="chip exact">exact</span> <span class="chip print">print</span></li>
+  </ul>
+
+  <h3 id="hydrogen">A hydrogen atom on the bookkeeping</h3>
+  <p class="standing"><span class="st warn">not settled</span> The sums balance. Nothing tests them beyond that, and one box is a way of keeping the books, not the place the electron is.</p>
+  <p>Four curls: two ups and a down in the proton, and the electron. Each is four thirds; its twist cancels some, and the square of what is left is its weight. <span class="chip hers">hers</span></p>
+  <div class="rings">
+@@FIG_HYDROGEN@@
+  </div>
+  <ul class="plain" style="margin-top: 12px">
+    <li><span class="st ok">holds</span> <strong>Charge.</strong> The twists are +2, +2, −1 and −3 thirds and add to nothing: a proton at +1, an electron at −1, an atom with no charge. <span class="chip exact">exact</span> <span class="chip measured">measured</span></li>
+    <li><span class="st ok">holds</span> <strong>Spin.</strong> Four half spins. The proton's three leave one half, and with the electron's half the atom has spin 0 or 1. Both are found in hydrogen, a hair apart in energy. The count is the quark model's and could not have failed. <span class="chip measured">measured</span></li>
+    <li><span class="st warn">not settled</span> <strong>Matter and antimatter in one atom.</strong> A curl has the sign opposite to its twist, so the atom holds two curls of each sign: <q>a whole particle always has matter and antimatter components</q>. A box has four long diagonals, two of each color. Setting the curls on them so is ours. <span class="chip hers">hers</span> <span class="chip exact">exact</span> <span class="chip ours">ours</span></li>
+    <li><span class="st warn">not settled</span> <strong>Weight.</strong> The four curls are 18 parts, 7.80 MeV: under one part in a hundred of the atom's 938.78 MeV. The rest is the proton's coil, 134.31 coils to match, which the drawing leaves out and no rule gives. <span class="chip exact">exact</span> <span class="chip measured">measured</span></li>
+    <li><span class="st stop">misses</span> <strong>Size, if the box is read as a place.</strong> The electron is found some 63,000 proton radii from the proton. Her own line: <q>one curl perhaps takes the space of one box</q>. <span class="chip measured">measured</span></li>
+  </ul>
+
+  <h3>A target: the same pair with spin 1 and with spin 0</h3>
+  <p>Her idea for the rho: <q>I think that the twist on it and anti twist are held on the opposite side of the particle. They each take half of a spin and there would have to be a lot more coils to support that</q>. Any rule for it has to meet these. <span class="chip measured">measured</span></p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Pair</th><th class="n">Heavier, MeV</th><th class="n">Lighter, MeV</th><th class="n">Difference, MeV</th><th class="n">In coils</th><th class="n">Difference of the squares, GeV²</th></tr></thead>
+    <tbody>
+      <tr><td class="name">rho and pion</td><td class="n">775.26</td><td class="n">139.57</td><td class="n">635.69</td><td class="n">91.7</td><td class="n">0.582</td></tr>
+      <tr><td class="name">K* and K</td><td class="n">891.88</td><td class="n">493.68</td><td class="n">398.20</td><td class="n">57.4</td><td class="n">0.552</td></tr>
+      <tr><td class="name">D* and D</td><td class="n">2,006.86</td><td class="n">1,864.84</td><td class="n">142.02</td><td class="n">20.5</td><td class="n">0.550</td></tr>
+      <tr><td class="name">B* and B</td><td class="n">5,324.75</td><td class="n">5,279.41</td><td class="n">45.34</td><td class="n">6.5</td><td class="n">0.481</td></tr>
+      <tr><td class="name">delta and proton</td><td class="n">1,232.0</td><td class="n">938.27</td><td class="n">293.73</td><td class="n">42.4</td><td class="n">0.637</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">The differences are not whole coils. The near-constant step in the squares is a published regularity (named by an outside reviewer; the paper's body is still to be read). By her mirror rule a neutral pion's two twists sit on opposite sides as well, so in a still picture that cannot be what tells a rho from a pion.</p>
+</section>
+
+<section id="why">
+  <h2>Why this geometry: the tape, drawn</h2>
+  <p>Each piece of the geometry with the reason it is there, and a drawing made from the lattice's own points. In the drawings the tape's sticky side is blue and its other side gray. A dial shows the tape end-on: the bar is the tape and the short mark is its sticky side.</p>
+
+  <h3>Why a step is the long diagonal of a box</h3>
+  <p class="standing"><span class="st ok">holds</span> The count is exact. Reading it as the reason for the step is ours.</p>
+  <div class="pair">
+    <div>
+      <p>Every point is black or white, and a link joins a black point to a white one. Her words on the swing of the diagonals: <q>only same color diagonals matter</q>; the links only keep track of measurement. So a particle's path should run from a point to another point of its own color. <span class="chip hers">hers</span> <span class="chip ours">ours</span></p>
+      <p>A cube's own diagonal does not: it ends on the other color. A diagonal on a face does, but it never leaves the face. The shortest line that joins two points of one color and goes through the body is the long diagonal of a box two cubes long. There are 24 of them and nothing shorter. Those are the steps. <span class="chip exact">exact</span></p>
+    </div>
+    <figure>
+@@FIG_WHY_STEP@@
+      <ul class="key" aria-label="Key to the drawing">
+        <li><span class="sw" style="background: var(--ink-2)"></span>a link: black to white</li>
+        <li><span class="sw" style="background: repeating-linear-gradient(90deg, var(--ink-2) 0 6px, transparent 6px 10px)"></span>a cube's own diagonal: black to white</li>
+        <li><span class="sw" style="background: var(--series-2)"></span>a diagonal on a face: one color, on the face</li>
+        <li><span class="sw" style="background: var(--accent)"></span>a step: one color, through the body</li>
+      </ul>
+      <figcaption>A box two cubes long and its twelve points. Four lines from one black point.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Why a tape, and what twist is</h3>
+  <p class="standing"><span class="st warn">not settled</span> Her picture. Nothing tests the tape on its own; what it buys is the closing rule, below.</p>
+  <div class="pair">
+    <div>
+      <p><q>imagine a piece of tape arriving in a corner, sticky side up.</q> A thread has no sides. A tape has two, so it can be turned about its own length, and it keeps count of how far it has been turned. <span class="chip hers">hers</span></p>
+      <p>That turning is twist: <q>Twist is the tape's own end turning</q>. It has a direction, and it comes in thirds of a turn. Her words: <q>1/3 is a 2/3 going the wrong direction</q>. The drawing shows it: a third of a turn one way leaves the tape's end just where two thirds the other way leaves it. <span class="chip agreed">her yes</span> <span class="chip hers">hers</span> <span class="chip exact">exact</span></p>
+      <p>A twist's direction is the sign of its charge, and each third of a turn is a third of a charge. <span class="chip hers">hers</span></p>
+    </div>
+    <figure>
+@@FIG_WHY_TWIST@@
+      <figcaption>A straight stretch of tape seen from above: blue is the sticky side, gray the other side. The dials show the tape end-on, before the twist and after it.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Why thirds</h3>
+  <p class="standing"><span class="st warn">not settled</span> Exact for three equal twists on the triangle of three folds. Not shown for a proton's unequal twists.</p>
+  <div class="pair">
+    <div>
+      <p>Her reason: <q>isn't the thirds from the three directions from a point in the cube, X,Y,Z</q>. From a point, eight corner lines lead off. Along each one lean three steps: one whose box lies along X, one along Y, one along Z. Seen straight down the corner line they sit a third of a turn apart. <span class="chip hers">hers</span> <span class="chip exact">exact</span></p>
+      <p>Going from one of the three to the next is a tight turn, and three tight turns come back to the first. So a third of a turn is built into the lattice. Closing a loop would pass fifths or sevenths just as well; it is the three axes that pick thirds. <span class="chip exact">exact</span></p>
+    </div>
+    <figure>
+@@FIG_WHY_THIRDS@@
+      <figcaption>Looking straight down a corner line of the cube. The three steps that lean along it, named by the axis of their box. The curved arrow is one tight turn: a third of the way round.</figcaption>
+    </figure>
+  </div>
+
+  <h3>What each turn does to the tape</h3>
+  <p class="standing"><span class="st ok">holds</span> Exact, from the lattice.</p>
+  <p>At a corner the tape is carried on by the least turn that takes the old step to the new. Beside the cube's own turn from the one step to the other, that leaves the tape's end turned about its length by a fixed amount for each kind of way on. These three are the cube's turns of a third: the ones that make coil and the two smallest rings. <span class="chip exact">exact</span></p>
+  <div class="rings">
+@@FIG_WHY_TURNS@@
+  </div>
+
+  <h3>Why coil, and why it has a hand</h3>
+  <p class="standing"><span class="st ok">holds</span> The winding is exact. What a coil weighs is the ladder's, a fit.</p>
+  <p>Tight turns of one hand in a row wind round one corner line, three to a whole turn, and never turn back. That is coil, and one whole turn of it is a coil. Round the line one way the steps run x, y, z and the coil is right-handed; the other way they run x, z, y and it is left-handed. A mirror turns the one into the other. A quark's curl is one whole turn of tight coil of one hand. <span class="chip exact">exact</span> <span class="chip hers">hers</span></p>
+  <div class="rings">
+@@FIG_WHY_COIL@@
+  </div>
+
+  <h3>Why a loop must close, and why that gives whole charges</h3>
+  <p class="standing"><span class="st ok">holds</span> Proved for every length, and confirmed twice by an outside reviewer working blind. Charge is found whole.</p>
+  <p>A loop's tape has to come back matching itself: the same side up, edge to edge. Every turn on the way turns the tape's end a little, and every twist turns it more. Round most loops the turns alone do not add to nothing: of 692 rings of five steps, 58 close. Where the turns do add to nothing, the twists must add to whole turns by themselves. A third of a turn of twist is a third of a charge, so a loop that closes carries a whole charge. <span class="chip exact">exact</span></p>
+  <div class="rings">
+@@FIG_WHY_CLOSE@@
+  </div>
+
+  <h3>Why the two hands balance</h3>
+  <p class="standing"><span class="st ok">holds</span> Exact at every size.</p>
+  <p>Only a tight turn turns the tape's end by 117°, and no mix of the other turns makes up that angle. So round any loop that closes, right-handed and left-handed tight turns are equal in number. A coil of one hand cannot close on itself: a loop that holds a whole turn of one hand holds a whole turn of the other. <span class="chip exact">exact</span></p>
+  <p>Her leaning: <q>coil handedness and twist handedness cancel their opposites like matter and antimatter</q>. <span class="chip hers">her leaning</span></p>
+  <div class="rings" style="grid-template-columns: minmax(0, 360px)">
+@@FIG_WHY_HANDS@@
+  </div>
+
+  <h3>Why a curl weighs less the more twist it holds</h3>
+  <p class="standing"><span class="st warn">not settled</span> Her bookkeeping, and a fit. How a twist cancels part of its curl is not drawn here, because it is not decided.</p>
+  <p>Her line for the electron: <q>the twist cancels part of the coil</q>. A curl is four thirds, each third of twist on it cancels one, and the weight is the square of what is left: the ladder, under The math. Two things are asked of her before this can be drawn on the tape: whether a twist cancels whichever way it turns or only against the coil it sits on, and what an electron's curl is. <span class="chip hers">hers</span> <span class="chip open">open</span></p>
+  <p><strong>Asked, with the drawings above.</strong> An electron's curl could be one of three things. First, the triangle of three folds with a third of twist on each step. Second, the bare triangle, its three folds being the three thirds themselves, since a fold is a third of a turn of the cube. Third, one whole turn of tight coil of one hand, which cannot close alone and needs the other hand on the same loop. Her expectation: <q>the coil/folds to be turned on the twists vs it having 3 folds and 3 separate twists</q>, which speaks against the first. <span class="chip open">open</span></p>
+</section>
+
 <section id="objects">
   <h2>The objects</h2>
   <dl class="terms">
@@ -265,101 +453,102 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--i
   <h2>The rules</h2>
   <ol class="rules">
     <li><div><h3>From a step, all 24 are ways on</h3>
+      <p class="standing"><span class="st ok">holds</span> A complete list on the lattice.</p>
       <p><q>From a step all 24 are ways on.</q> Straight on and straight back are among them.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="when">31 December 2026</span></div></div></li>
     <li><div><h3>A loop must close as tape</h3>
+      <p class="standing"><span class="st ok">holds</span> Proved for every length, and confirmed twice by an outside reviewer working blind.</p>
       <p>Three nets must each be zero and the half turns even in number. Then the folds bring the tape back turned by exactly nothing, and the twists must add to a whole number of turns. True at every size.</p>
       <div class="chips"><span class="chip exact">exact</span><span class="when">proved for every length; see the math</span></div></div></li>
     <li><div><h3>Twist comes in thirds of a turn</h3>
+      <p class="standing"><span class="st warn">not settled</span> Exact on the triangle of three folds. Not shown for a proton's unequal twists.</p>
       <p>From a point, each of the eight directions holds three steps, one for X, one for Y and one for Z. They are a third of a turn apart round the corner line, and each tight turn of coil is that third. On the triangle of three folds this, with the closing, forces three equal twists into thirds and nothing finer. It is not shown for a proton's unequal twists; closing on its own would pass fifths or sevenths as well.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="when">the tie to X, Y and Z is exact on the triangle</span></div></div></li>
     <li><div><h3>Charge is the sum of a loop's twists</h3>
+      <p class="standing"><span class="st ok">holds</span> Exact, and charge is found whole.</p>
       <p>In thirds, with the sign going by the twist's own direction. Since the twists of a closing loop add to whole turns, every loop that closes carries a whole charge.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="when">31 December 2026</span></div></div></li>
     <li><div><h3>The ladder: what a curl weighs</h3>
-      <p>A full curl is four thirds of twist. A curl holding <span class="mono">t</span> thirds weighs <span class="mono">(4 − t)²</span> parts: 16, 9, 4, 1, 0 for a bare coil, a down quark, an up quark, an electron, a neutrino. Her line for the electron: <q>-1/3,-1/3,-1/3 + 4/3 curl = 1/3 positive curl</q>. The twist cancels part of the coil, so the coil's hand is opposite to the charge.</p>
-      <div class="chips"><span class="chip hers">hers</span><span class="when">a fit; whether a twist turned with its coil adds instead is open (first item under What is open)</span></div></div></li>
+      <p class="standing"><span class="st stop">misses</span> A fit from the electron. Its one test misses: neutron less proton is 1.70 MeV by the rules, 1.2933 measured.</p>
+      <p>A full curl is four thirds of twist. A curl holding <span class="mono">t</span> thirds weighs <span class="mono">(4 − t)²</span> parts: 16, 9, 4, 1, 0 for a bare coil, a down quark, an up quark, an electron, a neutrino. Her line for the electron: <q>-1/3,-1/3,-1/3 + 4/3 curl = 1/3 positive curl</q>. The twist cancels part of the coil, so the coil's hand is opposite to the charge. Why four thirds and not three, her idea: <q>it could be that the twist energy being held together accounts for the extra 1/3</q>. Three thirds are the whole turn, which is what the lattice offers, three tight turns to a turn. The fourth is the energy of holding. Set on the curl's side, that reading gives the same five rungs, and an electron's one part is the holding. In print, a charge held together against itself carries four thirds in the same way.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="chip hers">her leaning</span><span class="chip exact">exact</span><span class="chip print">print</span><span class="when">a fit; whether a twist turned with its coil adds instead is open (first item under What is open)</span></div></div></li>
     <li><div><h3>A curl for each quark, and not in an electron</h3>
+      <p class="standing"><span class="st warn">not settled</span> What an electron's curl is on the tape is not settled.</p>
       <p><q>a curl for each quark -&gt; but not in an electron.</q> A proton has three curls. An electron's three thirds share one. Her leaning on why: an electron is an average over three versions of different colors, <q>and it is over versions that the twist closes</q>. On the lattice a curl is three steps, one of each color. Three like thirds, one to a step, add to a whole turn by themselves and look the same from all three colors. One third or two do neither, and come in three layouts, one for each color left odd; reading those as a quark's three colors is ours. Her expectation for the electron: <q>the coil/folds to be turned on the twists vs it having 3 folds and 3 separate twists</q>. The lattice offers just that: its only thirds of a turn are a tight turn of coil, a fold and a wide bend, and a fold is a third of a turn and nothing else.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="chip ours">ours</span><span class="when">2 January 2027</span></div></div></li>
     <li><div><h3>A coil is a curl without a twist</h3>
+      <p class="standing"><span class="st stop">misses</span> The amount of coil is fitted to each weight. Particles of one makeup do not differ by whole coils: 1 of 16 differences lands within a tenth of a coil, where chance gives about 3.</p>
       <p>A quark's curl is one whole turn of tight coil of one hand. A coil weighs 16 parts, 6.93 MeV, and nearly all of a heavy particle's weight is coil. What an electron's curl is on the tape is not settled.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip open">open</span><span class="when">2 January 2027</span></div></div></li>
     <li><div><h3>The two hands balance</h3>
+      <p class="standing"><span class="st ok">holds</span> Exact at every size.</p>
       <p>On every loop that closes, right-handed and left-handed tight turns are equal in number. So a whole turn of tight coil cannot sit alone on a loop.</p>
       <div class="chips"><span class="chip exact">exact</span></div></div></li>
     <li><div><h3>An antiparticle is the mirror image of its particle</h3>
+      <p class="standing"><span class="st ok">holds</span> Exact, and a particle and its antiparticle are found to weigh the same.</p>
       <p>Every twist turned the other way and every coil of the other hand. A mirror reverses a twist and its coil's hand together, so a particle and its antiparticle weigh the same.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="when">31 December 2026</span></div></div></li>
     <li><div><h3>Spin: a half spin for each curl that holds twist</h3>
+      <p class="standing"><span class="st ok">holds</span> It allows the measured spin of all fourteen particles tried. It could not have failed there: it is the quark model's own count.</p>
       <p>Spins may cancel in pairs. In the lightest three-quark particles, two of the same kind never cancel each other's spin. That last part is borrowed from print, and why it holds in this picture is open.</p>
-      <div class="chips"><span class="chip agreed">agreed</span><span class="chip print">print</span></div></div></li>
+      <div class="chips"><span class="chip agreed">her yes</span><span class="chip print">print</span></div></div></li>
     <li><div><h3>A quark and an antiquark on one loop is a meson</h3>
+      <p class="standing"><span class="st warn">not settled</span> The loops exist. No weight comes from them yet.</p>
       <p><q>yes this makes sense</q>. The geometry exists: every loop that is its own image through its middle point closes as tape, at any size. The family of loops is ours.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="chip ours">ours</span></div></div></li>
     <li><div><h3>Color is which way a step's box points</h3>
+      <p class="standing"><span class="st warn">not settled</span> Her leaning. It fits print's one of each color; nothing tests it yet.</p>
       <p>Three values. <q>3 folds are related to the 3 colors.</q> Three steps close only with one of each color, and no loop's shape tells which color is which.</p>
       <div class="chips"><span class="chip hers">her leaning</span><span class="chip exact">exact</span></div></div></li>
     <li><div><h3>The pull is steady</h3>
+      <p class="standing"><span class="st stop">misses</span> At the published pull between quarks, the tape a proton's weight buys is too short for its measured size.</p>
       <p>Drawing two quarks apart puts more coil between them, and every coil costs the same: a string under fixed tension, not a spring that tightens.</p>
-      <div class="chips"><span class="chip agreed">agreed</span><span class="when">29 December 2026</span></div></div></li>
+      <div class="chips"><span class="chip agreed">her yes</span><span class="when">29 December 2026</span></div></div></li>
     <li><div><h3>Coils and twists repel, and hold a proton open</h3>
+      <p class="standing"><span class="st warn">not settled</span> No number yet.</p>
       <p><q>The coils and twists keep proton open, they repel, and a plank space can maybe hold just one coil per box</q>. No number is attached to the push yet.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="when">30 December 2026</span></div></div></li>
     <li><div><h3>Opposites cancel</h3>
+      <p class="standing"><span class="st warn">not settled</span> Her leaning. A proton holds both hands and is not seen to break down; no rule yet says when coils cancel.</p>
       <p>Her leaning: <q>coil handedness and twist handedness cancel their opposites like matter and antimatter</q>. <q>Coils set together and cancel</q>: a right-handed coil with a left-handed one. A matter twist and an antimatter twist that meet cancel into two photons. By the ladder's fit of its weight a proton holds 68 or 69 whole turns' worth of each hand, and it is not seen to break down, so something keeps its two hands apart; her answer is the bend, fold or twist between one length of coil and the next. No rule yet says when coils cancel as an event.</p>
       <div class="chips"><span class="chip hers">her leaning</span><span class="chip exact">exact</span><span class="chip measured">measured</span><span class="when">2 January 2027</span></div></div></li>
     <li><div><h3>Versions</h3>
+      <p class="standing"><span class="st warn">not settled</span> The arrow's pace is borrowed from print. What the arrow is, is open.</p>
       <p><q>by versions I mean the superposition effect, all the versions of the structure that are not observed to be different from the macro perspective. versions are amplitudes, arrows with direction.</q> Loops with the same twists and the same coil are versions of one particle. The arrows of versions not told apart are added, which is print's rule for a sum over paths. Borrowed from print, hers to adopt: each arrow turns at a steady pace set by the version's weight, one full turn for each stretch of the loop's own time equal to Planck's constant divided by the weight. That is 1.24 × 10<sup>20</sup> turns a second for an electron, 1.05 × 10<sup>20</sup> for each part and 1.68 × 10<sup>21</sup> for each coil. Versions of one particle weigh the same, so their arrows keep one pace and differ by route and by time. In plain words: each version carries a clock hand. Print says how fast the hand goes round, faster the heavier the particle, and does not say what the hand is. Her assumption: the hand is the vibration of mass, one beat for each turn.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip print">print</span><span class="chip open">open</span><span class="when">the pace is borrowed</span></div></div></li>
     <li><div><h3>The count of loops is kept</h3>
+      <p class="standing"><span class="st stop">misses</span> It would let a muon end as an electron and light alone, which is unseen to 1.5 × 10<sup>−13</sup>.</p>
       <p>It is a signed count: <q>if a coil is added to the net then we need an anticurl loop</q>. A neutron's decay reads 1 = 1 + 1 − 1.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="when">her words: "I think"</span></div></div></li>
     <li><div><h3>Light with nowhere to go becomes loops, and that opens a box</h3>
+      <p class="standing"><span class="st warn">not settled</span> No rule or count for it yet.</p>
       <p><q>a photon is half curl full spin, and it needs to move, so in the absence of space, it creates the set of twists and curls that represent the travel the photons want to do (1/2 curl on the box diagonal), in loop form, and by extracting those curls from the box, the curls were actually what keeps the box shut, so the box opens to 3d space.</q> A box has four long diagonals, two of each color, so a half curl on each is one whole curl's worth on each color. Reading the two colors as curl and anti-curl is the flat sheet's rule; whether it holds on the tape is open. Whether a box opens on two photons or on four is hers to say.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span><span class="chip open">open</span><span class="when">2 January 2027</span></div></div></li>
     <li><div><h3>Where space opens, matter and antimatter are made one to one, and both stay in the loops</h3>
+      <p class="standing"><span class="st warn">not settled</span> Pairs are made as measured. Why the sky holds matter and almost no antimatter is not said.</p>
       <p><q>a whole particle always has matter and antimatter components, the curl and uncurl that are made in equal proportions as space expands.</q> In print, and as measured, light makes matter only as a particle with its antiparticle. What this must face: the sky holds protons and electrons and almost none of their mirror images, and nothing here yet says why.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip print">print</span><span class="chip measured">measured</span><span class="when">2 January 2027</span></div></div></li>
     <li><div><h3>One curl to a box, and the other hand becomes twist</h3>
+      <p class="standing"><span class="st warn">not settled</span> Her leaning. Nothing tests it yet.</p>
       <p><q>one curl perhaps takes the space of one box. so all the other handed curl needs to become twist, so a single box can hold 4 diagonals instead of 2.</q> The ladder then reads as how much of the other hand stayed as twist: none for a bare coil, one third for a down quark, two for an up quark, three for an electron, all four for a neutrino.</p>
       <div class="chips"><span class="chip hers">her leaning</span><span class="chip ours">ours</span><span class="when">the reading of the ladder is ours</span></div></div></li>
     <li><div><h3>Space grows two points at a time</h3>
+      <p class="standing"><span class="st warn">not settled</span> Nothing tests it yet.</p>
       <p><q>a box is the minimum growth area: 2 points are always added at a time, a black and a white, which forms its part of a new box.</q> A box has twelve points, six of each color, in six linked pairs.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span></div></div></li>
     <li><div><h3>Mass vibrates: one beat for each turn of the arrow</h3>
+      <p class="standing"><span class="st warn">not settled</span> The sums are print's and could not have failed. Nothing yet tests the assumption.</p>
       <p>Her assumption, to run with. The pace is print's, weight over Planck's constant: 1.24 × 10<sup>20</sup> beats a second for an electron and 2.27 × 10<sup>23</sup> for a proton. Carried along, the beat is a wave, 1.67 ångström for electrons of 54 eV. Counting beats along every path between two events, a raised clock fast and a moving clock slow, the path of most beats is free fall, the same for every weight. For a neutron's wave the formula gives a shift by gravity of 9.5 beats of 8.7 × 10<sup>18</sup>; the first measurement found 8.6, give or take 0.3, and later ones 0.93 to 0.99 of their formulas. These sums are print's and could not have failed; nothing yet tests the assumption. What the beat is in a loop is open.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip print">print</span><span class="chip exact">exact</span><span class="chip measured">measured</span><span class="chip open">open</span></div></div></li>
     <li><div><h3>Steps can be compacted</h3>
+      <p class="standing"><span class="st warn">not settled</span> Nothing tests it yet.</p>
       <p><q>the steps are compacted by the energy that cannot escape the box.</q> At full length a loop of three steps spans two cubes each way. At half length it is one cube wide each way, its corners between the lattice's points.</p>
       <div class="chips"><span class="chip hers">hers</span><span class="chip exact">exact</span></div></div></li>
+    <li><div><h3>Gravity is the swing of the diagonals</h3>
+      <p class="standing"><span class="st warn">not settled</span> No number yet.</p>
+      <p><q>mass, vibrates, which makes the box diagonals vibrate and swing, effectively shortening the lengths and reducing the size of the boxes</q>. <q>only same color diagonals matter</q>; the links from a black point to a white one only keep track of measurement. The lengths shorten, and the swing effectively widens them.</p>
+      <div class="chips"><span class="chip hers">hers</span><span class="when">2 January 2027</span></div></div></li>
   </ol>
-</section>
-
-<section id="first">
-  <h2>Dark matter and gravity</h2>
-  <p>Her words of 2 January 2027. The count of dark against ordinary is in the next section; gravity has no number yet. <span class="chip hers">hers</span></p>
-  <ul class="plain">
-    <li><strong>Dark matter lives on the faces.</strong> <q>one sided twist and curl that moves on the diagonals of the faces of the cubes</q>, the two cubes that make up a box. It carries no charge. Dark light is half a curl on a face diagonal, released when dark matter particles collide; ordinary light moves in the bodies and meets matter. Such collisions have to be rare: where two clusters of galaxies went through each other, the dark matter went on and was not seen to collide. Her figure for dark to ordinary is <q>about 5:1</q>; the measured figure is 5.36. Her picks and their counts are in the next section. <span class="chip measured">measured</span></li>
-    <li><strong>Gravity is the swing of the diagonals.</strong> <q>mass, vibrates, which makes the box diagonals vibrate and swing, effectively shortening the lengths and reducing the size of the boxes</q>. <q>only same color diagonals matter</q>; the links from a black point to a white one only keep track of measurement. The lengths shorten, and the swing effectively widens them. No number yet.</li>
-  </ul>
-</section>
-
-<section id="count">
-  <h2>Counting dark against ordinary</h2>
-  <p>Her figure is about 5:1 and the measured figure is 5.36. She picked two ways of counting, each diagonal counting as one. Her reason: <q>a box is the minimum growth area: 2 points are always added at a time, a black and a white, which forms its part of a new box.</q> Each drawing shows one example of each kind. <span class="chip hers">hers</span></p>
-  <div class="rings">
-@@FIG_COUNT@@
-  </div>
-  <ul class="key" aria-label="Key to the drawings">
-    <li><span class="sw" style="background: var(--series-2)"></span>dark: a diagonal on a face</li>
-    <li><span class="sw" style="background: var(--series-1)"></span>ordinary: a diagonal through the body</li>
-  </ul>
-  <ul class="plain" style="margin-top: 14px">
-    <li>The two counts are ten times apart because they count different things. B counts one box standing alone with its own outside faces. D counts everything that leaves one point, where the boxes through it overlap and every face is shared. <span class="chip exact">exact</span></li>
-    <li>Against the measured 5.36: B is 7% under, about five times the measurement's error. D is under by 10.7 times. A close number is not a result. <span class="chip measured">measured</span></li>
-    <li>Her second weighing, by the energy of the twist each diagonal holds: <q>1/2 twist is full face diagonal curl, because we need a face to hold as much energy as the regular and anti curl, if it were to follow the same structure requirements as the bodies</q>. Not counted yet. It needs two weights in parts: one face diagonal holding its half twist, and what one box holds. <span class="chip hers">hers</span> <span class="chip open">open</span></li>
-  </ul>
 </section>
 
 <section id="math">
@@ -378,20 +567,22 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--i
   </div>
 
   <h3>2. The twelve kinds of way on</h3>
-  <p>For any two steps, exactly one of the cube's 24 rotations takes the first to the second. The kind of a way on goes by <span class="mono">d</span>, the dot product of the old step with the new. Carry the tape by the least rotation that takes the old step to the new (the plain fold), and each way on leaves the tape's end turned about its own length by one of five amounts. <span class="chip exact">exact</span></p>
+  <p><strong>Why twelve.</strong> <q>From a step all 24 are ways on.</q> For any two steps exactly one turn of the cube carries the first onto the second, and a cube can be turned onto itself in only 24 ways: left as it is (1 way), by a third of a turn about a line through two opposite corners (8 ways), by a quarter of a turn about a line through two opposite faces (6 ways), or by half a turn (9 ways). Sorted by how far the path bends, those are one, three, two and six kinds: twelve. <span class="chip hers">hers</span> <span class="chip exact">exact</span></p>
+  <p><strong>Thirds and quarters.</strong> Both belong to a cube. Three edges meet at a corner, so a turn about a corner line comes in thirds. A face is a square with four sides, so a turn about a face comes in quarters. The thirds are the ones that make coil and the two smallest rings: the tight turn (coil), the fold (the electron's ring) and the wide bend (the neutrino's ring) are the cube's eight turns of a third. They are the three drawn in blue. The quarter and half turns are the other ways on; larger loops use them to get from one stretch of coil to the next. What they weigh is open, and twist is never counted in quarters. <span class="chip exact">exact</span></p>
+  <p>How a kind is told: by <span class="mono">d</span>, the dot product of the old step with the new, which fixes the bend. Carry the tape by the least rotation that takes the old step to the new (the plain fold), and each way on leaves the tape's end turned about its own length by one of five amounts. <span class="chip exact">exact</span></p>
   <figure class="fan">
 @@FIG_FAN@@
-    <figcaption>The bend between the old step and the new, for each kind, labeled by <span class="mono">d</span>. The three drawn heavy are the tight turn, the wide bend and the fold. Twelve of the 24 ways on have a hand and twelve have none.</figcaption>
+    <figcaption>The bend between the old step and the new, for each kind, labeled by <span class="mono">d</span>. Blue and heavy: the three kinds where the cube turns by a third, which are the tight turn, the wide bend and the fold. Thin: straight on, the quarter turns and the half turns. Twelve of the 24 ways on have a hand and twelve have none.</figcaption>
   </figure>
   <div class="scroll">
   <table>
-    <thead><tr><th class="n">d</th><th>Kind</th><th class="n">Bend</th><th>The tape's end is turned by</th><th class="n">Ways</th></tr></thead>
+    <thead><tr><th class="n">d</th><th>Kind</th><th>The cube turns by</th><th class="n">Bend</th><th>The tape's end is turned by</th><th class="n">Ways</th></tr></thead>
     <tbody>
 @@KINDS_ROWS@@
     </tbody>
   </table>
   </div>
-  <p class="note">The names "quarter turn" and "half turn" are ours. A mirror keeps every kind and reverses every hand; a rotation keeps both.</p>
+  <p class="note">The names "quarter turn" and "half turn" are ours; they say how far the cube turns, not how far the path bends. The rows marked at the left are the thirds. A mirror keeps every kind and reverses every hand; a rotation keeps both.</p>
 
   <h3>3. The closing rule</h3>
   <p>Round a closed run of steps, the plain folds bring the tape back turned by</p>
@@ -461,7 +652,7 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--i
   <p>In print, length weighs: the pull between a quark and an antiquark is steady at about 0.18 GeV², which is 0.91 GeV for each femtometer. <span class="chip print">print</span></p>
 
   <h3>9. A magnet: candidates</h3>
-  <p>Her picture for it: <q>the coils of copper with charge creating a super magnet</q>. In print a magnet is charge in motion or a charge with spin, and a twist moving through a turn of coil is the first of these in small. A bar magnet is its electrons' spins lined up by the crystal: an electron's magnet is 658 times a proton's, by the rule below. <span class="chip hers">hers</span> <span class="chip agreed">agreed</span> <span class="chip print">print</span> <span class="chip measured">measured</span></p>
+  <p>Her picture for it: <q>the coils of copper with charge creating a super magnet</q>. In print a magnet is charge in motion or a charge with spin, and a twist moving through a turn of coil is the first of these in small. A bar magnet is its electrons' spins lined up by the crystal: an electron's magnet is 658 times a proton's, by the rule below. <span class="chip hers">hers</span> <span class="chip agreed">her yes</span> <span class="chip print">print</span> <span class="chip measured">measured</span></p>
   <p>Print's rule in this picture's objects: each curl that holds twist is a small magnet, its charge over the weight it carries round, along its spin. With the shares of spin for two alike and one odd (2/3, 2/3 and −1/3), neutron over proton is −2/3 whatever the weight. Measured: −0.685. <span class="chip exact">exact</span> <span class="chip print">print</span></p>
   <div class="scroll">
   <table>
@@ -496,52 +687,6 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--i
   <p class="note">Fainter lines are farther from the eye. The steps under each drawing are its table: a step's color is the axis of its 2.</p>
 </section>
 
-<section id="chart">
-  <h2>Particle chart</h2>
-  <div class="heroes">
-    <div class="hero"><div class="big">7.4 <small>of 938 MeV</small></div><p>A proton's three curls. The rest is about 134 coils, a number chosen to match its weight.</p></div>
-    <div class="hero"><div class="big">5.6 <small>of 139.57 MeV</small></div><p>A charged pion's two curls. The rest is about 19 coils, chosen the same way.</p></div>
-    <div class="hero"><div class="big">14 <small>of 14</small></div><p>Particles whose measured spin the count by curls allows. Counting by thirds of twist fails for eight of them.</p></div>
-  </div>
-  <div class="scroll">
-  <table>
-    <thead><tr><th>Particle</th><th>Twists, in thirds</th><th class="n">Charge</th><th class="n">Curls</th><th class="n">Parts</th><th>Spin allowed</th><th>Spin found</th><th class="n">Weight, MeV</th><th>Coil to match (a fit)</th></tr></thead>
-    <tbody>
-      <tr><td class="name">electron</td><td>−1, −1, −1 on one curl</td><td class="n">−1</td><td class="n">1</td><td class="n">1</td><td>1/2</td><td>1/2</td><td class="n">0.511</td><td>none; it sets the part</td></tr>
-      <tr><td class="name">neutrino</td><td>+2 and −2 on one curl (our reading)</td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td>1/2</td><td>1/2</td><td class="n">below 0.00000045</td><td>none</td></tr>
-      <tr><td class="name">muon</td><td>layout open</td><td class="n">−1</td><td class="n"></td><td class="n"></td><td></td><td>1/2</td><td class="n">105.66</td><td>15.17 coils over an electron: not a whole number</td></tr>
-      <tr><td class="name">proton</td><td>+2, +2, −1</td><td class="n">+1</td><td class="n">3</td><td class="n">17</td><td>1/2 or 3/2</td><td>1/2</td><td class="n">938.27</td><td>134.30</td></tr>
-      <tr><td class="name">neutron</td><td>+2, −1, −1</td><td class="n">0</td><td class="n">3</td><td class="n">22</td><td>1/2 or 3/2</td><td>1/2</td><td class="n">939.57</td><td>134.18</td></tr>
-      <tr><td class="name">delta, four charges</td><td>+2, +2, +2 down to −1, −1, −1</td><td class="n">+2 to −1</td><td class="n">3</td><td class="n">12 to 27</td><td>1/2 or 3/2</td><td>3/2</td><td class="n">about 1,232</td><td>42.4 coils over a proton</td></tr>
-      <tr><td class="name">lambda</td><td>up, down, strange</td><td class="n">0</td><td class="n">3</td><td class="n"></td><td>1/2 or 3/2</td><td>1/2</td><td class="n">1,115.68</td><td>a strange quark is open</td></tr>
-      <tr><td class="name">omega minus</td><td>three strange</td><td class="n">−1</td><td class="n">3</td><td class="n"></td><td>1/2 or 3/2</td><td>3/2</td><td class="n">1,672.45</td><td>a strange quark is open</td></tr>
-      <tr><td class="name">charged pion</td><td>2 and 1 of one sign: a quark and an antiquark</td><td class="n">±1</td><td class="n">2</td><td class="n">13</td><td>0 or 1</td><td>0</td><td class="n">139.57</td><td>19.32</td></tr>
-      <tr><td class="name">neutral pion</td><td>a quark and its own antiquark: opposite twists</td><td class="n">0</td><td class="n">2</td><td class="n"></td><td>0 or 1</td><td>0</td><td class="n">134.98</td><td>turns into two photons</td></tr>
-      <tr><td class="name">charged kaon</td><td>an up and a strange, one of them anti</td><td class="n">±1</td><td class="n">2</td><td class="n"></td><td>0 or 1</td><td>0</td><td class="n">493.68</td><td>a strange quark is open</td></tr>
-      <tr><td class="name">rho</td><td>the pion's pair</td><td class="n">±1, 0</td><td class="n">2</td><td class="n">13</td><td>0 or 1</td><td>1</td><td class="n">775.26</td><td>about 111</td></tr>
-      <tr><td class="name">photon</td><td>half a curl with a full spin (her line)</td><td class="n">0</td><td class="n"></td><td class="n"></td><td>no count of curls</td><td>1</td><td class="n">0</td><td></td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="note">Parts are what the curls weigh by the ladder. Spin allowed is what the rule lets through; spin found and the weights are measured (Particle Data Group, rounded here). Twists and charges are hers. The coil column is a fit and predicts nothing. The rule says which spins are allowed, not which is found: three alike are found only at 3/2 by the rule borrowed from print. A particle with no spin can carry charge, as the charged pion does: its two curls each hold a half spin and the two cancel.</p>
-
-  <h3>A target: the same pair with spin 1 and with spin 0</h3>
-  <p>Her idea for the rho: <q>I think that the twist on it and anti twist are held on the opposite side of the particle. They each take half of a spin and there would have to be a lot more coils to support that</q>. Any rule for it has to meet these. <span class="chip measured">measured</span></p>
-  <div class="scroll">
-  <table>
-    <thead><tr><th>Pair</th><th class="n">Heavier, MeV</th><th class="n">Lighter, MeV</th><th class="n">Difference, MeV</th><th class="n">In coils</th><th class="n">Difference of the squares, GeV²</th></tr></thead>
-    <tbody>
-      <tr><td class="name">rho and pion</td><td class="n">775.26</td><td class="n">139.57</td><td class="n">635.69</td><td class="n">91.7</td><td class="n">0.582</td></tr>
-      <tr><td class="name">K* and K</td><td class="n">891.88</td><td class="n">493.68</td><td class="n">398.20</td><td class="n">57.4</td><td class="n">0.552</td></tr>
-      <tr><td class="name">D* and D</td><td class="n">2,006.86</td><td class="n">1,864.84</td><td class="n">142.02</td><td class="n">20.5</td><td class="n">0.550</td></tr>
-      <tr><td class="name">B* and B</td><td class="n">5,324.75</td><td class="n">5,279.41</td><td class="n">45.34</td><td class="n">6.5</td><td class="n">0.481</td></tr>
-      <tr><td class="name">delta and proton</td><td class="n">1,232.0</td><td class="n">938.27</td><td class="n">293.73</td><td class="n">42.4</td><td class="n">0.637</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="note">The differences are not whole coils. The near-constant step in the squares is a published regularity (named by an outside reviewer; the paper's body is still to be read). By her mirror rule a neutral pion's two twists sit on opposite sides as well, so in a still picture that cannot be what tells a rho from a pion.</p>
-</section>
-
 <section id="print">
   <h2>Nearest in print</h2>
   <p>Published models that stand close to parts of this picture. Their rules and structures are theirs, not hers, and each is labeled so. None is a confirmation: each is a target to compare against. <span class="chip print">print</span></p>
@@ -549,16 +694,17 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--i
     <li><strong>Braided ribbons</strong> (Bilson-Thompson, 2005). A particle is three ribbons braided. A full twist of a ribbon is a third of a charge. Three twisted ribbons are an electron or a positron; two twisted and one not, an up quark; the three places the odd ribbon can sit are the three colors; quarks must group into sets with no color and a whole charge. <span class="chip print">print</span><br>Her view: <q>i think this gives same results as my approach to visualizing and calculating twist and quark and color</q>. On the lattice the same count appears: 1, 3, 3 and 1 layouts for none, one, two and three thirds on a curl. <span class="chip hers">her leaning</span> <span class="chip exact">exact</span></li>
     <li><strong>Color.</strong> A particle of three quarks holds one of each color, and the three together have none: they cancel. A quark with an antiquark cancels the same way. An electron has no color at all. <span class="chip print">print</span><br>On the lattice, every loop of three steps holds one step of each color and is three folds. An electron's three like thirds sit one on each color, so turning the colors round changes nothing: all colors at once. At full length a loop of three steps spans two cubes each way, one step along each axis; at half length it is one cube wide each way. <span class="chip exact">exact</span></li>
     <li><strong>The rishon model</strong> (Harari; Shupe; 1979). Two building blocks, one with a third of a charge and one with none. A hydrogen atom holds equal numbers of building blocks and of their antis, so antimatter is bound inside ordinary matter. Read in a summary only. <span class="chip print">print</span></li>
-    <li><strong>Quark nuggets</strong> (Lawson and Zhitnitsky, 2013). Matter and antimatter are made equal, three shares of each. One share of matter stays as ordinary matter. Two shares of matter and all three of antimatter are squeezed into nuggets. A nugget is a lump of quarks, or of antiquarks, as dense as the middle of an atom. The nuggets of both kinds are the dark matter: 2 + 3 against 1. <span class="chip print">print</span></li>
     <li><strong>The quark model's magnets</strong> (the Particle Data Group's review). The rule and the shares of spin used in the magnet candidates. <span class="chip print">print</span></li>
     <li><strong>The sum over paths and the inner beat.</strong> Arrows that add, and an arrow's pace set by weight. A beat at weight over Planck's constant inside every particle is de Broglie's, 1924; carried along, it is the matter wave. <span class="chip print">print</span></li>
     <li><strong>Light into matter.</strong> Light makes matter only as a particle together with its antiparticle, and light shut in a box has weight. <span class="chip print">print</span></li>
+    <li><strong>The four thirds of a charge held together</strong> (Poincaré, 1906). A charged ball's own field shows, when the ball moves, four thirds of the weight of the field's energy. The difference is the stresses that hold the charge together against itself: a fourth of the whole, a third of the electric part. <span class="chip print">print</span><br>It applies to her idea that a curl is three thirds of turn and one third of holding: the same two shares. A match of fractions, not a derivation. <span class="chip hers">her leaning</span> <span class="chip ours">ours</span></li>
+    <li><strong>A half spin as a circling at the particle's own beat</strong> (Schrödinger, 1930; Hestenes's reading of it, which is not standard physics). The circle's radius is Planck's constant over 4π, divided by the weight and the speed of light: the lighter the particle, the wider and slower its circle. <span class="chip print">print</span><br>It applies to her one beat for each turn, and to her question whether a spin could carry a neutrino's small weight. It turns that question into what sets the pace; it does not answer it. <span class="chip ours">ours</span></li>
   </ul>
 </section>
 
 <section id="open">
   <h2>What is open</h2>
-  <p><strong>Asked, not yet answered:</strong> when a quark's curl spins, does the coil near it go round with it? Is each of an electron's three thirds a fold, which carries no sign, or a tight turn of coil of the other hand, which the lattice counts three to a whole turn where the ladder has four? Does a box open on two photons or on four? For the count by twist: what does one face diagonal holding its half twist weigh, and what does one box hold? With matter no longer made alone, what picks protons over their mirror images?</p>
+  <p><strong>Asked, not yet answered:</strong> when a quark's curl spins, does the coil near it go round with it? Is each of an electron's three thirds a fold, which carries no sign, or a tight turn of coil of the other hand, which the lattice counts three to a whole turn where the ladder has four? Does a box open on two photons or on four? Does the fourth third of a curl sit with the curl, as the energy that holds it, or with the twists? With matter no longer made alone, what picks protons over their mirror images?</p>
   <p>Hers to decide, in the order they unblock work. The numbers are the record's. <span class="chip open">open</span></p>
   <ol class="openlist">
     <li value="1">How a twist cancels thirds of its curl: whichever way it turns, or only against the coil it sits on. Two pointers, opposite ways. Her leaning that the hands cancel their opposites suits the second, and a neutrino's curl would then be in two halves of opposite hand. An electron's curl of three folds has no hand to turn against, which suits the first.</li>
@@ -584,18 +730,28 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 48px; color: var(--i
   </ul>
 </section>
 
+<section id="dark">
+  <h2>Dark matter, in brief</h2>
+  <p class="standing"><span class="st warn">not settled</span> Her picture and two counts, on a page of their own.</p>
+  <p>Everything above runs on diagonals through the body of a box. Her picture has a second place for twist and curl: the diagonals on the faces of the cubes. A loop there is <q>one sided</q>, carries no charge and cannot leave its face. That is her dark matter. Her figure for dark against ordinary is <q>about 5:1</q>, and the measured figure is 5.36. <span class="chip hers">hers</span> <span class="chip measured">measured</span></p>
+  <p>Her words on it and her two counts, with their drawings: <a href="@@DARK_URL@@">Dark matter on the faces</a>.</p>
+</section>
+
 <section id="checked">
   <h2>How it was checked</h2>
   <ul class="plain">
     <li>Every count here comes from a script whose checks were written before it ran. The record calls these looks: they can kill an idea and cannot crown one.</li>
     <li>The ring counts were made three independent ways. An outside reviewer, working blind, rebuilt them with its own program and confirmed the closing rule twice.</li>
-    <li>No fresh reader of ours has yet audited the looks of 30 December to 2 January. That is owed.</li>
-    <li>The diagrams on this page are generated from the same lattice code as the counts.</li>
+    <li>A fresh reader of ours audited the looks of 2 January up to midday, and its corrections are in. The looks of 30 December to 1 January and those made later on 2 January are not yet audited. That is owed.</li>
+    <li>The diagrams on this page are generated from the same lattice code as the counts. In the drawings of tape, the width of the tape, the way its face looks on the first step and the direction a loop is looked at from are the drawing's choice; whether a loop closes does not depend on them, and the drawing's own carried tape is checked against the lattice code on every loop shown.</li>
   </ul>
   <h3>Sources</h3>
   <ul class="plain">
     <li>Measured weights, widths and lifetimes: <a href="https://pdg.lbl.gov/">Particle Data Group</a>, 2026 edition.</li>
     <li>The steady pull between quarks: the figure as given on <a href="https://en.wikipedia.org/wiki/Cornell_potential">Wikipedia's page on the Cornell potential</a>, which takes it from Deur, Brodsky and de Téramond (2016). The paper itself has not been opened.</li>
+    <li>The four thirds of a charge held together: <a href="https://www.feynmanlectures.caltech.edu/II_28.html">Feynman's lectures, volume II, chapter 28</a>, and <a href="https://en.wikipedia.org/wiki/Electromagnetic_mass">Wikipedia's page on electromagnetic mass</a>; read in summary.</li>
+    <li>A neutrino's weight: below 0.45 eV from the <a href="https://arxiv.org/abs/2406.13516">KATRIN experiment</a> (2025); the differences between the three from the <a href="https://arxiv.org/abs/2410.05380">NuFIT 6.0 fit</a> (2024). Both read in summary.</li>
+    <li>A half spin as a circling: <a href="https://arxiv.org/abs/quant-ph/9803037">a review of the idea</a>, read in summary. Whether a neutrino is its own antiparticle: <a href="https://arxiv.org/abs/1810.12828">an overview of the searches</a>, read in summary.</li>
   </ul>
 </section>
 
