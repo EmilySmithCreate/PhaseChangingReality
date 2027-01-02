@@ -1,0 +1,141 @@
+R0  the code's eight alone: the handover's counts of closing rings, by (folds, wide bends, tight turns)
+  3 steps: {'(3, 0, 0)': 2}  as handed over
+  4 steps: {'(0, 4, 0)': 4}  as handed over
+  5 steps: {}  as handed over
+  6 steps: {}  as handed over
+  7 steps: {}  as handed over
+  8 steps: {'(0, 4, 4)': 8, '(0, 6, 2)': 28, '(0, 8, 0)': 8, '(2, 4, 2)': 14, '(2, 6, 0)': 28, '(4, 0, 4)': 8, '(4, 4, 0)': 8}  as handed over
+  9 steps: {'(3, 2, 4)': 36, '(3, 4, 2)': 60, '(3, 6, 0)': 68}  as handed over
+  R0: held
+the census on all 24 ways on, 3 to 8 steps
+  3 steps: 2 closed runs from the first step, 0 s
+  4 steps: 52 closed runs from the first step, 0 s
+  5 steps: 730 closed runs from the first step, 0 s
+  6 steps: 13716 closed runs from the first step, 1 s
+  7 steps: 241850 closed runs from the first step, 10 s
+  8 steps: 4495968 closed runs from the first step, 77 s
+R1  a second count: a plain search with no shortcut, 3 to 6 steps
+  3 steps: plain search 2, meeting in the middle 2
+  4 steps: plain search 52, meeting in the middle 52
+  5 steps: plain search 730, meeting in the middle 730
+  6 steps: plain search 13716, meeting in the middle 13716
+  R1: held
+R2  a third count: the rings that fit in one 2 x 2 x 3 box, against the networkx counts of eight_cubes_look run 2
+  3 steps: in the box 16, closing 16; there 16 and 16
+  4 steps: in the box 44, closing 44; there 44 and 44
+  5 steps: in the box 128, closing 48; there 128 and 48
+  6 steps: in the box 384, closing 256; there 384 and 256
+  7 steps: in the box 944, closing 384; there 944 and 384
+  8 steps: in the box 2238, closing 1054; there 2238 and 1054
+  R2: held
+R3  rings that turn only by the code's eight close exactly as before
+  R3: held
+rings on all 24 ways on, through the first step, each once
+  steps      rings   close as tape   of those: code's eight only   hold a tight turn   keep one color   no turn with a hand
+      2          1   see R6 (out and straight back along one diagonal)
+      3          2               2                             2                   0                0                     2
+      4         52              52                             4                   4               12                    24
+      5        692              58                             0                   0                0                    18
+      6      13242            1976                             0                 218               48                   262
+      7     223760            8750                             0                 680                0                  1142
+      8    4124178          154134                           102               17330              766                  8986
+the makeup of the closing rings of 3, 4 and 5 steps (kinds as named in tape24.py)
+  3 steps, 1 makeups:
+         2  3 x fold
+  4 steps, 12 makeups:
+         8  2 x wide bend, 2 x half turn, bend 132, color kept
+         8  2 x quarter turn, color changed, 2 x wide bend
+         4  2 x half turn, bend 132, color kept, 2 x half turn, bend 146
+         4  4 x wide bend
+         4  2 x half turn, bend 71, color kept, 2 x half turn, bend 132, color kept
+         4  2 x half turn, bend 60, 2 x half turn, bend 146
+         4  2 x half turn, bend 60, 2 x half turn, bend 132, color kept
+         4  2 x half turn, bend 60, 2 x fold
+         4  2 x quarter turn, color kept, 2 x half turn, bend 132, color kept
+         4  2 x tight turn, 2 x half turn, bend 146
+         2  4 x half turn, bend 132, color kept
+         2  2 x half turn, bend 71, color kept, 2 x half turn, bend 109, color kept
+  5 steps, 4 makeups:
+        20  2 x wide bend, 1 x half turn, bend 109, color kept, 1 x fold, 1 x half turn, bend 146
+        20  1 x half turn, bend 71, color kept, 2 x quarter turn, color changed, 1 x fold, 1 x half turn, bend 132, color kept
+        10  1 x fold, 2 x half turn, bend 132, color kept, 2 x half turn, bend 146
+         8  1 x straight on, 2 x half turn, bend 60, 2 x fold
+the longest run of tight turns of one hand in a closing ring
+  steps   none    1    2    3    4    5+
+      3      2      0      0      0      0      0
+      4     48      4      0      0      0      0
+      5     58      0      0      0      0      0
+      6   1758    212      6      0      0      0
+      7   8070    680      0      0      0      0
+      8  136804  17130    200      0      0      0
+R4  our guess: the smallest closing ring that holds a tight turn has fewer than 8 steps
+  the smallest closing ring that uses a way on outside the code's eight: 4 steps, in a box 2 x 2 x 4
+    points [(0, 0, 0), (2, 1, 1), (0, 0, 2), (-2, -1, 1)]
+    turns  half turn, bend 132, color kept; quarter turn, color kept L; half turn, bend 132, color kept; quarter turn, color kept R
+  the smallest closing ring that holds a tight turn: 4 steps, in a box 2 x 3 x 3
+    points [(0, 0, 0), (2, 1, 1), (1, -1, 0), (-1, -2, -1)]
+    turns  half turn, bend 146; tight turn R; half turn, bend 146; tight turn L
+  the smallest closing ring that holds two tight turns of one hand in a row: 6 steps, in a box 4 x 4 x 4
+    points [(0, 0, 0), (2, 1, 1), (1, -1, 0), (0, -2, -2), (-2, -3, -3), (-1, -1, -2)]
+    turns  half turn, bend 146; tight turn L; tight turn L; half turn, bend 146; tight turn R; tight turn R
+  the smallest closing ring that holds three tight turns of one hand in a row (one turn of the spiral): none up to 8 steps
+  R4: held
+R5  the same way on repeated: spirals, zigzags and the triangle
+    kind                              rotation repeated      steps a turn   advance a step   radius   hand in space   hand by the tape's end   colors  shape
+    tight turn                        120 deg (pole)               3          2.309       0.471   left            left                   xzy     a spiral
+    tight turn                        120 deg (pole)               3          2.309       0.471   right           right                  xyz     a spiral
+    quarter turn, color kept           90 deg (axis)               4          2.000       1.000   right           right                  xxxx    a spiral
+    quarter turn, color kept           90 deg (axis)               4          2.000       1.000   left            left                   xxxx    a spiral
+    half turn, bend 60                180 deg (axis)               2          2.121       0.612   none            none                   xz      a zigzag
+    half turn, bend 71, color kept    180 deg (axis)               2          2.000       0.707   none            none                   xx      a zigzag
+    quarter turn, color changed        90 deg (axis)               4          1.000       1.581   left            left                   xzxz    a spiral
+    quarter turn, color changed        90 deg (axis)               4          1.000       1.581   right           right                  xyxy    a spiral
+    wide bend                         120 deg (pole)               3          1.155       1.247   right           right                  xzy     a spiral
+    wide bend                         120 deg (pole)               3          1.155       1.247   left            left                   xyz     a spiral
+    half turn, bend 109, color kept   180 deg (axis)               2          1.414       1.000   none            none                   xx      a zigzag
+    fold                              120 deg (pole)               3          0.000       1.414   none            none                   xyz     closes: the triangle
+    half turn, bend 132, color kept   180 deg (axis)               2          1.000       1.118   none            none                   xx      a zigzag
+    half turn, bend 146               180 deg (axis)               2          0.707       1.173   none            none                   xy      a zigzag
+  R5: held
+R6  straight back: the loop of two steps, out along a diagonal and back
+  the cube's rotation that reverses the step (2, 1, 1): half a turn about the line (0, 1, -1), which lies across the step;
+  the same half turn takes the reversed step back. So for every one of the 24 steps.
+  405 cases (five ways the tape may lie, t1 and t2 from -4 to 4 thirds):
+    (i)  both turn-backs about the lattice's line: closes exactly when t1 + t2 is a whole number of turns: 405 of 405
+         the same with two other lines across the step, each used both times: 810 of 810
+    (ii) folded flat over itself each time: closes exactly when t1 - t2 is a whole number of turns: 405 of 405
+  R6: held
+  what each way of going back lets a loop of two steps hold (twists in thirds: up +2, down -1, their
+  antiquarks -2 and +1; charge is the sum over three):
+    pair                      twists   charge   (i) one line   (ii) folded flat
+    up with anti-down         +2, +1        1   closes         open
+    up with anti-up           +2, -2        0   closes         open
+    down with anti-down       -1, +1        0   closes         open
+    down with anti-up         -1, -2       -1   closes         open
+    up with up                +2, +2      4/3   open           closes
+    up with down              +2, -1      1/3   open           closes
+    down with down            -1, -1     -2/3   open           closes
+    anti-up with anti-up      -2, -2     -4/3   open           closes
+    anti-up with anti-down    -2, +1     -1/3   open           closes
+    anti-down with anti-down  +1, +1      2/3   open           closes
+one 2 x 2 x 3 box: what its closing rings are made of (rings of 3 to 18 steps, any way on)
+  closing rings in all: 26154
+         0  hold a tight turn
+     11194  hold no turn with a hand at all
+        16  turn only by the code's eight
+     26138  hold a half turn
+        12  keep one color
+  how many of them use each kind of way on at least once:
+         0  straight on
+         0  tight turn
+         0  quarter turn, color kept
+         0  half turn, bend 60
+         0  half turn, bend 71, color kept
+      2708  quarter turn, color changed
+     13732  wide bend
+     17780  half turn, bend 109, color kept
+     23136  fold
+     25486  half turn, bend 132, color kept
+     26042  half turn, bend 146
+
+7 of 7 checks held. A look: it can kill, not crown.

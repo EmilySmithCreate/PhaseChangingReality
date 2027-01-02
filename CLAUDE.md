@@ -58,6 +58,18 @@ written "nothing here comes in opposites" more than once. The list, so that it i
 - **Matter and antimatter**: the two colours of twist; made as equal pairs by rule (one to one), except where
   space opens from hot nothing in a newborn daughter, where matter is made alone (hers, 26 December 2026; open
   against measurement); a black and a white twist that meet cancel into two photons.
+- **The hand of a coil** (added 30 December 2026 on her word, "Yes add hand of coil."): a stretch of coil winds
+  right-handed or left-handed (our reading, hers to correct, of her words of 30 December 2026: "I accept
+  multiple kinds/ curl handedness"). A loop
+  closes as tape only with its tight turns of the two hands in balance, at every size (exact;
+  `sandbox/tape_closing_proof_look.py`, a look). A mirror through a plane of points reverses every hand and
+  keeps the color of the points; a mirror through a plane halfway between two such planes reverses every
+  hand and swaps the two colors (exact; reworded 31 December 2026 on her word). So the hand is not the
+  color. Since a twist's sign goes by that color, the two hands are
+  not curl against anti-curl and not matter against antimatter: that step is ours, never to be written as
+  hers. Whether the two hands differ in anything is open and hers. Never write "all matter coil is of one
+  hand" (set aside by her the same day; `WITHDRAWN.md`, section 4), and keep "the hand of a coil" apart from
+  "twist handedness" above.
 - ~~The twin daughters of one burp~~: **withdrawn 26 December 2026 (hers).** There is no antimatter twin
   (`HYPOTHESIS.md`, "Her decisions of 25 and 26 December 2026"; `WITHDRAWN.md`, section 3). Do not bring the
   twins back. **One part of that decision is reopened by her:** whether every daughter is matter "because the

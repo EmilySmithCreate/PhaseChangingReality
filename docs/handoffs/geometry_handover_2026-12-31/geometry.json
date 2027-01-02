@@ -1,0 +1,5458 @@
+{
+ "about": "Steps, poles, turns and example rings of the box-diagonal lattice. Written by tape_lattice.py; see GEOMETRY_HANDOVER.md.",
+ "steps": [
+  [
+   -2,
+   -1,
+   -1
+  ],
+  [
+   -2,
+   -1,
+   1
+  ],
+  [
+   -2,
+   1,
+   -1
+  ],
+  [
+   -2,
+   1,
+   1
+  ],
+  [
+   -1,
+   -2,
+   -1
+  ],
+  [
+   -1,
+   -2,
+   1
+  ],
+  [
+   -1,
+   -1,
+   -2
+  ],
+  [
+   -1,
+   -1,
+   2
+  ],
+  [
+   -1,
+   1,
+   -2
+  ],
+  [
+   -1,
+   1,
+   2
+  ],
+  [
+   -1,
+   2,
+   -1
+  ],
+  [
+   -1,
+   2,
+   1
+  ],
+  [
+   1,
+   -2,
+   -1
+  ],
+  [
+   1,
+   -2,
+   1
+  ],
+  [
+   1,
+   -1,
+   -2
+  ],
+  [
+   1,
+   -1,
+   2
+  ],
+  [
+   1,
+   1,
+   -2
+  ],
+  [
+   1,
+   1,
+   2
+  ],
+  [
+   1,
+   2,
+   -1
+  ],
+  [
+   1,
+   2,
+   1
+  ],
+  [
+   2,
+   -1,
+   -1
+  ],
+  [
+   2,
+   -1,
+   1
+  ],
+  [
+   2,
+   1,
+   -1
+  ],
+  [
+   2,
+   1,
+   1
+  ]
+ ],
+ "poles": [
+  [
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   -1,
+   -1
+  ],
+  [
+   -1,
+   1,
+   -1
+  ],
+  [
+   -1,
+   -1,
+   1
+  ]
+ ],
+ "turn_matrices": [
+  {
+   "turn_number": 0,
+   "pole": [
+    1,
+    1,
+    1
+   ],
+   "sense": 1,
+   "matrix": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "turn_number": 1,
+   "pole": [
+    1,
+    1,
+    1
+   ],
+   "sense": -1,
+   "matrix": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "turn_number": 2,
+   "pole": [
+    1,
+    -1,
+    -1
+   ],
+   "sense": 1,
+   "matrix": [
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "turn_number": 3,
+   "pole": [
+    1,
+    -1,
+    -1
+   ],
+   "sense": -1,
+   "matrix": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     -1,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "turn_number": 4,
+   "pole": [
+    -1,
+    1,
+    -1
+   ],
+   "sense": 1,
+   "matrix": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ]
+   ]
+  },
+  {
+   "turn_number": 5,
+   "pole": [
+    -1,
+    1,
+    -1
+   ],
+   "sense": -1,
+   "matrix": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "turn_number": 6,
+   "pole": [
+    -1,
+    -1,
+    1
+   ],
+   "sense": 1,
+   "matrix": [
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ]
+   ]
+  },
+  {
+   "turn_number": 7,
+   "pole": [
+    -1,
+    -1,
+    1
+   ],
+   "sense": -1,
+   "matrix": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     -1,
+     0,
+     0
+    ]
+   ]
+  }
+ ],
+ "angles_degrees": {
+  "A_tight": 117.03569178941228,
+  "B_wide": 78.46304096718453,
+  "cos_A": "-5/11",
+  "cos_B": "1/5"
+ },
+ "turns": [
+  {
+   "from": [
+    -2,
+    -1,
+    -1
+   ],
+   "to": [
+    -1,
+    -2,
+    -1
+   ],
+   "turn_number": 0,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    -1
+   ],
+   "to": [
+    -1,
+    -1,
+    -2
+   ],
+   "turn_number": 1,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    -1
+   ],
+   "to": [
+    1,
+    2,
+    -1
+   ],
+   "turn_number": 2,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    -1
+   ],
+   "to": [
+    1,
+    -1,
+    2
+   ],
+   "turn_number": 3,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    -1
+   ],
+   "to": [
+    -1,
+    2,
+    1
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    -1
+   ],
+   "to": [
+    1,
+    1,
+    -2
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    -1
+   ],
+   "to": [
+    1,
+    -2,
+    1
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    -1
+   ],
+   "to": [
+    -1,
+    1,
+    2
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    1
+   ],
+   "to": [
+    1,
+    -2,
+    -1
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    1
+   ],
+   "to": [
+    -1,
+    1,
+    -2
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    1
+   ],
+   "to": [
+    -1,
+    2,
+    -1
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    1
+   ],
+   "to": [
+    1,
+    1,
+    2
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    1
+   ],
+   "to": [
+    1,
+    2,
+    1
+   ],
+   "turn_number": 4,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    1
+   ],
+   "to": [
+    1,
+    -1,
+    -2
+   ],
+   "turn_number": 5,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    1
+   ],
+   "to": [
+    -1,
+    -2,
+    1
+   ],
+   "turn_number": 6,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -2,
+    -1,
+    1
+   ],
+   "to": [
+    -1,
+    -1,
+    2
+   ],
+   "turn_number": 7,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -2,
+    1,
+    -1
+   ],
+   "to": [
+    -1,
+    -2,
+    1
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -2,
+    1,
+    -1
+   ],
+   "to": [
+    1,
+    -1,
+    -2
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -2,
+    1,
+    -1
+   ],
+   "to": [
+    1,
+    2,
+    1
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -2,
+    1,
+    -1
+   ],
+   "to": [
+    -1,
+    -1,
+    2
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -2,
+    1,
+    -1
+   ],
+   "to": [
+    -1,
+    2,
+    -1
+   ],
+   "turn_number": 4,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -2,
+    1,
+    -1
+   ],
+   "to": [
+    -1,
+    1,
+    -2
+   ],
+   "turn_number": 5,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -2,
+    1,
+    -1
+   ],
+   "to": [
+    1,
+    -2,
+    -1
+   ],
+   "turn_number": 6,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -2,
+    1,
+    -1
+   ],
+   "to": [
+    1,
+    1,
+    2
+   ],
+   "turn_number": 7,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -2,
+    1,
+    1
+   ],
+   "to": [
+    1,
+    -2,
+    1
+   ],
+   "turn_number": 0,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -2,
+    1,
+    1
+   ],
+   "to": [
+    1,
+    1,
+    -2
+   ],
+   "turn_number": 1,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -2,
+    1,
+    1
+   ],
+   "to": [
+    -1,
+    2,
+    1
+   ],
+   "turn_number": 2,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -2,
+    1,
+    1
+   ],
+   "to": [
+    -1,
+    1,
+    2
+   ],
+   "turn_number": 3,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -2,
+    1,
+    1
+   ],
+   "to": [
+    1,
+    2,
+    -1
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -2,
+    1,
+    1
+   ],
+   "to": [
+    -1,
+    -1,
+    -2
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -2,
+    1,
+    1
+   ],
+   "to": [
+    -1,
+    -2,
+    -1
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -2,
+    1,
+    1
+   ],
+   "to": [
+    1,
+    -1,
+    2
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    -1
+   ],
+   "to": [
+    -1,
+    -1,
+    -2
+   ],
+   "turn_number": 0,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    -1
+   ],
+   "to": [
+    -2,
+    -1,
+    -1
+   ],
+   "turn_number": 1,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    -1
+   ],
+   "to": [
+    1,
+    1,
+    -2
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    -1
+   ],
+   "to": [
+    2,
+    -1,
+    1
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    -1
+   ],
+   "to": [
+    -1,
+    1,
+    2
+   ],
+   "turn_number": 4,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    -1
+   ],
+   "to": [
+    2,
+    1,
+    -1
+   ],
+   "turn_number": 5,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    -1
+   ],
+   "to": [
+    1,
+    -1,
+    2
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    -1
+   ],
+   "to": [
+    -2,
+    1,
+    1
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    1
+   ],
+   "to": [
+    1,
+    -1,
+    -2
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    1
+   ],
+   "to": [
+    -2,
+    1,
+    -1
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    1
+   ],
+   "to": [
+    -1,
+    1,
+    -2
+   ],
+   "turn_number": 2,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    1
+   ],
+   "to": [
+    2,
+    1,
+    1
+   ],
+   "turn_number": 3,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    1
+   ],
+   "to": [
+    1,
+    1,
+    2
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    1
+   ],
+   "to": [
+    2,
+    -1,
+    -1
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    1
+   ],
+   "to": [
+    -1,
+    -1,
+    2
+   ],
+   "turn_number": 6,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -1,
+    -2,
+    1
+   ],
+   "to": [
+    -2,
+    -1,
+    1
+   ],
+   "turn_number": 7,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    -2
+   ],
+   "to": [
+    -2,
+    -1,
+    -1
+   ],
+   "turn_number": 0,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    -2
+   ],
+   "to": [
+    -1,
+    -2,
+    -1
+   ],
+   "turn_number": 1,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    -2
+   ],
+   "to": [
+    2,
+    1,
+    -1
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    -2
+   ],
+   "to": [
+    1,
+    -2,
+    1
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    -2
+   ],
+   "to": [
+    -2,
+    1,
+    1
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    -2
+   ],
+   "to": [
+    1,
+    2,
+    -1
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    -2
+   ],
+   "to": [
+    2,
+    -1,
+    1
+   ],
+   "turn_number": 6,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    -2
+   ],
+   "to": [
+    -1,
+    2,
+    1
+   ],
+   "turn_number": 7,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    2
+   ],
+   "to": [
+    2,
+    -1,
+    -1
+   ],
+   "turn_number": 0,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    2
+   ],
+   "to": [
+    -1,
+    2,
+    -1
+   ],
+   "turn_number": 1,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    2
+   ],
+   "to": [
+    -2,
+    1,
+    -1
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    2
+   ],
+   "to": [
+    1,
+    2,
+    1
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    2
+   ],
+   "to": [
+    2,
+    1,
+    1
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    2
+   ],
+   "to": [
+    1,
+    -2,
+    -1
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    2
+   ],
+   "to": [
+    -2,
+    -1,
+    1
+   ],
+   "turn_number": 6,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -1,
+    -1,
+    2
+   ],
+   "to": [
+    -1,
+    -2,
+    1
+   ],
+   "turn_number": 7,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -1,
+    1,
+    -2
+   ],
+   "to": [
+    -2,
+    -1,
+    1
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    1,
+    -2
+   ],
+   "to": [
+    1,
+    -2,
+    -1
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    1,
+    -2
+   ],
+   "to": [
+    2,
+    1,
+    1
+   ],
+   "turn_number": 2,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -1,
+    1,
+    -2
+   ],
+   "to": [
+    -1,
+    -2,
+    1
+   ],
+   "turn_number": 3,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -1,
+    1,
+    -2
+   ],
+   "to": [
+    -2,
+    1,
+    -1
+   ],
+   "turn_number": 4,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -1,
+    1,
+    -2
+   ],
+   "to": [
+    -1,
+    2,
+    -1
+   ],
+   "turn_number": 5,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -1,
+    1,
+    -2
+   ],
+   "to": [
+    2,
+    -1,
+    -1
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    1,
+    -2
+   ],
+   "to": [
+    1,
+    2,
+    1
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    1,
+    2
+   ],
+   "to": [
+    2,
+    -1,
+    1
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    1,
+    2
+   ],
+   "to": [
+    1,
+    2,
+    -1
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    1,
+    2
+   ],
+   "to": [
+    -2,
+    1,
+    1
+   ],
+   "turn_number": 2,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -1,
+    1,
+    2
+   ],
+   "to": [
+    -1,
+    2,
+    1
+   ],
+   "turn_number": 3,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -1,
+    1,
+    2
+   ],
+   "to": [
+    2,
+    1,
+    -1
+   ],
+   "turn_number": 4,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -1,
+    1,
+    2
+   ],
+   "to": [
+    -1,
+    -2,
+    -1
+   ],
+   "turn_number": 5,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    -1,
+    1,
+    2
+   ],
+   "to": [
+    -2,
+    -1,
+    -1
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    1,
+    2
+   ],
+   "to": [
+    1,
+    -2,
+    1
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    2,
+    -1
+   ],
+   "to": [
+    -1,
+    -1,
+    2
+   ],
+   "turn_number": 0,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -1,
+    2,
+    -1
+   ],
+   "to": [
+    2,
+    -1,
+    -1
+   ],
+   "turn_number": 1,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -1,
+    2,
+    -1
+   ],
+   "to": [
+    1,
+    1,
+    2
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    2,
+    -1
+   ],
+   "to": [
+    -2,
+    -1,
+    1
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    2,
+    -1
+   ],
+   "to": [
+    -1,
+    1,
+    -2
+   ],
+   "turn_number": 4,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -1,
+    2,
+    -1
+   ],
+   "to": [
+    -2,
+    1,
+    -1
+   ],
+   "turn_number": 5,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -1,
+    2,
+    -1
+   ],
+   "to": [
+    1,
+    -1,
+    -2
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    2,
+    -1
+   ],
+   "to": [
+    2,
+    1,
+    1
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    2,
+    1
+   ],
+   "to": [
+    1,
+    -1,
+    2
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    2,
+    1
+   ],
+   "to": [
+    2,
+    1,
+    -1
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    2,
+    1
+   ],
+   "to": [
+    -1,
+    1,
+    2
+   ],
+   "turn_number": 2,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    -1,
+    2,
+    1
+   ],
+   "to": [
+    -2,
+    1,
+    1
+   ],
+   "turn_number": 3,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    -1,
+    2,
+    1
+   ],
+   "to": [
+    1,
+    1,
+    -2
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    -1,
+    2,
+    1
+   ],
+   "to": [
+    -2,
+    -1,
+    -1
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    -1,
+    2,
+    1
+   ],
+   "to": [
+    -1,
+    -1,
+    -2
+   ],
+   "turn_number": 6,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    -1,
+    2,
+    1
+   ],
+   "to": [
+    2,
+    -1,
+    1
+   ],
+   "turn_number": 7,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    1,
+    -2,
+    -1
+   ],
+   "to": [
+    -1,
+    1,
+    -2
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    -2,
+    -1
+   ],
+   "to": [
+    -2,
+    -1,
+    1
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    -2,
+    -1
+   ],
+   "to": [
+    1,
+    -1,
+    -2
+   ],
+   "turn_number": 2,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    1,
+    -2,
+    -1
+   ],
+   "to": [
+    2,
+    -1,
+    -1
+   ],
+   "turn_number": 3,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    1,
+    -2,
+    -1
+   ],
+   "to": [
+    -1,
+    -1,
+    2
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    -2,
+    -1
+   ],
+   "to": [
+    2,
+    1,
+    1
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    -2,
+    -1
+   ],
+   "to": [
+    1,
+    1,
+    2
+   ],
+   "turn_number": 6,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    1,
+    -2,
+    -1
+   ],
+   "to": [
+    -2,
+    1,
+    -1
+   ],
+   "turn_number": 7,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    1,
+    -2,
+    1
+   ],
+   "to": [
+    1,
+    1,
+    -2
+   ],
+   "turn_number": 0,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    1,
+    -2,
+    1
+   ],
+   "to": [
+    -2,
+    1,
+    1
+   ],
+   "turn_number": 1,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    1,
+    -2,
+    1
+   ],
+   "to": [
+    -1,
+    -1,
+    -2
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    -2,
+    1
+   ],
+   "to": [
+    2,
+    1,
+    -1
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    -2,
+    1
+   ],
+   "to": [
+    1,
+    -1,
+    2
+   ],
+   "turn_number": 4,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    1,
+    -2,
+    1
+   ],
+   "to": [
+    2,
+    -1,
+    1
+   ],
+   "turn_number": 5,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    1,
+    -2,
+    1
+   ],
+   "to": [
+    -1,
+    1,
+    2
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    -2,
+    1
+   ],
+   "to": [
+    -2,
+    -1,
+    -1
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    -1,
+    -2
+   ],
+   "to": [
+    -2,
+    1,
+    -1
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    -1,
+    -2
+   ],
+   "to": [
+    -1,
+    -2,
+    1
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    -1,
+    -2
+   ],
+   "to": [
+    2,
+    -1,
+    -1
+   ],
+   "turn_number": 2,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    1,
+    -1,
+    -2
+   ],
+   "to": [
+    1,
+    -2,
+    -1
+   ],
+   "turn_number": 3,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    1,
+    -1,
+    -2
+   ],
+   "to": [
+    -2,
+    -1,
+    1
+   ],
+   "turn_number": 4,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    1,
+    -1,
+    -2
+   ],
+   "to": [
+    1,
+    2,
+    1
+   ],
+   "turn_number": 5,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    1,
+    -1,
+    -2
+   ],
+   "to": [
+    2,
+    1,
+    1
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    -1,
+    -2
+   ],
+   "to": [
+    -1,
+    2,
+    -1
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    -1,
+    2
+   ],
+   "to": [
+    2,
+    1,
+    -1
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    -1,
+    2
+   ],
+   "to": [
+    -1,
+    2,
+    1
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    -1,
+    2
+   ],
+   "to": [
+    -2,
+    -1,
+    -1
+   ],
+   "turn_number": 2,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    1,
+    -1,
+    2
+   ],
+   "to": [
+    1,
+    2,
+    -1
+   ],
+   "turn_number": 3,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    1,
+    -1,
+    2
+   ],
+   "to": [
+    2,
+    -1,
+    1
+   ],
+   "turn_number": 4,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    1,
+    -1,
+    2
+   ],
+   "to": [
+    1,
+    -2,
+    1
+   ],
+   "turn_number": 5,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    1,
+    -1,
+    2
+   ],
+   "to": [
+    -2,
+    1,
+    1
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    -1,
+    2
+   ],
+   "to": [
+    -1,
+    -2,
+    -1
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    1,
+    -2
+   ],
+   "to": [
+    -2,
+    1,
+    1
+   ],
+   "turn_number": 0,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    1,
+    1,
+    -2
+   ],
+   "to": [
+    1,
+    -2,
+    1
+   ],
+   "turn_number": 1,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    1,
+    1,
+    -2
+   ],
+   "to": [
+    2,
+    -1,
+    1
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    1,
+    -2
+   ],
+   "to": [
+    -1,
+    -2,
+    -1
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    1,
+    -2
+   ],
+   "to": [
+    -2,
+    -1,
+    -1
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    1,
+    -2
+   ],
+   "to": [
+    -1,
+    2,
+    1
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    1,
+    -2
+   ],
+   "to": [
+    2,
+    1,
+    -1
+   ],
+   "turn_number": 6,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    1,
+    1,
+    -2
+   ],
+   "to": [
+    1,
+    2,
+    -1
+   ],
+   "turn_number": 7,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    1,
+    1,
+    2
+   ],
+   "to": [
+    2,
+    1,
+    1
+   ],
+   "turn_number": 0,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    1,
+    1,
+    2
+   ],
+   "to": [
+    1,
+    2,
+    1
+   ],
+   "turn_number": 1,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    1,
+    1,
+    2
+   ],
+   "to": [
+    -2,
+    -1,
+    1
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    1,
+    2
+   ],
+   "to": [
+    -1,
+    2,
+    -1
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    1,
+    2
+   ],
+   "to": [
+    2,
+    -1,
+    -1
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    1,
+    2
+   ],
+   "to": [
+    -1,
+    -2,
+    1
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    1,
+    2
+   ],
+   "to": [
+    -2,
+    1,
+    -1
+   ],
+   "turn_number": 6,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    1,
+    1,
+    2
+   ],
+   "to": [
+    1,
+    -2,
+    -1
+   ],
+   "turn_number": 7,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "z",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    1,
+    2,
+    -1
+   ],
+   "to": [
+    -1,
+    1,
+    2
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    2,
+    -1
+   ],
+   "to": [
+    2,
+    -1,
+    1
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    2,
+    -1
+   ],
+   "to": [
+    1,
+    -1,
+    2
+   ],
+   "turn_number": 2,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    1,
+    2,
+    -1
+   ],
+   "to": [
+    -2,
+    -1,
+    -1
+   ],
+   "turn_number": 3,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    1,
+    2,
+    -1
+   ],
+   "to": [
+    -1,
+    -1,
+    -2
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    2,
+    -1
+   ],
+   "to": [
+    -2,
+    1,
+    1
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    2,
+    -1
+   ],
+   "to": [
+    1,
+    1,
+    -2
+   ],
+   "turn_number": 6,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    1,
+    2,
+    -1
+   ],
+   "to": [
+    2,
+    1,
+    -1
+   ],
+   "turn_number": 7,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    1,
+    1,
+    2
+   ],
+   "turn_number": 0,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    2,
+    1,
+    1
+   ],
+   "turn_number": 1,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    -1,
+    -1,
+    2
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    -2,
+    1,
+    -1
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    1,
+    -1,
+    -2
+   ],
+   "turn_number": 4,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    -2,
+    -1,
+    1
+   ],
+   "turn_number": 5,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    -1,
+    1,
+    -2
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "y",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    2,
+    -1,
+    -1
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "y",
+   "color_to": "x",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    2,
+    -1,
+    -1
+   ],
+   "to": [
+    -1,
+    2,
+    -1
+   ],
+   "turn_number": 0,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    2,
+    -1,
+    -1
+   ],
+   "to": [
+    -1,
+    -1,
+    2
+   ],
+   "turn_number": 1,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    2,
+    -1,
+    -1
+   ],
+   "to": [
+    1,
+    -2,
+    -1
+   ],
+   "turn_number": 2,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    2,
+    -1,
+    -1
+   ],
+   "to": [
+    1,
+    -1,
+    -2
+   ],
+   "turn_number": 3,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    2,
+    -1,
+    -1
+   ],
+   "to": [
+    -1,
+    -2,
+    1
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    2,
+    -1,
+    -1
+   ],
+   "to": [
+    1,
+    1,
+    2
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    2,
+    -1,
+    -1
+   ],
+   "to": [
+    1,
+    2,
+    1
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    2,
+    -1,
+    -1
+   ],
+   "to": [
+    -1,
+    1,
+    -2
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    2,
+    -1,
+    1
+   ],
+   "to": [
+    1,
+    2,
+    -1
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    2,
+    -1,
+    1
+   ],
+   "to": [
+    -1,
+    1,
+    2
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    2,
+    -1,
+    1
+   ],
+   "to": [
+    -1,
+    -2,
+    -1
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    2,
+    -1,
+    1
+   ],
+   "to": [
+    1,
+    1,
+    -2
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    2,
+    -1,
+    1
+   ],
+   "to": [
+    1,
+    -2,
+    1
+   ],
+   "turn_number": 4,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    2,
+    -1,
+    1
+   ],
+   "to": [
+    1,
+    -1,
+    2
+   ],
+   "turn_number": 5,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    2,
+    -1,
+    1
+   ],
+   "to": [
+    -1,
+    2,
+    1
+   ],
+   "turn_number": 6,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    2,
+    -1,
+    1
+   ],
+   "to": [
+    -1,
+    -1,
+    -2
+   ],
+   "turn_number": 7,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    2,
+    1,
+    -1
+   ],
+   "to": [
+    -1,
+    2,
+    1
+   ],
+   "turn_number": 0,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    2,
+    1,
+    -1
+   ],
+   "to": [
+    1,
+    -1,
+    2
+   ],
+   "turn_number": 1,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    2,
+    1,
+    -1
+   ],
+   "to": [
+    1,
+    -2,
+    1
+   ],
+   "turn_number": 2,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    2,
+    1,
+    -1
+   ],
+   "to": [
+    -1,
+    -1,
+    -2
+   ],
+   "turn_number": 3,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    2,
+    1,
+    -1
+   ],
+   "to": [
+    -1,
+    -2,
+    -1
+   ],
+   "turn_number": 4,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    2,
+    1,
+    -1
+   ],
+   "to": [
+    -1,
+    1,
+    2
+   ],
+   "turn_number": 5,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": -0.0
+  },
+  {
+   "from": [
+    2,
+    1,
+    -1
+   ],
+   "to": [
+    1,
+    2,
+    -1
+   ],
+   "turn_number": 6,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    2,
+    1,
+    -1
+   ],
+   "to": [
+    1,
+    1,
+    -2
+   ],
+   "turn_number": 7,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    2,
+    1,
+    1
+   ],
+   "to": [
+    1,
+    2,
+    1
+   ],
+   "turn_number": 0,
+   "kind": "tight",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": 117.035692
+  },
+  {
+   "from": [
+    2,
+    1,
+    1
+   ],
+   "to": [
+    1,
+    1,
+    2
+   ],
+   "turn_number": 1,
+   "kind": "tight",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 33.55731,
+   "tape_end_turn_degrees": -117.035692
+  },
+  {
+   "from": [
+    2,
+    1,
+    1
+   ],
+   "to": [
+    -1,
+    -2,
+    1
+   ],
+   "turn_number": 2,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    2,
+    1,
+    1
+   ],
+   "to": [
+    -1,
+    1,
+    -2
+   ],
+   "turn_number": 3,
+   "kind": "fold",
+   "hand": 0,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 120.0,
+   "tape_end_turn_degrees": 0.0
+  },
+  {
+   "from": [
+    2,
+    1,
+    1
+   ],
+   "to": [
+    1,
+    -2,
+    -1
+   ],
+   "turn_number": 4,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    2,
+    1,
+    1
+   ],
+   "to": [
+    -1,
+    -1,
+    2
+   ],
+   "turn_number": 5,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  },
+  {
+   "from": [
+    2,
+    1,
+    1
+   ],
+   "to": [
+    -1,
+    2,
+    -1
+   ],
+   "turn_number": 6,
+   "kind": "wide",
+   "hand": -1,
+   "color_from": "x",
+   "color_to": "y",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": -78.463041
+  },
+  {
+   "from": [
+    2,
+    1,
+    1
+   ],
+   "to": [
+    1,
+    -1,
+    -2
+   ],
+   "turn_number": 7,
+   "kind": "wide",
+   "hand": 1,
+   "color_from": "x",
+   "color_to": "z",
+   "path_bend_degrees": 99.594068,
+   "tape_end_turn_degrees": 78.463041
+  }
+ ],
+ "small_ring_counts": {
+  "3": {
+   "(3, 0, 0)": 2
+  },
+  "4": {
+   "(0, 4, 0)": 4
+  },
+  "5": {},
+  "6": {},
+  "7": {},
+  "8": {
+   "(0, 4, 4)": 8,
+   "(0, 6, 2)": 28,
+   "(0, 8, 0)": 8,
+   "(2, 4, 2)": 14,
+   "(2, 6, 0)": 28,
+   "(4, 0, 4)": 8,
+   "(4, 4, 0)": 8
+  },
+  "9": {
+   "(3, 2, 4)": 36,
+   "(3, 4, 2)": 60,
+   "(3, 6, 0)": 68
+  }
+ },
+ "family_counts_stretches_to_6": {
+  "3_corners": {
+   "(3, 0, 0)": 2
+  },
+  "4_folds": {
+   "(4, 0, 4)": 4,
+   "(4, 0, 8)": 4,
+   "(4, 0, 16)": 4,
+   "(4, 0, 20)": 4
+  },
+  "5_corners": {
+   "(3, 2, 4)": 20,
+   "(3, 2, 10)": 72,
+   "(3, 2, 16)": 60,
+   "(3, 2, 22)": 184
+  },
+  "6_folds": {
+   "(6, 0, 18)": 176,
+   "(6, 0, 24)": 288
+  }
+ },
+ "example_rings": [
+  {
+   "id": "R-1",
+   "note": "the triangle: three folds, no coil (the record's ring for an electron)",
+   "steps": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     -1,
+     -2,
+     1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ]
+   ],
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     2
+    ]
+   ],
+   "point_color": "black",
+   "turns": [
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    }
+   ],
+   "step_colors": "xyz",
+   "makeup": {
+    "folds": 3,
+    "wide_bends": 0,
+    "tight_turns": 0
+   },
+   "stretches_of_coil": [],
+   "has_zigzag": false,
+   "net_tight_and_net_wide": [
+    0,
+    0
+   ],
+   "closes_as_tape": true,
+   "plain_fold_turning_in_turns": -0.0
+  },
+  {
+   "id": "R-2",
+   "note": "four wide bends of alternating hand (the record's ring for a neutrino)",
+   "steps": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     -2,
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -2
+    ]
+   ],
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     3
+    ],
+    [
+     -1,
+     1,
+     2
+    ]
+   ],
+   "point_color": "black",
+   "turns": [
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 5
+    },
+    {
+     "kind": "wide",
+     "hand": -1,
+     "turn_number": 2
+    },
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 1
+    },
+    {
+     "kind": "wide",
+     "hand": -1,
+     "turn_number": 6
+    }
+   ],
+   "step_colors": "xzxz",
+   "makeup": {
+    "folds": 0,
+    "wide_bends": 4,
+    "tight_turns": 0
+   },
+   "stretches_of_coil": [],
+   "has_zigzag": false,
+   "net_tight_and_net_wide": [
+    0,
+    0
+   ],
+   "closes_as_tape": true,
+   "plain_fold_turning_in_turns": -0.0
+  },
+  {
+   "id": "R-3",
+   "note": "three folds and two wide bends with 4 tight turns: the smallest ring of the record's kind for a proton or neutron",
+   "steps": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     -1,
+     -2,
+     1
+    ],
+    [
+     -2,
+     -1,
+     1
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     -2,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ],
+    [
+     1,
+     -2,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -2
+    ]
+   ],
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -2,
+     3
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    [
+     1,
+     1,
+     6
+    ],
+    [
+     -1,
+     2,
+     5
+    ],
+    [
+     -2,
+     3,
+     3
+    ],
+    [
+     -1,
+     1,
+     2
+    ]
+   ],
+   "point_color": "black",
+   "turns": [
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 7
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 4
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 0
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 6
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 5
+    },
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 1
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 2
+    },
+    {
+     "kind": "wide",
+     "hand": -1,
+     "turn_number": 6
+    }
+   ],
+   "step_colors": "xyxyzxzyz",
+   "makeup": {
+    "folds": 3,
+    "wide_bends": 2,
+    "tight_turns": 4
+   },
+   "stretches_of_coil": [
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "has_zigzag": false,
+   "net_tight_and_net_wide": [
+    0,
+    0
+   ],
+   "closes_as_tape": true,
+   "plain_fold_turning_in_turns": 0.0
+  },
+  {
+   "id": "R-4",
+   "note": "the same kind with 10 tight turns",
+   "steps": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     -1,
+     -2,
+     1
+    ],
+    [
+     -2,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -2,
+     1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ],
+    [
+     -2,
+     1,
+     -1
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -2,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -2
+    ]
+   ],
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -2,
+     3
+    ],
+    [
+     -2,
+     -3,
+     5
+    ],
+    [
+     -3,
+     -5,
+     6
+    ],
+    [
+     -4,
+     -4,
+     4
+    ],
+    [
+     -6,
+     -3,
+     3
+    ],
+    [
+     -7,
+     -1,
+     2
+    ],
+    [
+     -8,
+     0,
+     0
+    ],
+    [
+     -6,
+     1,
+     1
+    ],
+    [
+     -5,
+     2,
+     3
+    ],
+    [
+     -4,
+     4,
+     4
+    ],
+    [
+     -2,
+     3,
+     3
+    ],
+    [
+     -1,
+     1,
+     2
+    ]
+   ],
+   "point_color": "black",
+   "turns": [
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 7
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 7
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 7
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 1
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 1
+    },
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 7
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 2
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 2
+    },
+    {
+     "kind": "wide",
+     "hand": -1,
+     "turn_number": 6
+    }
+   ],
+   "step_colors": "xyxzyzxyzxzyxyz",
+   "makeup": {
+    "folds": 3,
+    "wide_bends": 2,
+    "tight_turns": 10
+   },
+   "stretches_of_coil": [
+    -3,
+    3,
+    -2,
+    2
+   ],
+   "has_zigzag": false,
+   "net_tight_and_net_wide": [
+    0,
+    0
+   ],
+   "closes_as_tape": true,
+   "plain_fold_turning_in_turns": 0.0
+  },
+  {
+   "id": "R-5",
+   "note": "six folds with 18 tight turns: the smallest of the record's kind for a muon",
+   "steps": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     -1,
+     -2,
+     1
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     -2,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -2,
+     1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ],
+    [
+     -2,
+     1,
+     -1
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ],
+    [
+     -2,
+     1,
+     -1
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     -2,
+     -1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -2
+    ],
+    [
+     1,
+     -2,
+     -1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -2,
+     1
+    ]
+   ],
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     2
+    ],
+    [
+     0,
+     -2,
+     4
+    ],
+    [
+     -2,
+     -3,
+     5
+    ],
+    [
+     -3,
+     -5,
+     6
+    ],
+    [
+     -4,
+     -4,
+     4
+    ],
+    [
+     -6,
+     -3,
+     3
+    ],
+    [
+     -7,
+     -1,
+     2
+    ],
+    [
+     -8,
+     0,
+     0
+    ],
+    [
+     -10,
+     1,
+     -1
+    ],
+    [
+     -11,
+     3,
+     -2
+    ],
+    [
+     -12,
+     4,
+     -4
+    ],
+    [
+     -10,
+     5,
+     -3
+    ],
+    [
+     -9,
+     6,
+     -1
+    ],
+    [
+     -8,
+     8,
+     0
+    ],
+    [
+     -6,
+     9,
+     1
+    ],
+    [
+     -5,
+     10,
+     3
+    ],
+    [
+     -4,
+     8,
+     2
+    ],
+    [
+     -2,
+     7,
+     1
+    ],
+    [
+     -1,
+     6,
+     -1
+    ],
+    [
+     0,
+     4,
+     -2
+    ],
+    [
+     2,
+     3,
+     -3
+    ],
+    [
+     1,
+     2,
+     -1
+    ]
+   ],
+   "point_color": "black",
+   "turns": [
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 6
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 6
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 6
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 1
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 1
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 1
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 1
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 7
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 3
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 3
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 3
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 3
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 1
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 7
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 3
+    }
+   ],
+   "step_colors": "xyzxyzxyzxyzxzyxzyxzyxzy",
+   "makeup": {
+    "folds": 6,
+    "wide_bends": 0,
+    "tight_turns": 18
+   },
+   "stretches_of_coil": [
+    3,
+    6,
+    -4,
+    -4,
+    -1
+   ],
+   "has_zigzag": false,
+   "net_tight_and_net_wide": [
+    0,
+    0
+   ],
+   "closes_as_tape": true,
+   "plain_fold_turning_in_turns": -0.0
+  },
+  {
+   "id": "R-6",
+   "note": "four folds with 4 tight turns",
+   "steps": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     -2,
+     1,
+     -1
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -2
+    ],
+    [
+     -2,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -2,
+     1
+    ]
+   ],
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     3
+    ],
+    [
+     1,
+     3,
+     2
+    ],
+    [
+     0,
+     5,
+     1
+    ],
+    [
+     2,
+     4,
+     0
+    ],
+    [
+     3,
+     3,
+     -2
+    ],
+    [
+     1,
+     2,
+     -1
+    ]
+   ],
+   "point_color": "black",
+   "turns": [
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 1
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 6
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 4
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 1
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 3
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 4
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 6
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 3
+    }
+   ],
+   "step_colors": "xzxyxzxy",
+   "makeup": {
+    "folds": 4,
+    "wide_bends": 0,
+    "tight_turns": 4
+   },
+   "stretches_of_coil": [
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "has_zigzag": false,
+   "net_tight_and_net_wide": [
+    0,
+    0
+   ],
+   "closes_as_tape": true,
+   "plain_fold_turning_in_turns": -0.0
+  },
+  {
+   "id": "R-7",
+   "note": "a small ring that holds a zigzag: a tight turn of one hand followed at once by one of the other",
+   "steps": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     -1,
+     -2,
+     1
+    ],
+    [
+     -2,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -2,
+     1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     -2
+    ]
+   ],
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -2,
+     3
+    ],
+    [
+     -2,
+     -4,
+     4
+    ],
+    [
+     -3,
+     -3,
+     2
+    ],
+    [
+     -2,
+     -1,
+     3
+    ],
+    [
+     -3,
+     0,
+     1
+    ],
+    [
+     -1,
+     1,
+     2
+    ]
+   ],
+   "point_color": "black",
+   "turns": [
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 7
+    },
+    {
+     "kind": "tight",
+     "hand": 1,
+     "turn_number": 6
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 7
+    },
+    {
+     "kind": "wide",
+     "hand": -1,
+     "turn_number": 6
+    },
+    {
+     "kind": "fold",
+     "hand": 0,
+     "turn_number": 2
+    },
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 7
+    },
+    {
+     "kind": "wide",
+     "hand": -1,
+     "turn_number": 6
+    }
+   ],
+   "step_colors": "xyxyzyzxz",
+   "makeup": {
+    "folds": 3,
+    "wide_bends": 4,
+    "tight_turns": 2
+   },
+   "stretches_of_coil": [
+    -1,
+    1
+   ],
+   "has_zigzag": true,
+   "net_tight_and_net_wide": [
+    0,
+    0
+   ],
+   "closes_as_tape": true,
+   "plain_fold_turning_in_turns": 0.0
+  },
+  {
+   "id": "R-8",
+   "note": "a ring with all its coil of one hand: it closes in space and does NOT close as tape",
+   "steps": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -2,
+     1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -2
+    ],
+    [
+     -1,
+     2,
+     -1
+    ]
+   ],
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     3
+    ],
+    [
+     0,
+     -2,
+     4
+    ],
+    [
+     2,
+     -3,
+     3
+    ],
+    [
+     1,
+     -2,
+     1
+    ]
+   ],
+   "point_color": "black",
+   "turns": [
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 5
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 7
+    },
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 5
+    },
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 7
+    },
+    {
+     "kind": "tight",
+     "hand": -1,
+     "turn_number": 5
+    },
+    {
+     "kind": "wide",
+     "hand": 1,
+     "turn_number": 7
+    }
+   ],
+   "step_colors": "xzyxzy",
+   "makeup": {
+    "folds": 0,
+    "wide_bends": 4,
+    "tight_turns": 2
+   },
+   "stretches_of_coil": [
+    -1,
+    -1
+   ],
+   "has_zigzag": false,
+   "net_tight_and_net_wide": [
+    -2,
+    4
+   ],
+   "closes_as_tape": false,
+   "plain_fold_turning_in_turns": -0.221613278583
+  }
+ ]
+}

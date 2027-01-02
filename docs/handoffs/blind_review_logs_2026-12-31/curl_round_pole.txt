@@ -1,0 +1,8 @@
+P1  three thirds of a turn round one pole, the same way
+    step . pole   the three turns   the path is moved by   cases
+              0   fold              (0, 0, 0)              48
+              2   wide bend         (2, 2, 2)              96
+              4   tight turn        (4, 4, 4)              48
+  P1: held
+
+1 of 1 checks held. A look: it can kill, not crown.

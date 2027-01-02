@@ -96,14 +96,15 @@ energy. The tape words (step, turn, fold, wide bend, stretch) are as in the hand
 | One part | the unit: the electron's leftover curl | 0.4332 MeV: 0.511 less the charge's share | page; the split is ours | 8 |
 | Curl | a full curl is worth four thirds of twist. **A proton has a curl for each quark; an electron's three thirds share one curl** (hers, 29 December) | (4 × curls − thirds) squared, in parts, curl by curl; all the thirds count, whichever way they turn. One curl holding 0, 1, 2, 3, 4 thirds: 16, 9, 4, 1, 0 (bare coil, down, up, electron, neutrino) | hers in outline ("twist cancels curl", 25 December; "a curl for each quark -> but not in an electron", 29 December); the form is the page's; the ladder's wording is her chat assistant's, confirmed | 7, 8, 11 |
 | A third of twist | the tape's own end turned; in steps of two thirds; a third is two thirds the wrong way. Where it sits: her leaning of 29 December, spread out and "hopping between different diagonals" | none of its own: it cancels curl. Its *net* is the charge | hers | 4, 11 |
-| Fold | a flat turn, 120°, the tape's end not turned. "3 folds are related to the 3 colors. where possible, the fold will occur on the twisted coil segment" (hers, 29 December) | none | the handoff's word; that thirds sit at folds is ours, open | 4, 14 |
+| Fold | a flat turn, 120°, the tape's end not turned. "3 folds are related to the 3 colors. where possible, the fold will occur on the twisted coil segment" (hers, 29 December). **A fold may go without twist** (hers, 30 December: "Yes a loop can have folds w/o twist."; twists "are all involved in fold") | none | the handoff's word; that thirds sit at folds is ours, open | 4, 14 |
 | Coil | **as counted:** six tight steps of a ring's total, three of each hand. **Hers:** "light caught on a loop"; a right-handed stretch with its mirror ("i think so") | 16 parts, the ladder's top row (a curl with no twist on it): 6.93 MeV, and **it pays nothing for charge** (confirmed 29 December) | page (the 16); the count is ours and fitted ("Agreed it is a fit, and agreed thirteen is not mine", 29 December) | 3, 10, 13 |
-| Wide bend | a loose turn; made only where opposite twists pull together | none; under 4.6 × 10⁻⁷ parts each by the neutrino's measured bound | hers (where); the bound is ours | 4 |
+| Wide bend | a loose turn; made only where opposite twists pull together (our question's wording of 28 December; her words were "Yes, proceed") | none; under 4.6 × 10⁻⁷ parts each by the neutrino's bound of 0.8 eV, or 2.6 × 10⁻⁷ by the newer 0.45 eV (the outside reviewer's source, to verify), if the four bends cost alike and none costs less than nothing | the where is our question and her "Yes, proceed"; the bound is ours | 4 |
 | Charge | the net thirds | **one rule (confirmed 29 December): each quark pays on its own curl, and coils pay nothing.** The share is (3α ÷ 2π) × ln(Planck mass ÷ weight) × charge squared, the loop's size taken as the Planck length. A proton's whole charge as an even ball: edge 1.085 fm, 0.80 MeV (corrected 29 December from 1.03) | borrowed from Weisskopf 1939; ours; the one rule and the ball's edge are her chat assistant's, confirmed by her | 8, 11 |
 | Color | the direction a step's box points | on a quark, one whole charge's share | page: "an assumption and not a result" | 8 |
-| Spin; the swing | the loop's vibration; its going-round is the spin (page). **The swing holds a proton open against the pull of the coils and sets its size** (her "yes", 29 December) | none ("the swing adds no weight", page). In conflict with holding anything open (section 9) | page, marked hers there; hers, 29 December | 7, 12 |
-| Size | set by the swing against the pull (hers, 29 December). The measured radius is an average over versions ("Make sure we are counting versions") | appears only inside the charge's logarithm | hers, 29 December | 9, 11, 12 |
+| Spin; the swing | the loop's vibration; its going-round is the spin (page). *(The part of her "yes" of 29 December that had the swing holding a proton open is replaced by her words of 30 December: the row "The push" below. The swing still sets the size: the next row.)* **The diagonals' swing is a second motion, "it is gravity"** (hers, the afternoon of 29 December); this row is the loop's own | none ("the swing adds no weight", page, said there of the loop's own vibration). No longer asked to hold a proton open (30 December), so the conflict of section 9 falls away as written | page, marked hers there; hers, 29 December | 7, 12 |
+| Size | set by the swing (her "yes" of 29 December; restated by her on 30 December as a leaning: "they move widths vibrations to the larger area"). What keeps a proton open against the pull is, from 30 December, a push between coils and twists (the row "The push"). The measured radius is an average over versions ("Make sure we are counting versions") | appears only inside the charge's logarithm | hers, 29 December | 9, 11, 12 |
 | The pull | moving two quarks apart means more coil between them; every coil costs the same, so the pull is the same at any distance (her "I agree w this approach", 29 December) | 6.93 MeV for each coil's length. **How much distance one coil takes up is open** (hers) | hers | 12 |
+| The push | coils and twists repel and keep a proton open; "It is not electricity" (hers, 30 December) | not known. Whatever holds a proton open against a steady pull carries a share of the weight (half, if its energy goes as one over the size): a line the ledger does not have | hers; the weight is ours (a theory's structure) | 12 |
 | Count of loops | kept in every change | none | hers ("I think") | 6 |
 
 **The score so far** (rule 13). Put in: the unit; the Planck length inside the logarithm; the color cost;
@@ -146,7 +147,7 @@ over down, and its 0.47 leans on the color cost, which was set after seeing the 
 | Spin with spin | none | **against a measurement** (294 MeV), and against eleven more: no same-quark difference is a whole number of coils (section 9) | 7, 13 |
 | A quark with the kind of its neighbors | none | **against measurements** if the strange quark is a heavier step (ours) | 7 |
 | Stretch with stretch across the ring | sets how often a ring pinches (hers) | defined in words; a first count at 3 to 6 coils | 6 |
-| The ring with its own size | the swing against the pull (hers, 29 December) | defined in words; needs the swing to have an energy (section 9) | 9, 12 |
+| The ring with its own size | the swing sets the size (hers, 29 December; a leaning in her own words, 30 December); a push between coils and twists, and not the swing, keeps it open against the pull (hers, 30 December) | defined in words; needs the swing and the push to have energies (section 9) | 9, 12 |
 
 ## 3. Her three ways of being wrong, and what each looks like in numbers
 
@@ -192,8 +193,33 @@ written as a lattice rule (proposal: a loose turn may sit only between two neigh
 hand) and count the rings left for each makeup. **Fails** if a proton's makeup keeps no ring that holds coil.
 (The electron's half of B3 cannot fail, as the audit found, and is dropped as a test.) What it adds to the
 ledger: the number of arrangements for one makeup, which is the raw material for any combined effect.
+*(30 December 2026: a fold may go without twist, hers, so "thirds at folds" is counted with fewer thirds
+than folds as well as one to a fold. Not run.)*
 
 **Test 5. Orphans, both ways** (the handoff's B8, widened). A table, laptop.
+
+*30 December 2026 (as it stands at the end of that day; the steps are in the notebook):* "three corners hold
+no coil" is exact for every length and for either hand (`sandbox/three_corner_why_look.py`, a look). By her
+decision of that day a fold may go without twist ("Yes a loop can have folds w/o twist."), so rings made of
+folds only are open to particles with fewer thirds than folds. Her line on arrangement, the same day: "just
+the arrangements that differ based on quark types: 3 equidistant, opposite hands twist together with one
+hand on other side, etc" (read, ours: three alike twists at equal distances; in a makeup of both directions
+two opposite twists together and the third on the other side; it is her answer to how her earlier "Should
+be twists equidistant" and "The stretches are not always through alike" sit together); the ring of four
+folds has two stretches of each hand at every size up to
+six coils, so it is not that particle and stays on the list below as a ring with no particle. Among rings
+that are one piece laid down three times, the only ones searched with that symmetry, the smallest with coil
+has nine corners and 6 tight turns: nine folds, or three folds with six wide bends
+(`sandbox/same_hand_stretches_look.py`, part E, a look); with no symmetry asked for, a ring of eight wide
+bends and no fold holds three equal stretches of one hand at the corners of an equal-sided triangle
+(`sandbox/eight_corner_look.py`; with no fold it holds no twist by her words). The rings of eight, nine and
+twelve corners join the rings this test has to sort. Loops with all their coil of one hand are not rows of
+this table: she keeps the closing rule, and by the closing formula no such loop closes as tape at any size
+(`sandbox/tape_closing_proof_look.py`). Loops that close as tape with a zigzag in them (one hand followed at
+once by the other, no corner between), which the counts by corners and stretches leave out, are rows: about
+a fifth of the loops of up to 12 steps that hold a tight turn, none of them in the ladder's families at
+those sizes (at 12 steps the count reaches four folds at 4 and 8 tight turns and a proton's kind of loop at
+4 only; a proton's kind from 10 tight turns up, and six folds with coil, were not read for zigzags).
 
 - *Rings with no particle:* four folds with coil (4, 8, 16, 20 … tight steps, which the ladder left out and
   whose four thirds can add up to one whole charge); rings with no fold that carry coil; six corners with wide
@@ -203,7 +229,9 @@ ledger: the number of arrangements for one makeup, which is the raw material for
   strange), with a fold for each quark as in the proton's ring, can have only the bare triangle, with no coil,
   yet all three are measured and heavy (1,232 MeV and up). Three downs also have the electron's makeup, three
   thirds one way. **Fails** (for the rule as written) unless something lets like thirds hold coil. This is the
-  sharpest coverage test the picture has, and it needs no run.
+  sharpest coverage test the picture has, and it needs no run. *(30 December 2026: her decision that a fold
+  may go without twist lets a ring with more than three folds hold three like thirds, so the rule as written
+  no longer fails outright; which ring it is, is open and hers.)*
 
 **Test 6. Pinching, with a number** (the handoff's B6 and B7, refined). Two rival readings, written before
 the held-out sizes are read:
@@ -333,11 +361,11 @@ proton's kind of ring with the spins lined up, is "not mine"). 4: "no prediction
   sigmas, both xis, the omega-minus, the pions, kaons, K*, D, D*, D_s, D_s*, B, B*, omega, eta_c, J/psi,
   eta_b and Upsilon; the proton's charge radius 0.8407 ± 0.0006 fm; the neutron's mean-square charge radius
   −0.1155 ± 0.0017 fm² and magnetic moment −1.9130. Still from memory, to verify: the sigma(1385) and
-  xi(1530), the rho, the pion's and kaon's radii, the neutrino's bound (0.8 eV; a newer bound is lower), the
+  xi(1530), the rho, the pion's and kaon's radii, the neutrino's bound (0.8 eV; a newer bound is lower: 0.45 eV, the Karlsruhe institute's page on the KATRIN result, read by its title 31 December 2026), the
   lifetimes, and up over down.
 - The string tension (the measured steady pull between a heavy quark and antiquark): search excerpt read
   29 December gives its square root as 445(3)(6) MeV from one lattice paper (which paper: to verify) and 394 MeV
-  from a charmonium fit; 0.18 GeV² is the textbook figure (from memory, to verify). That is 0.8 to 1.0 GeV for
+  from a charmonium fit; 0.18 GeV² is the textbook figure (first written from memory; read 2 January 2027 on Wikipedia's page "Cornell potential", which has "≃0.18 GeV²" and gives Deur, Brodsky and de Téramond, Prog. Part. Nucl. Phys. 90, 1 (2016), arXiv:1604.08082, for it; that paper not opened by us). That is 0.8 to 1.0 GeV for
   each fm. The string breaks near 1.25 fm with heavier-than-real quarks and nearer 1 fm with real ones: the
   same excerpt; which papers, to verify.
 - Foldy's term for the neutron's charge spread, −0.126 fm² from the magnetic moment alone: search excerpt
@@ -368,8 +396,10 @@ that morning except the definitions box, the pairs table, section 6 and the sour
 changes in place.
 
 **Read back as one set (rule 20).** *Decided by her:* a proton has a curl for each quark, and an electron's
-three thirds share one curl; her rate stands (four thirds of twist is one anti-curl); the swing holds a proton
-open against the pull of the coils and sets its size; the push between twists is ordinary electricity; the
+three thirds share one curl; her rate stands (four thirds of twist is one anti-curl); coils and twists repel
+and keep a proton open, and the push is not electricity (her words of 30 December 2026, which replace the
+parts of this day's "yes" on the swing holding it open and on the push as ordinary electricity); the swing
+sets its size (the part of that "yes" still standing, restated by her on 30 December as a leaning); the
 pull is steady, because every coil costs the same; three folds go with the three colors, and where possible a
 fold sits on the twisted stretch of coil; her bar is "right on the money or no success", and a known gap means
 a missing line to find. *Confirmed by her, in her chat assistant's wording:* one charge rule (each quark pays
@@ -397,9 +427,9 @@ corrections.
 | K4 | a neutron born with one curl and four thirds | 0 parts, the neutrino's row; 32 with two coils caught; 22 once spread, so spreading runs downhill by 4.33 MeV | exact |
 | K5 | the ball with its edge corrected | edge 1.085 fm, 0.796 MeV; the lead 1.70, not 1.47 (a shell gives 1.64, the measured shape 1.57); measured 1.2933 | arithmetic on a measurement |
 | K6 | the charge part by pairs | the proton's three pairs cancel; the neutron's give −1/3; for two example layouts (the like pair opposite each other, or a third of the way round, at the distances the two radii give) 0.30 to 0.48 MeV, the upper figure with a spread over versions. Not a bound: the radii fix how far out the like pair sits, not how far apart. Needed 1.20, which is a like pair 0.40 fm apart; published 0.58, 1.00, 1.30 | arithmetic on measurements |
-| K7 | are differences between particles of the same makeup whole coils? | nine between particles of the same quarks (about seven independent: two D pairs and two K* pairs are near-copies) and two between the charged leptons: 0 of 11 within a tenth of a whole number at 6.93 MeV; chance gives 2.2 | measurements |
+| K7 | are differences between particles of the same makeup whole coils? | nine between particles of the same quarks (about seven independent: two D pairs and two K* pairs are near-copies) and two between the charged leptons: 0 of 11 within a tenth of a whole number at 6.93 MeV *(corrected 31 December: with the five gaps between the two spins of the sigmas and xis, which this list left out, 1 of 16; `docs/handoffs/REVIEW_RESPONSE_2026-12-31_second.md`, section 3)*; chance gives 2.2 | measurements |
 | K8 | does any one weight from 4 to 12 MeV fit them? | no better than shuffled numbers: best 7.53 MeV, score 0.69, matched by shuffles one time in four (one in twelve with the near-copies dropped, nearly one in two for the seven quark pairs alone). Some weights put 7 of the 11 within a tenth (4.53 MeV); shuffled numbers manage that nine times in ten (part 7) | measurements |
-| K9 | the tape at the published pull | if one strand of the ring carries the whole published pull: a coil takes up 0.0069 to 0.0088 fm; 134 coils make 0.93 to 1.18 fm; such a ring holds nothing beyond 0.23 to 0.29 fm; measured 0.84. Short by 2.9 to 3.6 times (**the expectation said three or more: failed as written**). If the ring's two strands share the pull: 0.46 to 0.59 fm, short by 1.4 to 1.8 (part 7) | a measured radius; a published pull read in excerpts; three assumptions of ours |
+| K9 | the tape at the published pull | if one strand of the ring carries the whole published pull: a coil takes up 0.0069 to 0.0088 fm; 134 coils make 0.93 to 1.18 fm; such a ring holds nothing beyond 0.23 to 0.29 fm; measured 0.84. Short by 2.9 to 3.6 times (**the expectation said three or more: failed as written**). If the ring's two strands share the pull: 0.46 to 0.59 fm, short by 1.4 to 1.8 (part 7). *Corrected the same day: these bound one charge's distance; the measured radius, which weighs charges by sign, is bounded by 0.289 of the tape and not a quarter, so 2.5 to 3.1 and 1.2 to 1.6 (below, "Test 11, run as a look")* | a measured radius; a published pull read in excerpts; three assumptions of ours |
 | K10 | weight times width | proton 4.00, pion 0.47, kaon 1.40 (in units of ħc): not one number | measurements (two radii from memory) |
 | K11 | the neutron's magnetic moment alone | a charge spread of −0.1266 fm², more than the whole measured −0.1155 | published arithmetic (Foldy) |
 | K12 | the muon with coils paying nothing | laid as an electron's three thirds: 15.17 coils; 14.40 or 14.25 as 2 and 1; 13.52 or 13.22 as one on each of three curls. Her own muon of 28 December (seven thirds, four the neutrino's and three more) gives the same 15.17. Over all eleven ways of laying seven thirds the count runs from 10.6 to 15.2, with 3 or 0 near a whole number by how the base is charged (chance 2.2); over the nine ways of laying six, 1 or 3 (chance 1.8), one of them 14.99 (part 7). The count cannot pick a layout | arithmetic on a measurement |
@@ -437,12 +467,15 @@ the color cost that sets it was chosen after seeing the numbers.
    the charge sits on the ring, all the weight past the quarks is coil at rest, and the pull measured between
    heavy quarks is the pull of her strands). At the published pull the proton's tape is about 1 fm if one
    strand carries it and about 2 fm if two share it, and cannot reach 0.84 fm from its own middle either way
-   (short 2.9 to 3.6 times, or 1.4 to 1.8). Three ways
+   (short 2.9 to 3.6 times, or 1.4 to 1.8; by the exact bound found later the same day, 2.5 to 3.1, or 1.2
+   to 1.6; on the rings actually read, 4.4 or more, or 2.2 or more). Three ways
    out, each a test: the pull in her picture is a third of the published one (then the spacing of heavy quark
    pairs has to come out of the same coils); the charge is spread wider than the ring by the swing (then
    weight times width has to work across particles, and K10 says it does not as it stands); or most of a
    proton's weight is not coil.
-5. *A swing that holds something open has weight* (a theory's structure). A push comes from an energy that
+5. *A swing that holds something open has weight* (a theory's structure). *(30 December 2026: by her newer
+   words it is the push between coils and twists that holds a proton open, and it is not electricity; "the
+   swing holds the proton open" below is replaced, and the arithmetic applies to the push.)* A push comes from an energy that
    falls as the size grows. Against a steady pull, an energy that goes as one over the size carries half the
    weight at rest (exact); in the published bag, where the pull goes as the volume, it carries three quarters
    (already reproduced here, `sandbox/bag_look.py`). So "the swing holds the proton open" and "the swing adds
@@ -474,15 +507,130 @@ up, which test 12 checks. **Fails** if no placement gives (a) within its range; 
 part if none gives (b). Owed before it is run as more than a look: the neutron's magnetic moment as a fourth
 target, because Foldy's term says the spread cannot be read from where the charges sit alone (K11). Laptop.
 
+**Test 11, run as a look** (29 December, after the audit; `sandbox/shape_numbers_look.py`, three runs
+kept in `sandbox/out/`; ours; nothing registered, so it can kill and cannot crown). The rings: every
+five-cornered ring made of stretches of one hand between its corners (so none with a zigzag; the outside
+review of 30 December found rings with one at 8 and 10 tight turns) that closes as tape at 4, 10, 16, 22, 28
+and 34 tight turns, which is 1, 4, 3, 10, 5 and 16 different shapes, all under six coils (a proton would
+have about 134). Weight spread evenly along the
+tape. The three charges placed three ways: F at the three folds (her words of the day: "where possible, the
+fold will occur on the twisted coil segment"); S each spread along one of the five stretches; H all three
+hopping alike over the whole ring (her leaning). A version is which place holds the odd quark. Three shape
+numbers: ρ, the proton's charge radius over the tape's length; (a) and (b) as above.
+
+| | written before the run | what came back |
+|---|---|---|
+| S1 | every version counted equally, or all three hopping alike, gives (a) = 0 on every ring (exact) | held |
+| S2 | no radius above 0.2887 of the tape (the exact bound, found while writing this look), and the largest at the folds between 0.17 and 0.24 | the bound holds; the largest is 0.161: **failed as written** (the rings are more compact than guessed) |
+| S3 | with the like pair on the two folds farthest apart, (a) is negative on more than half the rings | 12 of 39: **failed** |
+| S4 | no placement within a tenth of (a) = −0.163 with (b) at 0.70 or more | held on sizes 4 to 16; with the larger sizes 5 such placements: **failed** |
+| S5 | the pull the largest ρ allows is 0.19 to 0.27 GeV for each fm | 0.178: **failed as written** (lower still) |
+
+*Lines written before the larger sizes were read* (rule 14, in a look's small way). For size 22, from sizes
+4 to 16: the number of shapes 2 to 8 (10: missed); the largest ρ at the folds 0.14 to 0.17 (0.157); the
+tape's own average distance 0.10 to 0.12 of its length (0.106 to 0.114); the largest (b) 0.65 to 0.95
+(0.714); placements near (a) with (b) at 0.70 or more, none to three (one). For sizes 28 and 34, from sizes 4
+to 22: the tape's own 0.10 to 0.12 (inside, both); the largest ρ at the folds 0.14 to 0.17 (0.150, 0.156); the
+largest (b) of one family of placements (the like pair on the ring's shortest stretch and the stretch beside
+it, the odd quark on the stretch on the other side) 0.70 to 0.78 (0.803 and 0.805: missed); that family's (a) where its (b)
+is 0.68 or more, −0.21 to −0.12 (−0.163 at 28; −0.180 to −0.097 at 34: missed at 34); placements within a
+tenth of both targets, one to eight (one). Seven of ten parts inside.
+
+*What it shows.*
+
+1. *Counting versions equally erases the neutron's spread* (exact). If each quark is as likely to be at each
+   of the three places, or all three hop alike over the ring, the three have the same average and the
+   charges cancel: (a) = 0. So her "make sure we are counting versions" and her leaning that the thirds hop
+   with smoothing both leave the neutron's measured spread to something other than where the charges sit.
+   The published candidate is Foldy's term, from the neutron's magnetic moment alone: −0.1266 fm² against
+   −0.1155 ± 0.0017 measured, one part in ten too large. Whether that term is to be added to the spread from
+   places or already counts it is a published argument (general knowledge, to verify), so the look shows both
+   readings: (a) = −0.163 with nothing taken off, +0.016 with Foldy's term taken off. For the first the
+   versions must count unequally, the odd quark sitting nearer the middle.
+2. *The bound on the tape, corrected* (exact; a correction of ours to K9 and to item 4 above). A point of a
+   closed ring is at most a quarter of the ring's length from its middle, and that is what K9 used. The
+   measured radius is the charges' squared distances weighed by their signs, two thirds for each of the like
+   pair and minus a third for the odd one, so with the odd quark at the middle it reaches 2/√3 times the
+   like pair's distance: at most 0.2887 of the tape. The ring must then be at least 2.91 fm (not 3.36), the
+   pull at most 0.32 GeV for each fm (not 0.28), and the shortfall at the published pull is 2.5 to 3.1 times
+   with one strand and 1.2 to 1.6 with two (not 2.9 to 3.6 and 1.4 to 1.8). The fresh reader confirmed the
+   quarter for a point; neither of us had asked whether the radius is a point's distance.
+3. *What the rings themselves give* (read from their points). The tape's own average distance from its middle
+   is 0.106 to 0.115 of its length at every size (a flat circle would give 0.159: these rings are not flat),
+   and ρ at the folds is 0.12 to 0.16, with no growth from 4 to 34 tight turns. If that held at a proton's
+   size, which is not read and is no claim, the proton's tape would be 5.2 to 7.2 fm long, one coil would
+   take up 0.039 to 0.054 fm, and the pull would be 0.13 to 0.18 GeV for each fm (half that if half the
+   weight is swing), against 0.8 to 1.0 published: the tape short by 4.4 times or more, or 2.2 or more with two
+   strands. This is her open item, "the distance one coil takes up", under three assumptions of ours (the
+   charges at the folds, all the weight coil at rest, the shape at 134 coils like the shape under six).
+4. *Electricity alone does not place the charges* (a measurement's sign). With the like pair on the two folds
+   farthest apart, the neutron's spread has the measured sign on 12 rings of 39.
+5. *The charge part by pairs* (arithmetic on a measurement). At the folds with versions counted equally, (b)
+   is 0.19 to 0.40, which is 0.33 to 0.68 MeV; with the like pair farthest apart, 0.17 to 0.21 (0.29 to 0.36
+   MeV); the rule needs 0.70 (1.20 MeV), which is a like pair closer together than 0.48 of the proton's
+   radius (an identity). Of 1,287 placements and versions 33 reach it, none below 22 tight turns (with
+   1/distance taken between the middles of steps; over whole steps 49 reach it, three of them at 16 tight
+   turns: item 7): 32 have the
+   like pair on the ring's shortest stretch and a stretch beside it, and one has it on two folds two steps
+   apart. The largest (b) rises with size (0.50, 0.57, 0.70, 0.71, 0.80, 0.81) and so has not settled.
+6. *Both targets at once* (rule 13: a close number is not a result). Of 1,287 placements and versions, 58
+   are within a tenth of (a) = −0.163 and 39 within a tenth of (b) = 0.70; 3 are within both, where unrelated
+   numbers would give 1.8. With Foldy's term taken off: none, where 2.9 would be chance. No placement is
+   picked out.
+7. *From the outside review of 30 December* (`docs/handoffs/REVIEW_RESPONSE_2026-12-30.md`; made again in
+   `sandbox/review_recheck_look.py`). (i) Placement S spreads each charge along a stretch for its squared
+   distance and samples it at the middles of steps for 1/distance. Over whole steps (b) changes by up to
+   14.6 percent: within a tenth of (b), 43 and not 39; within both, 7 and not 3; reaching 0.70, 49 and not
+   33. (ii) Placement F with the weight at the three twists, not along the tape: the proton's radius is
+   then the like pair's distance over root 3, so (b) is 1/(3 root 3) = 0.192 on every triangle, 0.330 MeV
+   against the 1.20 the rule needs, and no mix of the three versions on one of these rings gives more than
+   0.352 (0.604 MeV). The rule's charge part cannot come from point twists that also carry the weight.
+
+*What it does not show.* Which ring, if any, is a proton. That charges sit at folds or on stretches. Anything
+about the swing, which is in none of these numbers. The proton's own small term from its magnetic moment is
+left out. The sums for placement S sample each stretch at the middles of its steps, which moves (b) by up
+to 14.6 percent (item 7). Rings that hold a zigzag are not among those read. Sizes 7 to 14 coils are not
+touched.
+
+*What test 11 still needs before it is more than a look:* the neutron's magnetic moment as a target of its
+own; and a rule, hers to give, for how much each version counts (equal counting is now known to give zero).
+*Corrected the afternoon of 29 December:* the magnetic moment is not needed. In a picture of three quarks
+its term is cancelled at leading order (N. Isgur, arXiv:hep-ph/9812243, read in its own text), so the plain
+reading of (a), −0.163, is the target and the reading "with Foldy's term taken off" in items above is set
+aside. The same paper has our exact result in print: three quarks treated alike give no spread. What test
+11 needs is the rule for how much a version counts, and the published one is the spin rule of test 15.
+
+*30 December 2026: a line of hers that bears on it, our reading of it as a rule, and a first look*
+(`sandbox/arrangement_by_makeup_look.py`, a look; the notebook has the whole of it). "just the arrangements
+that differ based on quark types: 3 equidistant, opposite hands twist together with one hand on other side,
+etc". Read (ours; her words name no particle): in a proton the odd twist sits together with one of the
+alike pair and the other is across. With the weight at the three twists the neutron's spread is (b² + c² − 2a²)/9 and the proton's
+mean-square radius a²/3 (exact; a between the alike twists, b and c between unlike ones), so the spread is
+negative whenever the alike twists are farther from each other than from the odd one: the measured sign on
+all 39 rings with the alike pair on the two folds farthest apart (true by construction, so no evidence),
+where the weight along the tape gave 12 of 39 (item 4 above). On one spot the ratio is −1/3 against −0.163:
+twice too much. On 28 of the 39 rings one fold is exactly as near to each of the other two. On most of the
+30 rings whose wide bends follow one another, the fold that gives the measured sign changes with where the
+weight sits (weight at the twists: across the loop from the wide bends on 30, beside them on 0 and 3; along
+the tape: across on 6, beside them on 27 and 11; some fold under both readings on 6), so **where the weight
+sits is the factor to settle before test 11 can place a charge** (ours). Of the look's thirteen checks five
+were guesses that could fail, and four of the five failed. What it must face: up, up, down is measured in
+two weights, so the quark types alone do not pick the arrangement (a measurement); in print the spins do (a
+theory's structure; that the heavy up, up, down is arranged as three alike is general knowledge, to
+verify), which is test 15's rule.
+
 **Test 12. The pull, with a ruler.** Once test 11 gives a ring's reach in coils: one coil's length is 0.8407
 fm over that reach, and her pull is 6.93 MeV over that length. Target: 0.8 to 1.0 GeV for each fm. Today's
-bound says it comes out at 0.28 or less if the charge sits on the ring and all the weight is coil. **Fails**
+bound says it comes out at 0.28 or less if the charge sits on the ring and all the weight is coil
+(0.32 or less by the corrected bound; 0.13 to 0.18 on the shapes read so far: "Test 11, run as a look"). **Fails**
 as in item 4 above unless one of the three ways out is taken, and each of those is itself a number: the
 spacing of the levels of charm with anti-charm (the J/psi, measured to two parts in a million, and its
 neighbors) is where the published pull is read from, so her pull has to give that spacing.
 
 **What tests 11 and 12 do not test.** Her decision of 29 December is that the swing, against the pull, sets
-the size. Both tests take the size from where the thirds sit on the ring's layout and from one coil's length;
+the size *(as it stands from 30 December 2026: a push between coils and twists, not the swing, keeps a proton
+open against the pull; the size stays with the swing, in her words the reach of the vibrations, a leaning;
+so the radius needs the push's strength as well)*. Both tests take the size from where the thirds sit on the ring's layout and from one coil's length;
 the swing is in neither. If the swing sets the size, the radius needs two things: the distance a coil takes
 up (which sets the pull) and how hard the swing pushes. Her "one number the radius still needs" holds only if
 the swing's strength is a pure number, as the page's "weight times width comes out the same for every loop"
@@ -491,7 +639,8 @@ object on the tape (what moves, and how wide): hers to say. Then the test is the
 the size equals the swing's energy, against 0.8407 fm.
 
 **Test 13. What the spin line has to be.** The eleven differences of K7, plus the delta's, are the data. In
-her picture the candidates are the count of coils (out: K7, K8) and the swing, which she has now given a job.
+her picture the candidates are the count of coils (out: K7, K8) and the swing, which she gave a job on 29 December (setting the size; holding a proton open went to the push
+on 30 December).
 The published form says each difference goes as one over the product of the two weights: D* less D over B*
 less B is 142.0 ÷ 45.2 = 3.1, and the bottom quark is about 3.3 times the charm. **Blocked on objects:** she
 has not said what a strange, charm or bottom quark is; with those, the test is whether her swing gives the
@@ -504,6 +653,28 @@ pick among the layouts of its thirds (K12); and the weight rule alone would spre
 (K3). **Asked of her, once:** in a muon, do the three thirds that are not the neutrino's stay together on one
 curl, as in an electron, or spread onto the coils, as a proton's do? If they spread, something must say why
 those curls show no color.
+
+**Test 15. The spin line: two targets from one rule** (her chat session's proposal of the afternoon of 29
+December, "not mine yet"; the form is the published one). One rule for spin alignment has to give both the
+delta's 293 MeV over the nucleon (1232 ± 2 less 938.9; 271 by the pole) and the neutron's charge spread,
+−0.1155 ± 0.0017 fm², read plainly (the correction under test 11). In her objects the spread is one number:
+the like pair's mean-square distance from the middle exceeds the odd one's by 0.173 ± 0.003 fm² (0.806
+against 0.690 fm if no quark has a smear of its own). *The published form, at first order*
+(`sandbox/spin_line_look.py`; the relation is ours, worked 29 December, to be checked against Carlitz,
+Ellis and Savit 1976 and Isgur, Karl and Sprung 1981, which were not read): spread = −(gap ÷ (4 × step)) ×
+the proton's scalar spread, and less if the spin force has a range. It needs a third measured number, the
+step to the first excited state. Read six ways from the measured excited nucleons the step is 251 to 591
+MeV, and the relation gives −0.09 to −0.21 fm² (−0.05 to −0.13 with the quarks' 0.27 fm² trembling smear
+taken off the proton's radius). So the published rule gives the sign, and the size to about two; which
+reading of the step is right is not free to choose after the answer. *For her picture:* a version counts
+for less by its spin cost over the step, which is the rule test 11 lacks. **Blocked on objects:** what
+"aligned" is for two twists on the tape; what "touching" is (the published force acts only on contact);
+what a ring's first excited swing is and what it costs. With those, the targets are the gap and the spread.
+Held-out numbers that need only up and down quarks are few: the ratio of the proton's magnetic moment to
+the neutron's, −1.460 measured, where three quarks treated alike give −3/2 (Isgur's equation 4). The
+sigma-zero's 77 MeV over the lambda (K7: the same three quarks with their spins arranged two ways) waits
+for her strange quark, as test 13 does. **Fails** if one rule cannot give the gap and the 0.173 fm²
+together, or needs a step the excited nucleons do not show.
 
 **What this section cannot show.** Everything in section 8 still holds. The second look's parts 3 to 5 treat
 strange, charm and bottom quarks, mesons and the delta as "the same quarks with more coil", which is our

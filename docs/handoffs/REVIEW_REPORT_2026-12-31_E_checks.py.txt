@@ -1,0 +1,243 @@
+#!/usr/bin/env python3
+"""Reproduce the numerical checks in Document E. Python 3.10+.
+
+Run: python3 Omega_review_checks.py geometry.json
+Or:  python3 Omega_review_checks.py geometry_handover_2026-12-31.zip
+The geometry file is optional. This reads only JSON and never runs supplied code.
+Add --scan for the optional 2,000 randomized trials (requires NumPy).
+For the original tests run tape_lattice.py and tape_lattice.py full from separate
+copies of the handover, since the original writes its own geometry.json.
+This script does not enumerate rings, assign twists to folds or fit a mass.
+Reported coil estimates are arithmetic on supplied masses, never geometry counts.
+"""
+import argparse
+from collections import Counter
+from fractions import Fraction as F
+from itertools import product, permutations
+import json
+from math import sqrt, cos, pi
+from pathlib import Path
+import random
+from zipfile import ZipFile
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+def dot(a,b):
+    return sum(x*y for x,y in zip(a,b))
+
+def cross(a,b):
+    return tuple(a[i-2]*b[i-1]-a[i-1]*b[i-2] for i in range(3))
+
+def cols(m):
+    return list(zip(*m))
+
+def mat(a,b):
+    return [[dot(row,col) for col in cols(b)] for row in a]
+
+def mv(a,x):
+    return tuple(dot(row,x) for row in a)
+
+I = [[int(i==j) for j in range(3)] for i in range(3)]
+
+def audit_json(path):
+    if path.suffix.lower()=='.zip':
+        with ZipFile(path) as z:
+            data=json.loads(z.read('geometry.json'))
+    else:
+        data=json.loads(path.read_text(encoding='utf-8'))
+    vectors={tuple(sign[i]*p[i] for i in range(3)) for p in permutations((2,1,1))
+             for sign in product((-1,1),repeat=3)}
+    require(vectors==set(map(tuple,data['steps'])) and len(vectors)==24,'steps')
+    # G-4. Build the eight positive and negative turns from the four pole lines.
+    poles=[(1,1,1),(1,-1,-1),(-1,1,-1),(-1,-1,1)]
+    rotations=[]
+    for s in poles:
+        for sense in (1,-1):
+            rotations.append([[s[i]*s[j]*int((i-j)%3==sense%3) for j in range(3)]
+                              for i in range(3)])
+    require(rotations==[t['matrix'] for t in data['turn_matrices']],'G-4')
+    edges={}
+    kinds=Counter()
+    for t in data['turns']:
+        u,v=tuple(t['from']),tuple(t['to'])
+        r=t['turn_number']
+        R=rotations[r]
+        require(u in vectors and mv(R,u)==v and (u,v) not in edges,'turn')
+        # Shortest rotation from u to v. Norm squared of both steps is 6.
+        x,y,z=cross(u,v)
+        K=[[0,-z,y],[z,0,-x],[-y,x,0]]
+        K2=mat(K,K)
+        P=[[I[i][j]+F(K[i][j],6)+F(K2[i][j],6*(6+dot(u,v))) for j in range(3)]
+           for i in range(3)]
+        require(mv(P,u)==v and mat(P,cols(P))==I,'plain fold')
+        D=mat(R,cols(P))
+        c=(sum(D[i][i] for i in range(3))-1)/2
+        ss=dot(v,(D[2][1]-D[1][2],D[0][2]-D[2][0],D[1][0]-D[0][1]))/12
+        # ss is sin(angle) divided by sqrt(6).
+        d=dot(u,poles[r//2])*(1-2*(r%2))
+        h=(d>0)-(d<0)
+        k,c0,s0={4:('tight',F(-5,11),F(4,11)),2:('wide',F(1,5),F(2,5)),
+                 0:('fold',1,0)}[abs(d)]
+        require((c,ss)==(c0,h*s0) and (t['kind'],t['hand'])==(k,h),'G-7')
+        kinds[k]+=1
+        edges[u,v]=(k,h,P,R)
+    require(len(edges)==192,'turn count')
+    print('Exact G-7 checks:',dict(kinds))
+    for a in data['example_rings']:
+        steps=list(map(tuple,a['steps']))
+        p=(0,0,0)
+        pts=[]
+        plain=rigid=I
+        nets=Counter()
+        for u,v in zip(steps,steps[1:]+steps[:1]):
+            pts.append(p)
+            p=tuple(x+y for x,y in zip(p,u))
+            k,h,P,R=edges[u,v]
+            nets[k]+=h
+            plain,rigid=mat(P,plain),mat(R,rigid)
+        net=[nets['tight'],nets['wide']]
+        require(pts==list(map(tuple,a['points'])) and p==(0,0,0)
+                and len(set(pts))==len(pts),'ring')
+        require(rigid==I and net==a['net_tight_and_net_wide'],'G-8')
+        require((plain==I)==(net==[0,0])==a['closes_as_tape'],'bare frame')
+        print(a['id'],'net tight, wide',net,'plain frame is identity',plain==I)
+    # A cyclic list of allowed directions can have balanced hands and nonzero displacement.
+    sample=[(2,1,1),(-1,-2,1),(1,1,2),(1,-2,-1)]
+    frame=I
+    for a,b in zip(sample,sample[1:]+sample[:1]):
+        frame=mat(edges[a,b][2],frame)
+    end=tuple(map(sum,zip(*sample)))
+    require(frame==I and end==(3,-2,3),'path counterexample')
+    print('Balanced frame, open path, displacement',end)
+    print('Reported five-corner bins, stretch limit 6:',data['family_counts_stretches_to_6']['5_corners'])
+
+def partitions(n,cap=4):
+    if n==0:
+        yield ()
+    for a in range(min(cap,n),0,-1):
+        for tail in partitions(n-a,a):
+            yield (a,)+tail
+
+def site_totals(chunks,target):
+    return sorted({tuple(a*h for a,h in zip(chunks,signs))
+                   for signs in product((-1,1),repeat=len(chunks))
+                   if dot(chunks,signs)==target})
+
+def worksheet():
+    # Each number is one occupied site's entire signed twist. Only whole-site reversal is allowed.
+    for name,sites,q in [('electron',(-3,),-1),('nu',(-4,),0),('mu',(-3,-4),-1),
+            ('p, Delta+',(-2,-2,1),1),('n, Delta0',(-2,1,1),0),
+            ('Delta++',(-2,-2,-2),2),('Delta-',(-1,-1,-1),-1),
+            ('pi+, rho+',(-2,1),1)]:
+        print(name,'T',sum(sites),'passes thirds',sum(sites)%3==0,
+              'parts',sum((4-abs(x))**2 for x in sites),
+              'possible signed sites for target Q',site_totals(tuple(map(abs,sites)),3*q))
+    for nq,na in [(1,0),(2,0),(3,0),(1,1),(4,0),(2,2),(4,1)]:
+        totals=sorted({sum(q)-sum(a) for q in product((2,-1),repeat=nq)
+                       for a in product((2,-1),repeat=na)})
+        require(all((v+nq-na)%3==0 for v in totals),'residue')
+        print('q, anti-q',nq,na,'possible sums in thirds',totals)
+
+def all_sites(positive,negative):
+    # Enumerate placements up to permuting sites, both signs of each full curl.
+    seen=set()
+    for layout in partitions(positive+negative):
+        for plus in product(*(range(s+1) for s in layout)):
+            if sum(plus)!=positive:
+                continue
+            occ=tuple(sorted((p,s-p) for s,p in zip(layout,plus)))
+            if occ in seen:
+                continue
+            seen.add(occ)
+            costs=sorted({sum((4*h+p-n)**2 for (p,n),h in zip(occ,hands))
+                          for hands in product((-1,1),repeat=len(occ))})
+            print('(+,-) per site',occ,'parts',costs,'MeV',[round(x*.4332,4) for x in costs])
+            if positive==negative==2:
+                require(min(costs)>=8,'P2')
+    return seen
+
+def muon():
+    rows=[]
+    for layout in partitions(7):
+        parts=sum((4-x)**2 for x in layout)
+        aligned=bool(site_totals(layout,-3))
+        odd=len(layout)%2==1
+        # Preserving +2 and -2 as indivisible packets needs a +2 site and a separate
+        # site of size >=2 among the five negative thirds, if every twist cancels.
+        locked=aligned and 2 in layout and sum(x>=2 for x in layout)>=2
+        estimates=[(105.658-parts*.4332*c)/6.9315 for c in (1,1.1795)]
+        print('mu',layout,parts,'aligned charge',aligned,'odd',odd,'locked pair',locked,
+              'fitted estimates only',[round(x,4) for x in estimates])
+        rows.append((aligned,odd,locked,estimates))
+    counts=(len(rows),sum(a for a,o,l,n in rows),sum(a and o for a,o,l,n in rows),
+            sum(o and l for a,o,l,n in rows))
+    require(counts==(11,9,5,3),'mu counts')
+    print('total, signed, signed+odd, also locked',counts)
+    print('near integer by column',[sum(abs(n[j]-round(n[j]))<.1 for a,o,l,n in rows)
+                                      for j in range(2)])
+
+def decay():
+    # X=B+L, Y=3B+L. Entries are (B,L) for each particle.
+    baryon,lep,anti,zero=(1,0),(0,1),(0,-1),(0,0)
+    cases=[('n beta',baryon,[baryon,lep,anti]),('mu decay',lep,[lep,anti,lep]),
+           ('pi+',zero,[anti,lep]),('Delta',baryon,[baryon,zero]),
+           ('p to e+ pi0',baryon,[anti,zero]),('n to 3 nu',baryon,[lep]*3),
+           ('n to 2 nu + anti',baryon,[lep,lep,anti]),('n to nu pi0',baryon,[lep,zero]),
+           ('Delta- to e- gamma',baryon,[lep,zero]),('nu to n',lep,[baryon]),
+           ('mu to e gamma',lep,[lep,zero])]
+    def signed(b,l):
+        x,y=b+l,3*b+l
+        require((y-x,3*x-y)==(2*b,2*l),'inverse')
+        return x,y
+    for name,ini,out in cases:
+        print(name,'(X,Y)',signed(*ini),'->',signed(*map(sum,zip(*out))))
+
+def spin_radius():
+    for J,pair in [(F(1,2),1),(F(1,2),0),(F(3,2),1)]:
+        total=(J*(J+1)-F(9,4))/2
+        first=(pair*(pair+1)-F(3,2))/2
+        print('J, pair',J,pair,'singlet weights',F(1,4)-first,F(1,4)-(total-first)/2)
+    actual=.8407**2
+    foldy=1.5*(2.7928473446-1)*(197.3269804/938.27208943)**2
+    print('Sachs, Dirac, Foldy (fm^2)',actual,actual-foldy,foldy)
+    for length in (.929,1.161):
+        bound=length/sqrt(12)
+        print('L, static bound, shortfall factor, with Foldy if Dirac, missing fm^2',
+              length,bound,.8407/bound,sqrt(bound**2+foldy),actual-bound**2-foldy)
+
+RATIOS=[15.169,241.111,11.103,20.488,20.286,20.753,6.518,16.275,57.448,57.411,
+        93.440,27.911,27.580,27.373,31.298,30.767]
+
+def grid(simulate):
+    gaps=[r*6.9315 for r in RATIOS]
+    best,unit=max((sum(cos(2*pi*d/(i/1000)) for d in gaps)/len(gaps),i/1000)
+                  for i in range(4000,12001))
+    print('Gaps within 0.1 coil:',sum(abs(x-round(x))<.1 for x in RATIOS))
+    print('Scan using rounded ratios: best unit and score',unit,best)
+    if simulate:
+        import numpy as np
+        units=np.arange(4000,12001)/1000.
+        rng=random.Random(20261229)
+        hits=0
+        for i in range(100):
+            shifted=np.array([[d+12*rng.random() for d in gaps] for _ in range(20)])
+            tops=np.cos(2*np.pi*shifted[:,:,None]/units).mean(axis=1).max(axis=1)
+            hits+=int(np.count_nonzero(tops>=best))
+        print('Python random.Random, 2,000 jittered scans:',hits)
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('geometry',type=Path,nargs='?')
+    parser.add_argument('--scan',action='store_true')
+    args=parser.parse_args()
+    if args.geometry:
+        audit_json(args.geometry)
+    worksheet()
+    all_sites(2,2)
+    all_sites(0,3)
+    muon()
+    decay()
+    spin_radius()
+    grid(args.scan)

@@ -1,0 +1,27 @@
+C1  loops that are their own image through their middle point close as tape
+    steps   such loops from the first step   close as tape   hold a tight turn   by number of step colors used
+        2                                1               1                   0   {1: 1}   (out and straight back)
+        4                               22              22                   4   {1: 6, 2: 16}
+        6                              500             500                 126   {1: 42, 2: 336, 3: 122}
+        8                            11276           11276                3488   {1: 252, 2: 5568, 3: 5456}
+  and 2000 random ones of 10 to 40 steps (the most tight turns in one: 26): all close
+  C1: held
+C2  with twists: which loops of this kind are their own mirror image
+    up with anti-up      twists +2, -2; charge  0; its mirror image has +2, -2: itself
+    down with anti-down  twists -1, +1; charge  0; its mirror image has -1, +1: itself
+    up with anti-down    twists +2, +1; charge  1; its mirror image has -1, -2: a different particle, of the opposite charge
+    down with anti-up    twists -1, -2; charge -1; its mirror image has +2, +1: a different particle, of the opposite charge
+  C2: held
+C3  our guess: a whole turn of tight coil on each half by 16 steps or fewer
+  found: 10 steps, 6 tight turns, the longest run of one hand 3
+    points [(0, 0, 0), (2, 1, 1), (0, 0, 2), (-2, -1, 1), (-3, -3, 0), (-4, -4, -2), (-6, -5, -3), (-4, -4, -4), (-2, -3, -3), (-1, -1, -2)]
+    step colors xxxyzxxxyz
+    turns  half turn, bend 132, color kept; quarter turn, color kept L; tight turn L; tight turn L; tight turn L; half turn, bend 132, color kept; quarter turn, color kept R; tight turn R; tight turn R; tight turn R
+    closes as tape: True
+  C3: held
+what the pions' weights ask for, by her weights (one part 0.4332 MeV; a coil 16 parts, 6.9315 MeV)
+    charged pion, up with anti-down       139.5704 MeV; its two curls 13 parts =  5.63 MeV; the rest is 19.32 coils
+    neutral pion as up with anti-up       134.9768 MeV; its two curls  8 parts =  3.47 MeV; the rest is 18.97 coils
+    neutral pion as down with anti-down   134.9768 MeV; its two curls 18 parts =  7.80 MeV; the rest is 18.35 coils
+
+3 of 3 checks held. A look: it can kill, not crown.

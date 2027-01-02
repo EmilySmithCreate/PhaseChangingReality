@@ -1,0 +1,63 @@
+K1  a stretch of tight coil, in any order of hands, runs on along one corner line
+    3024 stretches checked; each step moves 4 over root 3 = 2.309 along its line
+    one whole turn of one hand turns the tape's end by -8.893 degrees past whole turns; one of each hand, by nothing (exact)
+  K1: held
+K2  out in one hand and back in the other (k whole turns of tight coil on each half)
+    k   steps   ring   closes   tight turns R, L   on the first half   on the second half   two steps cross
+    1      10   True   True       3,   3           --LLL                  --RRR                  False
+    2      16   True   True       6,   6           --LLLLLL               --RRRRRR               False
+    3      22   True   True       9,   9           --LLLLLLLLL            --RRRRRRRRR            False
+    4      28   True   True      12,  12           --LLLLLLLLLLLL         --RRRRRRRRRRRR         False
+    5      34   True   True      15,  15           --LLLLLLLLLLLLLLL      --RRRRRRRRRRRRRRR      False
+    6      40   True   True      18,  18           --LLLLLLLLLLLLLLLLLL   --RRRRRRRRRRRRRRRRRR   False
+    the turns of the smallest (k = 1): half turn, bend 132, color kept; quarter turn, color kept L; tight turn L; tight turn L; tight turn L; half turn, bend 132, color kept; quarter turn, color kept R; tight turn R; tight turn R; tight turn R
+    its step colors: xxxyzxxxyz
+  K2: held
+K3  both hands on each half (the hand changes along one line)
+    j   steps   ring   closes   tight turns R, L   on the first half            two steps cross
+    1      16   True   True       6,   6           --LLLRRR                   False
+    2      28   True   True      12,  12           --LLLRRRLLLRRR             False
+    3      40   True   True      18,  18           --LLLRRRLLLRRRLLLRRR       False
+  K3: held
+K4  where a quark and its own antiquark can sit for the loop to be its own mirror image
+    loop                    steps   mirrors that lay it on itself   pairs of steps a mirror swaps   all half-way round from each other
+    out and back, k = 1        10                               1                               5   True
+    out and back, k = 2        16                               1                               8   True
+    out and back, k = 3        22                               1                              11   True
+    both hands, j = 1          16                               1                               8   True
+    both hands, j = 2          28                               1                              14   True
+    a quark on one step with its antiquark on the very next step: a mirror swaps them in none of these loops
+K5  a curl cannot sit alone on a loop; rings of up to 11 steps through one whole turn of tight coil
+    steps   rings found   close as tape   of those: the other hand's tight turns three in a row   not three in a row
+        5             0               0                                                      0                   0
+        6             0               0                                                      0                   0
+        7             0               0                                                      0                   0
+        8             1               0                                                      0                   0
+        9           244               0                                                      0                   0
+       10         10163              26                                                     24                   2
+       11        329727              74                                                     32                  42
+    cross-check with the earlier count (no closing ring of 8 steps or fewer holds three tight turns of one hand in a row): agrees
+    the first found with the other hand not three in a row: 10 steps
+      steps  ((-2, -1, -1), (-1, -2, -1), (-1, -1, -2), (-2, -1, -1), (-1, -1, -2), (2, 1, 1), (2, 1, 1), (1, 2, 1), (1, 1, 2), (1, 1, 2))
+      turns  tight turn L; tight turn L; tight turn L; tight turn R; half turn, bend 146; straight on; tight turn R; tight turn R; straight on; half turn, bend 146
+      tight turns of each hand: 3 R, 3 L; two steps cross: False
+  K5: held
+K6  weights by her ladder if every tight turn sits in a whole turn (then the whole turns are even in number)
+    one part 0.4332 MeV; a coil (a curl with no twist) 16 parts = 6.9315 MeV
+    particle                                      measured MeV   its curls   coils asked for   nearest allowed counts and their weights
+    charged pion: up with anti-down                 139.57039   13 parts             19.32   18 ->   130.40;  20 ->   144.26
+    neutral pion as up with anti-up                 134.97680    8 parts             18.97   18 ->   128.23;  20 ->   142.10
+    neutral pion as down with anti-down             134.97680   18 parts             18.35   18 ->   132.56;  20 ->   146.43
+    rho, as up with anti-up (neutral, measured)     775.26000    8 parts            111.35   110 ->   765.93;  112 ->   779.79
+    proton: up, up, down                            938.27209   17 parts            134.30   133 ->   929.25;  135 ->   943.12
+    (the rho's weight is not sharp: it lasts so short a time that its weight is spread over about 150 MeV;
+     general knowledge, to verify. Nothing is to be made of how near any of these comes.)
+K7  measured: the same pair with spin 1 and with spin 0 (and the heavy against the light up, up, down)
+    pair                              heavier MeV   lighter MeV   difference MeV   in coils   difference of the squares, GeV squared
+    rho and pion (up, down)               775.26        139.57           635.69       91.7        0.582
+    K* and K (one strange)                891.88        493.68           398.20       57.4        0.552
+    D* and D (one charm)                 2006.86       1864.84           142.02       20.5        0.550
+    B* and B (one bottom)                5324.75       5279.41            45.34        6.5        0.481
+    delta and proton (three quarks)      1232.00        938.27           293.73       42.4        0.637
+
+4 of 4 checks held. A look: it can kill, not crown.

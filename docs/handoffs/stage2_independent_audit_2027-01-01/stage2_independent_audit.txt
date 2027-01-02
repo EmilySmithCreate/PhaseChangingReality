@@ -1,0 +1,19 @@
+3 total 2 closed 2 restricted close 2 restricted all 2 crossed 0 coil 0 imbalance 0 oneonly 0
+unique x840 1680 1680 1680 0 0 0 1680
+ [0,0]=2
+4 total 52 closed 52 restricted close 4 restricted all 4 crossed 0 coil 0 imbalance 0 oneonly 0
+unique x840 43680 43680 3360 0 3360 10080 20160
+ [0,0]=48 [1,1]=4
+5 total 730 closed 60 restricted close 0 restricted all 0 crossed 0 coil 0 imbalance 0 oneonly 0
+unique x840 581280 48720 0 0 0 0 15120
+ [0,0]=60
+crossing n=6: (2,1,1) (-2,-1,1) (-1,-1,-2) (2,1,1) (-2,-1,1) (1,1,-2)
+6 total 13716 closed 2094 restricted close 0 restricted all 42 crossed 352 coil 0 imbalance 0 oneonly 0
+unique x840 11123280 1659840 0 272160 183120 40320 220080
+ [0,0]=1872 [1,1]=216 [2,2]=6
+7 total 241850 closed 9548 restricted close 0 restricted all 350 crossed 1190 coil 0 imbalance 0 oneonly 0
+unique x840 187958400 7350000 0 932400 571200 0 959280
+ [0,0]=8848 [1,1]=700
+8 total 4495968 closed 171632 restricted close 112 restricted all 1152 crossed 26548 coil 0 imbalance 0 oneonly 0
+unique x840 3464309520 129472560 85680 20205360 14557200 643440 7548240
+ [0,0]=153152 [1,1]=17624 [2,2]=840 [3,3]=16

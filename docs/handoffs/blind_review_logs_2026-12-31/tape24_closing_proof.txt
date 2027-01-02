@@ -1,0 +1,52 @@
+T1  one rotation of the cube for each pair of steps
+  rotations 24, pairs of steps reached 576, times each [1]
+  T1: held
+T2  round a closed run the rigid carries make no rotation
+  2062 closed runs of the 2 x 2 x 2 box and 3000 random ones (749 with a straight-on step, 1712 with a straight back)
+  T2: held
+T3  the plain fold and the end turn, exactly, for every pair of steps but straight back
+  552 pairs of steps
+  T3: held
+T4  the table of end turns, by the dot product of the two steps
+    dot  ways  bend of the path  the tape's end turns        kind (our name)
+      6     1          0.00      nothing                     straight on
+      5     2         33.56      +-117.036 deg (z_A)         tight turn  [the code's eight]
+      4     2         48.19      +- 78.463 deg (z_B)         quarter turn, color kept
+      3     2         60.00      half a turn                 half turn, bend 60
+      2     1         70.53      half a turn                 half turn, bend 71, color kept
+      1     4         80.41      +- 44.415 deg (z_C)         quarter turn, color changed
+     -1     4         99.59      +- 78.463 deg (z_B)         wide bend  [the code's eight]
+     -2     1        109.47      half a turn                 half turn, bend 109, color kept
+     -3     2        120.00      nothing                     fold  [the code's eight]
+     -4     2        131.81      half a turn                 half turn, bend 132, color kept
+     -5     2        146.44      half a turn                 half turn, bend 146
+     -6     1        180.00      nothing (by choice)         straight back
+  ways on with a hand: 12 of 24 (half right, half left); without: 12
+  T4: held
+T5  round a closed run the plain folds turn the tape by minus the sum of the end turns (exact)
+  (a) 2062 closed runs of the 2 x 2 x 2 box
+  T5a: held
+  (b) 3000 random closed runs, straight on and straight back among their turns
+  T5b: held
+T6  the whole-number step
+    prime  s read as   al  al'  be  be'  ga  ga'
+       11          4    0    1   9    4   2    8
+       11          7    1    0   4    9   8    2
+        5          2    3    2   0    2   4    1
+        5          3    2    3   2    0   1    4
+        7          1    6    5   3    6   0    3
+        7          6    5    6   6    3   3    0
+  T6: held
+T7  a guard on the argument: plain exact arithmetic on small powers
+  powers from -12 to 12 whose product is 1 or -1: [(0, 0, 0)]
+  powers from -6 to 6 and h = 0 or 1 whose product, cubed, is 1: [(0, 0, 0, 0)]
+  T7: held
+T8  one 2 x 2 x 3 box, whole-number arithmetic: thirds exactly when the nets are zero and the half turns even
+  closed runs 196674; by the rule 26154; back by a whole number of thirds 26154; both 26154; back by nothing 26154
+  with the three nets zero and an odd number of half turns (back by half a turn): 11408
+  T8: held
+T9  a mirror keeps the kind of every way on and reverses its hand; a rotation keeps both (added after run 1)
+  rotations 24, mirrors and turns with a mirror 24, pairs of steps 576
+  T9: held
+
+10 of 10 checks held. A look: it can kill, not crown.

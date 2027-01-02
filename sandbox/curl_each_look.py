@@ -70,6 +70,9 @@ score checks arithmetic; it is not a set of predictions. K7 is looser in code th
 hand); it came out 0.
 Two of K7's eleven differences are between charged leptons, not between particles of the same quarks.
 K12 lays an electron's three thirds, not her muon's seven; part 7 lays the seven.
+K9's quarter of the tape's length bounds how far one charge sits from the middle. The measured radius
+weighs the charges by sign and can be 2/sqrt(3) times that, so the shortfall is 2.5 to 3.1 times (1.2
+to 1.6 with two strands), not the 2.9 to 3.6 (1.4 to 1.8) this script prints: sandbox/shape_numbers_look.py.
 
 Usage:  python sandbox/curl_each_look.py
 """
@@ -273,7 +276,7 @@ def part_3():
     print(f"  score (1 if every difference is a whole number of the unit, about 0 if none): at {unit:.3f} MeV {at(unit):+.3f};")
     print(f"    at 8.05 MeV (a coil at the muon's share) {at(8.05):+.3f}")
     print(f"    best unit between 4 and 12 MeV: {wb:.3f} MeV, score {sb:.3f}")
-    print(f"    shuffled differences (seed 20261229, {trials} trials): best score is {tops[trials // 2]:.3f} half the time, {tops[int(0.95 * trials)]:.3f} one time in 20;")
+    print(f"    differences each moved by a random 0 to 12 MeV (seed 20261229, {trials} trials): best score is {tops[trials // 2]:.3f} half the time, {tops[int(0.95 * trials)]:.3f} one time in 20;")
     print(f"    they match or beat the real best {beat} times in {trials}")
     ok.append(held("K8 no unit between 4 and 12 MeV stands out", beat / trials > 0.05))
     return ok

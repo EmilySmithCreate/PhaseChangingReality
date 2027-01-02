@@ -9203,10 +9203,20 @@ gives way in a proton to a fold and a curl for each quark (ours, hers to correct
   out the same for every loop" would make the swing's strength a pure number, and across measured particles
   it is not the same (4.0, 0.47 and 1.4 for the proton, pion and kaon). And tests 11 and 12 of the brief, as
   designed, take the size from where the thirds sit on the ring: they test the layout, not the swing.
+  *Added later the same day (ours; a look, `sandbox/shape_numbers_look.py`):* on the five-cornered rings
+  read so far (under six coils), with the charges at the folds, a proton's radius is 0.12 to 0.16 of its
+  tape's length. If a proton's ring is shaped like those and all its weight is coil, one coil takes up 0.039
+  to 0.054 fm and the pull is 0.13 to 0.18 GeV for each fm, where the published pull is 0.8 to 1.0. And to
+  "Make sure we are counting versions when we're calculating the radius": if every version counts equally,
+  the proton's radius is fine and the neutron's charge spread comes out exactly zero from where the charges
+  sit, on every ring; the measured spread would then have to come from the neutron's magnetism (the
+  published term gives −0.1266 fm² against −0.1155 measured) or from versions that do not count equally.
 
 **Checked before recording (ours; sandbox; arithmetic; nothing registered).** `sandbox/curl_each_look.py`,
 three runs kept; twelve expectations written first, most of them arithmetic already done by hand; eleven held,
-one failed as written (K9: the tape comes out 2.9 to 3.6 times too short, where "three or more" was written).
+one failed as written (K9: the tape comes out 2.9 to 3.6 times too short, where "three or more" was written;
+corrected later the same day to 2.5 to 3.1, because the measured radius can be larger than the farthest
+charge when one charge has the other sign: `sandbox/shape_numbers_look.py`).
 A fresh reader audited the day (rule 22), and these entries were corrected before they were committed:
 `docs/handoffs/AUDIT_2026-12-29.md`. The numbers and what they do not show are in
 `sandbox/LOG.md` and `STATE.md` under this date. Her four published figures for the charge part were checked
@@ -9218,3 +9228,4435 @@ quantity (title and excerpt read).
 Homes: `HYPOTHESIS.md`, "Her decisions of 29 December 2026"; `STATE.md`, 29 December; the brief
 (`docs/design/energy_ledger_brief_2026-12-29.md`, section 9); `sandbox/LOG.md`;
 `docs/handoffs/AUDIT_2026-12-29.md`.
+
+## 29 December 2026 (UTC), the afternoon: the diagonals' swing is a second motion, and it is gravity; her chat session's reads of our three questions (hers where quoted; chat on the laptop, one note laid out with her chat session)
+
+Her note, as received (the headings and the lines not in quotation marks are her chat session's wording, and
+the note marks whose each is; her own words are the quoted ones, with "doesnt" spelled out):
+
+> Reply to your second message, from the chat session of 29 Dec (afternoon). Each item is marked by whose it is.
+>
+> THIRD BATCH: this note does not answer the commit question. Do not commit or push the third batch until I say so directly.
+>
+> MINE, THIS AFTERNOON (my words, for the notebook)
+> - Asked whether the loop's vibration and the diagonals' swing are one motion or two: "a second one, it is gravity, when the diagonals swing, that essentially reduces the size of their cube a small amount. then it smooths over versions, stretches others, creates waves when a particle doesn't just vibrate but moves through space"
+> - Still mine from midday: a curl for each quark "but not in an electron", and the steady pull.
+>
+> YOUR THREE QUESTIONS: not answered by me yet. These are Claude chat's reads, not mine.
+> 1. Whole hold, or also the room pressing in: no read. Claude chat could not find my 20 November line. One note: if "the room pressing in" means the diagonals' swing, which I now say is gravity, accepted physics puts it about 10^39 times too weak to help hold a proton.
+> 2. Muon: the three thirds stay on one curl, following "not in an electron". The cost: no rule says why coils spread twist in a proton and not in a muon.
+> 3. Proton: the down sits nearer the middle (like pair out, odd one in). That is the same claim as the neutron's sign, and it commits to versions not counting equally. It is chosen knowing the answer, so it counts only if one spin-alignment rule also gives the 294 MeV.
+>
+> ON YOUR FINDINGS (Claude chat's, not mine yet)
+> - "The swing holds the proton open" against "the swing adds no weight": two motions were sharing one word. The loop's vibration, which includes each stretch's swing inside a proton, carries weight and goes on the ledger. Your half-the-weight result is accepted as what follows from swing-holds-open plus the steady pull. The diagonals' swing is gravity and adds nothing measurable to a particle's weight (about 1 part in 10^39 for a proton). Please check where "adds no weight" came from. If it was said of the diagonals' swing, both lines stand.
+> - Two scales of the vibration: the whole loop's swing (0.21 fm for a proton, from its total weight) sets its matter wave. The stretches' swings inside set its size. A rough check, done after seeing the answer: three stretches sharing half the weight swing about 1.3 fm wide by the spin rule, against a measured radius of 0.84.
+> - Coils: counting in whole coils is accepted as failed (the eleven differences, and the muon at 15.17). The ladder 0, 1, 4, 9, 16 and the steady pull stay.
+> - Next line to build: spin alignment, with two targets from one rule, the 294 MeV and the neutron's -0.1155 fm squared. Isgur (arXiv hep-ph/9812243) gets the neutron's negative spread from the spin force in a quark model, and argues that the Foldy term is cancelled there. So the Foldy term alone at -0.1266 should not be taken as the answer without checking that.
+> - Withdrawn, Claude chat's earlier lines: "like twists pushing apart gives the neutron's sign" (12 of 39 says no), and "130 coils per fm fits the proton" (too small by 2.5 to 3.1 times as a closed ring).
+> - Waves: steady motion gives a matter wave, with wavelength h over momentum, set by the whole loop's weight, and no gravitational wave. A gravitational wave needs the motion to change. Which one I meant in my sentence above is open.
+>
+> STORY VERSION
+> - "about a hundred coils" in the proton sketch is due to come out. Not changed yet.
+
+Before it, the same afternoon, the unfilled form of her midday reply arrived a second time (the commit line
+blank, the five proposals headed "not mine yet", three of her lines missing). Nothing was changed for it: the
+record follows the reply she filled in.
+
+Ours (rule 21). One short look (`sandbox/spin_line_look.py`; two runs kept, the second after one word of the
+printout was fixed); two papers read in their own text; four masses read from the Particle Data Group's
+public service. Nothing registered. **By her word above the third batch is not committed or pushed; nor is
+anything written after it, this entry included.**
+
+**Read back.** Hers this afternoon: one sentence (the diagonals' swing is a second motion, and it is
+gravity), and that a curl for each quark "but not in an electron" and the steady pull still stand. Not hers
+yet: every read of our three questions, and every line under "On your findings". None of those is written
+anywhere as hers.
+
+**What checks out.**
+- *Her sentence is her picture of 24 December, said again.* Then: "matter vibration tightens the body
+  diagonals ... that makes the distance between nodes shorter like a double dutch team swinging the ropes",
+  and "they swing everywhere except perfectly flat space" (`HYPOTHESIS.md`, "Her decisions of 22 December
+  2026", the swinging ropes). The glossary already keeps the two apart: the swing of a loop is "not the
+  swinging ropes of 24 December, which are gravity's". So "two motions" is in line with the record. New in
+  today's sentence: "stretches others", and the waves.
+- *"Reduces the size of their cube a small amount ... stretches others"* has the shape of the published
+  account (general relativity as J. Baez and E. Bunn state it, arXiv:gr-qc/0103044, read today in its own
+  text): a small ball of freely falling specks starts to shrink where there is energy, at a rate set by the
+  energy there and the pressures; outside the matter its volume stays the same and its shape changes. And
+  the wave that is measured is of the stretch-and-squeeze kind (`WITHDRAWN.md`, section 5, has the look in
+  which a carrier of one number on each point held none of it).
+- *How small "a small amount" has to be* (a measurement, Newton's constant; arithmetic, part A of the look).
+  At a proton's edge, 1.5 parts in 10^39. Gravity between two protons is weaker than the strong force's
+  scale by 1.7 × 10^38 and weaker than their electric push by 1.2 × 10^36. Her chat session's "about 10^39
+  times too weak" is right in kind and high by about six; its "1 part in 10^39" of the weight is right.
+- *"Creates waves when a particle doesn't just vibrate but moves through space"* has a published form either
+  way she means it. As a matter wave it is de Broglie's own argument of 1924 (general knowledge, to verify):
+  a thing that ticks at a rate set by its weight, seen moving, shows a wave whose length is Planck's constant
+  over its momentum. As a wave of gravity, steady motion gives none; it takes motion that changes (her chat
+  session's line; already in `HYPOTHESIS.md` under 24 December). Which she meant is open, and hers.
+- *0.21 fm* is the whole proton's width by the page's rule (weight times width the same for every loop):
+  0.2103 fm, the proton's Compton width. Right.
+- *Isgur's paper says what her chat session says it does* (N. Isgur, arXiv:hep-ph/9812243, read today in its
+  own text; Physical Review Letters 83, 272 (1999): the journal reference from memory, to verify). In a
+  picture of three quarks: (1) if the three are treated alike the neutron's charge spread is zero, which is
+  the exact result of our third look, in print; (2) each quark's own trembling smears its charge by the same
+  amount, which cancels in a neutron, whose charges add to zero, and adds about 0.27 fm² to a proton's
+  0.707; (3) the term from the neutron's magnetic moment, −0.126 fm², is cancelled exactly at leading order
+  by another term, so the measured spread is to be read as where the charges sit, and its closeness to that
+  term "may consistently be viewed as a potentially misleading accident"; (4) the spin force that makes the
+  delta heavier than the nucleon pushes the two down quarks out and pulls the up quark in. He also says the
+  older account, a cloud of pions round the neutron, is not ruled out: "I know of no simple argument for why
+  one should dominate."
+- *So two lines of ours are corrected.* The midday reply offered "the neutron's magnetism" as one of two ways
+  to a spread when versions count equally: in a picture of three quarks that way is closed, by (3). And the
+  third look's second reading of its target, "with Foldy's term taken off", is not the one to use; the plain
+  reading, −0.163 of the proton's radius squared, is.
+- *"The down nearer the middle" is the same claim as the neutron's sign:* exact, given that a neutron is a
+  proton with up and down exchanged. Read plainly, the two measured radii put each of the like pair at 0.806
+  fm and the odd one at 0.690 fm from the middle (root mean square; part C), the odd one at 0.856 of the
+  like pair's distance. The firm number is the difference of the mean squares, 0.173 ± 0.003 fm², which no
+  equal smear on the three changes; with the 0.27 fm² smear taken off both, the distances are 0.62 and 0.45.
+- *"Two targets from one rule" is what the published model does* (part D; the relation is ours, worked
+  today, and is to be checked against the papers of 1976 to 1981 that Isgur cites, which are journal-only
+  and were not read). Three alike quarks on springs, and a spin force that acts when two touch, costing for
+  an aligned pair and paying for an opposite one: at first order the neutron's spread is minus the proton's
+  scalar spread times the gap over four times the springs' step. The two averages the algebra rests on were
+  checked by drawing four million random positions. With the gap 293 MeV the measured spread needs a step
+  of 448 MeV, or 277 if the 0.27 fm² smear is first taken off the proton's radius. Six ways of reading one
+  step from the measured excited nucleons give 251 to 591 MeV, so the relation gives −0.09 to −0.21 fm² with
+  no smear and −0.05 to −0.13 with it, against −0.1155: the sign, and the size to within about two. Not a
+  match, and the reading could be chosen after the answer (rule 13). What it gives her picture is the form
+  of the test: one spin rule, one more measured number (the step to a ring's first excited swing), two
+  targets. And it says what a version counts for: less, by its spin cost over that step.
+
+**What does not.**
+- *"If it was said of the diagonals' swing, both lines stand"* (her chat session's; a theory's structure). It
+  was not. "The swing adds no weight; it is a property that goes with the weight (hers)" is on the programme
+  page of 27 December, in the paragraph that begins "Every loop vibrates: its curl runs back and forth, and
+  around, on the diagonals it lives on" (the page as read on the morning of 29 December). It is said of the
+  loop's own vibration, the one whose width spreads the charge and whose going-round is the spin. So as
+  written the two lines still collide. One reading keeps both; it is ours, and hers to accept or not: "adds
+  no weight, it goes with the weight" means the swing is not a further line on top of the weight. It is the
+  weight, seen as motion (Planck's rule: a thing of energy E ticks at E over h). Then the ledger must not add
+  a swing line to a total that already holds it, and "half the weight is swing" says what the total is made
+  of.
+- *Gravity cannot be what holds a proton open or shut* (a measurement, after the arithmetic: 10^38). Her chat
+  session says this too. What published physics adds: one motion can do both of the jobs her sentence and
+  her midday "yes" give to two. Energy of any kind is what gravity answers to; the motion inside a proton is
+  nearly all of its weight (the three quarks' own weights are about 9 MeV of 938 in her table), and that
+  same weight is what shrinks the cube, by 1.5 parts in 10^39. So "a second one" is a choice her picture is
+  free to make (a convention about what is called one motion), and no measurement asks for it. What a
+  measurement does ask is that the shrink come out at Newton's constant times the energy, whichever motion
+  carries it.
+- *The muon read runs against her words of midday.* Her chat session's read: the three thirds stay on one
+  curl. Her leaning of midday: "I think the twist moves towards its optimal spots as the molecule vibrates,
+  so the twist spreads to separate coils when they exist", and a muon's ring has coils. Neither is decided;
+  they point opposite ways.
+- *"The room pressing in" is not her line, which is why it could not be found.* It is our read-back of 20
+  November, never confirmed ("the room holds the ring in, as in the published bag"). Her words that day: "I
+  like the idea of using the bag model's known result." and "the ring itself doesn't really hold it
+  together, because we see other particle rings that quickly dissolve very quickly to component particles.
+  there could be some energy in that, a rule of the form thing, but it cannot be everything." (this
+  notebook, 20 November 2026, where they are spelled as typed). In the published bag the room that presses
+  is the empty space round the quarks, with a pressure fitted to the particles' weights (general knowledge,
+  to verify); it is not gravity. So question 1 stands as asked, with "the room" marked as our word.
+- *"About 1.3 fm wide ... against 0.84"* (rule 13; her chat session marks it as done after seeing the
+  answer). The same rule with other shares of the weight gives 0.42, 0.63, 0.84, 1.05 and 1.26 fm, for a
+  half down to a sixth; a quarter gives 0.8412 against 0.8407 ± 0.0006 measured. That closeness is already
+  in this record as "4.0", beside 0.47 for the pion and 1.4 for the kaon, which is why it is not a result:
+  the rule that fits the proton misses its neighbors.
+
+**Nearest published models.** For the diagonals' swing shrinking the cube: Einstein's equation as Baez and
+Bunn state it; for a web of straight pieces, Regge's (already in this record). For a shaking link whose ends
+come closer: the account of solids that shrink when heated, where a link that swings sideways pulls its ends
+in (general knowledge, to verify). For a vibrating thing that shows a wave when it moves: de Broglie. For the
+loop's swing spreading a charge: the trembling-motion smear, three quarters of the squared Compton width
+(Bjorken and Drell, as cited by Isgur; not read). For the spin line: the quark model with a spin force on
+touching (De Rújula, Georgi and Glashow; Isgur and Karl; not read), and against it the pion cloud.
+
+**Answered here because asked** (rule 21). "Please check where 'adds no weight' came from": the first item
+under "What does not". "Claude chat could not find my 20 November line": the fourth item there, with its
+place.
+
+**Asked of her, once; none holds up a test.** Which wave her sentence means. And, now that there are two
+motions: is the swing that holds a proton open the loop's own (her chat session's reading), or the
+diagonals'?
+
+Homes: `HYPOTHESIS.md`, "Her decisions of 29 December 2026" (her sentence, and the notes on the swing);
+`STATE.md`, 29 December, the bullet at its head; the brief (`docs/design/energy_ledger_brief_2026-12-29.md`,
+section 9, test 15); `sandbox/LOG.md`; `GLOSSARY.md`, "the swing (of a loop)".
+
+## 29 December 2026 (UTC), the evening: she asks for the context of the two questions, and whether we are making progress (hers; the answers ours, rule 21)
+
+Her message, after the two questions of the afternoon were shown to her again ("thiink" spelled out):
+
+> remind me of the context for these questions?
+>
+> do you think we are making good progress on the goal to predict a particle
+
+**Answered (ours). Held on disk with the rest of the afternoon; nothing committed.**
+
+*The context of "which wave".* Her afternoon sentence ends "creates waves when a particle doesn't just vibrate
+but moves through space". Published physics has two waves that go with a moving particle, and they are
+different things. The matter wave (de Broglie, 1924; from memory, to verify): every moving particle has one,
+steady motion is enough, its length is Planck's constant over the momentum, and it is measured (electrons
+scattered off a crystal, 1927; from memory, to verify). De Broglie reached it from a particle that ticks
+inside and also moves, which is close to her "doesn't just vibrate but moves". The wave of gravity: a ripple
+in distances themselves; steady motion makes none, only motion that changes does; measured since 2015
+(general knowledge, to verify). "It is gravity" in her sentence leans to the second; "moves through space",
+with no word about the motion changing, leans to the first. What hangs on it: which published arithmetic is
+borrowed, and which measurement the picture then faces (the measured length of the matter wave; or no wave
+from steady motion, and the speed in item 7 of the list at the head of `STATE.md`).
+
+*The context of "which motion holds a proton open".* At midday she said "yes" to: the swing holds a proton
+open against the pull of the coils and sets its size. In the afternoon she said there are two motions: the
+loop's own vibration (its curl running back and forth and around; the page's item of 27 December) and the
+diagonals' swing, which is gravity. Her "yes" was given while one word covered both, so it needs a home. If
+it is the diagonals' swing: a measurement stands against it as written (gravity at a proton is weaker than
+what holds it by 1.7 × 10^38; `sandbox/spin_line_look.py`, part A). If it is the loop's own vibration: that
+is the published picture (the quarks' motion pressing out against the pull; the bag model; general
+knowledge, to verify), and it collides with the page's "the swing adds no weight" unless that line is read
+as "the swing is the weight seen as motion" (ours, hers to accept or not). Her chat session reads it as the
+loop's own, "not mine yet".
+
+*On progress (ours; an opinion, not a finding; the particle work of 28 and 29 December only).* Toward being
+able to predict: yes. A prediction itself: not yet, and by her bar ("right on the money or no success")
+nothing on the particle side passes today. In two days the picture went from words to rules exact enough to
+fail, and each failure has a place: the neutron's lead at 1.70 against 1.293 MeV; the tape short by 1.2 to
+3.1 times, by how many strands carry the pull; a muon at 15.17 coils; placements near both shape targets no
+more often than chance (3 of 1,287 against 1.8). One exact result agrees with print (equal versions give the
+neutron no spread; Isgur 1999, read), and it names the missing line: spin alignment. What stands between
+here and a prediction: (1) every heavy particle's count of coils is set from its measured weight and nothing
+in the lattice yet picks a count, so a weight cannot be predicted until something does; (2) the spin line
+(test 15) waits for her objects: "aligned", "touching", a ring's first excited swing; (3) the held-out rings
+at 7 to 14 coils wait for her prediction on pinching. The shortest road to "predict a particle" in the plain
+sense is test 5 of the brief, the table of rings with no particle and particles with no ring: a ring her
+rules allow and no rule of hers removes is a particle the picture says should exist. Its other half already
+fails as written (three quarks of one kind have no ring that holds coil, and the delta-plus-plus is measured
+at 1,232 MeV), so "which ring is three up quarks", open by her word, is the question most worth her time
+(ours).
+
+## 30 December 2026 (UTC): which wave: both, and how they interact; gravity acts on matter waves (hers, chat)
+
+Her answer to "which wave did you mean", whole ("curtain" spelled "certain"):
+
+> I don't know, I think I was saying we need to account for both and how they might interact. That gravity
+> impacts matter waves when either moves/changes in certain ways
+
+Held on disk with the rest; by her word of 29 December nothing is committed or pushed.
+
+**Read back (ours).** Both waves, and what one does to the other: gravity acts on a matter wave. It answers
+question (4) of 29 December as a leaning ("I don't know, I think").
+
+**What checks out.** Gravity shifting a matter wave is measured. First with neutrons in 1975 (Colella,
+Overhauser and Werner, Phys. Rev. Lett. 34, 1472; read in its own text): a neutron's wave split onto two
+paths at different heights comes back out of step, by about 60 radians in that apparatus. Since then with
+neutrons to about one part in a hundred, and with atoms far finer (the review by Abele and Leeb,
+arXiv:1207.2953, read: its table 2, and g measured by atoms to a part in 10^10). With atoms also: the shift
+from gravity's change across one wave (Asenbaum and others, Phys. Rev. Lett. 118, 183602, 2017) and from a
+kilogram-scale mass set near one of the two paths (Overstreet and others, Science 375, 226, 2022); these two
+read in search excerpts only. `sandbox/wave_gravity_look.py` (one run kept; five checks written first, each
+done by hand before, all held; arithmetic on published numbers): the published size comes back on all seven
+rows of the review's table and from the 1975 paper's own formula (59.56 against its printed 59.6). And as a
+number the shift is exactly the neutron's inner ticking (weight over Planck's constant, 2.27 x 10^23 a
+second) times the fraction by which clocks 1 cm apart in height differ (1.09 x 10^-18) times the time in
+the arm: 9.5 ticks apart out of 8.7 x 10^18. That is her line of 24 December ("vibration is slower on
+tighter links. vibration is the clock. near mass = tighter links") acting on a wave: where the links are
+tighter the loop ticks slower, and the two parts of one wave come back out of step. So her two motions of
+29 December do interact, and the size of it is measured.
+
+**What does not.** (1) *A measurement:* "when either moves/changes in certain ways" is narrower than what is
+measured. Nothing has to change: a steady gravity shifts a steadily moving wave whenever its two parts spend
+time at different heights (1975), and, as excerpted, even where neither part is pushed (2022). (2) *Not
+known:* the other direction. The gravity a matter wave makes, and whether a wave in two places pulls from two
+places, has not been measured: one neutron slows clocks an angstrom away by 1.2 x 10^-44, and the smallest
+mass whose pull has been measured is 90 mg, 5 x 10^22 neutrons (Westphal and others, Nature 591, 225, 2021;
+excerpt). The tests proposed for it (Bose and others; Marletto and Vedral; Phys. Rev. Lett. 119, 240401 and
+240402, 2017) are read as citations only. (3) *A theory's structure:* reading the shift as lost ticks is one
+published reading (Müller, Peters and Chu, Nature 463, 926, 2010) and is argued against in print (Wolf and
+others, Class. Quantum Grav. 28, 145017, 2011; abstracts read): either story gives the same number, so
+either is free to her. (4) *A loose end in print:* the most careful neutron runs (1988, 1997) come out 0.2
+to 3 percent under the published size (the review's table; its text says "of the order of 1%"). (5) *In her
+own record:* no rule on the web yet makes a link tighter near a mass or a vibration slower on it
+(`HYPOTHESIS.md`, the line of 24 December), so the interaction is described and not built. (6) *To pin down,
+not an objection (ours):* the count that gives the measured shift is one tick for each weight over Planck's
+constant. The trembling motion the page's swing leans on runs at twice that (general knowledge, to verify),
+which would give 119.6 against 54 to 56 measured, unless two goings-round make one cycle of the wave.
+
+**Nearest published models.** Neutron and atom interferometry in gravity (above). De Broglie's inner clock
+(from memory, to verify). For the other direction, the proposals of 2017 above.
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026"; `STATE.md`, 30 December; `sandbox/LOG.md`.
+
+## 30 December 2026 (UTC), later: coils and twists repel and keep a proton open; one coil to a box; turns at different paces keep the pinches away (hers, chat)
+
+Her message, whole, as typed, in answer to "which motion holds a proton open":
+
+> The coils and twists keep proton open, they repel, and a plank space can maybe hold just one coil per box,
+> plus turn acks a different paces so that keeps proton from letting the pinches happen.
+
+(Read as "a Planck space" and as "turns act at different paces"; the second is our reading of a slip in
+typing and is hers to correct.)
+
+**Read back (ours).** Three things. (a) What holds a proton open is a push: coils and twists repel. (b)
+Maybe at most one coil to a box, a box being a Planck space. (c) The turns act at different paces, and that
+keeps a proton from pinching ("pinch" read as in test 6 of the brief: a ring nipping itself into smaller
+rings, which is a decay; hers to correct).
+
+**What this changes in the record (hers; read back, not assumed).** At midday on 29 December her "yes" was
+to: the swing holds the proton open against the pull of the coils and sets its size, the push between twists
+is ordinary electricity and only shifts where each twist sits, "This replaces push and pull between twists
+setting the size"; and `WITHDRAWN.md`, section 4, carries the push and pull as replaced on that word. Today's
+words put the hold on a push again, and wider (coils as well as twists). Recorded as hers of today beside
+the midday line, both marked, neither struck by us; whether the swing keeps a part is hers to say. In
+published physics the two are not rivals (next paragraph).
+
+**What checks out.** (1) A one-to-a-box rule is the published reason matter takes up room: two alike matter
+particles cannot share one state (Pauli's exclusion rule), and a thing held in a small box must move fast
+(Heisenberg's bound), so squeezing costs energy and acts as a push. That forced motion is the "swing" of her
+midday yes: the tighter the box, the harder the swing. Her answer of midday and her answer of today are one
+published thing seen from two sides (ours; general knowledge, to verify). (2) A push between two whole
+protons at close range is measured: the "hard core" of the force between nucleons, inside about half a fermi
+(general knowledge, to verify). (3) A proton is measured not to pinch: its mean life is over 9 x 10^29 years
+(Particle Data Group, read), more than 6 x 10^60 of its own ticks, where a neutron pinches after 2 x 10^26
+and a muon after 6 x 10^16 (`sandbox/hold_open_look.py`, part D). Something does keep the pinches from a
+proton and not from a neutron.
+
+**What does not** (`sandbox/hold_open_look.py`; one run kept; five checks written first, each done by hand
+before, all held; arithmetic; no ring read). (1) *A measurement:* a push between twists, if it is
+electricity, is 0.5 to 0.9 MeV for each fermi between two up twists 0.84 to 1.08 fm apart, and the published
+pull is 880 to 1,800 times that; each twist would need a charge of 20 to 28, not two thirds. Coils carry no
+charge in her charge rule (confirmed 29 December: coils pay nothing), so a push between coils is a new rule
+and needs its strength said: about the pull's own, 0.8 to 1.0 GeV for each fermi at about a fermi. (2) *A
+measurement:* a box one Planck length across is too small by 10^18. With 134 coils (116 in the story
+version), one to a box, a proton is a ball 3 Planck lengths in radius, or a ring 21 in radius, against
+0.8407 fm. The box the measured size needs is 0.34 to 0.36 fm across as a ball, or 0.04 to 0.06 fm along
+the tape (the tape of the third look of 29 December, itself no claim). (3) *A theory's structure, with
+measurements under it:* the published box is measured with Planck's constant and not Planck's length. Size
+in space times push (momentum) is at least about Planck's constant for each thing, so how much room a thing
+needs depends on how hard it moves. By that measure light of one coil's weight, 6.93 MeV, is 179 fm long,
+213 times the proton's radius: one coil cannot sit inside a proton as a wave of its own; all 134 taken as one
+wave are 1.3 fm long. (4) *A measurement:* one to a box is measured for matter and not for light. Light
+piles into one state without limit (a laser; general knowledge, to verify). Her coil is "light caught on a
+loop" (28 December), so one coil to a box needs the catching to change that, or the rule belongs to the
+twists. (5) *A measurement:* timing can make a pinch rare, not never. Turns at different paces come near to
+step again sooner or later, and a proton needs no pinch in 6 x 10^60 ticks, 3 x 10^34 times a neutron's
+count, between two rings that differ by one twist and 1.29 MeV. The published reason is a count and a
+weight: a ring may pinch only into pieces that weigh less in all and keep its counts; a neutron has 1.293
+MeV to spare over a proton and an electron's 0.511, and nothing lighter than a proton is measured to carry
+its count. Her picture has that count only if an electron counts as no thirds (`STATE.md`, item 12 of the
+list at its head), which is open.
+
+**Nearest published models.** Pauli's exclusion rule and Heisenberg's bound, which hold atoms, white dwarfs
+and neutron stars open; the bag model's balance of the quarks' motion against the bag's pressure (from
+memory, to verify); the hard core between nucleons; the conserved count of quarks for why a proton does not
+decay.
+
+**Not read as her prediction for test 6.** Today's sentence is about a proton. Whether a ring with more coil
+pinches more often, less often or the same stays as she left it on 29 December ("no prediction from me
+yet"), and the rings at 7 to 14 coils stay unread.
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026" (and the mark at her midday "yes" of 29 December);
+`WITHDRAWN.md`, section 4, the mark at "Push and pull between twists"; `STATE.md`, 30 December;
+`sandbox/LOG.md`.
+
+## 30 December 2026 (UTC), later still: "what do you mean no ring holding coil?"; a coil holds each quark, and they spread to balanced distances (hers, chat)
+
+Her message, whole. Its first words quote our line of the evening before:
+
+> Three up quarks have no ring that holds coil, yet that particle is measured at 1,232 MeV what do you mean
+> no ring holding coil? The coil is in the loop. A coil holds each quark. Then they spread to balanced
+> distances
+
+**Answered (ours; rule 21).** "No ring that holds coil" is not a fact about her picture; our line was badly
+put. It is what two lines of the record give when they are put together. (1) A count on the lattice
+(`sandbox/tape_rings_look.py`, check E3a; the handoff of 28 December): a ring with only three corners closes
+only as the bare triangle, with no tight turns on it, for every stretch tried up to 30 tight steps. To carry
+coil a ring needs more corners: the proton's kind has five, three folds and two wide bends. (2) Her yes of
+28 December was to "a wide bend is made only where opposite twists pull together, so that an electron has
+none". Three up quarks are three twists of one hand, so no two are opposite; by that line they get no wide
+bend, so three corners, so by (1) no coil and almost no weight, against 1,232 MeV measured. The same goes
+for three downs and for three strange quarks. What fails is the line of 28 December as written, taken with
+three alike twists. The brief said so ("fails (for the rule as written) unless something lets like thirds
+hold coil", test 5), and "which ring is three up quarks" was asked of her on 29 December and left open.
+
+**Read back (ours).** Her words today answer it this far: three ups are a loop with coil in it, a coil
+holding each quark, the three spread to balanced distances. On the lattice that needs a ring with more than
+three corners, and the nearest is the proton's own kind (three folds and two wide bends). Then a wide bend
+has to be allowed in a ring whose twists are all of one hand, and the line of 28 December needs her
+rewording; it is not reworded by us. Her "they repel" and "spread to balanced distances" of today may be
+that rewording (a wide bend where twists push apart as well as where they pull together): that reading is
+ours and is not written as hers.
+
+**What checks out.** A coil for each quark is her decision of 29 December, and her ladder has a quark as a
+coil with some twist on it. Three alike quarks spread evenly, all in the same state of motion with their
+spins lined up, is the published picture of that particle (the delta-plus-plus; general knowledge, to
+verify). It is also the particle that made physicists add the three colors: three alike quarks in one state
+break the one-to-a-box rule unless a label with three values tells them apart (Greenberg, 1964; from memory,
+to verify). Her "3 folds are related to the 3 colors" of 29 December and her "one coil per box" of today
+meet there.
+
+**What does not.** (1) *Exact, on her lattice:* three folds alone cannot hold coil; four folds can (tight
+steps in fours that are not twelves, checks E3a and E3b); five folds cannot (E3c, stretches to 14); three
+folds with two wide bends can (4 + 6k tight turns). So a coil for each of three up quarks needs the two wide
+bends, or a fourth fold. (2) *A measurement to face:* the three-up particle weighs 294 MeV more than a
+proton made of nearly the same weights of quark; on the same kind of ring with the same coils that
+difference has to come from the spins lining up, which is test 15.
+
+**Asked of her, once, in her objects.** In the three-up loop, are there two wide bends as in a proton's
+ring? If so, what makes them, with no two twists opposite?
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026"; `STATE.md`, 30 December; the brief, section 9,
+test 5.
+
+## 30 December 2026 (UTC), a drawing for the question about the three-up loop (her request; the drawing ours)
+
+Her message: the question quoted back ("in the three-up loop, are there two wide bends as in a proton's
+ring, and what makes them when no two twists are opposite?"), then:
+
+> Create an image to explain this question.
+
+Made: `sandbox/drawings/three_up_question_2026-12-30.png`, by `sandbox/three_up_question_drawing.py`. Three
+panels at one scale: (a) a ring of the proton's kind with up, up, down; (b) the bare triangle with three
+ups; (c) the ring of (a) with three ups, its two wide bends drawn as open marks with question marks. Both
+shapes are read from the lattice and not sketched: the triangle's three flat turns, and the first of the
+four five-cornered rings with 10 tight turns that `sandbox/shape_numbers_look.py` lists (folds after steps
+1, 5 and 9, wide bends after steps 12 and 0, stretches of 0, 3, 3, 2 and 2 tight turns), each flattened onto
+its own best plane; the five-cornered ring really rises and dips by about one step. A drawing, not a result:
+which ring is a proton is not known, and the quarks are drawn at the folds for the drawing only.
+
+## 30 December 2026 (UTC), later again: "It is not electricity"; the coils sit on different box diagonals and their vibrations reach the larger area (hers, chat)
+
+Her message, whole, as typed:
+
+> It is not electricity.
+>
+> What do u mean it needs a big box, I think it sits with its different coils in different box diagonals and
+> they move widths vibrations to the larger area like 10^18 is where it may go.
+
+**Answered (ours; rule 21).** "It needs a big box" was said of one reading only: if a coil takes one box, a
+proton has about 134 coils, and nothing else sets its size, then a proton is about 134 boxes big. With boxes
+one Planck length across that is 3 to 21 Planck lengths, and the measured radius is 5.2 x 10^19 Planck
+lengths. So either the box is big, or something else sets the size. Her words today take the second: the
+coils sit small, each on its own box diagonal, and the size is how far their vibrations reach.
+
+**Read back (ours).** (a) The push between coils and twists is not electricity. (b) A proton's coils sit on
+different box diagonals. (c) The width of their vibrations carries the proton out to the larger area, the
+factor of about 10^18 over the box.
+
+**What checks out.** (1) Size from the reach of a motion, around something far smaller, is the published
+picture: quarks are measured to be far smaller than a proton (under about a thousandth of its size; from
+memory, to verify), and a proton's size is the region their motion covers. (2) It is her "yes" of midday 29
+December (the swing sets the size) in her own words. So that line is not replaced by the push after all:
+the push keeps the coils apart on their diagonals, and the vibration's width sets the size (our reading of
+the two together, hers to correct). (3) With the push not electricity, this morning's arithmetic against an
+electric push (880 to 1,800 times too weak) no longer bears on her picture; it stays in the record as what
+the push is not.
+
+**What does not.** (1) *A measurement:* the push, being a rule of its own, has no strength yet. To balance
+the pull it must be near 0.8 to 1.0 GeV for each fermi at about a fermi, and it must not show between two
+protons a few fermi apart, where only electricity and the known nuclear force are measured (general
+knowledge, to verify). (2) *A measurement, and the one number still missing:* by the page's own rule (weight
+times width is the same for every loop) a width of 0.84 fm goes with a weight of 235 MeV. One coil swinging
+alone (6.93 MeV) would reach 28 fm, thirty-four times too wide; all of a proton's weight swinging as one
+reaches 0.21 fm, four times too narrow (`sandbox/spin_line_look.py`, part B; `sandbox/hold_open_look.py`,
+part C). So what swings together decides the size, and nothing in the record picks it: a quarter of the
+weight fits to better than one part in a thousand, and the record already flags that as one of five shares
+tried and not a result. (3) *Arithmetic:* the measured radius is 5.2 x 10^19 Planck lengths, so the reach is
+nearer 10^19 or 10^20 than 10^18; "like 10^18" is read as "about that many" and she is not held to it.
+
+**Nearest published models.** Point-like quarks inside an extended proton (general knowledge, to verify);
+the width that goes with a weight (the Compton wavelength, which is the page's rule); for a push that is not
+electricity and acts only at very short range, the hard core between nucleons and the color force (general
+knowledge, to verify).
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026"; `STATE.md`, 30 December.
+
+## 30 December 2026 (UTC), after the drawing: each twist on its own coil; "why can't there be bend in the lengths in the coil?"; folds without twist are allowed (hers, chat)
+
+Her message, whole, as typed:
+
+> The same stretch of coil isn't doing both twists, they are on diff coils.
+>
+> Why can't there be bend in the lengths in the coil? Or a larger loop with stretches of coil between the
+> tight angles?
+>
+> And folds without twist are allowed , they are all involved in fold though, twists are
+
+**Read back (ours).** (a) Each twist sits on its own stretch of coil; no stretch holds two. That corrects the
+drawing, which put the quarks at the folds, so that each stretch lay between two quarks. (b) Two questions:
+why a coil cannot bend along its length, and why there cannot be a larger loop with stretches of coil
+between the sharp corners. (c) A fold need not carry a twist; every twist is involved in a fold.
+
+**Answered (ours; rule 21).** `sandbox/three_corner_why_look.py` (one run kept; six checks written first, all
+held; exact counting on the lattice; no weight and no ruler; nothing at 7 coils or more touched).
+
+- *A bend in the length of a coil.* There can be one: on the lattice it is the wide bend (a loose turn, the
+  path bending 100 degrees), and a fold is the sharper one (120 degrees). What the lattice does not have is
+  a gentle curve. From any step there are eight ways on and no others, and a run of tight turns of one hand
+  goes dead straight, along one of the cube's four corner-to-corner lines (three tight turns bring the step
+  back to itself, moved four units along the line). So the lattice has no quarrel with a bend in a coil; the
+  only line against a wide bend among three ups is hers of 28 December ("only where opposite twists pull
+  together").
+- *A larger loop with coil between three corners.* The lattice does not have that one, at any size. Every
+  fold and every wide bend moves the tape onto a different one of the four lines; with three corners the
+  three runs lie on three different lines; and no three of the four lines lie in one plane, so three straight
+  runs cannot come back to the start. Checked exactly for every length at once, and for tight turns of
+  either hand in any order: of 32 choices of three lines with directions, 8 can close, and each only with a
+  single step in each run, which is the bare triangle. That makes the count of 28 December (stretches up to
+  30, one hand to a stretch) exact for all lengths and all orders of hand.
+- *With four corners it closes.* The four lines together add up to nothing. Four folds close as tape with 1,
+  2 or 4 tight turns on each of four equal stretches, the hands alternating (4, 8 and 16 in all; 3 on each
+  fails as tape), as the count of 28 December had it.
+
+**What her third line then gives (ours; a reading, asked of her).** If a fold may go without twist and each
+twist has its own coil, the three-up loop has a ring on the lattice with no wide bend in it: four folds,
+four stretches of coil, three holding an up each and the fourth bare. Her line of 28 December then stands
+as it is. Drawn: `sandbox/drawings/three_up_four_folds_2026-12-30.png`
+(`sandbox/three_up_four_folds_drawing.py`), panel c, with the quarks on the stretches.
+
+**What checks out, if that reading is hers** (ours; a first look and not a finding; unaudited). Her two
+lines together sort the makeups the way they are measured. Three alike twists (three ups, three downs) have
+no opposite pair, so no wide bend, so no five-cornered ring: only the ring of four folds. Two alike and one
+unlike (up-up-down, up-down-down) may have either ring. Measured: up-up-down and up-down-down each come
+twice, light and heavy (the proton and the neutron near 939 MeV; deltas at 1,232 +- 2, read 29 December),
+while three ups and three downs come only heavy (deltas at 1,232; no lighter partner is measured). The
+published reason is the one-to-a-box rule with the three colors: three alike quarks in the lowest state can
+only have their spins lined up, which is the heavier state, and an unlike pair can pair off with spins
+opposed, which is the lighter (general knowledge, to verify). Her "opposite twists pull together", which
+makes the wide bend, sits where that unlike pair sits. *Caution (rules 7 and 13):* this is two yes-or-no
+facts; her third line was given today knowing that three ups weigh 1,232 MeV; and nothing here gives a
+weight. It is written down so that it can be tested, not counted.
+
+**What it must face.** (1) *A measurement:* the heavy up-up-down and the three-up particle weigh the same
+to within a few MeV (general knowledge, to verify). On this reading both are the ring of four folds with
+the same coil, and the 294 MeV between a delta and a proton is the difference between a ring of four folds
+and a ring of five corners, with or without a part from the spins lining up. Test 15 took all of it from
+the spins: that is now a fork, open. (2) *Exact:* four folds come only with 4, 8, 16, 20, 28, 32 and so on
+tight turns (fours that are not twelves) and five corners with 4 + 6k; the fitted counts of coil are not
+whole (134 for a proton; 294 MeV is 42.4 coils). (3) *Hers to say:* whether a stretch of coil with no twist
+on it (the fourth) is allowed as well as a fold with none; and whether a twist "involved in a fold" sits at
+the fold or on the stretch that ends in it. (4) The ring of four folds is on test 5's list of rings with no
+particle; if it is the deltas', the ladder's reason for leaving it out goes.
+
+**Nearest published model.** The quark model's sorting of three-quark particles by which quarks are alike
+(the eight light ones and the ten heavier ones; general knowledge, to verify).
+
+**Asked of her, once, in her objects.** Is the three-up loop the ring of four folds: three stretches of
+coil with an up on each, and a fourth stretch with no twist?
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026"; `STATE.md`, 30 December; the brief, section 9,
+test 5; `sandbox/LOG.md`.
+
+## 30 December 2026 (UTC), on the second drawing: a stretch of coil crosses several cubes; the three same twists should be the same direction and equidistant (hers, chat)
+
+Her message, whole, as typed (its first sentence is ours, from the answer before, quoted back by her):
+
+> a stretch of coil runs dead straight, along one of the cube's four corner-to-corner lines. I think it
+> stretches across multiple cubes, with each cube holding a curl or less of proton. Still I don't think the c
+> drawing has the 3 same twists spread apart are they 3 same direction? Should be twists equidistant
+
+**Read back (ours).** (a) A stretch of coil runs across several cubes, and one cube holds a curl of the proton
+or less. (b) Of panel c of the second drawing (the ring of four folds with three ups): the three alike twists
+are not spread apart; she asks whether the three are the same direction; they should be equidistant.
+
+**Checked (ours).** `sandbox/same_hand_stretches_look.py` (four runs kept, `sandbox/out/`, local; seconds;
+unaudited; exact counting on the lattice; no weight and no ruler; the largest ring built has 36 tight turns,
+six coils, and nothing at 7 coils or more is touched). Four checks written first: two held, two failed as
+written. The three rings drawn afterwards were also read step by step from the table of turns, apart from
+the search that found them: each closes, crosses itself nowhere, has as many tight turns of one hand as of
+the other, and brings the sticky side back unturned.
+
+**What checks out.**
+
+- *(a), exact (check H1 held).* One turn of the spiral is three steps and carries the tape four cubes
+  corner to corner, so a cube holds a quarter of a turn. A coil as the record counts it (six tight turns,
+  two turns of the spiral) crosses eight cubes, so a cube holds an eighth of a coil. The spiral stays 0.47
+  of a cube's edge from its line. Whichever of the two a curl is counted as, a cube holds less than one.
+- *(b), exact: she is right on both counts.* In every ring of four folds up to 36 tight turns (4, 8, 16, 20,
+  28 and 32) the four stretches are equal and alternate hand. So the three ups of panel c sat on stretches
+  of unlike hand (one hand, the other, the first again), and their middles are 6.4, 6.4 and 9.0 cube edges
+  apart. No ring of four folds up to six coils has three stretches of one hand.
+
+**What does not (each a failure of ours, as it stands).**
+
+- *Our reading of the three-up loop as the ring of four folds is set aside*, by her objection and by the
+  count. With it go the question asked of her in the entry before, and points (2) and (4) of that entry's
+  "what it must face", which were about the four-fold ring.
+- *Check H3 failed as written.* Our first replacement was six folds with six equal stretches of alternating
+  hand, the three of one hand a third of the way round. No such ring closes as tape with one to four tight
+  turns on a stretch.
+- *Check H2 failed as written.* It said the five-cornered rings have at most two stretches of coil of one
+  hand. That holds at 4 and 10 tight turns and fails at 16, where two of the three patterns have three of
+  one hand (5, 2 and 1 tight turns; 4, 3 and 1). They are unequal and, in all 40 rings found, not equally
+  spaced in space or along the tape.
+- *A mistake in the first run.* Part D stopped at 12 tight turns and listed no ring of six folds; the record
+  already says the smallest has 18 (`sandbox/tape_rings_look.py`, check E3e). Lifted to 36 in the second
+  run.
+- *Six folds (the muon's kind), every ring up to 36 tight turns* (8, 15, 24 and 37 rings at 18, 24, 30 and
+  36). Each has three stretches of coil of one hand. In none do their middles make an equal-sided triangle.
+  In one (24 tight turns, stretches 1, 6, 3, 5, 3, 6 with the two sixes of the other hand) three of one hand
+  are equally spaced along the tape, 10 steps apart of 30; in space they are 13.7, 14.0 and 14.0 cube edges
+  apart, and they are unequal in size (1, 3 and 3 tight turns).
+- *No ring of six corners of any kind is one piece laid down three times* (pieces of two corners, folds or
+  wide bends, up to 12 tight turns a piece).
+
+**What the lattice does offer (exact; check H4 held).** A ring that is one piece laid down three times, each
+a third of a turn on from the last about one of the cube's corner lines, has three alike stretches exactly a
+third of the way round from each other, at the corners of an equal-sided triangle. Searched: pieces of one
+to four corners of any kind, up to 12 tight turns a piece (8 for four corners). 115 rings, 113 of them with
+coil.
+
+- A piece of one corner: the bare triangle and nothing else. A piece of two corners: none.
+- A piece of three corners, nine in the ring: the smallest with coil has 6 tight turns (one coil) and 15
+  steps. It comes as **nine folds and no wide bend** (in each third: a single step, a stretch of one tight
+  turn of one hand, a stretch of one tight turn of the other), and as three folds with six wide bends. Nine
+  folds come again at 12 and 24 tight turns (found up to 36).
+- A piece of four corners, twelve in the ring: 93 rings from 6 to 24 tight turns, twelve folds among them.
+- In the smallest ring of nine folds the three stretches of one hand are 5.31 cube edges apart and the three
+  of the other hand 6.18.
+- Every ring of this kind has a whole number of coils (three times an even count of tight turns), where the
+  proton's kind has 4 + 6k tight turns.
+
+**What it gives (ours; a reading asked of her).** Nine folds, three twists, no wide bend. Her "folds without
+twist are allowed" is exactly what it needs, and her line of 28 December on wide bends stands as it is. The
+sorting of the entry before keeps its form with this ring in the four-fold ring's place (three alike twists
+have no opposite pair, so no wide bend, so not the five-cornered ring); it stays a first look resting on a
+reading that is not yet hers.
+
+**What it must face.** (1) *Hers to say:* the three stretches of the other hand hold no twist (a stretch of
+coil with no twist was asked before and is still open); and whether a twist's direction has to go with the
+hand of the coil it sits on (not asked yet). (2) *Exact:* in the smallest ring each stretch has one tight
+turn, a sixth of a coil as counted, against her "A coil holds each quark"; the larger ones have more. (3) *A
+measurement:* three ups weigh 1,232 +- 2 MeV (read 29 December); nothing here gives a weight. (4) *Not
+read:* rings of seven or eight corners; rings of this kind above 36 tight turns; anything at 7 coils or
+more.
+
+**Nearest published model.** The published calculations of the pull's field among three quarks. Two shapes
+have been tested against each other: a Y (three arms meeting in the middle) and a triangle going round
+through the three. The calculations favor the Y (Takahashi, Matsufuru, Nemoto and Suganuma,
+arXiv:hep-lat/0006005, cited by a later paper as Phys. Rev. Lett. 86, 18 (2001); the same authors,
+arXiv:hep-lat/0304009; Koma and Koma, arXiv:1703.06247, 2017; search excerpts only, bodies not read). Kind:
+a theory's structure, a calculation inside the published theory and not a measurement. Her loop through
+three equal thirds is of the triangle kind, so it would have to give the numbers the Y gives. Three alike
+quarks sitting alike in space is also where the three colors were first needed (Greenberg 1964; from memory
+still).
+
+**Third drawing.** `sandbox/drawings/three_up_equal_thirds_2026-12-30.png`
+(`sandbox/three_up_equal_thirds_drawing.py`): (a) the ring of four folds she objected to, with the hand of
+each stretch shown; (b) nine folds; (c) three folds and six wide bends. A drawing, not a result; which hand
+of coil holds an up is not known.
+
+**Asked of her, once, in her objects.** Is the loop of nine folds the three-up loop: three stretches of coil
+of one hand with an up on each, a third of the way round from each other, and the three stretches of the
+other hand with no twist?
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026"; `STATE.md`, 30 December; the brief, section 9,
+test 5; `sandbox/LOG.md`.
+
+## 30 December 2026 (UTC), on the third drawing: the stretches are not always alike; "I thought, all matter coil is the same handedness" (hers, chat)
+
+Her message, whole, as typed:
+
+> The stretches are not always through alike, though sometimes there is a reverse twist that is right next to
+> a twist or two lined up together with coils and bends on the opposite space
+>
+> I thought, all matter coil is the same handedness, geometrically how coil switching handedness look? Curl
+> not anticurl in two hands?
+
+**Read back (ours).** (a) The stretches that hold the twists are not always alike. In some loops a reverse
+twist sits right next to a twist, or two twists sit lined up together, with the coils and the bends on the
+opposite side of the loop. We take this as her answer to the question about the loop of nine folds: not
+always; equal thirds is one arrangement and not the only one. (b) She thought all the coil of matter winds
+one way. She asks what a change of hand looks like, and whether it is curl, and not anti-curl, that comes in
+two hands.
+
+**Checked (ours).** `sandbox/coil_hand_look.py` (four runs kept, `sandbox/out/`, local; under a minute;
+unaudited; exact counting on the lattice; no weight and no ruler; the largest loop built has 18 tight turns,
+three coils, and nothing at 7 coils or more is touched). Six checks written first: five held, one failed as
+written.
+
+**What checks out.**
+
+- *"Curl not anticurl in two hands?" On the lattice, yes (exact; check K1 held).* Every step joins two
+  points of one color, so a loop lies wholly on black points or wholly on white. A mirror reverses the hand
+  of every tight turn and leaves the loop on the same color. A shift of the whole loop by one link swaps the
+  color and leaves every hand as it was. So the hand of a coil and the color of its points are two separate
+  things, and there are four kinds of loop. In the record so far, what tells curl from anti-curl is the
+  color of the diagonal and the direction of the twist, and on the programme page an anti-curl is held on
+  its curl as twist (her rate: four thirds of twist is one anti-curl). The hand of the coil is none of
+  these. Both hands of coil are then curl (our reading of the record; hers to say).
+- *What a change of hand is (exact; check K2 held).* A coil keeps to one of the cube's four corner lines.
+  One hand winds round the line the way a common screw does, the other the opposite way; both travel the
+  same way along it. Where the hand changes at a fold or a wide bend, the tape leaves one corner line for
+  another and winds the other way from there on (a corner may also leave the hand as it was). Where one
+  hand is followed at once by the other with no corner between, the second turn brings back the first step:
+  a flat zigzag, and no spiral.
+- *The bends on the opposite side (exact, at the two smallest sizes; part D).* In the proton's kind of loop
+  with 4 or 10 tight turns the three folds follow one another round the loop and the two wide bends follow
+  one another on the far side.
+
+**What does not.**
+
+- *All coil of one hand does not close as tape (exact for what was counted; check K3 held; a theory's
+  structure, not a measurement).* Loops whose tight turns are all of one hand do close in space (check K4
+  held): none with three corners, 17 with four, 86 with five (up to 18 tight turns) and 684 with six (up to
+  12). In not one does the sticky side come back to a whole number of thirds. This is the rule already in
+  the record ("right- and left-handed tight steps balance in every ring that closes as tape"), now looked at
+  from her side: it is the closing of the tape, with twist in thirds, that asks for both hands.
+- *One near miss, as it stands.* A loop of five corners (two folds and three wide bends) with 14 tight turns
+  of one hand, in stretches of 0, 4, 3, 4 and 3, brings the sticky side back 0.037 of a degree from a whole
+  number of thirds (one third over four whole turns). It does not close. It is far nearer than any other:
+  of the 234 combinations of 1 to 18 unbalanced tight turns with up to 6 unbalanced loose turns either way,
+  it is the only one within that distance, where about 0.15 would be expected by accident, so about one
+  chance in seven (ours, rough). A close number is not a result (rule 13).
+- *Check K5 failed as written (ours).* We guessed that two of the three folds in the proton's kind of loop
+  are a single step apart. Read from the wiring, it is a fold and a wide bend that are a single step apart;
+  coil lies between every other pair of neighbors. So "coils ... on the opposite space" is not what the
+  lattice has at these sizes: the coil is all the way round but for that one step. And at 16 tight turns two
+  of the three shapes are laid out differently (in one the two wide bends are not neighbors).
+- *A zigzag inside a closed loop exists (exact; check K6 held; part E).* Counting every loop of up to 12
+  steps that closes as tape, step by step with no stretches assumed: of 96,866 with a tight turn, 18,404
+  hold one hand followed at once by the other. The record's counts by corners and stretches leave such loops
+  out. None of them is in the ladder's families at these sizes (four folds; three folds with two wide
+  bends): they have six wide bends, or two folds with four, or four folds with two.
+- *Where the twists sit cannot be checked yet.* No rule on the lattice places a twist (hers of the day: each
+  twist on its own coil, each involved in a fold), so "a reverse twist that is right next to a twist" has
+  nothing to be read against.
+
+**What it sits against in the record (neither is struck).** Her "i think so" of 28 December, to: is one coil
+a right-handed stretch of tight spiral together with its left-handed mirror stretch? And the count that a
+coil is six tight turns, three of each hand. Her own words today: "I thought, all matter coil is the same
+handedness". The programme page's "X holds one kind only: every pair made on the way in has merged the same
+way round" is about a curl carrying its anti-curl as twist; if "kind" is the direction of the twist, it
+stands with coil of both hands.
+
+**Nearest published models.**
+
+- *A ribbon closed into a loop.* Its link is a whole number and equals its twist plus its writhe
+  (Calugareanu 1961; White 1969; the glossary's rule for a loop's total; from memory still). Winding one way
+  has to be paid for by winding the other way or by twist of the ribbon's own. A tendril or a phone cord
+  held at both ends does the first: half its coil of one hand, half of the other, with a kink between,
+  called a perversion (Goriely and Tabor, Phys. Rev. Lett. 80, 1564 (1998), "Spontaneous helix hand reversal
+  and tendril perversion in climbing plants"; abstract and excerpts only). The tape's closing rule is that
+  theorem on the lattice with her thirds as the only twist allowed. Kind: a theory's structure.
+- *Matter in two hands.* In the published theory every particle of matter that has weight is a left-handed
+  piece and a right-handed piece, both matter, and its mass is the link between the two; a particle with one
+  hand only gets no mass that way, which is the neutrino as the theory was first written (lecture notes:
+  arXiv:2409.09211; arXiv:hep-ph/0310238; arXiv:1308.1029; search excerpts only). Measured: one force, the
+  weak one, holds only the left-handed piece of matter and the right-handed piece of antimatter (general
+  knowledge, to verify). *Ours, an interpretation, unverified:* on the lattice weight is coil, coil comes in
+  both hands equally in every loop that closes, and the loop with no coil (the ladder's neutrino, four loose
+  bends) has neither hand and no weight. A parallel, not a result.
+
+**Drawing.** `sandbox/drawings/coil_hand_2026-12-30.png` (`sandbox/coil_hand_drawing.py`): a coil of each
+hand, and a change of hand at a fold, with the flat zigzag under it. The coils are sketches, smoothed and
+widened so that the winding shows; the three steps of a turn seen end on, the 109.5 degrees between the two
+corner lines at the fold and the zigzag are read from the lattice. A drawing, not a result.
+
+**Asked of her, once, in her objects.** Is "one kind" the direction of the twist, with the coil free to wind
+both ways? Or must the coil itself wind one way only?
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026" and the line of 28 December on a coil as a mirror
+pair; `STATE.md`, 30 December; the brief, section 9, test 5; `sandbox/LOG.md`.
+
+## 30 December 2026 (UTC), while that check ran: "Is that a requirement? Would it not negate the other handed curl?"; a change of hand at a fold she can see (hers, chat)
+
+Her two messages, each whole, as typed:
+
+> I'm not sure about winding reversing. Is that a requirement? Would it not negate the other handed curl?
+
+> But yes I could see changing handedness at a fold
+
+**Read back (ours).** She is not sure the winding reverses at all. She asks whether it has to, and whether a
+stretch winding the other way would not cancel the curl of the stretch winding the first way. Then: a
+change of hand at a fold is something she can see. A leaning, not a decision.
+
+**Answered (ours; rule 21; from `sandbox/coil_hand_look.py` and `sandbox/same_hand_stretches_look.py`, both
+looks, unaudited; nothing new was run).**
+
+- *Is it a requirement?* For the loop to close in space, no: loops with all their coil of one hand do close
+  (17, 86 and 684 with four, five and six corners at the sizes read). For the tape to close with its sticky
+  side matched, yes, as far as has been counted: in every loop that closes as tape the tight turns of the
+  two hands are equal in number, and no loop of one hand comes back to a whole number of thirds (the nearest
+  misses by 0.037 of a degree). So the reversing is asked for by one rule, the closing of the tape with
+  twist in thirds. Kind: a theory's structure. It is free to change, and hers.
+- *Would it not negate the other-handed curl?* Three different things, and only one of them cancels.
+  (1) *The turning of the tape's end cancels, exactly.* Each tight turn of one hand turns the tape's end
+  117.04 degrees one way, and each of the other hand the same amount back. That cancelling is what lets the
+  tape close; it is the whole reason both hands are there. (2) *The coil itself does not cancel, exactly.* A
+  turn of one hand is the three steps (2, 1, 1), (1, 2, 1), (1, 1, 2) in that order; a turn of the other
+  hand is the same three steps in the opposite order. Both carry the tape the same four cubes the same way
+  along the same corner line. With a fold between them the two stretches lie along different corner lines,
+  and neither undoes the other. Only with no corner between does the second undo the first, step for step:
+  the flat zigzag. (3) *The weight does not cancel, by her own rule.* On the programme page a coil weighs a
+  full curl "with nothing cancelled", and a coil as counted is three tight turns of each hand. If the hands
+  cancelled in the weight, every loop that closes would have no weight from coil, and a proton's fitted 134
+  coils, 929 of its 938 MeV by that rule, would be gone (a measurement, through her rule).
+- *What does negate a curl, in the record,* is an anti-curl: the other color of diagonal, the opposite twist.
+  The other hand of coil is neither: a mirror turns the hands over and leaves the loop on its own color of
+  point (exact). So on the lattice the other-handed stretch is not the first one's anti-curl (our reading of
+  the record; hers to say).
+- *"Changing handedness at a fold"* is what the lattice has. In the ladder's families at the sizes read (four
+  folds; three folds with two wide bends; six folds; the rings of nine and twelve corners) every change of
+  hand is at a fold or a wide bend, and at a fold the tape goes onto a different corner line, 109.5 degrees
+  from the first.
+
+**Nearest published model.** A coiled phone cord or a tendril with a kink where the coil reverses: it stays
+coil on both sides, its springiness adds, and only its net turning comes to nothing (Goriely and Tabor
+1998, cited in the entry before; excerpts only). In the published theory of particles what cancels matter is
+antimatter, the opposite charge, and not the other hand: a particle with weight holds both hands, joined by
+its mass (lecture notes cited in the entry before; excerpts only).
+
+**Asked of her.** The one question of the entry before stands, and no new one is added: is "one kind" the
+direction of the twist, with the coil free to wind both ways, or must the coil itself wind one way only?
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026"; `STATE.md`, 30 December.
+
+## 30 December 2026 (UTC), after the fourth drawing: the tape's closing and twist in thirds are kept; both hands of coil accepted; a handoff for her chat session asked for (hers, chat)
+
+Her message, as typed:
+
+> Tape closing and twist in thirds are kept, your analysis makes sense.
+>
+> I accept multiple kinds/ curl handedness
+>
+> Draft a handoff to resort to other bots concerns
+
+**Read back (ours; hers to correct).** Two decisions and one request.
+
+1. *The tape's closing and twist in thirds are kept* (a decision). The entry before set out that a loop with
+   all its coil of one hand closes in space and never as tape, and that three things were free to change and
+   hers: the thirds, the closing, or one hand. She keeps the first two.
+2. *More than one kind is accepted: curl comes in two hands* (a decision; "I accept"). Read as her answer to
+   the one question standing ("is 'one kind' the direction of the twist, with the coil free to wind both
+   ways, or must the coil itself wind one way only?"): the coil is free to wind both ways. So her line of
+   earlier the same day, "I thought, all matter coil is the same handedness", is set aside by her own word,
+   and her "i think so" of 28 December (a coil as a right-handed stretch with its left-handed mirror
+   stretch) stands with nothing against it.
+3. *The request.* "resort to" is read as "respond to" (or "resolve"); "other bots" as her chat session, the
+   one that keeps the programme page. Its concerns are read as: its note of the afternoon of 29 December
+   (this notebook, that date), the open items of its handoff of 28 December, and what on the programme page
+   today's looks touch.
+
+**What her two decisions do not say (ours; not assumed).**
+
+- *Whether the hand of a coil means anything.* On the lattice the hand is not the color of the points and
+  not the direction of the twist (exact; `sandbox/coil_hand_look.py`, check K1), so by the record it is not
+  matter against antimatter. Her message accepts the two hands; it does not say what, if anything, differs
+  between a right-handed and a left-handed stretch. In the published theory the two hands of a particle
+  with weight are joined by its mass, and the weak force acts on one hand only (lecture notes cited two
+  entries back, excerpts only; the weak force's one hand from memory, to verify). Nothing is written here
+  as hers on that.
+- *Whether it reaches X.* The programme page of 27 December has "X holds one kind only ... The rows of
+  alternating hand are dropped (hers)", and she is "not yet sold" on its reason (`CLAUDE.md`'s list;
+  `HYPOTHESIS.md`, "Her decisions of 28 December 2026"). Today's acceptance was given about the coil in a
+  particle's loop. It is not read as a word about X.
+- *Which ring is three up quarks.* Still open, with her line that the stretches are not always alike.
+
+**Nothing new was run for this message.** The looks it rests on are those of the two entries before
+(`sandbox/same_hand_stretches_look.py`, `sandbox/coil_hand_look.py`), both unaudited.
+
+**Done for it.** The record brought in step (`HYPOTHESIS.md`, "Her words of 30 December 2026", two bullets
+marked as decisions; `WITHDRAWN.md`, section 4, two lines; `GLOSSARY.md`, the coil row; `STATE.md`, 30
+December). The handoff drafted: `docs/handoffs/HANDOFF_2026-12-30_to_chat_session.md`. **Held on disk with
+everything after commit 9368d38, by her word of 29 December; nothing is committed or pushed.**
+
+**Asked of her, once.** May the hand of a coil be added to `CLAUDE.md`'s list of things that come in two
+opposite kinds? That file changes only on her word.
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026"; `STATE.md`, 30 December; `WITHDRAWN.md`, section 4.
+
+## 30 December 2026 (UTC), after her decision: the balance of the two hands holds at every size (ours; a look)
+
+Nothing of hers is new in this entry. One look (`sandbox/tape_closing_proof_look.py`; one run kept; five
+checks written first, all held: they check arithmetic done by hand before the run and are not predictions).
+**Held on disk with the rest; nothing committed.**
+
+**Why.** Her decision of the entry before keeps the tape's closing and twist in thirds. That a loop closes
+as tape only when its right- and left-handed tight turns balance, and its wide bends likewise, has been in
+this record since 28 December: the handoff of that day (section 2, look 4) has the closing formula and an
+argument by hand that it leaves no other case, and the audit of that day (finding 13) agreed and corrected
+two signs. We had not rechecked either, and earlier today wrote of the balance as a count, with a loop of
+one hand "missing by 0.037 of a degree" as if a larger one might hit. This look rechecks the argument.
+
+**Answer (the argument is the handoff's and its audit's; the step-by-step check is ours).** No loop of one
+hand closes as tape, at any size.
+
+- Carried rigidly round a corner line, the tape would come back unturned round every closed run of steps
+  (exact; 20,000 runs of 3 to 60 steps, most of them not balanced).
+- A plain fold differs from that rigid carry by a turn about the new step: nothing at a fold; one angle, A,
+  at a tight turn, with the sign of its hand; another, B, at a wide bend. Exactly, the cosine of A is −5/11
+  and the cosine of B is 1/5 (all 192 turns, in fractions): 117.0357 and 78.4630 degrees. These are the
+  audit's corrected signs.
+- Turns about the tape's own length add. So the sticky side comes back turned by (net tight) × A + (net
+  wide) × B (to sixteen places on the 20,000 runs).
+- That sum is a whole number of thirds only when both nets are zero. The reason is whole-number arithmetic
+  (remainders on division by 11 and by 5) and is written out in the look's heading; a direct exact check
+  finds no other case for any pair of nets from −20 to 20. It goes through unchanged for halves, quarters
+  or any other whole-number part of a turn.
+
+**What it changes in what we wrote today.**
+
+- The censuses that list "balanced" rings list exactly the rings that close as tape. They keep balanced
+  loops by construction, so "exact for every loop counted" was circular for them; the support is this
+  argument.
+- The near miss says nothing about larger loops. "About one chance in seven by accident" is beside the
+  point and is withdrawn. Misses get nearer with size (123 tight turns of one hand with three wide bends the
+  other way: 0.001 of a degree, a count in floats) and never arrive.
+- **A correction of ours.** She was offered three things free to change: "the thirds, the closing, or one
+  hand". A different fraction in place of thirds would not have let a one-handed loop close; only giving up
+  the closing would. She kept both, so her decision is untouched.
+
+**What it does not show.** Which rings exist: closing in space is a separate condition. Nothing about weight.
+
+**Nearest published model.** That an angle with a fraction for its cosine is a whole-number part of a turn
+only in a few obvious cases is Niven's theorem (general knowledge, to verify); this is the same kind of
+argument for two angles at once. For a closed ribbon: link equals twist plus writhe (in this record from
+memory, to verify).
+
+Homes: `sandbox/LOG.md`; `HYPOTHESIS.md`, "Her words of 30 December 2026", the bullet on coil of one hand;
+`STATE.md`, 30 December; the handoff of 30 December, section 3.
+
+## 30 December 2026 (UTC), the audit of the day, and what it corrects in the entries above (ours; rules 12 and 22)
+
+Nothing of hers is new in this entry. A fresh reader (another model, read-only, no web) was given the
+handoff draft, the notebook from the afternoon of 29 December on, the day's record, the looks and their kept
+outputs, and ten questions; not our conclusions. Its report is in `docs/handoffs/AUDIT_2026-12-30.md` as
+received, with our response to each of its twenty-one findings. Everything it found was checked before
+being taken. **The entries above are left as written; this entry says where they are wrong.**
+
+**Two of her lines that today's words reverse, which we had not marked.**
+
+- On 28 December, to "is it a rule that no corner is turned without twist?": "Yeah because the particles
+  when created needed to hold twist, the anticurl held into the curl". Today: "folds without twist are
+  allowed". The entry "after the drawing" took the second with no word of the first, and offered her a ring
+  of nine folds that needs bare folds. Both lines are now marked in `HYPOTHESIS.md`; neither is struck.
+  `WITHDRAWN.md`, section 4, uses "no corner without twist" as one of two reasons the untwisted triangle and
+  the nine-step ring were removed; that line is marked too. A reading that keeps both (ours): every loop
+  holds some twist, and a single fold on it may be bare.
+- At midday on 29 December her "yes" was to a statement, in her chat session's wording, that included "The
+  push between twists is ordinary electricity and only shifts where each twist sits". Today: "It is not
+  electricity." Marked in `HYPOTHESIS.md` and `WITHDRAWN.md`.
+
+**Where the entries above claim more than was searched or tested.**
+
+- *"Three alike stretches at exact thirds need nine corners"* (the entry "on the second drawing"). The search
+  took only rings that are one piece laid down three times. With no symmetry asked for
+  (`sandbox/eight_corner_look.py`, our recheck of the audit's run; one run kept): no such trio with six
+  corners to 12 tight turns or seven to 6; with eight corners, one shape: eight wide bends and no fold, 6
+  tight turns, 14 steps, three equal stretches of one hand with their middles 4.899 cube edges apart each
+  way, and 4, 5 and 5 steps apart along the tape. So nine is the smallest only with the symmetry. By her
+  words of the day a ring with no fold holds no twist, so this ring is a fact about the lattice and not an
+  offer for three ups. The same entry's "none has six corners" was read for pieces of two corners to 12
+  tight turns a piece, and its "in two forms" is two makeups and three rings.
+- *"The hand is not the direction of the twist ... exact"* (the entry "after the fourth drawing", citing
+  check K1). K1 tests the color of the points, the mirror and the shift. Twist is not in that script; that
+  half follows from the record's rule that a twist's sign is the diagonal's color, and is ours.
+- *"A change of hand comes at a fold or a wide bend"* (the entry "on the third drawing"). In the families as
+  counted a stretch is one hand between two corners, so that is true by construction. The one count that
+  assumes nothing stops at 12 steps: four folds at 4 and 8 tight turns, the proton's kind of loop at 4 only.
+- *"Her 'i think so' stands with nothing against it"* (the entry "after the fourth drawing"). No line of
+  hers now sits against it; the count does (a right and a left stretch of the same length in 72 of 176
+  rings at 3 coils and 20 of 884 at 6).
+- *"Every twist is at a fold"* was our wording in the handoff. Hers is "involved in fold", and whether a
+  twist sits at the fold or on the stretch that ends in it is open, as the entry "after the drawing" says.
+
+**Physics lines corrected** (each was ours). "One to a box is measured for matter and not for light": it is
+measured for particles of half spin; whole atoms such as helium-4 are matter and share a state (general
+knowledge, to verify). "The published calculations favor a Y-shaped field": they disagree. Takahashi and
+others favor the Y; Alexandrou, de Forcrand and Tsapalis (arXiv:hep-lat/0107006, arXiv:hep-lat/0110115)
+favor a sum of pairs, and their later note (arXiv:hep-lat/0209062) finds the triangle form at short
+distances with a rise perhaps as fast as the Y's at large ones (one search; abstracts and excerpts only).
+That is easier on her loop through three quarks than what we first wrote. "A particle with weight holds
+both hands": true of particles of half spin. In the handoff, "nothing has to move or change" for gravity to
+shift a wave: the entry of this morning has it right, nothing has to change; the neutrons do move.
+
+**Asked of her, once.** On 28 December your "Yeah" was to "no corner is turned without twist"; today, "folds
+without twist are allowed". May a loop have folds with no twist so long as the loop holds twist somewhere?
+
+Homes: `docs/handoffs/AUDIT_2026-12-30.md`; `HYPOTHESIS.md`, "Her words of 30 December 2026" and the marks
+above it; `STATE.md`, 30 December; `WITHDRAWN.md`, section 4; `GLOSSARY.md`, the coil row; the brief, test 5;
+`sandbox/LOG.md`.
+
+## 30 December 2026 (UTC), her answers: a loop can have folds without twist; the hand of a coil joins the list; the record to keep to the newer statements (hers, chat)
+
+Her message, as typed, after the corrected handoff and its audit were reported to her:
+
+> Yes a loop can have folds w/o twist.
+>
+> Yes add hand of coil.
+>
+> Update docs to only focus on the newer statements
+
+**What each line answered.**
+
+- The first: our question of the same day, "May a loop have folds with no twist, so long as the loop holds
+  twist somewhere?" (asked because her "Yeah" of 28 December was to "no corner is turned without twist" and
+  her words of 30 December were "folds without twist are allowed").
+- The second: "Want me to add the hand of a coil to the list of things that come in two opposite kinds in
+  CLAUDE.md?"
+- The third: the report that two of her earlier lines were reversed by her words of 30 December and that
+  "both are marked and neither is struck".
+
+**Read back (ours, hers to correct).**
+
+1. *Folds without twist.* A decision. A fold may be bare. "No corner is turned without twist" (her "Yeah" of
+   28 December) is set aside by her. Her own words restate the first half of the question; the second half,
+   "so long as the loop holds twist somewhere", is our question's wording. It is kept on her "Yes" and on
+   her reason of 28 December ("because the particles when created needed to hold twist, the anticurl held
+   into the curl"): every loop holds some twist. If she meant that a loop may hold none at all, that is
+   hers to say and this line changes.
+2. *The hand of a coil.* Added to `CLAUDE.md`'s list of things that come in two opposite kinds, on her word.
+3. *Only the newer statements.* Read as: where a newer statement of hers replaces an older one, the record
+   carries the newer one as standing, and the older one goes to `WITHDRAWN.md` with its date. It is not read
+   as an order to rewrite this notebook, which stays as written. Four places, all from 30 December:
+   - "folds without twist are allowed" and today's "Yes" replace "no corner is turned without twist" (28
+     December).
+   - "The coils and twists keep proton open, they repel" replaces the swing holding a proton open against
+     the pull of the coils (her "yes" of 29 December to a statement in her chat session's wording), and its
+     last sentence, "This replaces push and pull between twists setting the size": the push is standing
+     again, in her own words.
+   - "It is not electricity." replaces "the push between twists is ordinary electricity and only shifts
+     where each twist sits" (the same "yes").
+   - "I accept multiple kinds/ curl handedness" replaces "I thought, all matter coil is the same
+     handedness" (already set aside by her that day).
+
+   *Not replaced, and standing:* the pull of the coils is steady (29 December); a curl for each quark and
+   not in an electron; three folds go with the three colors; a wide bend is made only where opposite twists
+   pull together (28 December); her "i think so" to a coil as a right-handed stretch with its left-handed
+   mirror (her answer, with the count against whole mirror stretches beside it); the diagonals' swing as "a
+   second one, it is gravity". On the size, her newer words are a
+   leaning: "I think it sits with its different coils in different box diagonals and they move widths
+   vibrations to the larger area like 10^18 is where it may go."
+
+**What checks out** (exact; already in the record, nothing new run). On the lattice a fold turns the tape's
+end by nothing: the cosine of its turn is exactly 1 on all 24 steps (`sandbox/tape_closing_proof_look.py`,
+part A, the kept run). So the closing of the tape never asked a fold to hold twist, and a bare fold costs
+the closing nothing. Her newer line and the rule she kept the same day (the tape's closing, twist in thirds)
+sit together without strain.
+
+**What it changes in the record** (ours).
+
+- `WITHDRAWN.md`, section 4, removed the nine-step ring and the untwisted triangle for two reasons, her
+  wide-bend line and "no corner without twist". The second reason is gone. The nine-step ring is still
+  removed by the first. The untwisted triangle stays out on "every loop holds some twist" (item 1 above,
+  the half that is our wording); and as a loose coil it is out by the lattice alone, since three corners
+  hold no coil at any length (exact, `sandbox/three_corner_why_look.py`). It is not proposed to bring it
+  back.
+- The page's "The swing adds no weight" was in conflict with her "yes" to the swing holding a proton open.
+  With that "yes" replaced, the conflict as written falls away. The arithmetic behind it does not: whatever
+  holds a proton open against a steady pull carries a share of the weight (a half, if its energy goes as
+  one over the size), so it now asks what the push weighs (a theory's structure; ours, the arithmetic of
+  29 December applied to the push).
+- The handoff's task B3 and the brief's test 4 (the wide-bend rule as a count) had thirds on every fold as
+  an input; bare folds change that input. Not run.
+
+**What it must face** (each with its kind; none is new today).
+
+- *A push that is not electricity needs a strength* (a measurement): near the pull's own, 0.8 to 1.0 GeV
+  for each fermi at about a fermi, and it must not show between two protons a few fermi apart (general
+  knowledge, to verify). Her picture has no number for it yet.
+- *Three alike quarks still have no ring chosen* (a measurement: 1,232 MeV). Bare folds open rings made of
+  folds only to them; her wide-bend line gives three alike twists no wide bend; the ring of nine folds was
+  offered and her answer was "The stretches are not always through alike". Open, hers.
+
+**Nearest published model** (general knowledge, to verify). For twist free to sit anywhere on the loop: the
+closed ribbon's rule (link equals twist plus writhe), in which only the total of the twist is fixed and
+where it sits is free. For a push that holds a proton open and is not electric: the pressure of confined
+quarks in the bag model (their forced motion against the bag's pull), and the rule that two particles of
+half spin do not share a state; neither is a force law between twists.
+
+**Not said by her today, and not assumed.** Whether a twist "involved in a fold" sits at the fold or on the
+stretch that ends in it. Whether a stretch of coil may go without twist. Whether the swing keeps any part
+in holding a proton open. Which ring is three up quarks. Anything about committing: nothing is committed or
+pushed.
+
+**Done on her word.** `CLAUDE.md`: one bullet added to the list of things in two opposite kinds, nothing
+else in that file changed. `HYPOTHESIS.md`, `STATE.md`, `WITHDRAWN.md`, `GLOSSARY.md`, the brief's
+definitions and the handoff of 30 December brought in step with item 3.
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026" (rewritten to her newer statements), with one-line
+pointers at the bullets of 28 and 29 December that were replaced; `WITHDRAWN.md`, section 4; `STATE.md`, 30
+December; `GLOSSARY.md` (the swing, the push, fold); `docs/design/energy_ledger_brief_2026-12-29.md`;
+`docs/handoffs/HANDOFF_2026-12-30_to_chat_session.md`; `CLAUDE.md`.
+
+## 30 December 2026 (UTC), a second fresh reader on the changes, and what it corrects in the entry above (ours; rules 12 and 22)
+
+Nothing of hers is new in this entry. A second fresh reader (another model, read-only, no web) was given her
+message of the entry above, the three questions it answered, the files changed, and eight questions; not
+our conclusions. Its report is in `docs/handoffs/AUDIT_2026-12-30.md`, the last section, as received, with
+our response to each of its fourteen findings. Each was checked before it was taken. **The entry above is
+left as written; this entry says where it is wrong.**
+
+**Where the entry above goes further than her words.**
+
+- *The size.* The entry above puts the whole of her "yes" of 29 December among what is replaced, and says
+  "the push is standing again" in answer to "This replaces push and pull between twists setting the size".
+  That was too wide. Two parts of that "yes" are replaced by her words: what holds a proton open ("The
+  coils and twists keep proton open, they repel") and the push as electricity ("It is not electricity.").
+  The part on size is not: her leaning of 30 December ("they move widths vibrations to the larger area") is
+  the swing setting the size in her own words, as this notebook already said under "It is not
+  electricity" ("that line is not replaced by the push after all"). The push is back as what keeps a proton
+  open; she has not said that it sets the size.
+- *"Neither motion".* In the record (not in the entry above) we had written that by her words neither the
+  loop's swing nor the diagonals' swing holds a proton open. Her words name no motion. Whether the loop's
+  own swing keeps a part she has not said; the record now says only that.
+- *"The pull of the coils holds it in".* What stands of hers is that the pull is steady ("I agree w this
+  approach"). The only words of hers that gave the pull the job of the hold were in the "yes" now replaced
+  in part; that the pull is the hold is our reading. With it, and with "the room" being our word of 20
+  November, the question "is the pull the whole hold, or a part beside the room?" is withdrawn as asked.
+- *"Every loop holds some twist".* The entry above marks it as our question's wording, and that is right;
+  one bullet of `HYPOTHESIS.md` had it under a heading that read as her decision. Also ours, and now named:
+  her reason of 28 December speaks of "the particles when created", and reading that as every loop is our
+  step.
+- *"One-line pointers".* The entry above says the bullets of 28 and 29 December got one-line pointers. In
+  fact the bullet of 28 December was rewritten and retitled, and the bullet of 29 December on what holds a
+  proton open, and that section's heading, were replaced.
+
+**Her words on the three alike twists, given more exactly.** "are they 3 same direction? Should be twists
+equidistant" is a question and a "should" about our drawing; "the same direction and equidistant" is our
+reading of it. Her later "The stretches are not always through alike ..." we read as: equal thirds is one
+arrangement and not the only one. How the two sit together is hers to say; the record no longer gives the
+first as a rule.
+
+**A line of hers that was not hers.** "A wide bend is made only where opposite twists pull together" is our
+question of 28 December; her words were "Yes, proceed". The record now says so where it had the question in
+quotation marks as her line.
+
+**Results put back that the rewriting had dropped** (each was already in this notebook).
+
+- Gravity on a matter wave: what "came back on seven rows" is the review's theory column; the measurements
+  run 0.908 to 0.998 of it, the most careful 0.2 to 3 percent under (`sandbox/out/wave_gravity_look_run1.txt`).
+  Reading the shift as lost ticks is disputed in print. The trembling motion the page's swing leans on would
+  give 119.6 against 54 to 56 measured unless two goings-round make one cycle.
+- One ring of six folds, at 24 tight turns, has three stretches of one hand equally spaced along the tape
+  (10 steps of 30), of unequal lengths (1, 3 and 3 tight turns), 13.70, 14.00 and 14.00 apart in space.
+- The limits of each search: pieces of one to three corners to 12 tight turns and of four corners to 8, for
+  the rings laid down three times; one to four tight turns a stretch, for six folds of alternating hand;
+  18, 18 and 12 tight turns, for the loops of one hand with four, five and six corners; and what the
+  zigzag count at 12 steps does not reach.
+
+**A physics line corrected** (ours). "Both hands are asked for by the published rule for a closed ribbon":
+that rule alone lets any amount of twist make up the difference. It is the limit of twist to thirds, or to
+any whole-number part of a turn, that forbids a loop of one hand, as this notebook said on 30 December.
+
+Homes: `docs/handoffs/AUDIT_2026-12-30.md`, the last section; `HYPOTHESIS.md`; `STATE.md`; `WITHDRAWN.md`,
+section 4; `GLOSSARY.md`, the swing; the brief; `docs/design/bag_in_the_toy_2026-11-20.md`; the handoff of 30
+December; `CLAUDE.md`, the same bullet reworded.
+
+## 30 December 2026 (UTC), her answer: the arrangement of the twists goes by the quark types: three alike equidistant; opposite twists together with one on the other side (hers, chat)
+
+She quoted our line back (that "the same direction and equidistant" is not written as a rule, that her words
+were a question and a "should" about our drawing and later "The stretches are not always through alike", and
+that how the two fit together was left to her) and answered:
+
+> just the arrangements that differ based on quark types: 3 equidistant, opposite hands twist together with
+> one hand on other side, etc
+
+(As typed: "eqadistant". Spelling fixed, wording kept.)
+
+**What it answered.** The open point of the day: how "Should be twists equidistant" and "The stretches are
+not always through alike" sit together.
+
+**Read back** (ours, hers to correct).
+
+1. The two lines do not pull against each other: each is the arrangement for a different makeup.
+2. Three alike twists (three up quarks) sit at equal distances. With this, "equidistant" for three alike
+   twists is hers as a statement, and no longer only a "should" about our drawing. "The same direction"
+   stays our reading of her question.
+3. Where a makeup holds twists of both directions (a proton's up, up, down; a neutron's up, down, down), two
+   twists of opposite direction sit together and the third is on the other side. This is her line of earlier
+   in the day in other words: "sometimes there is a reverse twist that is right next to a twist or two lined
+   up together with coils and bends on the opposite space".
+4. "hands" is read as the direction of a twist (an up's against a down's, the "opposite twists" of the
+   question of 28 December she said "Yes, proceed" to). It is not read as the hand of a coil, and not as the
+   color of a twist (matter against antimatter), since a black and a white twist that meet cancel.
+5. "etc": there are more arrangements, not named. None is assumed.
+
+**The cheapest exact look** (`sandbox/arrangement_by_makeup_look.py`; three runs kept in `sandbox/out/`;
+ours, unverified; a look, able to kill and not to crown). Assumptions, all ours: a neutron is a proton with
+up and down exchanged; each twist is a point carrying its charge; the middle is the middle of the weight.
+Two readings of where the weight sits are kept apart: with the three twists in equal parts (her "A coil
+holds each quark", said of three ups and carried to a proton by us), or spread evenly along the tape (the
+third look of 29 December). Thirteen checks were written before the runs they belong to; nine held and four
+failed as written. Parts A to C are the first run. Part D was added after it, and three reported lines after
+the second run; the script says which.
+
+*Arithmetic on the two measured radii* (exact in fractions; the measured values are the proton's charge
+radius 0.8407 ± 0.0006 fm and the neutron's charge spread −0.1155 ± 0.0017 fm², as kept in
+`sandbox/curl_each_look.py`).
+
+- With the weight at the three twists, for any triangle: the proton's mean-square charge radius is a third
+  of the squared distance between its two alike twists, and the neutron's spread is (b² + c² − 2a²)/9, where
+  a is the distance between the two alike twists and b, c are the two distances between unlike ones (checked
+  on 200 triangles; E0). So the neutron's spread is negative exactly when the two alike twists are farther
+  from each other than from the odd one, in the mean of the squares.
+- Three at equal distances: no spread at all (E1). So a proton's three twists are not at equal distances,
+  which fits her giving it a different arrangement.
+- Two of opposite direction on one spot, the third opposite: neutron over proton is exactly −1/3 (E2). The
+  measured ratio is −0.1634 ± 0.0024. The sign is right; on one spot is twice too much.
+- The other reading of her words (the two alike together, the odd one on the other side) gives a neutron's
+  spread of the wrong sign, and on one spot a proton of no charge radius (E3). So of the two ways her line
+  could be read, measurement allows only the one taken above.
+- The measured ratio lies 0.49 of the way from her first arrangement (equal distances, 0) to her second
+  taken to its limit (on one spot, −1/3). On a circle it asks for the opposite pair 83.7 degrees apart (83.0
+  to 84.3) and the third 138.2 degrees from each, where equal thirds would be 120 (E4).
+- Whatever spread each twist has of its own, so long as it is the same for all three: the squared distance
+  between the two alike twists is larger than the mean squared distance between unlike ones by 0.520 ± 0.008
+  fm² (minus nine halves of the neutron's spread). With point twists: the two alike 1.456 fm apart, the
+  unlike ones 1.265 fm (root mean square), which is 0.87 of it. So what the two radii ask for is mild: the
+  opposite twists about an eighth nearer than the alike ones, not a tight pair. The two radii fix those two
+  numbers only; they cannot tell one opposite pair close with the other far from both a little closer.
+- To have the opposite pair on one spot and still give both radii, each twist would have to be spread by
+  0.360 fm² of its own: two numbers fitted from two, a fit and not a test. With the 0.27 fm² that Isgur's
+  paper (its note 15) gives for what the quarks' trembling adds to the proton's radius squared, the
+  neutron's spread comes to −0.146 against −0.1155.
+
+*Where the folds and wide bends of a proton's kind of ring sit* (exact for what was read: the 39 rings of
+three folds and two wide bends to 34 tight turns, the rings of the third look; all under six coils; nothing
+at 7 coils or more was touched).
+
+- The three folds are nearly equal distances apart on most rings: the closest two over the farthest two
+  runs from 0.25 to 0.94, median 0.89, and is under 0.7 on 9 of 39. **The guess that most rings show two
+  folds together and one apart failed (L2).** At 4 and 10 tight turns it is 0.92 on every ring.
+- The closest two of the five corners are a fold and a wide bend on 35 of 39 and two folds on 4 (the guess
+  "on every ring" failed, D1). In the smallest ring (9 steps) a fold and a wide bend are one step apart,
+  2.45, and the three folds are 4.69, 4.69 and 5.10 apart.
+- On 30 of 39 the two wide bends follow one another along the tape, so two folds have the wide bends between
+  them and the third fold is across the loop (D2 held). Those two folds are the farthest two folds on 27 of
+  the 30 and the closest two on none (**the guess that they are the closest failed, D3**).
+- With the weight at the three twists and the twists on the folds, the neutron's spread has the measured
+  sign on all 39 rings when the two alike twists are on the two folds farthest apart (L1; it follows from
+  the arithmetic above), on 7 of 39 with the odd twist on the other fold of the closest pair (**a guess of
+  more than half failed, L3**), and on none with the odd twist on the fold farthest from the other two (L5).
+  The values with the alike pair farthest apart run −0.38 to −0.06 over the sizes read (−0.103 at 4 tight
+  turns, −0.105 at 10), around the measured −0.163.
+- **Which fold the odd twist would sit on depends on where the weight sits.** On the 30 rings whose wide
+  bends follow one another: with the weight at the three twists the measured sign comes with the odd twist
+  on the fold across from the wide bends on 30 of 30, and on a fold beside them on 0 and 3 of 30. With the
+  weight spread along the tape it is the other way about: across, 6 of 30; on the fold nearer its wide bend,
+  27 of 30; on the other fold beside them, 11 of 30. (The known result of the third look came back: weight
+  along the tape with the alike pair farthest apart, 12 of 39; L4.)
+- Close numbers, counted (rule 13): of 78 placements of her arrangement on the folds, 3 are within three
+  errors of the measured ratio, where values spread evenly would give about 1.7. Nothing is picked out.
+
+**What checks out** (ours).
+
+- Her two arrangements do not conflict, and the second, read as "opposite twists nearer each other than
+  alike ones", gives the neutron's measured sign whenever the weight sits with the twists. The other reading
+  is ruled out by both radii.
+- With three alike twists nothing tells one pair from another, so the three average distances are equal
+  whatever the shape (ours); the published picture treats the three alike too (below).
+- It is the published picture in her objects (below), which is good news: the published arithmetic for the
+  spin force comes with it.
+
+**What does not, or must be faced** (each with its kind).
+
+- *One makeup is measured in two weights* (a measurement). Up, up, down is a proton at 938 MeV and is also
+  measured about 294 MeV heavier, at the weight of three ups to within a few MeV (the delta; its weight was
+  read from the Particle Data Group's service on 29 December; that its charge states weigh the same to a few
+  MeV is general knowledge, to verify; already in the record under "three alike quarks have no ring
+  chosen"). So the quark types alone do not pick the arrangement for up, up, down. In the published picture what picks it is how
+  the three spins line up, and the heavy up-up-down is in the arrangement of three alike. Asked of her,
+  once, below.
+- *"Together" cannot be on one spot* (a measurement): −1/3 against −0.1634 ± 0.0024, unless each twist is
+  spread; the radii ask for the opposite twists about an eighth nearer than the alike ones.
+- *The folds of the rings read do not show a pair and a third* (exact for the rings read; a theory's
+  structure, since which ring is a proton is not known): they are nearly equally spaced, and the corners
+  that do sit together are a fold and a wide bend.
+- *The wide bends, the weight and the sign do not all agree on the rings read* (ours; it leans on twists
+  sitting at folds, which is open and hers). She said "Yes, proceed" to "is a wide bend made only where
+  opposite twists pull together?". With the weight at the twists, the measured sign puts the two alike
+  twists either side of the wide bends and the odd one across the loop, so the wide bends lie between alike
+  twists. With the weight along the tape the odd twist is beside the wide bends. So where the weight sits
+  has to be said before the sign can place a twist, and "what a wide bend is, in her words" stays open.
+- *Whether the neutron's spread is where the charges sit at all* is argued in print (a theory's structure).
+  The term from the neutron's magnetic moment alone is −0.1266 fm² (Foldy; the brief, K11). Isgur's paper,
+  read in its own text, argues that in a picture of three quarks that term is cancelled at leading order,
+  and the brief took the plain reading as the target on that ground (test 11). This look does the same.
+- *The rings read are under six coils.* A proton's fitted count is far larger and its shape is not read.
+
+**Nearest published model.** Two published pictures say what her line says.
+
+- *The spin force between quarks.* N. Isgur, arXiv:hep-ph/9812243 (read in its own text): "the spin-spin
+  forces push d quarks to the periphery of the neutron and pull the u quark to the center". That is alike
+  quarks pushed apart and unlike ones drawn together, and it is given there as the reason for the neutron's
+  negative spread. N. Isgur, G. Karl and D. W. L. Sprung, Physical Review D 23, 163 (1981): the abstract
+  says the neutron's charge radius "can be quantitatively understood as being due to color hyperfine
+  interactions" (abstract only; body not read). The first paper on it we know of, Carlitz, Ellis and Savit
+  (1977), is from memory, to verify. The same force is the published reason a delta is heavier than a
+  proton (Isgur, read).
+- *A pair and a third.* The quark and diquark picture of a proton: an up and a down bound closely as a pair
+  with no spin, and the third quark apart. Review: M. Anselmino and others, Reviews of Modern Physics 65,
+  1199 (1993); its abstract says the argument in print is "not about the existence of diquarks in hadrons,
+  but about their properties and their effects" (abstract only). A review of 2021, arXiv:2008.07630, is
+  quoted by the search as finding that pairs without spin are the leading two-quark groupings inside a
+  proton or neutron (search excerpt only). A paper titled "Do Quarks Really Form Diquark Clusters in the
+  Nucleon?", arXiv:hep-ph/9302266, shows the pairing is questioned in print (title only; body not read).
+- *Three alike.* In a delta of three ups every pair is alike and the three are treated alike (general
+  knowledge, to verify).
+
+**Asked of her, once** (in her objects). A heavier up, up, down is measured, at the weight of three ups. Is
+that the same three twists in the "3 equidistant" arrangement, or something else?
+
+**Not said by her, and not assumed.** What "etc" holds. Whether "together" is at two folds, at a fold and a
+wide bend, or elsewhere on the loop. Whether the down sits nearer the middle (her line says the three places
+of a proton are not alike, and no more; question (3) of 29 December is answered that far). That the weight
+sits with the twists in a proton. What picks between arrangements for one makeup. Anything about committing:
+nothing is committed or pushed.
+
+**What it changes in the record** (ours). The open point on how her two lines sit together is closed by her
+words. "Equidistant" for three alike twists is hers. Test 11 of the brief asked for "a rule, hers to give,
+for how much each version counts": her line is that rule in words (the odd twist together with one of the
+alike pair, the other across), and the look above is its first reading. Nothing goes to `WITHDRAWN.md`: no
+line of hers is reversed.
+
+**Owed.** A fresh reader for this look and this entry (none yet). Bodies unread for the papers cited from
+abstracts or excerpts. Still from memory: Carlitz, Ellis and Savit (1977); that the delta's charge states
+weigh the same to a few MeV; that the heavy up-up-down is arranged as three alike.
+
+Homes: `HYPOTHESIS.md`, "Her words of 30 December 2026"; `STATE.md`, 30 December; the brief, tests 5 and 11;
+`docs/handoffs/HANDOFF_2026-12-30_to_chat_session.md`, row 16 and sections 3, 8 and 9; `sandbox/LOG.md`.
+
+## 30 December 2026 (UTC), her request: review the handoff, take it in, and draft a handoff for an outside reviewer; a third fresh reader, and what it corrects in the entry above (hers where quoted; the rest ours; rules 12, 21 and 22)
+
+She sent the handoff of 30 December back, as last sent to her, with:
+
+> please review this handoff, incorporate, and draft a codex independent review spec
+
+**Read** (ours, hers to correct). Three things asked: a review of
+`docs/handoffs/HANDOFF_2026-12-30_to_chat_session.md`; what the review finds taken into the handoff and the
+record; and a handoff for an outside reviewer of another model family (Codex), in the form of those of 23,
+24 and 27 December. The file she attached is the one on disk (compared; the same apart from line ends).
+
+**The review.** Given to a third fresh reader (another model of the drafting family, read-only, no web),
+with the list of what had been added since the day's two audits, where her words and the numbers are, and
+nine questions; not our conclusions. It made fourteen findings. Each was checked against the files, its
+counts were made again in the look itself (part E, added for this; run 4 kept), and all fourteen are taken.
+The report as received and our response are in `docs/handoffs/AUDIT_2026-12-30.md`, the last section. It
+found the quotations, the arithmetic and the printed numbers right, and no bug that changes a number the
+handoff quotes; the faults were in what we said the numbers show and in what we left out. **The entry above
+is left as written; this entry says where it is wrong.**
+
+**Where the entry above goes further than the look.**
+
+- *"Thirteen checks ... nine held and four failed."* Eight of the nine could not have failed: five are
+  arithmetic done by hand first, two are true by construction (L1 and L5 follow from the first formula),
+  and one is a known count coming back (L4). Five checks were guesses that could fail (L2, L3, D1, D2, D3).
+  Four of the five failed. The one that held, D2, was written after part C had been seen. That checks were
+  written before their runs rests on the script's header alone: it was never committed between runs.
+- *"Measurement allows only the one taken above"* and *"The other reading is ruled out by both radii."*
+  Both hold with the weight at the three twists and not otherwise. With the weight elsewhere, where the
+  middle is decides the sign, and "the two alike together" is not ruled out by the radii alone.
+- *"Which fold the odd twist would sit on depends on where the weight sits."* Too strong as written. On the
+  30 rings whose wide bends follow one another, the counts in full: with the weight at the twists the
+  measured sign comes with the odd twist on the fold across from the wide bends on 30, on the fold beside
+  them nearer its wide bend on 0, on the other on 3; with the weight along the tape, on 6, 27 and 11. Along
+  the tape the sign allows one fold on 16 rings and two on 14, and some fold has the sign under both
+  readings on 6 of the 30 (15 of all 39). What stands: on most of these rings the fold that gives the
+  measured sign changes with where the weight sits, and the middle itself moves with the weight. The other
+  9 rings were not read this way.
+- *Ties, which no file had.* On 28 of the 39 rings two pairs of folds are exactly tied for closest: one fold
+  is exactly as near to each of the other two, and those two are farther apart (exact; squared distances
+  between lattice points are whole numbers). "The closest pair" is not defined there, and part C of the
+  look settled it by the order of a sort. The numbers quoted in the record do not move (with the weight at
+  the twists the two choices give the same value), but two counts printed in part C with the weight along
+  the tape, "at the end 27 of 39" and "on the far fold 15 of 39", do depend on it and are not to be quoted.
+  Tie-free, from part E: with the weight along the tape and the alike pair on a closest pair of folds, the
+  measured sign comes for some such pair on 29 of 39 and for every such pair on 12; on the farthest pair,
+  which is never tied, 12 of 39.
+- *The close placements.* Of the 3 in 78, two are one triangle of folds on two rings and the third is on a
+  ring with tied folds. The "about 1.7 by chance" assumes values spread evenly from −1/3 to +1/3.
+
+**Where the entry above goes further than her words, or than a source.**
+
+- "Her line is that rule in words" (of the rule test 11 asked for): it is a line of hers that bears on it,
+  and reading it as a rule for how much each version counts is ours.
+- That a proton's up, up, down is the makeup her second arrangement is for is our step: her words name no
+  particle. So "her line says the three places of a proton are not alike" is our reading, and the mark on
+  question (3) of 29 December is reworded.
+- "In the published picture what picks it is how the three spins line up, and the heavy up-up-down is in
+  the arrangement of three alike": the sentence of Isgur's that we quote is about a neutron. That the heavy
+  up, up, down is arranged as three alike is general knowledge, to verify, and what picks the arrangement
+  in print is a theory's structure, not a measurement. The quark and diquark picture as we describe it is
+  also general knowledge, to verify: of its review only the abstract was read.
+
+**What the look says more plainly now** (exact for the 39 rings; the reading ours, and it leans on twists
+sitting at folds and on the weight sitting with the twists, both open). On 28 of the 39 rings the three
+folds make a triangle with two equal short sides. There the measured sign puts the odd twist on the fold
+that is equally near the other two, with the two alike twists farther apart. That is neither "two together
+and one on the other side" nor three at equal distances; it sits between her two arrangements, as the two
+measured radii do (0.49 of the way). On most of the 30 rings that fold is the one across the loop from the
+wide bends.
+
+**A line of her chat session's that this bears on.** On 29 December it withdrew "like twists pushing apart
+gives the neutron's sign" on "12 of 39". That count has the weight spread along the tape. With the weight at
+the twists the same placement gives 39 of 39, by construction and so no evidence for the line; what it shows
+is that the count against the line depends on where the weight sits. The handoff now says so (2.8). Whether
+the line comes back is theirs and hers.
+
+**The handoff for the outside reviewer** (`docs/handoffs/REVIEW_HANDOFF_2026-12-30.md`). Two blind parts
+first, done before the repository is opened: the lattice from its definitions, and arithmetic on measured
+numbers. Then the looks, her words, the handoff of 30 December with the three audits, and the picture
+against physics. It gives questions and not our conclusions. It has not been run, and is hers to send. While
+the batch is uncommitted it can be run only in the working copy on the laptop; a clone does not have it.
+
+**What we told her in chat that this corrects.** "Measurement allows only the reading above" was said under
+"assuming the weight sits with the three twists" and holds only there. "The measured sign places the down on
+a different fold under each reading" holds on most of the 30 rings, not on all. "13 checks written before
+their runs, 9 held, 4 failed" is, plainly: of five guesses that could fail, four failed.
+
+**Not done.** Nothing is committed or pushed. The changes made in answer to the third reader, and part E of
+the look, have had no fresh reader.
+
+Homes: `docs/handoffs/AUDIT_2026-12-30.md`, the last section; the handoff of 30 December (sections 0, 1, 2.1,
+2.4, 2.6, 2.8, 3, 7, 8, 9 and Sources); `HYPOTHESIS.md`, "Her words of 30 December 2026"; `STATE.md`, 30
+December; the brief, test 11; `sandbox/LOG.md`; `sandbox/arrangement_by_makeup_look.py`, its header and
+part E; `docs/handoffs/REVIEW_HANDOFF_2026-12-30.md`.
+
+## 30 December 2026 (UTC), her question: do "up" and "down" mean the handedness? (hers, chat; rule 21)
+
+Asked after our question to her, "is the heavier up, up, down the same three twists in your '3 equidistant'
+arrangement?":
+
+> the heavier up, up, down does up and down mean the handedness?
+
+(As typed: "doues".)
+
+**Answer, as given to her.**
+
+- *In print, no* (search excerpts only; bodies not read). "Up" and "down" are the names of two kinds of
+  quark, with charges +2/3 and −1/3. The names go with a two-way label called isospin: the up quark is the
+  "up" state and the down quark the "down" state, after Heisenberg's treating a proton and a neutron as two
+  states of one particle. That arrow does not point anywhere in space, and it is not a handedness. What
+  physics calls handedness, left or right, is a third thing: every quark, up or down, has both (lecture
+  notes, excerpts only; the handoff of this day, section 7).
+- *In her picture, by her own record, yes, in one sense* (the reading ours, hers to correct). A loop's
+  charge is its net twist, in thirds (hers, `HYPOTHESIS.md`, Part 2, "Charge"). An up carries two thirds one
+  way and a down one third the other way. Her words of 28 December: "B: an up quark is one step the long way
+  round" and "1/3 is a 2/3 going the wrong direction". So an up's twist and a down's turn opposite ways, in
+  unequal amounts. That is what we read "hands" as in her line of this day, "opposite hands twist together
+  with one hand on other side".
+- *Exact, by hand.* +2/3 and −1/3 differ by one whole turn, so the tape's end comes to rest facing the same
+  way for an up and for a down; an anti-up's (−2/3) and an anti-down's (+1/3) rest the other way; an
+  electron's and a neutrino's rest untwisted. *In print* this sorting is called triality: quarks carry a
+  charge a third below a whole number, antiquarks a third above, and everything seen free a whole number
+  (arXiv:2309.03939, a search excerpt only). Whether the resting side means anything in her picture is hers.
+- *What it is not* (each with its kind). Not the hand of a coil, which is which way a coil winds. And not
+  matter against antimatter (a measurement): an up and a down are both matter; an up's antimatter partner is
+  the anti-up, −2/3, and a proton holds two ups and a down and lasts. So "the sign of a twist is its color,
+  black + and white −" and "matter and antimatter are the two colors of twist" (both hers, older text of
+  `HYPOTHESIS.md`) cannot both be read particle by particle. The record already has the remedy in print: a
+  separate count, a third for every quark and minus a third for every antiquark, which she marked important
+  (`STATE.md`, "The extra count is sourced"). What in the tape picture carries that count is open, hers.
+- *The heavier up, up, down.* The same three quarks as a proton (two ups and a down), measured at about
+  1,232 MeV against 938, with total spin three halves against one half (search excerpts; the Particle Data
+  Group's table for the weight). In print it is the proton's spin excitation. That its three spins all point
+  one way where a proton has one against is general knowledge, to verify. "Spin up" and "spin down" are a
+  second use of the same two words and have nothing to do with which quark is which.
+
+**So the question to her stands, in plainer words:** both particles hold the same three twists, two of two
+thirds one way and one of a third the other way. One weighs 938 MeV and the other 1,232. In print the only
+difference is which way the three spins point. In her picture, what differs?
+
+Not done: nothing committed or pushed. No look was written; the arithmetic is by hand.
+
+## 30 December 2026 (UTC), the outside review of 28 to 30 December, as pasted by her; our check; what it corrects in the entries above (ours; rule 12)
+
+She pasted the outside reviewer's report into the session with no words of her own. It is kept as received
+in `docs/handoffs/REVIEW_REPORT_2026-12-30.md`; our check of it, finding by finding, is
+`docs/handoffs/REVIEW_RESPONSE_2026-12-30.md`, which is its home. By the reviewer's own account it was not
+fully blind: it was given an earlier audit before it found the handoff written for it.
+
+**Checked** (ours; `sandbox/review_recheck_look.py`, one run kept; the rest read or by hand). It found twelve
+errors it is sure of and seven things it thinks overstated. Sixteen of the nineteen were checked and all
+sixteen hold. Nothing in the report was found wrong. It proved the closing rule again, its own way.
+
+**Three findings that change what to test next.**
+
+- *Loops that hold a zigzag exist in all three families* (run; its four examples all close, visit no point
+  twice, have no steps crossing and close as tape): four folds at 12 tight turns; a proton's kind at 8 and
+  at 10; six folds at 8. Our searches build a ring from stretches of one hand between corners and so leave
+  these out. Every count by stretches in the entries above (the families' sizes, the 39 rings, the three
+  stretches of one hand) is a count of rings without a zigzag.
+- *The proton's radius and the charge part of the neutron's lead, together* (by hand and run). With point
+  twists, the weight at the three twists, the same arrangement for both particles and the charge part by
+  pairs: the radius fixes the like pair 1.4561 fm apart, the charge part is then 0.330 MeV whatever the
+  triangle, the rule of 29 December needs 1.201, and 0.872 MeV of the neutron's lead is left unexplained.
+  Mixing the three versions on any one of the 39 rings gives at most 0.604. *Kind: a measurement, after the
+  arithmetic; what it stops is that set of four assumptions together, not her picture.*
+- *Charges "spread along stretches" were sampled at the middles of steps for 1/distance* (run). Over whole
+  steps the number moves by up to 14.6 percent: near both targets 7 and not 3; reaching the needed charge
+  part 49 and not 33, three of them at 16 tight turns, where the entry of 29 December says "none below 22".
+
+**What it corrects in the entries above** (each entry is left as written).
+
+- *The entry just above this one, on up and down.* "In print the only difference is which way the three
+  spins point" is too strong. The proton and the heavier up, up, down hold the same three kinds of quark and
+  differ in total spin (a half against three halves) and in total isospin (a half against three halves),
+  the label for how the state behaves when up and down are exchanged. The heavier one is not a proton with
+  one arrow turned over. (The reviewer's sources: the Particle Data Group's tables for the delta and the
+  nucleon, not opened by us in this session.) The rest of that entry stands by the reviewer's reading.
+- *The closing rule's formula* (the entry of 30 December on the proof): the sticky side comes back turned by
+  **minus** ((net tight) × A + (net wide) × B). The look's code has the minus; its header, the handoff and
+  that entry dropped it. The balance of the two hands does not turn on the sign.
+- *"A cube holds a quarter of a turn."* One turn of the spiral moves the tape four cubes along its line.
+  Its three steps pass through six unit cubes, two each, two of them on that line. The quarter is the turn's
+  advance and not a count of what one cube holds; no limit on what a cube can hold follows from it. Her "a
+  curl or less" is not contradicted.
+- *"Rings that do not cross themselves."* The search checks that no point is visited twice, not that no
+  two steps pass through each other between points. Two of the 115 rings of one piece laid down three times
+  do (one with coil): 113, and 112 with coil. None of the 39 rings of a proton's kind does.
+- *"A right and a left stretch of the same length"* (72 of 176; 20 of 884): the look asked that every
+  stretch have such a partner. And equal lengths do not make two stretches mirror images.
+- *The muon's thirds.* Three counts were mixed: the places that carry twist (six), the thirds in all
+  (seven in the simplest set, ours), and the net (three). Six single thirds cannot net three.
+- *"A proton is measured not to pinch."* What is published is a lower limit on a proton's life; a proton
+  that never pinches fits it. That a neutron's decay is a pinch is the picture's reading.
+- *"With no fold it holds no twist by her words."* That read her "they are all involved in fold though,
+  twists are" as a rule for every twist. It is a reading. Taken as a rule it leaves her neutrino, which the
+  handoff of 28 December lays as four wide bends and no fold, no place for its two thirds each way.
+- *Gravity on a matter wave*: seven of the review's ten rows were used. The three left out are a second
+  reading of the 1997 runs over a restricted range, 1.5, 1.5 and 0.9 percent under (checked in our copy of
+  the table).
+- *"Unread", of rings holding 7 to 14 coils.* The look of 29 December that grows families of rings accepted
+  a ring at each size only if no two of its steps cross, up to 230 coils. That is a yes or no on chosen
+  rings, and not the census of how often rings come close, which stays uncounted.
+- *"turn acks"* was read by us as "turns act". Her own words elsewhere are "vibration and turn backs" (28
+  December) and "turnbacks" (24 December), and "turn backs at different paces" fits her sentence. Both
+  readings now stand in the record until she says.
+
+**Asked of her, once, in her objects.**
+
+1. May a coil change hand with no fold or wide bend between, or only at a corner? (Her leanings of this
+   day: "I'm not sure about winding reversing" and "But yes I could see changing handedness at a fold".)
+2. Is "turn acks" "turn backs"?
+3. What differs, in her picture, between the lighter and the heavier up, up, down? (Asked before.)
+
+**Not done.** Nothing is committed or pushed. The changes made in answer to this review have had no fresh
+reader. What is owed is listed in the response, section 5.
+
+## 30 December 2026 (UTC), her answer "turn backs", and her request: "show me the quark details?" (hers, chat; rule 21)
+
+To our three questions after the outside review she wrote:
+
+> turn backs
+
+and, quoting our third question back ("What differs, in your picture, between the lighter and the heavier
+up, up, down?"):
+
+> show me the quark details?
+
+**"turn backs" (hers).** Her line of this day reads: "plus turn backs at different paces so that keeps
+proton from letting the pinches happen". Our reading "turns act" is dropped. What a turn back is, and what
+sets its pace, are hers; her words of 28 December have "vibration and turn backs".
+
+**The quark details, as shown to her** (a drawing, `sandbox/drawings/up_up_down_two_weights_2026-12-30.png`,
+made by `sandbox/up_up_down_two_weights_drawing.py`; it shows what is in print, not her picture).
+
+| | The proton | The heavier up, up, down (the delta-plus) |
+|---|---|---|
+| Quarks and charge | up, up, down: +2/3 +2/3 −1/3 = +1 | the same |
+| Weight | 938.27 MeV | 1,230 to 1,234 MeV: 294 heavier |
+| Whole spin | a half | three halves |
+| The three quarks' spins | the two ups' spins always add; the down's is against them two times in three | all three together |
+| Which place holds the down | the down is the odd one out | each of the three places equally often |
+| Its family | two alike: proton, neutron | four alike, all near 1,232: three ups; up, up, down; up, down, down; three downs |
+| How long it lasts | no decay ever seen | 5.6 × 10⁻²⁴ s, under two of its own ticks; then a proton or neutron and a pion, 99.4 times in 100 |
+
+Where each line comes from. *Read from the Particle Data Group's public service, 2026 edition, this day:*
+the two weights; the heavier one's width, 114 to 120 MeV, from which 5.6 × 10⁻²⁴ s is Planck's constant over
+the width and "under two ticks" is the weight over 2π times the width, 1.7 (our arithmetic); its decays.
+*Search excerpts only:* spin three halves; the family of four. *The outside reviewer's source, not opened by
+us:* isospin three halves against a half, which is what "a family of four against a family of two" says.
+*The textbook quark model, general knowledge, to verify:* how the three spins sit, the "two times in three",
+and that the down is in every place equally often in the heavier one. *Also general knowledge, to verify,
+and a caution:* in measurement the quarks' own spins carry only about a third of a proton's spin, so the
+arrows are a model that works for weights and magnetism and is known not to be the whole story.
+
+*By hand (ours):* for three spins of a half, the sum over pairs of spin-dot-spin is +3/4 when the whole
+spin is three halves and −3/4 when it is a half. In the published account that sum, times the spin force's
+strength, is the 294 MeV (Isgur, read, has the spin force as the reason the heavier one is heavier).
+
+**What her picture has for each quark, and what it does not have yet** (the first list from the record;
+the second ours).
+
+- Has: a curl for each quark (hers, 29 December); its twist, two thirds one way for an up and one third the
+  other way for a down; "A coil holds each quark" (hers, of three ups); half a spin on a full curl (hers,
+  Update 146); the ladder's weights, 4 parts for an up and 9 for a down, so 17 parts for up, up, down.
+- Does not have yet: anything that says which way a quark's spin points. So the proton and the heavier one
+  come out the same in her picture as recorded: the same three twists and the same 17 parts. Her line of
+  this day has the arrangements differ "based on quark types", and the two hold the same types. The
+  294 MeV has to come from something the picture does not hold yet, or from one makeup taking two of her
+  arrangements.
+
+**Nearest published idea for the missing piece** (general knowledge, to verify): in print a particle's
+handedness is which way its spin points compared with which way it moves. Her picture has one thing that
+already comes two ways for each quark, the hand of the coil that holds it, and whether the two hands differ
+in anything is open and hers.
+
+**Asked of her.**
+
+1. Restated, asked once before: may up, up, down sit in both of her arrangements, the heavier one in
+   "3 equidistant" and the proton in "opposite hands twist together with one hand on other side"? *What it
+   faces (measured, read from the Particle Data Group's service this day for the weight; the four alike
+   from a search excerpt):* the heavier up, up, down weighs the same as three ups to within a few MeV, which
+   is what "the same arrangement as three alike" would ask for.
+2. New, once: is the way a quark's spin points the hand of its coil, or something else? *What it faces if
+   it is the hand (exact):* a loop closes as tape only with its two hands in balance, so three coils of one
+   hand need coil of the other hand elsewhere on the loop.
+
+Not done: nothing committed or pushed.
+
+## 30 December 2026 (UTC), her idea on the heavier up, up, down: "coil direction adds to twist direction rather than cancels" (hers, chat)
+
+After the quark details were shown, she wrote (spelling fixed, wording kept):
+
+> the heaviness could come from the spin direction of the quark, is that the idea? what about a combo where
+> coil direction adds to twist direction rather than cancels? the twist would want to move to the lighter
+> arrangement hence fast change. why is heavier one also equidistant? could have to do with separation
+> between coil types. like twist types want to be close to opposite but coil want to be close to same. non
+> same does a fold at the direction.
+
+Read, ours, each hers to correct. Two questions and four ideas.
+
+- *Question:* is the published idea that the extra weight comes from the way the quarks' spins point?
+- *Idea:* a quark's coil has a direction (its hand) and its twist has a direction; the two can add or
+  cancel; the heavier up, up, down is the combination where they add.
+- *Idea:* the twist moves toward the lighter arrangement, which is why the heavier one lasts so short a time.
+- *Question:* why did we put the heavier one in "3 equidistant" too?
+- *Idea:* where things sit goes by two rules: a twist wants to be near a twist of the opposite direction; a
+  coil wants to be near coil of the same hand.
+- *Idea:* where two neighboring coils are not of the same hand, there is a fold at the change of direction
+  (her earlier "But yes I could see changing handedness at a fold").
+
+Captured before any check. The checks follow in the next entry.
+
+## 30 December 2026 (UTC), her idea on the heavier up, up, down: checked (ours; `sandbox/coil_twist_combo_look.py`, a look)
+
+Her words are in the entry above. What follows is ours unless marked.
+
+**Her first question, answered.** "the heaviness could come from the spin direction of the quark, is that
+the idea?" Yes, that is the idea in print, with one sharpening. It is not which way any one quark's spin
+points: turn the whole particle over and every spin points the other way, and it weighs the same. It is
+whether the three point the same way *as each other*. Together costs more: the heavier one. The published
+force is the spin force between pairs of quarks, first written down by De Rújula, Georgi and Glashow in
+1975 (*search excerpts only:* without it a proton and the heavier one would weigh the same; the split is
+about 4 × 75 MeV). Isgur's paper, read, has the same force behind the heavier one's extra weight. *Also
+from the excerpts:* some work on the lattice argues that this account is incomplete for the light quarks
+and that pions passed between quarks may do part of it. Not settled in print.
+
+**A correction of ours.** Our question to her earlier this day, "is the way a quark's spin points the hand
+of its coil?", was badly put. Turning a loop over reverses no hand (exact), and it reverses every spin. So a
+hand cannot by itself be a direction in space. What a hand can be is a way of *agreeing or not* with
+something else, which is what her new idea uses.
+
+**The look** (`sandbox/coil_twist_combo_look.py`; three runs kept, `sandbox/out/coil_twist_combo_look_run1.txt`
+to `run3.txt`; about 40 seconds; exact counting; largest ring 34 tight turns, nothing at 7 coils or more
+touched; unaudited). Six checks written first: **two held (both arithmetic done by hand first); the four
+guesses all failed as written.**
+
+- *What a mirror does (known, exact; check K1 of the coil-hand look):* it reverses every hand and keeps the
+  color of every point, and by the record a twist's sign goes by that color. So a mirror turns "adds" into
+  "cancels" for all three quarks at once: "all add" is the mirror image of "all cancel". What no mirror and
+  no turning changes is "all three combine the same way" against "one combines the other way". Only that
+  is counted.
+- *A1 held (arithmetic).* Three coils and no other coil on the loop: the tape closes only with the two
+  hands in balance, so the three are never of one hand. They are two of one hand and one of the other, the
+  odd one as long as the other two together (396 of 396 balanced choices, 1 to 12 tight turns a coil).
+- *A2 held (arithmetic).* With an up's twist one way and a down's the other: "all three the same way" can be
+  made only from up, up, down and from up, down, down, one way each (the odd twist on the odd-hand coil).
+  "One the other way" can be made from all four makeups: three ups; up, up, down; up, down, down; three
+  downs. **Two of the one kind and four of the other.** *Measured (search excerpts):* the light family has
+  two members, the proton and the neutron; the heavy family has four, all near 1,232 MeV. No light three-up
+  particle is measured. So the count comes out as the measured families do, with "all the same way" as the
+  light one. *What it is worth:* a count, exact only under two conditions, one of them ours ("no other
+  coil"); the other ways of getting two and four were not counted (rule 13); not a result.
+- *L1 FAILED as written.* No ring of the proton's kind (three folds, two wide bends; the 39 rings to 34
+  tight turns) holds exactly three stretches of coil. Fifteen hold four, two of each hand; twenty-four hold
+  five, three of one hand and two of the other. So "no other coil" is not what the record's proton rings
+  are. On the fifteen, any three coils picked for the quarks are two and one, so the count of A2 stands
+  there with one coil left holding no quark. On the twenty-four, one pick in ten is three of one hand; with
+  that pick three ups would all combine the same way, a light three-up, which is not measured. Rings with
+  exactly three stretches of coil turned up only at six corners (9 of 258 read to 12 tight turns, all with
+  4 tight turns: 1, 1 and 2).
+- *L2 and L3 FAILED as written* (her "non same does a fold at the direction", read as: a fold sits where
+  the hand changes). On the lattice the kind of corner does not go with the change of hand. Between
+  neighboring stretches of coil of different hands: 274 folds and 535 wide bends. Between neighboring
+  stretches of the same hand: 157 folds and 289 wide bends (4, 5 and 6 corners together). *Taken instead as
+  a rule that picks rings* (part D, added after the failure, no check written first): every change of hand
+  at a fold keeps 3 of the 39 rings of the proton's kind, 4 of 26 with four corners and 41 of 258 with six;
+  asking also that every fold between two coils be a change of hand keeps none of the 39, the four rings
+  of four folds (4, 8, 16, 20 tight turns), and 23 with six corners. *Exact, by hand:* going once round a
+  loop the hand changes an even number of times, so a loop whose every stretch holds coil cannot have a
+  change of hand at each of three folds and nowhere else.
+- *L4 FAILED as written* (her "coil want to be close to same"). On the nine rings with exactly three
+  stretches of coil the two of one hand are the nearest pair on four. The lattice has no pulls in it, so
+  this shows only that its shapes do not put like hands together by themselves.
+- *Her two rules by pairs* (part A; counting, no strengths): a twist drawn to an opposite twist, a coil
+  drawn to coil of the same hand. "All the same way" (up, up, down with the down on the odd-hand coil):
+  each of the three pairs is drawn by exactly one rule. "One the other way" (the down on a like-hand coil):
+  one pair, an up and the down on the coils of one hand, is drawn by both rules; one pair by one; the two
+  ups by neither. Three ups: one pair by one rule, two by neither.
+
+**What each idea faces, with its kind.**
+
+1. *"Adds rather than cancels" as the heavier one, quark by quark.* A mirror swaps the two (exact, by the
+   record's definitions), and a particle and its mirror image weigh the same under the force that holds a
+   proton together (a measurement; general knowledge, to verify). So "all add" cannot be heavier than "all
+   cancel". What can differ in weight is "all the same way" against "one the other way". Her idea stands in
+   that form: in the heavier one, one quark's coil combines with its twist the other way from the other
+   two. The weight then goes by pairs that agree or not, which is the form of the published spin force.
+2. *"Twist types want to be close to opposite" as a source of the 294 MeV.* A measurement stops this one as
+   a source of the weight, not as a pull. The extra weight is the same whatever the twists: the heavy four,
+   from three ups to three downs, differ by under 3 MeV (*search excerpts:* the two-downs-and-an-up one is
+   2.2 to 2.9 MeV heavier than three ups), against 294. A pull that went by twist direction or by thirds
+   would set three ups apart from up, up, down by far more. The pull of opposite twists is real and is the
+   electric part, of the size of a few MeV (the look of row 16 has it at 0.33 MeV for points). So whatever
+   makes the 294 MeV must not care whether a twist is an up's or a down's. "All the same way against one
+   the other way" passes this test: exchanging every up and down flips all three at once.
+3. *"Coil want to be close to same."* With the proton as "all the same way", its two ups are on the two
+   coils of one hand, so this rule draws the two ups together. The measured radii, read with our
+   assumptions in the look of row 16 (points, equal weights at the twists), have the two ups as the pair
+   farthest apart: 1.456 fm against 1.265 fm. With the rule the other way round (a coil drawn to coil of
+   the other hand) each up and the down are drawn by both rules and the two ups by neither, which is the
+   way the measurement leans. In print the spin force is that way round: it draws unlike together and
+   pushes alike apart (Isgur, read). A measurement read through assumptions of ours: it leans against the
+   sign, and does not settle it.
+4. *"The twist would want to move to the lighter arrangement hence fast change."* Checks out in kind. In
+   her objects the change is small: the down's twist and one up's twist trade coils, and nothing else on
+   the loop moves. It fits her line of 29 December on the muon, "the twist moves towards its optimal spots
+   as the molecule vibrates". *Measured (read from the Particle Data Group's service this day):* the heavier
+   one is gone in under two of its own ticks. *What it must face (measured, the same reading):* 99.4 times
+   in 100 the 294 MeV leaves as a pion, a new quark and antiquark, and only about 6 times in 1,000 as light
+   alone. In print that rarer change is one quark turning its spin over (*search excerpts:* "dominated by a
+   simple M1 quark spin-flip", with about 2.5 percent of another kind).
+5. *"Why is heavier one also equidistant?"* It was our suggestion and not a measurement. Its ground: in
+   print the heavier up, up, down is the same state as three ups with one up exchanged for a down, all
+   three sitting alike, and "3 equidistant" was her arrangement for three alike. By her own two rules as
+   counted above it comes out the other way round: the one with equal pulls on all three pairs is "all the
+   same way", which the family count makes the proton, and the heavier up, up, down is the one with a pair
+   drawn together and the third apart. That is against print and against the radii as read in point 3. It
+   is the same disagreement as point 3 and turns on the same sign.
+
+**Nearest published models.** The spin force between pairs of quarks (above). For a coil's winding and a
+tape's own twist adding or cancelling: the rule for a closed ribbon, link equals twist plus writhe (from
+memory, to verify; already named in `HYPOTHESIS.md`). For "an up and a down drawn close with the third
+apart": the quark and diquark picture of a proton (already in the record). For a handedness that matters
+only in combination with which kind of quark it is: the weak force, which acts on one handedness only
+(general knowledge, to verify); it is not where the 294 MeV comes from.
+
+**Sources.** *Read this day from the Particle Data Group's service:* the weights, the width and the decays
+(entry above). *Search excerpts only, not opened:* arXiv:hep-ph/9207215 and arXiv:hep-lat/9809011 (the spin
+term and the split); arXiv:hep-ph/9806491 (the account questioned); arXiv:nucl-ex/9908017 and
+arXiv:nucl-th/0012046 (the change with light); arXiv:2608.20458 (the difference among the heavy four). The
+paper of 1975 itself did not come up and is cited by the others.
+
+**Asked of her, in her objects.**
+
+1. May a loop hold a stretch of coil that holds no quark? (Open already.) The count of two and four needs
+   "no", or a reason three alike never take three coils of one hand. The record's proton rings hold four or
+   five stretches of coil.
+2. "non same does a fold at the direction": is it a rule, that a coil changes hand only at a fold? It would
+   also answer the open question on a change of hand with no corner between. It keeps 3 of the 39 rings of
+   the proton's kind.
+
+**Not done.** Nothing is committed or pushed. The look is unaudited. No strengths were given to her two
+rules, so nothing here is a weight.
+
+## 30 December 2026 (UTC), her two corrections: a mirror reverses the coil too; and a proton is not three-way symmetrical (hers, chat)
+
+To our line "A mirror turns every 'adds' into 'cancels'" she wrote (as typed but for spelling):
+
+> this doesn't make sense because the coil also reverses, so a canceling would stay canceled, and add would
+> stay add
+
+and, while that was being checked, to our "Three coils and no other (lattice)":
+
+> i don't think I meant this. proton is not 3 way symmetrical because it doesn't have 3 of same that would
+> need 3 way symmetry it has 2 of one and one of another so we are looking at folds and bends.
+
+**She is right on the first, and our line was wrong** (`sandbox/mirror_twist_look.py`; two runs kept,
+`sandbox/out/mirror_twist_look_run1.txt` and `run2.txt`; a second; exact; five checks written first, all
+held; each is geometry we expected to hold, so none is a guess that could have failed).
+
+- *Where our line came from.* It took a twist's direction from the record's rule that a twist's sign is
+  the color of the point, which a mirror keeps. But a loop lies wholly on one color of point (exact, check
+  K1 of the coil-hand look) and holds an up's twist and a down's, which turn opposite ways. So inside a loop
+  the color cannot be what tells the two directions apart. What does is which way the tape turns about its
+  own line.
+- *Exact.* A mirror reverses a turning about a line (M1). At each of the 192 allowed turns the mirror keeps
+  the kind, reverses the hand, and reverses the turning of the tape's end: 117.04 degrees at a tight turn,
+  78.46 at a wide bend, nothing at a fold (M2). The same along 2,000 runs of twelve turns (M3). So a coil's
+  hand and a twist's direction reverse together, and "adds" stays "adds".
+- *What changes.* Our first objection to her idea is withdrawn. "A combo where coil direction adds to twist
+  direction rather than cancels" can stand as she said it, quark by quark: no mirror and no turning of the
+  loop changes which quarks add.
+- *The count, redone by how many add* (M4; three coils that balance, two of one hand and one of the other
+  either way round; arithmetic). None adding: up, up, down and up, down, down only. One adding: all four
+  makeups. Two adding: all four. All three adding: up, up, down and up, down, down only. The table reads the
+  same whichever of the two is called "adds". Where exactly one adds, the one that adds is an up in up, up,
+  down and a down in up, down, down.
+
+**Her second correction, taken in.** "Three coils and no other" was our condition and is dropped. Read
+(ours, hers to correct): three alike twists are what would need a loop with three-way symmetry; a proton
+holds two of one and one of another, so its loop is the ring of folds and wide bends. That is the ring the
+record already has for a proton (three folds, two wide bends), and it has no three-way symmetry.
+
+- *On that ring (exact, from the look of the hour before, part C).* Fifteen of the 39 rings hold four
+  stretches of coil, two of each hand: any three of them are two of one hand and one of the other, so the
+  count above holds there as it is, with no condition of ours. Twenty-four hold five, three of one hand and
+  two of the other: there three twists could also sit on three coils of one hand.
+- *On a loop with three-way symmetry (exact; M5).* A turn of a third keeps the hand of every turn (1,536
+  of 1,536). So on a loop that is one piece laid down three times, the three matching stretches of coil are
+  of one hand, and three alike twists on them all add or all cancel. One adding and two cancelling cannot be
+  made there. (Each piece also holds as much coil of the other hand, by the way those rings close.)
+
+**Where her idea stands after both corrections** (ours; a count; no weight in it).
+
+- If cancelling is the lighter way: the lightest up, up, down has all three cancelling, on the ring of
+  folds and wide bends. That is the proton, and up, down, down the same way is the neutron. The heavier up,
+  up, down has one coil adding. Her "the twist would want to move to the lighter arrangement hence fast
+  change" is then the twist on the adding coil moving to a coil where it cancels.
+- *What it must face, measured.* (a) The step from the light one to the heavy one is the same for up, up,
+  down, where an up is the one that adds, and for up, down, down, where a down is: the heavy ones differ
+  among themselves by under 3 MeV (search excerpts) and the proton and neutron by 1.29. So the cost of
+  adding cannot go by the size of the twist, two thirds against one third. (b) Three ups on a loop with
+  three-way symmetry either all add or all cancel, and are measured only heavy, at the weight of the heavy
+  up, up, down to within 3 MeV. So "all three cancelling" must be closed to three ups by something, and
+  "all three adding" on one ring must weigh what "one adding" weighs on the other. Nothing in the record
+  does either yet. (c) The count goes on: two adding (all four makeups) and all three adding (up, up, down
+  and up, down, down) would be heavier families still. The tables hold many heavier ones; none has been
+  compared, and a comparison by eye would not count.
+- *What her first correction brings with it.* If a mirror reverses a twist, and a twist's direction is the
+  sign of its charge, the mirror image of a proton has charge −1. *Measured (general knowledge, to verify):*
+  a particle's mirror image has the same charge; the thing with the opposite charge and the same weight is
+  its antiparticle. In print the two swaps together, mirror and matter for antimatter, are the symmetry
+  nature keeps most nearly, and the weak force breaks each alone. So in her picture as she now reads a
+  mirror, the mirror image of a particle would be its antiparticle. That sits against the record's line
+  that matter and antimatter are the two colors of twist; and on the tape lattice a loop moved by one link
+  lies on the other color with nothing else changed (exact, K1), so the color of its points is not a mark a
+  loop carries. Hers to decide; nothing in the record's definitions is changed here.
+
+**Nearest published models.** A mirror together with matter exchanged for antimatter as the kept symmetry
+(general knowledge, to verify). Models of particles as twisted ribbons in which the antiparticle is the
+mirror image (the helon model, named by the outside reviewer; not opened; to verify).
+
+**Asked of her, once, in her objects.** Is an antiparticle the mirror image of its particle: every twist
+turned the other way and every coil of the other hand?
+
+**Corrected in the record for this:** the header of `sandbox/coil_twist_combo_look.py` (wording only; its
+counts stand, its kept outputs are as they were); the entry above this one stands as written, with its
+points 1 and 5 and its first question to her now replaced by this entry.
+
+**Not done.** Nothing committed or pushed. Both looks are unaudited. `CLAUDE.md` is not touched.
+
+## 30 December 2026 (UTC), her agreement on what does not hold, and her answer: coils without twist are in the particle (hers, chat)
+
+Sent while the entry above was being written (as typed but for spelling):
+
+> I agree with all your doesn't hold up list, it's helping refine the words and ideas from vaguer in my head
+> and earlier words.
+> May a loop hold a stretch of coil that holds no quark? I don't understand the question. a loop is like a
+> proton, it has 67 coils w no twist and wide bends/folds between, so segments w/o twist are in the particle
+
+**Her agreement.** The list she agrees with is the "what does not" list of our reply to her idea (two
+entries up). It had five lines. Taken one by one, ours to read and hers to correct:
+
+1. "Adds" heavier than "cancels", quark by quark: she objected to this one, rightly, and it is withdrawn by
+   us (entry above). Not counted in her agreement.
+2. "Three coils and no other": our condition; she did not mean it (entry above). Dropped.
+3. "non same does a fold at the direction": set aside by her agreement. On the lattice the kind of corner
+   does not go with the change of hand.
+4. "twist types want to be close to opposite" as what makes the heavier one heavier: set aside by her
+   agreement. The heavy four weigh alike to under 3 MeV whichever way their twists turn. The pull of
+   opposite twists stays as the electric part.
+5. "coil want to be close to same": set aside by her agreement. It leaned against the radii as read with
+   our assumptions; which way coils of like hand pull is open.
+
+What stands of her message of the hour before: the combination itself ("a combo where coil direction adds to
+twist direction rather than cancels"), quark by quark, and "the twist would want to move to the lighter
+arrangement hence fast change". Lines 3 to 5 go to `WITHDRAWN.md`, section 4, with her agreement as the
+reason, and `HYPOTHESIS.md` keeps the two that stand (her word of this day: the record carries the newer
+statements). Our question "is a coil changing hand only at a fold a rule?" is answered by line 3: not a
+rule. Whether a coil may change hand with no corner between stays open.
+
+**Her answer, and our question explained.** The question was badly worded. It meant: besides the coils that
+hold the three quarks, may a proton's loop have other coil on it, coil with no twist? It was on the open
+list as "whether a stretch of coil may go without twist". **Her answer is yes**: "segments w/o twist are in
+the particle"; a proton "has 67 coils w no twist and wide bends/folds between". Closed, hers.
+
+- *Her 67.* New to this record, which has "about a hundred coils" for a proton, a fit (134 by one way of
+  charging; `STATE.md`). Written down as hers and not reconciled; where 67 comes from is hers to say.
+- *What it does to the count of the hour before.* The count needs the three coils that hold the quarks to
+  be two of one hand and one of the other. With other coil on the loop that is no longer forced by the
+  closing rule: the loop's hands balance as a whole, and the three quark coils may be any three. On the
+  record's 39 rings of the proton's kind: fifteen have two stretches of coil of each hand, where any three
+  are two and one; twenty-four have three and two, where three of one hand can be picked. So the count now
+  needs a rule for which coils hold the quarks. Her own words have one to try: "3 folds are related to the 3
+  colors. where possible, the fold will occur on the twisted coil segment" (29 December).
+- *Nothing at 7 coils or more was read.* Her 67 coils is far above the six coils the looks reach, and her
+  note stands: "Keep rings 7 to 14 unread."
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched.
+
+## 30 December 2026 (UTC), her yes on the antiparticle, her question on charge, and the three-ups puzzle drawn (hers, chat)
+
+To our question "is an antiparticle the mirror image of its particle, every twist turned the other way and
+every coil of the other hand?":
+
+> yes
+
+To our line that nothing in the record explains why three ups come only heavy:
+
+> draw ill try to resolve
+
+And, a little later, to our "a twist's direction is the sign of its charge":
+
+> no can it be the twist direction in relation to the curl direction.
+
+**Her yes** is to our wording, and the wording did not name the curl. Recorded as: an antiparticle has every
+twist turned the other way and every coil of the other hand.
+
+**Her question on charge, checked** (`sandbox/mirror_twist_look.py`, run 3, parts 6 to 8; kept
+`sandbox/out/mirror_twist_look_run3.txt`; exact; two more checks written first, both held, both arithmetic
+done by hand; part 8 is a table with no check).
+
+- *Three measured facts as tests* (general knowledge, to verify): A, a mirror image keeps its charge; B, an
+  antiparticle has the opposite charge; C, it has the same weight. For C her combination is used: the
+  weight goes by which coils add, so her antiparticle must keep that.
+- *Three candidates for what the sign of a charge goes by* (part 8). The twist's direction alone: fails A,
+  since a mirror reverses a twist. The twist against the hand of its coil: passes A and fails B, since her
+  antiparticle reverses both and so keeps it. **The twist against the curl passes all three, and only if
+  the curl's direction is a third thing, separate from the hand of the coil, that a mirror also reverses.**
+- *What follows if it is a third thing (ours, a reading; hers to say).* The whole mirror image, curl and
+  all, is the same kind of particle, with the same charge: a proton's mirror image is a proton, as in
+  print. Her antiparticle, twist and coil reversed with the curl kept, is, seen in a mirror, the particle
+  with only its curl reversed: an anti-curl in place of the curl. That is the record's standing line,
+  matter a curl and antimatter an anti-curl. So "the mirror image" in our question was loose: the
+  antiparticle is the mirror image in everything but its curl.
+- *If "curl direction" is the hand of the coil* (the other reading of her words): her yes and this line
+  cannot both hold, because the mirror image would keep its charge; and "adds" against "cancels" would be
+  the sign of the charge itself, so a proton and the heavier up, up, down, which have the same charges,
+  could not differ by it.
+- *The two colors of point are not at odds with any of this* (check M7, exact). A mirror standing on a
+  plane of points keeps every color; one standing halfway between two planes swaps them. Which color a
+  mirror image lies on goes by where the mirror stands. The line that matter and antimatter are the two
+  colors of twist is not changed.
+- *Not in the record:* what the curl's direction is on the tape lattice, and how an up's twist and a
+  down's differ in relation to it. The ladder as recorded has every twist cancelling thirds of its curl
+  (five of twelve in a proton).
+
+**A correction of ours, before it reached her** (check M6, and by hand). Among the same three coils, moving
+twists from coil to coil changes how many add by two or by nothing: up, up, down has none or two adding
+with the hands one way round, one or three the other way round. But a twist moved onto a spare coil of the
+other hand changes the count by one, and her "segments w/o twist are in the particle" gives a proton's ring
+such coils. So "the twist would want to move to the lighter arrangement" can be one twist moving, as she
+said it.
+
+**The drawing she asked for** (`sandbox/three_ups_puzzle_drawing.py` writes
+`sandbox/drawings/three_ups_puzzle_2026-12-30.png`; every ring read from the lattice; a drawing, not a
+result). Three panels. (a) A ring of a proton's kind, 10 tight turns: its coil is two stretches of each
+hand; the two ups on coils of one hand and the down on a coil of the other, so all three cancel; one coil
+holds no twist. (b) The same ring with one up's twist moved onto the coil that had none: that coil is of
+the other hand, so one adds. (c) The smallest ring of nine folds that is one piece laid down three times:
+an up on each of the three matching coils, which are of one hand, so all three add; on the three coils of
+the other hand all three would cancel. Under them, what is not explained: why there is no light three-ups
+if all cancelling is the light way; and why three ups weigh what the heavy up, up, down weighs when one
+adds in (b) and three or none in (c). The quarks are placed for the drawing only; which product is called
+"cancels" is a convention; the weights on it are measured.
+
+**What her yes faces** (measured; general knowledge, to verify). An antiparticle has the weight of its
+particle and the opposite charge: both hold for her antiparticle if the charge goes by the twist against the
+curl. The forces that hold a proton together and the electric force do not tell left from right, to about
+one part in ten million; the weak force does, completely. Her combination passes this as far as it goes:
+"adds" stays "adds" in a mirror, so a loop and its mirror image weigh the same.
+
+**Nearest published models** (general knowledge, to verify). Print keeps a mirror and the exchange of
+matter for antimatter as two separate changes, with the two together the one nature keeps most nearly. Her
+picture with a curl, a coil and a twist has the same two: the full mirror, and the curl alone reversed.
+
+**Asked of her, once, in her objects.** Is the curl's direction a third thing, separate from the hand of
+the coil? (If yes, her yes and her line on charge fit, and the antiparticle is the one whose curl goes the
+other way.)
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched; its list on matter and antimatter and
+on the hand of a coil is best held as it is until she has answered. The looks are unaudited.
+
+## 30 December 2026 (UTC), the down right next to the up, and what particle panel c is (hers, chat)
+
+Of panels a and b of the drawing of the three-ups puzzle:
+
+> a. / b.  I thought the down would be found right next to the up, I thought that's how the usual arrangement is?
+
+Of panel c:
+
+> c. is this a proton's? or what arrangement particle looks like this?
+
+**Her first line** is a recollection put as a question ("I thought", twice). It names what her line on
+arrangements had not named, the down and the up, and it says where: "right next to". It sits with her
+"opposite hands twist together with one hand on other side" and her "a reverse twist that is right next to a
+twist". Recorded as said; not a decision.
+
+**Answered: she is right about the drawing, and the ring already had it**
+(`sandbox/down_next_to_up_look.py`, run 1; kept `sandbox/out/down_next_to_up_look_run1.txt`; exact; four
+checks written first, two held and two failed).
+
+- N1 held. In panel a the down's coil is next to both ups' coils along the loop, one fold between it and
+  each; in panel b it is next to one, with the other up on the stretch across. The first drawing hung each
+  quark on a stick pointing away from the ring and did not show where on its coil a twist sits, so the down
+  looked far from both ups. A fault of the drawing, not of the ring.
+- N2 held (arithmetic). An up and a down on coils of different hands are alike in her combination (both add
+  or both cancel); on coils of one hand they are unlike (one adds, one cancels).
+- **N3 FAILED** (a guess of ours: a down's coil next to an up's coil is always of the other hand). On the 39
+  rings of a proton's kind, of 900 neighboring down-and-up pairs 660 are on coils of different hands (384
+  across a fold, 276 across a wide bend) and 240 on coils of one hand (168 and 72).
+- **N4 FAILED** (a guess of ours: the paired down and up are the nearest two of the three in space). True in
+  188 of 300 ways. Next to each other along the loop is not always nearest in space (middles of the coils).
+- The table. Up, up, down can be set on three coils of the 39 rings in 900 ways: the down's coil next to
+  neither up's coil in 150, next to one in 600, next to both in 150. With it next to one: all three alike
+  in her combination in 186 ways (on all 39 rings), the down unlike the two ups in 48 (24 rings), the two
+  ups unlike each other in 366 (39 rings). "Paired, one across" (our reading of her second arrangement: the
+  down next to one up, the other up on the stretch next to neither): 300 ways, on all 39 rings; all alike
+  114, the down unlike the ups 36 (18 rings), the two ups unlike 150.
+- So "the down right next to an up" is open to every ring of a proton's kind, and by itself it does not
+  settle which coils add: a rule for the hands of the pair's two coils is still missing.
+
+**The drawing made again** (`sandbox/three_ups_puzzle_v2_drawing.py` writes
+`sandbox/drawings/three_ups_puzzle_v2_2026-12-30.png`; a drawing, not a result; the first is kept). Each
+twist is one colored step of its coil. In a and b the down's twist and an up's twist sit on either side of
+the fold their coils share, and the other up is on the far side: in a on the coil at the down's other end,
+all three cancelling; in b on the coil across, which is of the other hand, so that up adds. Panel c is
+headed "Three ups: not a proton". Which coil holds a quark and which step holds its twist are chosen for the
+drawing only.
+
+**Her question on panel c, answered.** No, panel c is not a proton. It is three up quarks, the particle
+measured at 1,232 MeV (read from the Particle Data Group's service earlier today), and with the other twist
+on each coil it would be three downs. A proton is up, up, down, as in panels a and b, and by her own line of
+today it is not three-way symmetrical. In print the three quarks of the heavier up, up, down stand alike to
+each other, no pair drawn together, as the three ups do (Isgur, arXiv:hep-ph/9812243, read earlier). Which
+ring three ups is, is open and hers: the ring drawn is our stand-in, the smallest of nine folds that is one
+piece laid down three times.
+
+**Nearest published model: a quark and a pair** (search excerpts of 30 December, not read in their own
+text; Isgur read earlier).
+
+- Two of a proton's three quarks are taken as a tight pair with the third beside it. The pair that binds
+  most is called the "good" (scalar) pair, the next the "bad" (axial-vector) pair (arXiv:1510.07354). The
+  proton and neutron are mostly the good pair with a quark; the heavier family cannot be described without
+  the bad pair (arXiv:nucl-th/0006082), though the bad pair matters in a proton too
+  (arXiv:nucl-th/0412046). The measured gap between the families is about 0.27 GeV, and in lattice
+  computations the bad pair is heavier than the good one by roughly that (arXiv:2008.07630). A model with
+  support, not a settled fact.
+- The good pair is an up with a down, their spins opposed; two ups cannot make it (general knowledge, to
+  verify; not in the excerpts). So three ups hold no good pair.
+- Three alike quarks at their lowest have all three spins aligned, because color has already taken the one
+  antisymmetric place; so three ups, three downs and three stranges come only in the heavier family
+  (arXiv:1002.5032 and the excerpts with it).
+- The spin force pushes alike quarks apart and draws unlike together (Isgur, read).
+- Her two arrangements sit on these: "opposite hands twist together with one hand on other side" is the
+  pair with a quark, and "3 equidistant" is the heavier family, where no pair is drawn together.
+
+**What it would do to the puzzle (ours, a reading; put to her as a question, not decided).** If the light
+way is the arrangement itself, the down right next to an up, then (1) three ups have no down to sit next to,
+so there is no light three-ups; (2) three ups and the heavier up, up, down are both the spread arrangement,
+so they weigh the same. By makeup: the paired arrangement can be made only from up, up, down and up, down,
+down (2); the spread one from all four (4). Those are the measured families, and rule 13 applies: this is
+print's own pattern copied over, the 2 and the 4 were known first, so it is not a result. *What it faces:*
+it takes the weight away from how many add, so her combination of this afternoon would need another part to
+play; and nothing in her picture yet says why the spread arrangement is heavier by 294 MeV, or why an up,
+up, down would ever sit spread. *Kind of objection to "adding is what costs the weight":* a measurement (no
+light three-ups; three ups at the weight of the heavier up, up, down), with the arithmetic done on the loop
+with three-way symmetry.
+
+**Asked of her, once, in her objects.** Is the light way the arrangement itself, the down right next to an
+up, with three ups and the heavier up, up, down both spread at equal distances?
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched. This look and this drawing are
+unaudited: the fresh reader of this evening was started before them.
+
+## 30 December 2026 (UTC), her questions on panel c, and the evening's audit by a fresh reader with what it corrects (hers and ours, chat)
+
+Her message, of panel c of the drawing made again:
+
+> c. how does it allow one? just the idea all the ups can move to canceling curl segments? the shown image is of a particle that is found?
+>
+> so the 3 twists would cancel with their curl, is that like -1/3 , -1/3, -1/3, like an opposite electron with extra culs?
+
+(She typed "culs"; read as "curls".)
+
+**Her three questions, answered.**
+
+- *"how does it allow one? just the idea all the ups can move to canceling curl segments?"* Yes, just that.
+  The loop of panel c has six short stretches of coil, three of each hand. The three ups were drawn on the
+  three of one hand, where all add. Nothing written so far stops the same three ups sitting on the other
+  three, where all would cancel. "Allows" means only that no rule forbids it.
+- *"the shown image is of a particle that is found?"* The particle is found: three up quarks, measured at
+  1,232 MeV, and only at that weight. Its shape is not measured: the ring is our stand-in, and which ring
+  three ups is, is open and hers. The version with all three cancelling is not found.
+- *"so the 3 twists would cancel with their curl, is that like -1/3, -1/3, -1/3, like an opposite electron
+  with extra curls?"* Our drawing gave one word to two things. In the record every twist cancels thirds of
+  its quark's own curl, always ("Thirds always cancel curl", the page's line; the ladder that gives a
+  proton 17 parts). In the drawing "cancels" was the twist against the hand of the coil it sits on, her
+  combination of the afternoon. As drawn, moving an up onto another coil does not change its twist, so
+  three ups stay two thirds each, charge +2, wherever they sit. Three thirds of one direction with a curl
+  each is three downs in the record (charge −1; found among the heavy four). And "an electron with extra
+  curls" fits three downs in her own lines: an electron's three thirds share one curl, and a quark has a
+  curl each (hers, 29 December). Turned the other way it would be the antiparticle, charge +1.
+- *What her question may be saying (ours; not recorded as hers).* "Curl" may be her word here for the coil
+  a twist sits on: the "canceling curl segments" of the drawing are stretches of coil, and on the 30th she
+  wrote "curl handedness" where we read the hand of a coil. Then her line of the evening, "can it be the
+  twist direction in relation to the curl direction", makes adding or cancelling the sign of the charge
+  itself. What that would bring (arithmetic; `sandbox/mirror_twist_look.py`, part 9, the row "the twist
+  against the coil's hand"): a mirror image keeps its charge; "every twist the other way and every coil of
+  the other hand" keeps it too, so an antiparticle would reverse the twist or the coil and not both; three
+  ups would be three twists each adding on its own coil whatever that coil's hand, so there is no "three
+  ups all cancelling" and the first puzzle goes; and adding or cancelling could then not be what tells a
+  proton from the heavier up, up, down, which have the same charges.
+
+**The evening's audit** (rule 22: a fresh reader, read-only, given the questions and never the conclusions;
+its report as received and our response are in `docs/handoffs/AUDIT_2026-12-30.md`, the last part). Both
+looks it read came out the same when run again, and every number quoted from them traces to their output.
+Its findings are about what was read from them and how firmly her words were written. Those that change
+what she was told:
+
+1. **Our table for the sign of a charge was too narrow** (`sandbox/mirror_twist_look.py`, part 8). Checked
+   and taken. One of its "three tests" was the same on every row and tested nothing. "Her antiparticle
+   keeps its curl" was our assumption: her "yes" was to a question that never named the curl. And
+   candidates were left out: the coil's hand against the curl passes wherever the twist against the curl
+   does, and so does a mark a mirror keeps and her antiparticle reverses. So "it is the only one of three
+   candidates that passes the measured facts" was wrong as told. *The whole table* (part 9, run 4, kept
+   `sandbox/out/mirror_twist_look_run4.txt`; check M8 written first and held, arithmetic): take two facts
+   from print (general knowledge, to verify), a mirror image keeps its charge and an antiparticle has the
+   opposite charge. If her antiparticle is the whole mirror image, the two cannot both hold of it,
+   whatever a charge goes by; her mirror image is then print's mirror and its exchange of matter for
+   antimatter taken together, and print's plain mirror, which takes matter to matter, is a separate change
+   her picture would owe. If both are to hold, a mirror and her antiparticle must differ on one more mark.
+   With the curl's direction as that mark there are four ways: the twist against the curl, or the coil's
+   hand against the curl, where a mirror reverses the curl and the antiparticle keeps it; the curl alone,
+   or all three together, where a mirror keeps it and the antiparticle reverses it.
+2. **"The record's standing line" and "not at odds with the two colors of twist" were not true as
+   written.** Checked and taken. The curl the first table needed is one every mirror reverses; the
+   record's curl and anti-curl go by the color of a diagonal, which a mirror standing on points keeps.
+   Check M7's arithmetic is right and its reading was not: a shift by one link swaps the color and
+   changes nothing a loop's shape carries, so the color is not a mark of the loop (this notebook said so
+   earlier the same day). Whether a twist's sign (the color of its diagonal) and a twist's direction (the
+   way the tape turns) are one thing or two on a tape loop is not decided. Until it is, the two bullets of
+   the evening are not in step with "the sign is the color", "matter and antimatter are the two colors of
+   twist" and "a loop's charge is its net twist"; none of those is changed, and `CLAUDE.md` is not
+   touched. Our line "the two hands of a coil are not matter against antimatter" rests on "the sign is the
+   color" and is in question the same way.
+3. **"Two and four, as the measured families" led where it should not.** Checked and taken. The count on
+   three coils has four classes: none adding, two makeups; one adding, four; two adding, four; all three,
+   two. Folding them into two families needs a rule that none and all three weigh alike, and one and two;
+   that rule is ours, and its first ground (a mirror swapping "adds" and "cancels") was withdrawn on her
+   objection.
+4. **Her "yes" had three standings** in three files (a decision; a line under "hers, as it stands"; an open
+   item). One standing now: her "yes" to our wording, not a decision, with "the mirror image of its
+   particle" kept in it.
+5. **Three leanings of hers went to `WITHDRAWN.md` on her "I agree with all your doesn't hold up list",
+   and the list was not in this notebook as sent.** It is below. None of the three is stopped by a
+   measurement. The second was written there as "what makes the heavier up, up, down heavier": her line
+   was of arrangement ("why is heavier one also equidistant? could have to do with separation between
+   coil types. like twist types want to be close to opposite but coil want to be close to same."), and
+   the weight reading was ours. **Our reason against it was wrong.** That the heavy four weigh alike shows
+   only that the heavier arrangement does not go by which way a twist turns. The light one is found only
+   where a makeup holds both an up and a down, which points the other way. And our question of this
+   evening, whether the light way is the arrangement itself with the down right next to an up, brings that
+   line back. Said to her once, as a question, with its line from `WITHDRAWN.md`, section 4.
+
+**The "what does not" list as sent** (from our reply of the afternoon, word for word; her "I agree with all
+your doesn't hold up list" answered it):
+
+> - **"Adds" heavier than "cancels", quark by quark.** A mirror turns every "adds" into "cancels" at once (exact), and a particle weighs the same as its mirror image (a measurement, to verify). The form that can stand: the proton has all three combining the same way, and the heavier one has one combining the other way.
+> - **Three coils and no other (lattice).** None of the record's 39 proton rings holds exactly three stretches of coil: 15 hold four and 24 hold five. On the 24, three ups could take three coils of one hand, which would make a light three-up, and none is measured.
+> - **"Non same does a fold."** On the lattice the hand changes at wide bends more often than at folds (535 against 274), and folds also sit between coils of the same hand. Taken as a rule, it keeps 3 of the 39 rings.
+> - **"Twist types want to be close to opposite" as the source of the 294 MeV.** The heavy four weigh the same to within 3 MeV, from three ups to three downs (search excerpts). So whatever makes the 294 cannot care which way a twist turns. That pull is real, but it is the electric part, a few MeV.
+> - **"Coil want to be close to same."** This leans the wrong way. It would draw the proton's two ups together, and the measured radii (read through assumptions of mine) have the two ups farthest apart. The opposite sign matches print.
+
+Its first item she had already objected to, rightly, and its second she had answered with "i don't think I
+meant this"; her "all" came after both. So her agreement is read as covering the last three.
+
+**Smaller corrections from the same audit** (physics from the reader's memory and ours, to verify).
+
+- "The forces that hold a proton together and the electric force do not tell left from right, to about one
+  part in ten million" was put wrongly. About one part in ten million is the size of the left-right
+  difference that is seen between protons, and it is put down to the weak force.
+- "From three ups to three downs, under 3 MeV": the excerpt is three ups against up, down, down. Three
+  downs is poorly measured. "A few MeV against 294" stands. Both drawings of the puzzle said "to within 3
+  MeV" of three ups and the heavy up, up, down; the second now says "a few MeV".
+- Of the proton's places, "the down is the odd one out" (an earlier entry of today): in the textbook
+  picture the down is in each place as often as an up, and it is the spins that differ.
+- The checks of `mirror_twist_look.py` are identities of geometry and arithmetic. They confirm her
+  correction on the mirror; none could have come out otherwise. Of the afternoon's and evening's looks,
+  the checks that could fail were L1 to L4, N3 and N4, and all six failed.
+- The ring drawn for a proton, stretches 0, −3, +3, −2, +2, is not its own mirror image (the reader's;
+  checked by hand: its mirror image read either way round is 0, +3, −3, +2, −2 or 0, −2, +2, −3, +3). So if
+  a mirror image is the same kind of particle there are two loops for one proton, and print has one; if a
+  mirror image is the antiparticle, a loop unlike its mirror image is what a proton needs.
+- 99.4 in 100 of the heavier up, up, down's ends give off a pion (read from the Particle Data Group's
+  service): "one twist moving" in panel b of the drawings leaves that out.
+- The published ribbon model with the two changes kept apart is already in this repository
+  (`docs/design/twist_curl_relations_2026-10-30.md`, line P5: one change flips every twist's sign, the
+  other reverses the order round the three strands). Our "not opened" of this evening was wrong about
+  where to look.
+- Her 67: it is half of 134, the record's count of coils for a proton by one way of charging; whether that
+  is where it comes from is hers to say. And "wide bends/folds between" 67 coils would be many more
+  corners than the five of the rings every count here uses; that reading had not been named.
+
+**Asked of her** (two; our earlier question, whether the curl's direction is a third thing, had our own
+assumption in it and is replaced by the first).
+
+1. When a twist cancels with its curl, is the curl the coil the twist sits on, or the quark's own curl?
+2. "Twist types want to be close to opposite" is in `WITHDRAWN.md`, section 4, set aside this afternoon on
+   her agreement with our list. Our reason there was wrong, and her line of this evening says it again.
+   Does it come back, and with it the two set aside beside it ("non same does a fold at the direction",
+   "coil want to be close to same"), as open leanings?
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched. No fresh reader yet for
+`sandbox/down_next_to_up_look.py`, the drawing made again, part 9 of the mirror look, or the changes made
+in answer to this audit.
+
+## 30 December 2026 (UTC), "would that just be an electron with extra coil?" (hers, chat)
+
+**Hers, as typed** (after our answers on panel c and the corrections from the evening's audit):
+
+> would that just be an electron with extra coil?
+
+**Read as** (ours): "that" is the particle of her question before it, "-1/3 , -1/3, -1/3", three thirds of
+one direction with a curl each, which the record reads as three down quarks. Her wording an hour earlier
+was "an opposite electron with extra curls"; this one says "coil". If she meant another particle, the
+answer below changes.
+
+**The look.** `sandbox/electron_with_coil_look.py`, run 2 (kept, `sandbox/out/electron_with_coil_look_run2.txt`;
+run 1 kept beside it). Arithmetic on lines already in the record, set beside measured facts read today
+from the Particle Data Group's service. Five checks, all held, and all five are arithmetic that could not
+have come out otherwise: they guard the code and test nothing of hers. Not a result.
+
+**What checks out.**
+
+- *The charge* (a measurement; the makeup is general knowledge, to verify). Three downs carry −1, an
+  electron's charge, as three thirds of one direction.
+- *Her own lines already say it* (hers and the record's). "A curl for each quark -> but not in an electron"
+  and "the twist spreads to separate coils when they exist" (29 December); and the record of that day,
+  ours and exact: "Spread over three curls, three like thirds are the thirds of three down quarks"
+  (`HYPOTHESIS.md`, "Her decisions of 29 December 2026", "Spreading does not stop at three"). On the ladder three thirds on one curl are 1 part,
+  the electron; on three curls a third each, 27 parts, three downs; on three curls with the thirds kept
+  together, 33. So in her picture as recorded, three downs is an electron whose three thirds have spread
+  onto coil, a third to each of three curls.
+- *It is the same step as her neutron* (hers, 28 December): "Yes, this all checks out", to a coil being
+  light caught on an existing loop, weight and not count; and "Yes, apply the simplification", to a
+  neutrino loop opening into a neutron's ring. A neutron there is a neutrino that has caught coil; three
+  downs would be an electron that has caught coil.
+- *The weight is nearly all coil* (arithmetic on the ladder). Three downs' 27 parts are 13.8 MeV of the
+  measured 1,232, about 1 part in 100; the rest is the coil's in the record.
+- *Published models with the same sentence* (general knowledge, to verify; the counting rule is line P2 of
+  `docs/design/twist_curl_relations_2026-10-30.md`). In the rishon picture of 1979 and the ribbon picture
+  of 2005, an electron is three charged thirds, and a down quark is one charged third with two pieces that
+  carry no charge. Three downs there are an electron's three thirds and six more pieces without charge.
+
+**What does not** (each with its kind).
+
+- *"Just"* (a measurement). The two differ in more than weight. Spin: an electron's is a half; three
+  downs are found only with spin three halves, at 1,232 MeV, and never at the proton's weight (general
+  knowledge, to verify). And three downs feel the force that holds a proton together, while an electron
+  does not: they last about 5.6e-24 s (from the measured width, 114 to 120 MeV) and end as a neutron and a
+  pion (99.4 in 100 of this family's ends are a nucleon and a pion).
+- *The coil is never let go* (a measurement, after the arithmetic). The electron's worth of twist does
+  leave three downs: the pion ends as an electron and neutrinos (through a muon 99.98770 times in 100,
+  directly 1.230 times in 10,000). What stays behind is a neutron: three quarks still, not bare coil and
+  not light. A proton's net twist is a positron's, and no proton has ended as one: longer than 2.4e34
+  years for a positron and a pion, and a bound neutron has not ended as a neutrino and a pion in more than
+  1.1e33 years (the Particle Data Group's table; its unit read as 10^30 years by its convention, to
+  verify). Three downs themselves cannot be watched that long; the long watches are on the proton and the
+  neutron.
+- *Her kept count does not stop it* (arithmetic; the minus one for an antiparticle's loop is ours). "I
+  think loop count is conserved" (hers, 28 December, a leaning) balances every end that is seen, and only
+  if a pion counts as nothing. It forbids a proton ending as a positron and a pion. It allows three downs
+  to end as an electron and light, a neutron to end as a neutrino and a pion (her neutron's birth run
+  backwards), and a proton to end as a positron and two neutrinos. None of the three is seen (the last
+  from memory, to verify). A count of curls in its place (ours, tried and not offered): it forbids those,
+  but it also forbids her neutron's birth, it runs against "weight and not count", it would let a neutron
+  end as three neutrinos, and with her six-cornered muon at two curls the muon's own ends do not balance.
+- *Print's answer* (a theory's structure, with measurements behind it). Two counts are kept, each alone:
+  quarks, and the electron's family. This is already in the record under what her picture must face: "the
+  proton's long life, particles of three like quarks, and a neutrino loop opening into a neutron, which
+  changes a count the standard theory never changes" (`HYPOTHESIS.md`, "Her decisions of 28 December 2026").
+  Tonight's question is the same point met from the electron's side.
+
+**Her question answered** (rule 21). In her picture as it is recorded: yes. Three downs is an electron
+whose three thirds have spread onto caught coil, in the same way her neutron is a neutrino that has caught
+coil, and nearly all of its weight is that coil. Against measurement, "just" does not hold: the spin
+differs, and coil once caught is never all let go, which her rules as recorded do not yet prevent.
+
+**Asked of her** (one; it holds up nothing). Once a loop has caught coil and its thirds have spread onto
+it, can it ever let all of that coil go again?
+
+**A correction within this entry** (ours). The first run of the look tried only a count of curls and
+missed that the record already holds her own kept count, of loops, and her neutron as a neutrino that has
+caught coil. Part 4 was written again before anything was recorded from it.
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched. No fresh reader for this look.
+
+## 31 December 2026 (UTC), her rule for a half spin, and whether the three-down particle is observed (hers, chat)
+
+**Hers, as typed** (she quoted our line "The weight is nearly all coil. The 27 parts are 13.8 MeV of the
+measured 1,232." and wrote under it):
+
+> So is this particle observed?
+>
+> Can you explain 3 half spins? I think for a half spin, you need a loop with surplus twist: the 1/3 not canceling in 2/3,2/3,-1/3; for a electron, 3/3 surplus on one loop, are there others that might operate like this or does it seem a consistent rule to add
+
+**Read as** (ours). An idea put as a question, not a decision. "Surplus twist" has two readings, and both
+are answered: (i) the loop's net twist, the part that does not cancel when the thirds are added; (ii) the
+one quark whose spin is not cancelled by a partner. On (i): up, up, down adds to 2/3 + 2/3 − 1/3 = 3/3,
+the same size of surplus as an electron's and the other direction, not 1/3.
+
+**The look.** `sandbox/half_spin_rule_look.py`, run 1 (kept, `sandbox/out/half_spin_rule_look_run1.txt`).
+Sixteen measured particles (charges, spins and makeups general knowledge, to verify), the proton's and
+neutron's magnets and the three-strange particle read today from the Particle Data Group's service. Four
+checks written first, all held; two could have failed (S1, S3), one is print's own rule in her count of
+curls (S2), one is arithmetic (S4). Not a result.
+
+**What checks out.**
+
+- *The electron and the proton fit her rule* (a measurement). Both have surplus twist and half spin.
+- *Three half spins come out of lines she already has* (hers; the putting together is ours). "Half spin on
+  a full curl (matter)", "spin needs twist present, not net twist", "spins cancel while twists add", and
+  "a curl for each quark -> but not in an electron". A half spin for each curl that holds twist: three
+  quarks, three curls, three half spins. Lined up they make three halves (the four deltas, three strange
+  quarks). Two one way and one the other make a half (the proton, the neutron). An electron has one curl,
+  so one half spin and no other choice. Against the table: every particle whose count of such curls her
+  picture gives can make its measured spin (fourteen of sixteen; light is under her own line, "full spin
+  on half a curl", and the W has no reading in her picture). This is print's rule, a half spin for each
+  quark, with her curls for print's quarks, so it can fail only where the two counts differ.
+- *Her sense that something is left over in 2/3, 2/3, −1/3* (arithmetic, with print's arrangement). In
+  print's arrangement of a proton's spins the three shares of the half spin are 2/3, 2/3 and −1/3: the two
+  alike lined up and the odd one against them. Two cancel in part and one whole half spin is left.
+
+**What does not** (each with its kind).
+
+- *"A half spin needs a loop with surplus twist", as the loop's net twist* (a measurement, after the
+  arithmetic). Half spin with no surplus: the neutron (2/3 − 1/3 − 1/3 = 0), the neutrino, the lambda, the
+  delta of no charge. Surplus with no half spin: the charged pion (3/3, spin 0), the kaon, the rho, the W.
+  Eight of sixteen do not hold. This is the rule already in `WITHDRAWN.md`, section 4: "spin angle = ½ ×
+  net twist, spin a function of charge → **killed** by the neutron, the charged pion and the photon", and
+  "'An uncharged coil takes no spin' → spin needs twist *present*, not net twist". Her standing line is the
+  one that replaced it. Said to her with those lines; not brought back.
+- *"The two ups cancel and the down's is left"* (a measurement, read through print's assumption that each
+  quark's magnet goes by its charge and that an up and a down weigh the same inside a proton; the
+  assumption is a theory's structure). Three ways to leave a half spin in up, up, down, against the
+  measured ratio of the proton's magnet to the neutron's, −1.4599: the two alike cancel and the odd one is
+  left, −0.5 with both signs wrong (the proton's magnet would point against its spin); one alike and the
+  odd one cancel, −2; the two alike lined up and the odd one against them, −1.5, nearest, off by 2.7 in
+  100. The sign alone stops the first: the proton's magnet points with its spin, as a positive charge's
+  does.
+- *The shares are not twists* (arithmetic). 2/3, 2/3, −1/3 as shares of spin are the same three numbers as
+  a proton's charges, and the match is the proton's alone: in a neutron the shares are again 2/3, 2/3,
+  −1/3 (the two downs and the up) while the charges are −1/3, −1/3, +2/3.
+- *Where a proton's half spin sits is not settled by the count* (general knowledge, to verify): measured
+  since 1988, the quarks' own spins carry about a third of a proton's spin, and the rest is put down to
+  the glue and to motion round the middle. The count of three half spins gives the totals; it does not say
+  where the half is carried.
+- *For her eye, from the same rule* (ours, exact as arithmetic). Any particle of half spin needs an odd
+  number of curls that hold twist. A muon is measured at spin a half: one such curl or three pass, two do
+  not. Her muon as the six-cornered ring with two curls ("three folds always make one curl", her working
+  assumption of 28 December), or as an electron's curl beside a neutrino's ("seven thirds, four of them the
+  neutrino's"), would make spin 0 or 1. Not asked of her in this reply; it joins the open question on her muon
+  (`HYPOTHESIS.md`, "Asked of her, once", item 2).
+
+**Her questions answered** (rule 21).
+
+1. *"So is this particle observed?"* Yes. Three downs is the member of charge −1 of the delta family at
+   1,232 MeV (four members, charges +2, +1, 0, −1, all of spin three halves). It lasts about 5.6e-24 s, so
+   it is seen as a rise in how often a pion and a neutron collide at that energy, never as a track (general
+   knowledge, to verify). The table read today has separate mass lines for the members of charge +2, +1 and
+   0 and none for −1: it is the least well weighed of the four. Its cousin of three strange quarks, each
+   −1/3 like a down and heavier, is seen directly: 1,672.45 MeV, spin three halves, lasting 8.21e-11 s. The
+   1,232 is the measured weight; the 13.8 MeV is what her ladder gives the three twisted curls alone.
+2. *"Can you explain 3 half spins?"* Three quarks, a curl each, a half spin on each curl; three of them
+   lined up make three halves. Three alike quarks at their lowest are found only lined up (the record of
+   30 December, arXiv:1002.5032 in excerpts).
+3. *"Are there others that might operate like this or does it seem a consistent rule to add?"* As a rule on
+   the loop's surplus twist: no, the neutron, the neutrino and the charged pion stop it. The consistent
+   rule is the one she already has, a half spin for each curl that holds twist, with spins free to cancel
+   while twists add.
+
+**Nearest published model.** The quark model's spins: each quark has spin a half; three make a half or
+three halves; a quark and an antiquark make 0 or 1 (general knowledge, to verify). The arrangement of the
+two alike lined up and the odd one against them, with its −3/2 for the magnets, is the textbook one (to
+verify; the arithmetic is redone in the look).
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched. `HYPOTHESIS.md` is not changed (no
+decision of hers). No fresh reader for this look.
+
+## 31 December 2026 (UTC), "4/3 cancel, 1/3 remains for spin": which pair cancels (hers, chat)
+
+**Hers, as typed** (in answer to our reply on three half spins):
+
+> So electron 1/2: 4/3 per loop, 1/3 left after canceling.
+>
+> The 1/3 are far apart enough they can each catch a spin, 3/2 total.
+>
+> Protons 1/2: net 1/3, after canceling. 2/3, 2/3, -1/3 : 4/3 cancel, 1/3 remains for charge.
+>
+> Heavy means no cancel 3/2 spin
+
+and, a little later, the third line again with its last word changed:
+
+> Protons 1/2: net 1/3, after canceling. 2/3, 2/3, -1/3 : 4/3 cancel, 1/3 remains for spin
+
+The second message stands: "remains for spin".
+
+**Read as** (ours, hers to correct). Ideas, not decisions. In a proton the two ups' twists add to four
+thirds, one full curl's worth; those two cancel as spin; the down's third is left and carries the half
+spin. In the heavy up, up, down nothing cancels, so three half spins. Three like thirds, far apart, each
+keep a spin. An electron's half spin goes with the one third of curl its twist leaves.
+
+**The look.** `sandbox/which_pair_cancels_look.py`, run 1 (kept,
+`sandbox/out/which_pair_cancels_look_run1.txt`). The eight light three-quark particles (spin 1/2) and the
+ten heavy ones (spin 3/2) of up, down and strange quarks, with weights and eight magnets read today from
+the Particle Data Group's service (identifiers in the look's head); makeups and spins general knowledge,
+to verify. Six checks written first, all held; five could have failed. We expected each from memory, so
+none was a surprise. Not a result.
+
+**What checks out.**
+
+1. *Her two sums* (exact). An electron's curl is four thirds and its twist cancels three, so one third is
+   left (her ladder). Two ups add to 2/3 + 2/3 = 4/3, one full curl's worth, and the down's third is the
+   one outside that pair.
+2. *Her corrected word.* "Remains for spin" agrees with her standing line "spins cancel while twists add":
+   for charge the three still add to 3/3.
+3. *"Heavy means no cancel 3/2 spin"* (measured). Seven makeups come both ways, at spin 1/2 and at 3/2,
+   and in every one the 3/2 is the heavier, by 190 to 294 MeV (T2). Print says the same: the difference is
+   the spins lined up against the spins partly cancelled (general knowledge, to verify).
+4. *Three alike each keep a spin* (measured). Three ups, three downs and three stranges are found only at
+   3/2, with no light partner.
+
+**What does not** (each a measurement unless marked).
+
+1. *"One third left" is not the mark of a half spin* (exact, in her own ladder). The thirds of curl left
+   on one curl are 0 for a neutrino, 1 for an electron, 2 for an up and 3 for a down, and each is a half
+   spin, the neutrino by her own line. The number one third turns up twice for two different reasons: in
+   the electron it is curl left over, in the proton it is the down's twist.
+2. *"A pair cancels when its twists add to a full curl."* Tried on the eight light ones it gives the half
+   spin of two, the proton and the sigma of charge +1. A neutron's twists are 2/3, −1/3, −1/3: no two add
+   to four thirds, and it is measured at a half spin. And three ups hold such a pair, so the rule would
+   make a light three-up particle of half spin; none is measured below 1,232 MeV (T1).
+3. *"Far apart" is not what keeps three spins.* Down, down, strange and down, strange, strange hold the
+   same three thirds, −1/3 each, and are measured at a half spin (1,197.4 and 1,321.7 MeV) as well as at
+   3/2. What is found only at 3/2 is three of the same kind (T3).
+4. *"The two ups cancel and the down's third remains."* If the odd one's spin is what is left, the magnet
+   is the odd one's own, and two particles with the same odd one would have the same magnet. Measured:
+   the proton +2.793 against the xi of charge −1 at −0.651 (odd one a down); the sigma of charge +1 at
+   +2.458 against the sigma of charge −1 at −1.160 (odd one a strange). Opposite signs in two of the three
+   pairs (T5). This needs only print's assumption that a particle's magnet is the sum of its quarks' own
+   (a theory's structure), and no rule for how a twist makes a magnet.
+
+**What the table gives instead** (measured counts; the rule is print's). *Two of the same kind never
+cancel each other's spin; two of different kinds may.* Counted exactly (T4): one way to a half spin for
+two alike and one odd, two ways for three different, none for three alike. That is the measured table, all
+ten makeups: eight light ones (up, down, strange comes twice, the lambda and the sigma of no charge) and
+ten heavy. The other readings match four, six and nine of the ten. In a proton, then, the two ups are
+lined up and the down is turned against them; the shares of the half spin are 2/3, 2/3, −1/3. With three
+numbers fit to the proton, the neutron and the lambda, that arrangement gives the other five measured
+magnets with every sign right and each within 0.22 nuclear magnetons, and the fitted up to down ratio is
+−1.905 against −2 for their twists (T6; print's known result, redone).
+
+**The three-ups puzzle** (ours, for her eye; she wrote "draw ill try to resolve" on 30 December). This
+rule answers why three ups come only heavy: no two of them may cancel. It also says her "no cancel" for
+the heavy one is right, and that in the light one the cancelling is between the down and an up. What the
+record does not have is a reason in her picture why two of the same kind never cancel. Print's reason is
+its exchange rule for identical quarks together with color (a theory's structure; general knowledge, to
+verify). Open, and hers.
+
+**Also open, not asked:** what makes a strange quark differ from a down in her picture. The table treats
+them as two kinds with the same twist.
+
+**Nearest published model.** The quark model's eight and ten (Gell-Mann, Zweig, 1964), its magnets (the
+ratio −3/2 for proton to neutron), and the weight difference between spins lined up and spins cancelled
+(De Rújula, Georgi and Glashow, 1975). All general knowledge, to verify. A known limit of it, measured:
+the quarks' own spins carry only about a third of a proton's spin (to verify), so "which spin is left" is
+print's bookkeeping, good to about 0.2 on the magnets.
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched. `HYPOTHESIS.md` and `WITHDRAWN.md`
+are not changed (no decision of hers). No fresh reader for this look. No new question put to her.
+
+## 31 December 2026 (UTC), "Explain this two of the same kind never cancel rule?" (hers, chat)
+
+**Hers, as typed:**
+
+> Explain this two of the same kind never cancel rule?
+
+**The answer** (print's rule; the counting is exact). `sandbox/same_kind_rule_look.py`, run 1 (kept,
+`sandbox/out/same_kind_rule_look_run1.txt`); five checks written first, all held; two could have failed
+only through our arithmetic. Not a result.
+
+1. *The exclusion rule* (Pauli, 1925; measured in every atom). Swap two identical particles of half spin
+   and the whole description of the pair changes sign. A cancelled pair of half spins changes sign when
+   the two are swapped; a lined-up pair does not (exact, K1). So two electrons in the same place have
+   exactly one state, spins cancelled (exact, K2). That is why electrons fill shells in pairs.
+2. *Quarks carry one more label, with three values* (print's "color"; nothing to do with the black and
+   white of her points). In a particle of three quarks the three labels are all different, in the one
+   combination that changes sign under every swap. Three labels give exactly one such combination, and
+   two give none (exact, K3).
+3. *So the sign is already paid.* The exclusion rule asks for one change of sign in all, and color has
+   supplied it. Everything else must then not change sign. In the lightest particles the three quarks sit
+   in the same pattern of place, so nothing changes there. Two of the same kind change nothing in kind.
+   That leaves their spins, which must not change sign either: lined up, not cancelled.
+4. *Two of different kinds* can carry a change of sign in kind, so their spins may be cancelled or lined
+   up.
+5. *The table follows by counting* (K4): one way to a half spin and one to 3/2 for two alike and one odd;
+   none and one for three alike; two and one for three different. Eight and ten, the measured table.
+
+**What it says about her reading of this morning** (exact, K5). "The two ups cancel" is what the
+exclusion rule gives for quarks with no color, the same as two electrons in one place. It makes the same
+eight light particles, with the two alike cancelled (and so the magnets' signs wrong), only one heavy
+particle where ten are measured, and no three ups at all. Three ups with spins lined up are measured, at
+1,232 MeV. That particle, with three downs and three stranges, is the reason print gave quarks the third
+label (Greenberg, 1964; Han and Nambu, 1965).
+
+**A correction to our last reply.** We wrote "never". The rule is for the lightest particles, where the
+three sit in the same pattern of place. In heavier, stirred-up versions the place part can change sign
+and two of the same kind may cancel (general knowledge, to verify).
+
+**Where it would attach in her picture** (ours, not tested, hers to say). Her line of 29 December, "3
+folds are related to the 3 colors". The rule needs each of a particle's three quarks to differ in one
+three-valued thing, and it needs swapping two quarks to turn the whole into its opposite. Whether three
+folds on a loop of tape do that is open; no look has been made.
+
+**Sources.** The exclusion rule and the shells of atoms: general knowledge, to verify. The history of the
+third label: a web search of 31 December, its summary of Greenberg's own review (arXiv:0803.0992) and of
+arXiv:hep-ph/9301207; the bodies were not opened. The count of eight and ten: redone in the look.
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched. `HYPOTHESIS.md` and `WITHDRAWN.md`
+are not changed. No fresh reader for this look.
+
+## 31 December 2026 (UTC), a packet for a new outside reviewer (hers, chat)
+
+**Hers, as typed** (sent while the answer above was being recorded):
+
+> The Codex reviewer recommended we give the rules we've arrived to a new reviewer right can you create what I can give? I know I can do a ChatGPT incognito session, but I don't know if that connects to GitHub if that's something we need.
+
+(Typed "connects to get up"; read as GitHub.)
+
+**What the outside reviewer recommended** (`docs/handoffs/REVIEW_REPORT_2026-12-30.md`, sections 1 and 9).
+Its review was "not a fully blind one", because it received an audit before the specification, and for the
+next review it asked: "Supply the outside-review specification before supplying any audit containing
+answers." It named as the most important outstanding review "the consistency of the current particle
+definitions with the revised daughter, neutrino and curl bookkeeping". So her recollection is right in
+substance: a next reviewer, given the rules and not the answers.
+
+**What was made** (ours; two files, for her to paste, nothing sent anywhere by us).
+
+- `docs/handoffs/REVIEW_PACKET_2026-12-31_message_1.md`: the rules for particles as they stand (charge,
+  particles, weight, spin, shape, mirror and antiparticle, counts and decay, what holds a proton open),
+  each tagged hers, her leaning, agreed (an assistant's wording she said yes to) or an assistant's; then
+  thirteen questions and what to hand back. It holds no verdict of ours (rule 12). Her ideas of 31
+  December on spin are in it as leanings, to be tested. It needs no file of the repository.
+- `docs/handoffs/REVIEW_PACKET_2026-12-31_message_2.md`: twenty conclusions of ours on the same
+  questions, to be sent only after the reviewer has answered the first, with four questions on where it
+  agrees and disagrees.
+
+**Her question on GitHub, answered.** Not needed. The first message is self-contained, and the work since
+commit `9368d38` is not on GitHub (held uncommitted at her word), so a reviewer reading the repository
+would see an older state. Whether a temporary chat can reach GitHub at all we do not know (to verify).
+
+**Scope left out, by our choice, hers to change:** the lattice geometry (reviewed on 30 December), gravity
+and cosmology. The packet carries no name, address or repository link.
+
+**Owed when the reply comes back** (rule 12): it is recorded as received, with what it found and what it
+got wrong.
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched. `HYPOTHESIS.md` is not changed.
+
+## 31 December 2026 (UTC), her decision: where earlier words of hers did not hold, the corrections stand (hers, chat)
+
+**Hers, as typed:**
+
+> I think that we have brought together rules that are internally consistent and match outside resources so if something that I've said previously contradict is reasonable set let's go ahead and go with your corrections. Many of time I was just voice to texting and making minor statements, but I think that overall we have come to an understanding and I'm in agreement with your corrections to things that did not hold. Does this change the handoff at all?
+
+(Read: "contradicts this reasonable set"; "many a time".)
+
+**Read back as one set** (ours, hers to correct; rule 20). A decision. The lines of hers that our replies of
+30 and 31 December reported as not holding, each stopped by a measurement or by an exact count, are set
+aside, and what was offered in their place stands.
+
+- *Set aside* (her ideas of 31 December on spin): a half spin needs a loop with surplus twist; "4/3 cancel,
+  1/3 remains for spin" as the rule for which spins cancel; "far apart enough" as the reason three alike
+  keep their spins; "1/3 left after canceling" as the mark of a half spin.
+- *Standing in their place:* in the lightest particles of three quarks, two of the same kind never cancel
+  each other's spin, and two of different kinds may (print's rule, our wording). Her "Heavy means no
+  cancel 3/2 spin" stands. A half spin for each curl that holds twist, with spins free to cancel (her
+  standing lines put together by us).
+- *Returned as open leanings:* her three lines of 30 December that had been set aside on reasons of ours
+  that did not stand ("twist types want to be close to opposite", "non same does a fold at the direction",
+  "coil want to be close to same"). This is our reading of her word as covering our correction of the
+  evening of 30 December, whose question to her had gone unanswered; hers to reverse.
+- *Not read as covered:* anything left open as a question (what the sign of a charge goes by; mirror image
+  and antiparticle; where on its coil a twist sits; whether the light way is also an arrangement in space;
+  whether a loop can let all its coil go; her muon's thirds; a strange quark against a down; always matter
+  or alternating). And not her word to commit, to push or to change `CLAUDE.md`.
+
+**Her question answered** (rule 21): "Does this change the handoff at all?" Yes, a little, and both are
+changed.
+
+- *The packet for a new reviewer.* Message 1 stays blind: her ideas of 31 December stay in it to be
+  tested, since the reviewer's job is now to check the corrections she has accepted; only their tag
+  changes, so that it does not call them standing leanings. The adopted rule is not added to message 1,
+  because that would hand over the answer to two of its questions. Message 2 now says she has accepted
+  items 1 to 10, so an error there matters more.
+- *The handoff for her chat session.* A new row (32) with the decision and what it covers; a line in its
+  list of what is set aside; the three returned leanings taken out of that list; one new open item (why
+  two of the same kind never cancel, in her picture).
+
+**In the record.** `HYPOTHESIS.md`: a section "Her decision of 31 December 2026", and a marked note at the
+spin line of Part 2. `WITHDRAWN.md`, section 4: four lines added, three taken out. `STATE.md`: its date and
+a clause.
+
+**Owed.** A fresh reader for the three looks of 31 December and for this decision's section. Sources for
+the rule opened in their own text. The outside reviewer's reply, when she brings it.
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched.
+
+## 31 December 2026 (UTC), the outside reviewer's reply to the packet (handed in by her, no words of her own)
+
+**What came.** Two Word documents, with no message: "A_Independent_Packet_Review.docx" and
+"B_Proposed_Curl_Twist_Rulebook.docx". They are the reply of a fresh outside session to the packet's first
+message. Document A names that message as its only basis, and nothing in either shows the reviewer had
+seen our conclusions, so by what is on the page the review was blind. The documents do not name the model;
+her message asking for the packet spoke of "a ChatGPT incognito session". Kept as received, taken out of
+the Word files by script with no word changed: `docs/handoffs/REVIEW_REPORT_2026-12-31_A.md` and `_B.md`.
+Document B is the reviewer's proposal and none of it is hers.
+
+**The record of the check** (rule 12; its one home): `docs/handoffs/REVIEW_RESPONSE_2026-12-31.md`.
+Checked by the working session alone, the day it came.
+
+**The answer.**
+
+- *It reached our conclusions on its own.* Of the twenty in the packet's second message, which it was not
+  shown: fifteen outright, two in part, one from the same data read another way, one not tested, one
+  counted differently. It disagrees with none of the ten on spin that she accepted earlier the same day
+  before any outside check.
+- *Its arithmetic came back* (`sandbox/review_packet_recheck_look.py`, runs 1 and 2 kept; 21 of 22 checks,
+  then 22 of 23). The check that fails is on a number of ours: a down quark's curl with both costs is
+  4.677 MeV, written 4.67 in the record and the packet.
+- *Its source for the rule she adopted was opened and holds* (read today, in its own text): Particle Data
+  Group, *Review of Particle Physics*, "15. Quark Model", revised August 2025 by C. Amsler, V. Crede and
+  T. DeGrand. Section 15.5, equation 15.25: "The color part of the baryon wave function is an SU(3)
+  singlet, a completely antisymmetric state of the three colors", so the rest is symmetric under a swap
+  of two quarks. Section 15.6, equations 15.38 and 15.39 and Table 15.8: the magnets, with the moment of
+  two alike and one odd as 4/3 of the alike quark's less 1/3 of the odd one's. The same section: "using
+  instead the antisymmetric SU(6) wavefunctions would lead to µn/µp = −2", measured −0.685, which is our
+  count without color. Also read: the group's 2026 table of delta baryons, "∆(1620) 1/2−", so a delta of
+  half spin exists above the lightest. The rule's status moves from Unverified to Sourced.
+
+**New to the record from it.**
+
+- The packet's W2 can be read two ways and our two quark costs follow from neither as worded: the look
+  behind them puts the electron's share on every curl. Read as worded: 2.170 and 4.643 MeV, and the
+  neutron's lead 1.677 in place of 1.698. Ours to reword.
+- A proton's half spin is shared 2/3, 2/3, −1/3 among up, up, down (exact). The two ups are lined up in
+  every version; the down is turned against them in two versions of three. The rule that stands is not
+  changed. That the shares are a proton's charges is the proton's alone (a neutron's two downs get 2/3
+  each): a coincidence, left alone (rule 13).
+- If the ladder is applied to a photon's half curl it gives 4 parts, 1.73 MeV, where a photon has no
+  weight at rest. The record never applied it; no rule says why not.
+- A pull the same at any distance is not what is published: with quarks free to be made the string
+  breaks (its source, not checked by us; at a little over a femtometer by our memory, to verify).
+- Nearest published models not in the record: Bilson-Thompson's braided ribbons (arXiv:hep-ph/0503213),
+  Gresnigt's algebraic version, Harari and Shupe's rishons. Its sources, not opened by us.
+- "Cancel" in four senses, to keep apart: charges adding to nothing; twists adding to nothing; a twist
+  using up thirds of a curl; two spins pairing off.
+- On our own rule 23 ("only a measurement can stop a rule"): a contradiction between two definitions
+  also has to be settled before anything is built on it. Noted for the monthly review of the rules;
+  `CLAUDE.md` is not touched.
+
+**What it got wrong, or read another way.**
+
+- *The count of loops.* It counted every loop as one and wrote that the neutron's and the muon's decays
+  fail, 1 to 3. Her words are "if a coil is added to the net then we need an anticurl loop": with an
+  antiparticle's loop at minus one both decays balance. What is wrong with the count is what we had: it
+  is the standard theory's two kept counts added together, so it allows two decays that are never seen.
+- *The mirror.* It marked "an antiparticle is the mirror image" as failing on a measurement. Our own
+  question handed it "a mirror image keeps its charge" as a fact. The record keeps a fork there: either
+  one more mark, or her mirror is print's mirror and its swap of matter for antimatter taken together.
+  On the second nothing measured is against her line that we know of (ours, unverified), and one measured
+  fact speaks for it: neutrinos are seen spinning one way round their motion and antineutrinos the other
+  (general knowledge, to verify). Our item 18 in the second message was too short on this and is
+  corrected there.
+- *"Heavy means no cancel."* It read "heavy" across makeups and found no threshold. As the record reads
+  her line, of one makeup's two weights among the lightest particles, its own table has it 7 of 7.
+
+**Document B, its proposed rulebook: not adopted.** Most of it is the standard theory's bookkeeping
+carried over (the two mirror operations, the color state, the table of allowed spins, the two kept
+counts). Its one new physical step makes a charge a label apart from the twist's direction. Exact, the
+look (ours):
+
+- Six of its eight worked particles do not need the label: written with the charge as the twist's
+  direction they keep their parts and close as tape.
+- The two that need it are its neutrino and its muon, and with the record's exact closing rule (the path
+  turns the tape by nothing, so the twists add to whole turns) neither closes: four thirds and seven.
+  The reviewer was not given that rule; it was told the geometry was not its to redo.
+- With charge the net twist, a loop closes as tape exactly when its charge is whole and exactly when its
+  quarks less its antiquarks are a multiple of three, for every grouping to five pieces. Given the
+  quarks' charges this could not come out otherwise and is not a prediction; it is what the label gives
+  up.
+- The neutrino, "2/3 each way", four ways. A twist cancels whichever way it turns: 0 parts, closes. A
+  twist cancels only against its coil's hand, both on coil of one hand: 16 parts, 6.93 MeV, nine million
+  times the limit on a neutrino's weight. The reviewer's label: 0 parts, does not close. Each two thirds
+  on half a curl of its own hand (ours; close to her replaced line "The neutrino as two half-twist loops
+  of opposite hand", `WITHDRAWN.md`, section 4): 0 parts and closes, but the same count gives an electron
+  9 parts, not 1. Only the first gives her ladder for both and closes.
+- The cost of lined-up spins has a published size (ours, from memory of the published form, to verify):
+  195.8 MeV for a pair of up and down, 127.4 beside a strange; those two give sigma 0 less lambda as
+  68.4 against 76.96 measured and the xi gap as 191.2 against 216.9 and 213.3.
+
+**Asked of her** (in chat, the same day; no answer yet).
+
+1. Does a twist cancel thirds of its curl whichever way it turns, or only when it turns against the coil
+   it sits on?
+2. If only against: what lets both of a neutrino's two thirds cancel, and an electron's three?
+
+**For the reviewer, next.** `docs/handoffs/REVIEW_PACKET_2026-12-31_followup_questions.md`: four
+questions on its own documents, giving it the one fact of geometry and none of our answers; to go before
+the second message. The second message has items 12 and 18 corrected and marked.
+
+**In the record.** The two documents as received; the response page; the look and two kept outputs; one
+line in `sandbox/LOG.md`; `STATE.md`; the handoff for her chat session (row 33, one item in its open
+list); `HYPOTHESIS.md`, "Her decision of 31 December 2026": the rule's status, the limit to the lightest
+particles and the line on an outside check brought in step, with no word of hers and no definition
+changed.
+
+**Owed.** The reviewer's answers to the follow-up and to the second message. Its other sources opened. A
+note under rule 15 on the ribbon models. The breaking of the string verified, then put to her. W2
+reworded. A fresh reader for the response page and its look.
+
+**Not done.** Document B is not adopted. Nothing committed or pushed. `CLAUDE.md` is not touched.
+
+## 31 December 2026 (UTC), the outside reviewer's second reply (handed in by her; her one line about it)
+
+**Her words** (two messages in chat on the laptop, the second correcting the dictation of the first; as
+typed: "It had not read your response to a NB when it created these", then "A and b"). Read as: "It had
+not read your response to A and B when it created these".
+
+**What was handed in.** Two more Word documents from the outside reviewer of the packet: "C. Second-packet
+independent review", its verdict on our twenty conclusions with amendments to its own rulebook, and "D.
+Geometry handover & particle prediction plan", a request to this session for the geometry and a plan of
+its own. Kept as received (`docs/handoffs/REVIEW_REPORT_2026-12-31_C.md`, `_D.md`). None of it is hers and
+none of it is adopted. By her words above, the reviewer had seen both packet messages and its own first
+two documents, and not our response to them or the four follow-up questions.
+
+**What the check found** (ours; `sandbox/review_second_reply_look.py`, one run kept, eighteen checks
+written first, all held; the one home is `docs/handoffs/REVIEW_RESPONSE_2026-12-31_second.md`).
+
+- It agrees with twelve of the twenty, disagrees with seven, cannot check one. Every number of its that
+  was made again came back. Its source for the pull between quarks was opened and says what it says.
+- *Three corrections to us that hold.* (1) Her "for a half spin, you need a loop with surplus twist" is a
+  need, one way round: three particles stop it (neutrino, neutron, lambda). Our "eight of sixteen" also
+  counted four that stop only the reverse, which she did not say. (2) Our reason against her "The 1/3 are
+  far apart enough they can each catch a spin" shows only that the three thirds do not decide the spin;
+  no distance was ever computed, so the line is untested and no measurement is against it. (3) "None
+  within a tenth of a whole number of coils" was true of eleven differences that left out the gaps
+  between the two spins of the sigmas and xis; sigma(1385)+ less sigma+ is 27.91 coils. With the five
+  added, one of sixteen, where chance gives 3.2; no single coil weight stands out. The finding stands;
+  the sentence does not.
+- *The adopted rule, sharpened; its sentence unchanged.* In a particle of two alike and one odd the two
+  alike are never found cancelled and each is found cancelled against the odd one three times in four
+  (exact). In the lambda the up and down are cancelled always; in the neutral sigma never.
+- *Four objections come from what the second message left out:* the fourteen rows; the eleven ways of
+  laying a muon's seven thirds (10.60 to 15.18 coils, as written); that the count of loops had an
+  antiparticle's loop at minus one; the three assumptions under "short by 2.5 to 3.1 times".
+- *Document D.* It asks this session for the lattice, the tape, every arrangement, the rules on where
+  things sit, what is known of each particle, the code and the counts, each labelled. Answered by a
+  folder, `docs/handoffs/geometry_handover_2026-12-31/`: a handover page, one standalone script that
+  checks itself (23 checks; 25 with the longer run, all held; its counts to twelve steps match the
+  record's), and the coordinates. Its plan, a rulebook in four layers and a search that lists
+  arrangements before weighing them, is not adopted. The script refuses loops over 36 tight turns, on
+  her "Keep rings 7 to 14 unread".
+- *A second read-only session of ours* answered the four follow-up questions meanwhile (the same model,
+  so not an outside check). It agrees with our first response on the closing rule, the neutrino and the
+  mirror; found a slip (the twists of a closed loop add to a multiple of three thirds, and 9 is among
+  them, not only 0, 3 or 6); and suggested a second signed count beside the count of loops, of curls
+  that hold twist, which with the first stops every unseen decay tried and keeps the four measured ones
+  (made again: held). That suggestion is ours and not hers.
+
+**Asked of her, once** (the rule on lines set aside): whether "The 1/3 are far apart enough they can each
+catch a spin" returns as an open leaning, since the reason we gave her did not reach it.
+
+**In the record.** Documents C and D as received; the response page; the look and its kept output; the
+handover folder; a reply for the reviewer (`docs/handoffs/REVIEW_PACKET_2026-12-31_reply_to_C.md`); the
+follow-up questions corrected; `WITHDRAWN.md`, section 4, and `HYPOTHESIS.md` ("Her decision of 31
+December 2026"; and the line on same-makeup differences under 29 December): our reasons corrected and the
+rule sharpened, with no word of hers, no definition and no decision changed; `STATE.md`; the handoff for
+her chat session; one line in `sandbox/LOG.md`.
+
+**Not done.** Nothing of Documents B, C or D is adopted. The second message is left as sent. Nothing
+committed or pushed. `CLAUDE.md` is not touched. No ring of 7 to 14 coils read.
+
+**Owed.** The reviewer's answers to the follow-up questions. A fresh reader for the response page, the
+look and the handover's script.
+
+## 31 December 2026 (UTC), "far apart" back as an open leaning; one half spin across an electron's three twists (hers, chat)
+
+**Her words** (in chat on the laptop, to our question whether "The 1/3 are far apart enough they can each
+catch a spin" returns as an open leaning; typing fixed in three words, "hasnt", "questions", "accross").
+"yes if it hasn't been mentioned, because it helps explain a bit more about twist and spin and what about
+spin of 3/2 is a question people will have if we don't address it. because an electron has 3 -1/3 and 1/2
+spin in this model, is that right? they are all on the same loop so they can only catch a 1/2 spin across
+all the 3 twists"
+
+**Three things in it.**
+
+1. *A decision.* Yes: the line returns as an open leaning. "if it hasn't been mentioned" is read (ours)
+   as "unless the record already holds it"; the record held it only as set aside.
+2. *A question* (rule 21), answered here: "an electron has 3 -1/3 and 1/2 spin in this model, is that
+   right?" **Yes.** In her ladder an electron is three thirds of twist on one curl, with one third of the
+   curl left and one part of weight ("a curl for each quark -> but not in an electron", 29 December);
+   its charge is the three thirds added; and an electron is measured at spin 1/2 (general knowledge, to
+   verify).
+3. *An idea, hers.* The three are on the same loop, so between them they catch one half spin.
+
+**How it is read (ours, hers to correct).** Her "loop" here is one curl: the same day she wrote of the
+electron "4/3 per loop", and four thirds is her full curl. In this record a loop is the whole particle,
+and a proton is one loop of three curls (her "a loop is like a proton", 30 December), so "the same loop"
+taken in the record's sense would not tell an electron from three downs. Read as "the same curl" it is
+her standing line "half spin on a full curl" said of the electron, and the line we put together earlier
+this day from four of hers ("a half spin for each curl that holds twist") is now in her own words for
+the electron. Read with "far apart": thirds that share a curl share one half spin; thirds on
+curls of their own, far apart, catch one each.
+
+**The look** (`sandbox/spin_by_curl_look.py`, run 1 kept, five checks written first, all held).
+
+- *By curls or by thirds.* A half spin for each curl that holds twist allows the measured spin of all
+  fourteen particles of the table that have a count (the photon and the W have none). A half spin for
+  each third of twist fails for eight: the neutrino, the neutron, the lambda, the delta of charge +2,
+  the delta of no charge, and the charged pion, kaon and rho. A half spin needs an odd count, and a
+  neutron's thirds are 2 + 1 + 1. So the count goes by curls, as she says.
+- *The electron beside three downs.* The same number of thirds and the same charge; one curl against
+  three. By curls an electron can only make 1/2 and three downs can make 3/2; by thirds the two cannot
+  be told apart.
+- *"Each catches a spin" does not give 3/2 by itself.* Three half spins make 1/2 or 3/2. Down, down,
+  strange holds the same three thirds on three curls and is measured at both (1,197.449 and 1,387.18
+  MeV). That three alike are found only at 3/2 is the standing rule, two of the same kind never cancel
+  each other's spin; a reason for that rule in her picture is still open.
+- *A measured fact beside her line, not a test of it.* An electron's magnet is 1.00116 of what one
+  spinning charge of its weight gives; a proton's is 2.79 of the same for its weight (Particle Data
+  Group's service, 2026 edition, S003MM and S016MM, read this day). Print reads that as one spin in an
+  electron and three in a proton. Her picture has no rule for a magnet, so this decides nothing.
+
+**Judged.**
+
+- *What checks out.* Her question: yes. Her line: counted by curls it passes every particle with a
+  count, and the other way of counting (by thirds) is stopped by the neutron and the neutrino, both
+  measured at spin 1/2.
+- *What does not.* (1) The word (a convention): "loop" for one curl; the record writes "the same curl".
+  (2) A limit, not an objection: "far apart, each catches a spin" says how many half spins there are,
+  not that they line up. Whoever asks "why 3/2" needs both lines: three curls, three half spins, and
+  two of the same kind never cancel.
+- *Nearest published model.* The quark model's count: each quark, and each electron, carries one half
+  spin; three make 1/2 or 3/2, two make 0 or 1 (Particle Data Group, "Quark Model" review, section 15.5.1
+  for three quarks, opened; the section on a quark with an antiquark, to verify). Print's electron has
+  no parts, where hers has three thirds on one curl. Nothing measured shows parts in an electron (the
+  energy ledger brief of 29 December has the size limit); a measurement to face once her picture says
+  how far apart an electron's thirds sit, and the reading it is easiest on is the one she gives, one
+  curl and one spin.
+
+**In the record.** `WITHDRAWN.md`, section 4: the "far apart" line taken off, as the three of 30
+December were. `HYPOTHESIS.md`, "Her decision of 31 December 2026": the line under "Returned as an open
+leaning, later the same day", and her words on the electron beside "a half spin for each curl that
+holds twist". `STATE.md`; the handoff for her chat session (row 35, item 30 answered); the response
+page's section 9; the reply for the reviewer (a section 5 added, with one more question); one line in
+`sandbox/LOG.md`. The geometry handover folder is left as handed over.
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` is not touched. No ring of 7 to 14 coils read.
+
+**Still open, hers.** Why two of the same kind never cancel, in her picture. How far apart the curls of
+three alike sit (no ring is chosen for them, and no distance is computed). Her muon's thirds: by this
+count a particle of half spin needs an odd number of curls that hold twist.
+
+**Owed.** A `GLOSSARY.md` line on her two uses of "loop". A fresh reader for this look with the others
+of the day.
+
+## 31 December 2026 (UTC), the outside reviewer's third reply (handed in by her, no words of her own)
+
+**What was handed in.** One more Word document and a Python script from the outside reviewer of the
+packet: `E_Omega_Particle_Review.docx` (inside, "What closing the tape decides"; "Document E. Independent
+review of G-9, signed counts and the particle rules") and `Omega_review_checks.py`. It answers the four
+follow-up questions, the six questions of our reply to its Document C, and the geometry handover, whose
+script it ran. Kept as received (`docs/handoffs/REVIEW_REPORT_2026-12-31_E.md`, with its 44 links listed;
+the script byte for byte beside it as `..._E_checks.py.txt`). None of it is hers and none of it is
+adopted.
+
+**How it was checked** (ours; the one home is `docs/handoffs/REVIEW_RESPONSE_2026-12-31_third.md`). Its
+script was read in full, then run isolated on the handover's coordinates and on the zip: no error, and
+its figures are the document's. Its claims were made again from our own code
+(`sandbox/review_third_reply_look.py`, run 1 kept, sixteen checks written first: fifteen held; the one
+that failed was written to two of its figures that turn out to come from a rounded length, 0.2682 fm and
+3.13 where the unrounded are 0.2681 and 3.14). Five of its 44 sources were opened and say what it quotes.
+
+**What it confirms from outside.** It ran the handover's script unchanged (its report: 23 of 23 and 25 of
+25), the first run of that code outside this repository, and proved the closing rule for every length in
+its own words; its three steps come back, and the first is shorter than the record's. Its answers on
+Document B's worksheet, the two counts, the pair table, the radius bound, the count by curls and the
+sixteen differences are the record's.
+
+**What is new from it.**
+
+- *A neutrino on full curls* (exact). If a twist cancels thirds only when it turns against its curl's
+  hand, then no weight and no charge together need as many curls of one hand as of the other, an even
+  number, and an even number of curls makes a whole spin. So that reading cannot make a neutrino on full
+  curls of one hand each. Counted as her ladder is worded, whichever way the twist turns, one curl with
+  two thirds each way is left with nothing, an electron with one, and the tape closes. The one way out
+  for "only against": a neutrino's curl in two halves of opposite hand. The question stays hers.
+- *The mirror* (measured). An electron's and a positron's charges add to less than 4 × 10⁻⁸ of a
+  charge. If the sign of a charge went by the twist's direction relative to a curl direction that a
+  mirror reverses, a mirror image would keep its charge. So her "yes" to the mirror image and her
+  "twist direction in relation to the curl direction" both stand only if that curl direction is
+  something a mirror leaves alone.
+- *The electron* (exact, and one published search). Three half spins make 3/2 as well as 1/2, so a half
+  spin on each of an electron's thirds would mean a partner at spin 3/2. Her line of this day, one half
+  spin across all three, gives none; none is found below 3.9 TeV under that search's assumptions.
+- *The muon* (exact). Of the eleven layouts of seven thirds, five can carry the charge with an odd
+  number of curls, three if both two-third packets stay whole; an electron's curl beside a neutrino's is
+  out; a muon needs at least three curls that hold twist.
+- *Smaller.* A muon turning into an electron and light passes both counts and is not seen. No measured
+  size exists for a delta or a sigma(1385), so "far apart" cannot be tested against a measurement today.
+  A tape giving the measured radius would have to be at least 2.912 fm long.
+
+**Corrections to us that hold.** "The two alike are lined up" is loose: they never cancel, yet one time
+in three they are found pointing opposite ways. The second count we offered is three times the
+three-quark count plus the lepton count, not a count of curls (a muon needs three). `closes_as_tape`
+tests the turning only. The 39 rings cannot be found from what was sent: they are counted one to a shape,
+which the handover did not say. The handover set "three folds make one curl" beside "a curl for each
+quark" without saying the first no longer holds for a proton. The neutrino's limit in the record was the
+older 0.8 eV.
+
+**What it says is missing before any particle can be generated.** First: what on the tape one curl is.
+Then where a twist may sit, what the sign of a charge goes by, and whether a twist turned with its curl
+adds, cancels or costs something of its own. All hers.
+
+**In the record.** Document E and its script as received; the response page; the look and its kept
+output; `HYPOTHESIS.md`, "Her decision of 31 December 2026" (our two glosses on "lined up" corrected; one
+line added under what the rule must face; no word of hers, no definition and no decision changed);
+`STATE.md`; the handoff for her chat session; the energy ledger brief (the neutrino's limit); one line
+in `sandbox/LOG.md`.
+
+**Not done.** Nothing of Document E is adopted. No reply to the reviewer is written. The handover folder
+is left as handed over. Nothing committed or pushed. `CLAUDE.md` is not touched (one sentence of it, "a
+mirror reverses every hand and keeps the color of the points", is looser than the handover: true of a
+mirror through a plane of points, not of one halfway between). No ring of 7 to 14 coils read.
+
+**Owed.** A fresh reader for the response page and its look. The other 39 links. To the reviewer, when
+a reply is written: how the 39 are counted, the description of `closes_as_tape`, and that three folds to
+a curl is not held for a proton.
+
+## 31 December 2026 (UTC), the sign of a charge goes by the twist's own direction; what is still hers to decide, how far a prediction is, the steps (hers, chat)
+
+**Her words** (on the laptop; the first sentence is ours, from our summary of the reviewer's third reply,
+quoted by her):
+
+> Your mirror-image antiparticle fits if charge goes by the twist's own direction. yes this makes sense.
+>
+> what other decisions needed from me? how far are we from having our prediction? what steps to get there?
+
+And, sent while that was being worked on, to our question "Want me to reword that one sentence in
+CLAUDE.md?" (the sentence that a mirror "keeps the color of the points"):
+
+> yes, that language makes the rules more precise and complete
+
+**How the first is recorded** (ours, hers to correct; told to her once). As standing: the sign of a
+charge goes by the twist's own direction, and an antiparticle is the mirror image of its particle, every
+twist turned the other way and every coil of the other hand (her "yes" of 30 December to that wording).
+It replaces her question of 30 December, "can it be the twist direction in relation to the curl
+direction", which goes to `WITHDRAWN.md`, section 4 (her newer words stand). Kept apart and still open:
+whether a twist turned with its coil adds to the weight or cancels. Her word of this day is about the
+charge and says nothing of the weight. Home: `HYPOTHESIS.md`, "Her decision of 31 December 2026".
+
+**The look made for it** (`sandbox/charge_by_twist_look.py`, run 2 kept; three checks written first, all
+held; a fourth part is a count with no guess; run 1 is the same before the count was made two ways).
+
+- *What checks out (exact).* A mirror gives every particle of the table the opposite charge. By makeup
+  in signed thirds alone, the neutral particles that come back the same under a mirror are the neutrino
+  and the neutral pion; the neutron, the lambda and the neutral delta do not. Print's list as far as it
+  goes: the neutral pion is its own antiparticle, the other three are not, the neutrino is not known
+  (general knowledge, to verify). And every set of twists that lets a loop close carries a whole charge:
+  the closing rule asks the twists to add to whole turns, and by the twist's own direction that sum is
+  the charge. By the twist's direction relative to the hand of the coil it sits on, 36 of the 88 ways
+  of laying such a set on two stretches of either hand, and 756 of 1,360 on three, would carry a charge
+  that is not whole (one third on a
+  right-handed stretch and two thirds the same way on a left-handed one close, and would count −1/3).
+  So her word of this day is the reading under which "no loose third of a charge" follows from the
+  closing. The thirds themselves are still put in: the closing would allow any whole-number part of a
+  turn.
+- *Measured.* An electron's and a positron's charges add to less than 4 × 10⁻⁸ of a charge
+  (Particle Data Group, 2026 edition, S003DQ).
+- *Nearest in print.* Landau's "combined inversion" of 1957: a mirror taken together with the exchange
+  of particle for antiparticle as the one true mirror (from a search summary of two reviews,
+  arXiv:hep-ph/0307218 and arXiv:hep-ph/0112031; bodies not read).
+- *What it must face* (each with its kind). (1) A theory's structure: print has a plain mirror that keeps
+  a charge; her picture now has none. What print calls the mirror image of an electron, an electron
+  spinning the other way round its line of flight, has to be the same loop with its spin turned. Ours,
+  untested. (2) A measurement: a particle and its mirror-image antiparticle are treated very nearly alike
+  and not exactly, 2.228 ± 0.011 parts in a thousand in the decays of neutral kaons (Particle Data Group,
+  review of CP violation, 2020 edition, in a search excerpt; the current edition not checked). The
+  lattice's rules are the same in a mirror (exact), so the small difference needs something that is not;
+  the one such thing in her picture is matter made alone in a newborn daughter (hers, 26 December, open
+  against measurement). It does not stop the line. (3) Exact: on the tape the sign is not the color of
+  the points, since a mirror through a plane of points keeps every color and reverses every twist. "The
+  sign is the color of the diagonal" and "matter and antimatter are the two colors of twist" are the
+  flat sheet's lines (Part 2, `GLOSSARY.md`, `CLAUDE.md`). Whether they stay for the sheet alone is hers;
+  asked this day. None of them is changed.
+- *Rings and their mirror images* (the handover's eight example rings; a count). The record's ring for a
+  neutrino, four wide bends of alternating hand, is its own mirror image. The triangle is its own mirror
+  image in space and not on the lattice: its mirror image is the same triangle pointing the other way
+  against the lattice. The three rings of a proton's kind, the ring with a zigzag and the one-handed
+  ring are not their own mirror image either way. *Ours, not a result:* with two thirds each way on a
+  ring that is its own mirror image, a neutrino would be its own antiparticle, which print does not know
+  either way. It hangs on which ring is a neutrino's and where its twists sit, both open.
+
+**Her three questions, answered** (rule 21; the one home of the list is `STATE.md`, "Owed by the owner
+for a particle prediction").
+
+- *"what other decisions needed from me?"* Three gate the first test that could fail: how a twist cancels
+  thirds of its curl (whichever way it turns, as her ladder is worded, or only against the coil it sits
+  on); what one curl is on the tape (one whole turn of coil in one place, or six tight turns counted
+  anywhere along the loop), and whether a quark's curl is the coil its twist sits on; her prediction for
+  pinching, before the census of rings of 7 to 14 coils is read. Three gate particular particles: her
+  muon's thirds (five layouts survive); where on its coil a twist sits, and which ring is three up
+  quarks; what makes a strange quark differ from a down. Housekeeping: whether the color rule stays as
+  the flat sheet's alone; the commit and push of everything since 29 December; whether a reply goes to
+  the outside reviewer.
+- *"how far are we from having our prediction?"* Not close to a number. Three answers of hers from the
+  first test that could fail. The geometry stands and is checked from outside; whole charges follow from
+  the closing; the count of half spins by curls allows the measured spin of all fourteen particles
+  tried, with one rule taken from print. But one part of leftover curl is set by the electron's weight,
+  and the amount of coil is chosen for each heavy particle to match its weight, so no weight is
+  predicted. And four things miss today (the list is in `STATE.md`).
+- *"what steps to get there?"* Her three answers; those written into the geometry code as definitions,
+  each with its exact test, and a fresh reader for the looks of 30 and 31 December; a generator that
+  lists every ring that closes with its charge, half spins and parts, frozen before any measured weight
+  or size is set beside it; registered with her prediction in her words and particles held back; the
+  list the rules allow against the list found; then ratios of sizes, which need no scale; then weights,
+  once the census gives a rule for how much coil.
+
+**The sentence of `CLAUDE.md`, reworded on her word.** In "The hand of a coil": "A mirror reverses every
+hand and keeps the color of the points, so the hand is not the color (exact)." now reads "A mirror
+through a plane of points reverses every hand and keeps the color of the points; a mirror through a
+plane halfway between two such planes reverses every hand and swaps the two colors (exact; reworded 31
+December 2026 on her word). So the hand is not the color." Her word covers that sentence and no other.
+
+**Done.** The look and its kept output. Her word recorded in `HYPOTHESIS.md` and her older question
+moved to `WITHDRAWN.md`. The list in `STATE.md`. The third response page, the handoff for her chat
+session (row 37) and `sandbox/LOG.md` brought in step.
+
+**Not done.** Part 2 of `HYPOTHESIS.md`, `GLOSSARY.md` and the other lines of `CLAUDE.md` still give a
+twist's sign by the color of its diagonal: not changed, hers. Nothing committed or pushed. No ring of 7
+to 14 coils read. No fresh reader has seen this look.
+
+## 31 December 2026 (UTC), a loop in one 2 × 2 × 3 box; the three colors; vibration shifts it from box to box (hers, chat)
+
+**Her words** (on the laptop; as typed; the first three sentences are ours, from our reply on the sign of
+a charge, quoted by her):
+
+> The sign is not the color of the points on the tape (exact). A mirror through a plane of points keeps every color and reverses every twist. So "the sign is the color of the diagonal" can only be the flat sheet's rule. I think the color is more about which box in the hypothetical 2x2x3 the quark lives in. the structure requires 3 colors. maybe that means each loop takes up only cells in a single 2x2x3 at a time, maybe they can be more spread out when they have a bunch of coils, but i think we should first test with the 2x2x3 box, where vibration shifts position to a different box in the locality, based on how wide spread the partical and its charge is in observation
+
+**How it is read** (ours, hers to correct). Two things are called "color" in this record: a point is
+black or white (two), and a step has one of three directions, the way its two-cube box points (three).
+Our sentence was about the two; her line is about the three. It is in step with her standing line of 26
+December, "a quark's color is the direction its two-cube box points", and with the count of that day
+that six two-cube boxes fill a 2 × 2 × 3 box. So it is not an answer to whether the sign rule by point
+color stays with the flat sheet; that is still asked, and nothing is changed on it. New this day, as a
+leaning ("I think", "maybe", "we should first test"): a loop takes up one 2 × 2 × 3 box at a time; with
+a lot of coil it may spread further; vibration shifts it to another box nearby; how widely a particle
+and its charge are seen spread is the width of that shifting. Her "2x2x3" was first hers on 25 December
+("probably loop at 2x2x3 boxes too").
+
+**The look** (`sandbox/one_box_look.py`, the test she asked for first; run 2 kept, run 1 kept as it
+came; five checks, four held).
+
+- *Reproduced first:* 8 three-step rings in a 2 × 2 × 2 box and 16 in a 2 × 2 × 3 box, the record's
+  counts of 25 December.
+- *Exact:* one 2 × 2 × 3 box holds those 16 rings and no other. Every one is the triangle of three
+  folds, with one step of each of the three colors and no coil: the record's ring for an electron.
+  Counted two ways (our search, and networkx over every closed run of steps). The box's points hold
+  196,674 closed runs of 3 to 18 steps; all but the 16 need a turn that is not one of the eight.
+- *What failed:* our guess that the record's ring for a neutrino (four wide bends) fits. It needs a box
+  of 1 × 3 × 3. Left failed as written.
+- *The boxes next in size* (counts): 2 × 2 × 6 holds only triangles (40); 2 × 3 × 3 adds the four-step
+  ring and a ten-step ring of folds and wide bends; the first tight turn appears in 3 × 3 × 4. The
+  smallest box each example ring needs: the triangle 2 × 2 × 2, the neutrino's ring 1 × 3 × 3, the
+  smallest ring of a proton's kind 4 × 5 × 6, the six-fold ring 10 × 14 × 15.
+- *So:* "the structure requires 3 colors" is exact in one box. "Each loop takes up only cells in a
+  single 2x2x3" holds for the triangle alone. "More spread out when they have a bunch of coils" is
+  right and begins at the first tight turn.
+
+**What it must face** (ours; each with its kind).
+
+- *A measurement.* A proton's charge is spread about 0.84 fm round its own middle, and a neutron's two
+  kinds of quark are spread differently (general knowledge, to verify). A loop that shifts whole from
+  box to box would show no inner size. So in a proton each quark has to shift on its own, which is her
+  line of 30 December ("it sits with its different coils in different box diagonals and they move
+  widths vibrations to the larger area"). An electron shows no size (general knowledge, to verify), and
+  in her picture it is the triangle, the one loop that fits in one box and would shift whole.
+- *Ours, to check.* A muon is measured as point-like as an electron, and by her rules it holds at least
+  three curls with twist. So "curls of their own are far apart" cannot be true of a muon the way it is
+  of a proton.
+- *A theory's structure.* Taking the width "from observation" puts each size in. The plain published
+  rule for the width, the less weight the wider, does not give the sizes alone: weight times width is
+  4.00 for a proton, 0.47 for a pion, 1.40 for a kaon (the energy ledger brief, K10).
+- *What it changes.* If a size is the width of the shifting and not the loop's own extent, the brief's
+  K9 (the tape too short for the proton's size) no longer tests her picture. Arithmetic: with a cube's
+  side at the Planck length (general knowledge, to verify), a proton's radius is 1.7 × 10¹⁹ such boxes.
+
+**Nearest in print.** Its rule that only colorless sets are found: three quarks with one of each color,
+or a color with its anti-color (general knowledge, to verify). Feynman's checkerboard: a particle
+stepping on a lattice at one speed, whose weight is how often it turns back (a search summary of this
+day; the Wikipedia page and arXiv:1012.1564 among its sources; bodies not read). Print's own proton:
+three point-like quarks spread by their motion over about a femtometer.
+
+**Her eight ways on now matter.** Her count of 26 December has a loop of two steps, out and straight
+back, which is print's color with its anti-color. The code's eight turns leave straight back out (the
+handover's open point: her words for the eight include "reversing and back where it came"), so no such
+loop exists in any look. Added to the list of what is hers to decide (`STATE.md`).
+
+**Done.** The look and its two kept outputs. A leaning recorded in `HYPOTHESIS.md` ("Her decision of 31
+December 2026", its last block before what is still open); `STATE.md`; the handoff for her chat session
+(row 38); `sandbox/LOG.md`.
+
+**Not done.** No rule for the width of the shifting is written and nothing is built in the toy: what
+shifts, the whole loop or each quark, is in her words only for a proton's coils. The question on the
+sign rule by point color is not answered. Her answers to the three gating questions of this day are not
+in. Nothing committed or pushed. No ring of 7 to 14 coils read. No fresh reader has seen this look.
+
+**Added before the reply** (ours; arithmetic on a sign, no look). A neutron's spread of charge is two
+thirds of (the up's mean square distance less the downs'), and it is measured negative, −0.1155 fm²
+(the energy ledger brief, K11): the downs sit further out than the up. In her ladder a down is the
+heavier (9 parts to an up's 4). So any rule for the width in which the lighter quark shifts wider,
+quark by quark, gives a neutron's spread the wrong sign. Told to her with the reply; it is a caution
+for whatever rule comes, not a test of her line, which takes the width from observation.
+
+## 31 December 2026 (UTC), her eight ways on are the eight cubes round a point; the colors on boxes, drawn (hers, chat)
+
+**Her words** (on the laptop; as typed; the question is ours, quoted by her):
+
+> is "reversing and back where it came" one of your eight ways on? Yes: imagine a point in the middle of four cubes with another four cubes on top that point can go on a box diagonal to any of those eight cubes. Each cube 3 way angle is part of 3 boxes, up, right, and left. Can u show me diagram of colors as they might lay out on boxes, given that versions the colors are not having a meaningful difference so maybe that cannot be seen from the macro perspective
+
+**How it is read** (ours, hers to correct; told to her once). Her answer is yes: going back where it
+came is one of the ways on. Her eight are the eight cubes that meet at a point. The corner of each cube
+at that point ("3 way angle") belongs to three two-cube boxes, one pointing each way ("up, right, and
+left": the three step colors). So a path at a point has eight cubes to go into and three boxes in each:
+24 ways on, which is every step of the lattice. A narrower reading, eight cubes with the color kept,
+cannot be the whole of it: by her own color rule three steps close only with one of each color. Her
+last sentence is read as: versions of a loop that differ only in which color is where do not differ in
+anything that matters, so color cannot be seen from the large scale.
+
+**What it replaces.** Since the tape handoff of 28 December the record took "the eight" as the last step
+turned a third of the way round one of the four poles, with straight on and straight back left out. The
+handover of this day marked that open and not yet asked. Those eight are a part of her 24.
+
+**The look** (`sandbox/eight_cubes_look.py`, run 1 kept; four checks written first, all held; a fifth
+part is counts).
+
+- *Exact.* Eight cubes times three boxes is the 24 steps: each cube holds one step of each color, each
+  color has one step into each cube. From an arriving step the code's eight go into four of the eight
+  cubes, two into each, always with a change of color, never into the cube the tape came from and never
+  straight on. The eight of the arriving color go one into each cube, straight on and straight back
+  among them. The eight left over change color and go into the other four cubes.
+- *The tape on all 24 (exact).* For any two steps exactly one of the cube's 24 rotations takes the first
+  to the second, so the record's rule (the rigid carry against the plain fold) has one meaning for every
+  way on. On the code's eight it gives what it gave. Round every closed run the tape comes back turned
+  by minus the sum of the end turns (2,062 closed runs of a 2 × 2 × 2 box, to 10⁻¹⁵ of a turn). The
+  tape's end turns by nothing (straight on, and the two folds), 44.4° (four ways; the cosine is 5/7),
+  78.5° (six ways: the four wide bends and two more), 117.0° (the two tight turns), or half a turn
+  (eight ways). Straight back has no one turning: any axis across the step will do for its fold, so it
+  depends on how the tape lies. Not decided.
+- *One 2 × 2 × 3 box, any way on (numerical, to 10⁻⁹ of a turn).* 196,674 closed runs that visit no
+  point twice, of 3 to 18 steps. 26,154 of them bring the tape back turned by a whole number of thirds,
+  and every one of those by nothing at all. The nearest miss is 1.7°. By the code's eight it was 16.
+  No closed run in the box holds a straight-on step (the box is too narrow). Out and straight back
+  along one diagonal is not in these columns.
+
+**What it reopens** (ours). Every ring census, the 39 rings, the families and the example rings used
+eight of her 24. The proof that a loop closes as tape only with its hands in balance is proved for the
+eight; with all 24 there are two more turnings to take in (44.4° and the half turn). In the box no loop
+closes by a third or two, only by nothing, which is what the same argument would give; not proved here.
+What a coil, a tight turn and a hand are among the sixteen new ways on is not defined. "One box holds
+the triangle alone" (earlier this day) is true of the eight only. The geometry handover, which the
+outside reviewer ran and checked, describes the eight. None of this is redone yet.
+
+**What it gives.** A loop of two steps, out and straight back, which is print's color with its
+anti-color (general knowledge, to verify), the makeup of a pion. A path that can run straight on.
+
+**The drawing she asked for** (`sandbox/box_colors_drawing.py`, writes
+`sandbox/drawings/box_colors_2026-12-31.png`; a drawing, not a result; every position read from the
+handover's lattice). Four panels: (a) the eight cubes round a point and the three boxes one cube's
+corner belongs to, right, left and up; (b) the 24 ways on, eight of each color, with the eight used so
+far ringed; (c) one 2 × 2 × 3 box with a three-step loop, each step in a box of its own color; (d) the
+same loop turned a third of the way round its corner line: each side lies where the next color's side
+lay and nothing else changes. *Checks out (exact):* a third of a turn round a pole moves the three
+colors on by one and keeps every length and angle, and the 16 triangles of one box are one shape; so
+which color is which cannot be told from a loop's shape. *In print:* every particle found is colorless
+and the three colors are interchangeable (general knowledge, to verify).
+
+**Done.** The look and its output; the drawing; her answer in `HYPOTHESIS.md` ("Her decision of 31
+December 2026"); the older reading in `WITHDRAWN.md`, section 4; `STATE.md` (item 10 answered, one item
+added, a step added); the handoff for her chat session (row 39); two lines in `sandbox/LOG.md`.
+
+**Not done.** No census is redone on the 24. The handover folder is left as handed over and now
+describes a part of her ways on: owed, with a note to the outside reviewer. The proof of the closing
+for all 24 is not written. How the tape lies when it goes straight back is not asked beyond `STATE.md`.
+Nothing committed or pushed. No ring of 7 to 14 coils read. No fresh reader has seen these looks.
+
+**Added before the reply** (run 2 of `sandbox/eight_cubes_look.py`, kept; two checks added after run
+1, both held, six of six in all). The three sizes of turning that are not nothing or half a turn are
+the angles of the unit numbers (−5 + 4s)/11, (1 + 2s)/5 and (5 + 2s)/7, with s² = −6. By exact
+arithmetic, a product of whole powers of the three from −12 to 12 is 1 or −1 only with all three
+powers zero; the reason for every size is the record's own argument taken one step further
+(remainders on division by 11, then 5, then 7), in outline only and owed in full. A third of a turn
+is not a number of that kind. So on all 24 ways on (straight back apart) a loop closes as tape only
+when three nets are each zero and its half turns are even in number, and then the tape is back by
+exactly nothing: the twists of a loop that closes still add to whole turns, and a whole charge still
+follows. Checked on all 196,674 closed runs of one 2 × 2 × 3 box: no disagreement; 11,408 of them
+have all three nets zero and an odd number of half turns, and come back turned by half a turn.
+
+## 31 December 2026 (UTC), "Proceed"; back exactly is one of the 24; the proof, coil and hand, and the counts on all 24 (hers, chat)
+
+**Her words** (on the laptop; as typed):
+
+> Proceed .  back  exactly is one of the 24.
+
+**How it is read** (ours, hers to correct). "Proceed" answers our line of the same day: "Next on my side:
+Redo the box and ring counts on your 24, define coil and hand there, and write the closing proof in full.
+None of that needs a decision from you." "back exactly is one of the 24": the way straight back along the
+same diagonal is one of her 24 ways on. It is not read as her word to commit, to push or to change
+`CLAUDE.md`.
+
+**What was made** (three files; ours; looks, unaudited; no fresh reader yet).
+
+- `sandbox/tape24.py`: the handover's definitions carried over to all 24 ways on, in fractions.
+- `sandbox/tape24_closing_proof_look.py` (runs 1 and 2 kept; ten checks, all held; the tenth added after
+  run 1): the closing rule for every size.
+- `sandbox/rings_on_24_look.py` (runs 1 and 2 kept; seven checks, all held, two of them our guesses; run
+  2 adds two more lines to the last check): the counts, coil and hand, the spirals, and straight back.
+
+**The closing rule on all 24, for every size** (exact).
+
+- For any two steps exactly one rotation of the cube takes the first to the second: the rigid carry. Round
+  a closed run the rigid carries make no rotation. The plain fold differs from the rigid carry by a turn of
+  the tape about its own length, and that turn comes in five sizes only: nothing (straight on, the two
+  folds); half a turn (eight ways on); 117.036° (the two tight turns); 78.463° (the four wide bends and the
+  two quarter turns that keep color); 44.415° (the four quarter turns that change color); the last three
+  either way round.
+- Round any closed run the plain folds bring the tape back turned by minus the sum of those turns (exact,
+  on the 2,062 closed runs of a 2 × 2 × 2 box and 3,000 random closed runs).
+- With twists in thirds the tape closes only when three nets (right-handed less left-handed, one for each
+  of the three sizes) are each zero and the half turns are even in number; the tape is then back by
+  exactly nothing, and the twists must add to a whole number of turns. So a whole charge still follows.
+- The whole-number step, now for every size: the three angles are those of the numbers (−5 + 4s)/11,
+  (1 + 2s)/5 and (5 + 2s)/7 with s² = −6. A product of whole powers of the three is 1 or −1 only when
+  all three powers are zero: read s as 7 or 4 and keep remainders on division by 11, then as 3 or 2 on
+  division by 5, then as 6 or 1 on division by 7; each time one side is 0 and the other is not unless that
+  power is zero. Each remainder is checked; a guard by plain arithmetic on powers from −12 to 12 agrees.
+- On all 196,674 closed runs of one 2 × 2 × 3 box, by whole-number arithmetic with no decimal: 26,154
+  close, the same as counted earlier this day to 10⁻⁹ of a turn.
+
+*What stands and what changes.* "A loop closes as tape only with its tight turns of the two hands in
+balance" stands on all 24 as it is written. Changed: wide bends need not balance among themselves; a wide
+bend can be balanced by a quarter turn that keeps color, of the other hand, since both turn the tape's end
+by the same 78.463°. New: the quarter turns that change color balance among themselves, and the half turns
+are even in number. (With twists in halves or sixths, which are not hers, an odd number of half turns
+could close.)
+
+**Coil and hand on the 24** (definitions ours, hers to change; `sandbox/tape24.py`).
+
+- *A way on is named by how far the path bends.* Twelve kinds: straight on; tight turn (bend 33.6°, 2
+  ways); quarter turn, color kept (48.2°, 2); half turn (60°, 2); half turn, color kept (70.5°, 1);
+  quarter turn, color changed (80.4°, 4); wide bend (99.6°, 4); half turn, color kept (109.5°, 1); fold
+  (120°, 2); half turn, color kept (131.8°, 2); half turn (146.4°, 2); straight back. "Quarter turn" and
+  "half turn" say what the cube's rotation is that takes the old step to the new one.
+- *The hand of a way on is the sign of the turn of the tape's end.* Twelve of the 24 have a hand (the tight
+  turns, the wide bends and both kinds of quarter turn; half of each right, half left) and twelve have none
+  (straight on, the folds, the eight half turns, straight back). On the code's eight this is the handover's
+  hand (exact). A mirror keeps the kind of every way on and reverses its hand; a rotation keeps both
+  (exact, all 48 symmetries of the cube).
+- *A tight turn, a wide bend and a fold are what they were, and a stretch of coil is still a run of tight
+  turns of one hand.* The tight turns are two of the 24, so nothing in that definition changes; what can
+  end a stretch is now any of the other ways on, straight on among them.
+- *One way on, repeated* (exact). The tight turn winds the tight spiral (three steps a turn about a corner
+  line; the three colors in turn). The wide bend winds a loose spiral about a corner line (three steps a
+  turn). The quarter turn that keeps color winds a spiral about that color's own axis, four steps a turn,
+  one color all the way. The quarter turn that changes color winds a wider spiral, four steps a turn, two
+  colors by turns. Each half turn makes a zigzag. The fold closes at once: the triangle. In all four
+  spirals the hand in space is the hand by the tape's end (our guess; held). Whether any spiral but the
+  tight one counts as coil is hers.
+
+**The counts** (exact; rings through one given step, each once, a ring and the same ring run backward
+counted separately, as in the handover; three ways of counting agree: a search that meets in the middle, a
+plain search to 6 steps, and the networkx count of one box).
+
+| steps | rings | close as tape | of those, by the code's eight alone | hold a tight turn | keep one color |
+|---|---|---|---|---|---|
+| 3 | 2 | 2 | 2 | 0 | 0 |
+| 4 | 52 | 52 | 4 | 4 | 12 |
+| 5 | 692 | 58 | 0 | 0 | 0 |
+| 6 | 13,242 | 1,976 | 0 | 218 | 48 |
+| 7 | 223,760 | 8,750 | 0 | 680 | 0 |
+| 8 | 4,124,178 | 154,134 | 102 | 17,330 | 766 |
+
+- *Reproduced first:* with only the code's eight the search gives the handover's own counts of closing
+  rings for 3 to 9 steps, makeup by makeup.
+- Every ring that turns only by the code's eight closes on the 24 exactly when it closed before. So the
+  record's rings (the 39, the example rings) stand as rings that use a part of her ways on.
+- The smallest closing ring that holds a tight turn has 4 steps (two tight turns, one of each hand, and
+  two half turns; it needs a box 2 × 3 × 3). On the code's eight it took 8 steps. (Our guess "fewer than
+  8"; held.)
+- No closing ring of up to 8 steps holds three tight turns of one hand in a row, which is one turn of the
+  tight spiral. The longest run is two (6 rings of 6 steps, 200 of 8).
+- *One 2 × 2 × 3 box.* No tight turn fits in it at all: the three points of a tight turn span 3, 3 and 2.
+  So none of its 26,154 closing rings holds coil, on any of the 24 ways on. Of them 11,194 hold no turn
+  with a hand, 26,138 hold a half turn, 12 keep one color, and 16 turn only by the code's eight.
+
+**Straight back** (exact; on her word that it is one of the 24).
+
+- A ring of three or more steps cannot hold a straight back: it would visit a point twice. So it matters
+  in one loop only: two steps, out along a diagonal and back.
+- The plain fold has no one meaning there (any half turn about a line across the step is "least"). The
+  lattice offers one: the cube's own rotation that reverses a step is a half turn about one line across
+  it (for the step (2, 1, 1), the line (0, 1, −1)), and the same half turn takes it back.
+- With twists of t1 and t2 thirds on the two legs (405 cases with frames, all as worked by hand first):
+  (i) if both turn-backs are about one line fixed in the lattice, the loop closes exactly when t1 + t2 is
+  a whole number of turns; (ii) if the tape is folded flat over itself each time, about its own
+  across-line wherever that then lies, it closes exactly when t1 and t2 differ by a whole number of turns.
+- Of the pairs of quarks and antiquarks, (i) lets through exactly a quark with an antiquark: up with
+  anti-down (charge 1), up with anti-up and down with anti-down (0), down with anti-up (−1); two quarks
+  stay open. (ii) lets through exactly two quarks or two antiquarks (charges of 4/3, 1/3 and 2/3, either
+  sign) and leaves every quark-with-antiquark pair open.
+- *A measurement picks (i):* no particle with a charge in thirds has been found (general knowledge, to
+  verify), and print's pions are a quark with an antiquark. So `tape24.py` carries the tape round a
+  straight back by the lattice's half turn and turns its end by nothing. The choice is ours; told to her
+  once.
+- *This corrects our lines of earlier this day* ("Straight back has no one turning: it depends on how the
+  tape lies", and in `STATE.md`, "a loop of two steps hangs on it"). Both are true of the plain fold
+  alone. Any way of going back that uses the same line both times gives (i): the two half turns about one
+  line undo each other (by hand; checked in run 2 for two more lines, 810 cases of 810).
+
+**What it must face** (ours; each with its kind).
+
+- *The loop of two steps holds no coil* (a measurement). By her weights up with anti-down is 4 + 9 = 13
+  parts, 5.6 MeV (an antiquark weighing as its quark: ours). The charged pion is measured at 139.57039 ± 0.00018 MeV and the neutral at
+  134.9768 ± 0.0005 (the Particle Data Group's 2026 edition, read this day from its public service). At
+  6.9315 MeV a coil that is about 19 coils short. So a pion is not the bare loop of two steps by her
+  weights; what would hold its coil is open.
+- *Many small loops close* (a measurement, to be faced at the step "nothing light and unseen may be
+  allowed"). By the code's eight the closing rings of 3 to 8 steps through a step number 2, 4, 0, 0, 0 and
+  102; by her 24 they number 2, 52, 58, 1,976, 8,750 and 154,134. Each, with twists that add to a whole
+  turn, is allowed by the rules so far, and the list of particles found is short. Which loops are
+  particles waits on her rules for where a curl and a twist sit.
+- *Whether tape may lie doubled on itself* (hers). The loop of two steps runs out and back along one
+  diagonal.
+- *Not tested* (as in the handover): whether two steps pass through each other between lattice points.
+
+**In print** (the nearest). The rule for a closed ribbon of Călugăreanu, White and Fuller (twist plus
+writhe is a whole number; in the record since 28 December; from memory, to verify): the turn by which the
+plain folds bring the tape back is the writhe's part of a turn, and "the nets are zero" says the writhe is
+a whole number. The plain fold is the frame-carrying rule used in print for thin rods ("discrete elastic
+rods", Bergou and others, 2008; from memory, to verify). A quark with an antiquark is print's meson.
+
+**Not done.** The addendum to the geometry handover for the 24 and the note to the outside reviewer (they
+wait on her word whether a reply goes to the reviewer). No ring of 9 or more steps on the 24. The families
+with long stretches of coil (the 39 rings) are not redone on the 24; what a proton's ring is there needs
+her answers. No ring of 7 to 14 coils read. No fresh reader has seen these looks. Nothing committed or
+pushed. `CLAUDE.md` not touched.
+
+## 31 December 2026 (UTC), her question: has anything like tape out and back along one diagonal been observed? (hers, chat)
+
+**Her words** (on the laptop; as typed; the first part is the end of our question, quoted by her):
+
+> out and back along one diagonal, and count as a particle? Has anything like that been observed?
+
+**How it is read** (ours). Before she says whether tape may lie doubled on itself and count as a particle,
+she asks whether such a thing is seen. A question, not a decision; nothing in `HYPOTHESIS.md` changes.
+
+**The answer** (told to her the same day). Yes as to what it holds; no as to what it weighs.
+
+- *Observed (measurements; the Particle Data Group's 2026 edition, read this day from its public
+  service).* A loop of two steps that closes holds a quark on one leg and an antiquark on the other
+  (`sandbox/rings_on_24_look.py`, R6). Every particle found with that makeup is a meson, and the lightest
+  are the three pions: the charged pair at 139.57039 ± 0.00018 MeV, lasting (2.6033 ± 0.0005) × 10⁻⁸ s;
+  the neutral one at 134.9768 ± 0.0005 MeV, lasting (8.43 ± 0.13) × 10⁻¹⁷ s. Next the kaons (the charged
+  one 493.677 ± 0.015 MeV, 1.2380 × 10⁻⁸ s). None is stable. Also seen, outside the quarks: an electron
+  bound to a positron, which lasts a fraction of a millionth of a second and ends as light (general
+  knowledge, to verify).
+- *Checks out.* Charge: the loop closes only with whole charge, +1, 0 or −1, which is the pions' (exact).
+  Spin: by the adopted rule two curls that hold twist give spin 0 or 1; the pion's is 0 and the rho's 1
+  (`sandbox/spin_by_curl_look.py`; the rho from memory, to verify). Her rule for opposite twists ("a
+  black and a white twist that meet cancel into two photons"): the neutral pion's two twists are opposite
+  and it turns into two photons, almost at once; the charged pion's two twists are not opposite, and it
+  lasts about 300 million times longer (2.6033 × 10⁻⁸ over 8.43 × 10⁻¹⁷ is 3.1 × 10⁸) and ends as a muon
+  and a neutrino (the shares of each ending from memory, to verify). That her rule is the reason is ours,
+  an interpretation.
+- *Does not hold* (measurements). Weight: the bare loop of two steps holds no coil, so by her weights it
+  is 5.6 MeV, and nothing is found between the electron (0.511 MeV) and the muon (105.66 MeV). The thing
+  found with those twists weighs 139.57. Size: print's pion is not a line doubled on itself; its charge is
+  spread over 0.659 ± 0.004 fm. Lasting: none is stable, so a loop of two steps that counts as a particle
+  must be able to end; her rule gives the neutral one's ending and the record has none for the charged
+  one's.
+- *In print (the nearest).* A meson as a string, a tube of field with the quark at one end and the
+  antiquark at the other (the string model of the heavy particles, about 1970; from memory, to verify).
+  And in the lattice form of print's theory a quark and an antiquark held apart are drawn as one closed
+  loop through space and time, the antiquark's line being a quark's line run back (Wilson, 1974; Feynman,
+  1949, an antiparticle as a particle running backward in time; from memory, to verify). So "out and
+  back" is how print draws it, in time and not along a diagonal.
+
+**What hangs on her answer** (ours). Little that is counted: no ring of three or more steps can hold a
+straight back (exact), so every count of this day stands either way. If yes, the loop of two steps is the
+frame of a meson with the right twists, charge, spin and ending, and what gives it coil is the open
+part. If no, a meson is a longer ring, and straight back is a way on that no ring uses.
+
+**Working choice** (ours, hers to overrule; not written as hers): yes, tape may lie doubled, and the loop
+of two steps is kept in the counts as the smallest loop. No look was run for this entry: the arithmetic
+is that of `sandbox/rings_on_24_look.py`, and the rest is measurements.
+
+**Not done.** The sources marked "to verify". Nothing committed or pushed.
+
+## 31 December 2026 (UTC), the biggest gap; the eight against the 24; a quark with an antiquark on one loop, its coil, spin and colors (hers, chat)
+
+**Her words** (on the laptop; as typed; three messages in a row, the second and third sent while the first
+was being worked on):
+
+> What is the biggest gap to a prediction? Are there more gaps w 8 or 24 steps to consider?
+
+> • The makeup. A loop of two steps closes only with a quark on one leg and an antiquark on the other. That is exactly what a meson is in print yes this makes sense, are any of my rules against it?
+>
+> It must also have some net what's up? coils to get it up to the pions observed weight
+>
+> What is pions spin?
+
+> What's its color profile
+
+(The bullet at the head of the second message is ours, quoted by her.)
+
+**How they are read** (ours, hers to correct). The first: what stands most in the way of a prediction, and
+whether the eight ways on or the 24 leave more to settle. The second: her "yes this makes sense" is to a
+quark with an antiquark on one loop being a meson's makeup; she asks whether a rule of hers is against it;
+"It must also have some net what's up? coils" is read as: the loop must also hold some coils to reach the
+pion's measured weight ("net what's up?" is not clear to us, and is left as typed); and she asks the
+pion's spin. The third: which of the three step colors such a loop uses.
+
+**What was run** (ours; looks, unaudited; no fresh reader yet).
+
+- `sandbox/shapes_and_crossings_look.py` (runs 1 and 2 kept; five checks, four held, **one failed: our
+  guess that two steps of a loop can never cross**).
+- `sandbox/meson_loop_look.py` (run 1 kept; three checks, all held, one of them our guess).
+
+### The biggest gap (answer to her first question)
+
+Nothing in the rules says how much coil a particle holds. Nearly all of a heavy particle's weight is coil
+(a proton's three curls are 17 parts, 7.4 MeV, of 938; the rest is about 134 coils), and the closing rule
+lets a ring of a proton's kind close at every whole number of coils (exact, 29 December). So each heavy
+particle's coil is chosen to match its weight, and no weight is a prediction. It is the same gap with the
+eight ways on and with the 24. What would close it, in order: her answer on what one curl is on the tape;
+her prediction for pinching, which opens the held-out census; then a rule from that census, if it gives
+one. The nearer test, the list of particles the rules allow against the list found, needs no weight; it
+waits on her answers 1, 2 and 5 of `STATE.md`'s list.
+
+### The eight against the 24 (answer to her second question)
+
+The 24 leave more to settle; the eight leave one thing that cannot be settled, that they are not her
+picture (they leave out straight back, straight on and every way on that keeps a color). Work done with
+the eight is not lost: every ring of the eight closes on the 24 exactly as before (exact, this day).
+
+*Closing loops as shapes* (exact; a shape and its mirror image counted as one; a shape turned, moved or
+run backward is the same shape; the sorting is checked by a count that could fail and held):
+
+| steps | by the eight: loops through a step | shapes | by her 24: loops through a step | shapes |
+|---|---|---|---|---|
+| 3 | 2 | 1 | 2 | 1 |
+| 4 | 4 | 1 | 52 | 12 |
+| 5 | 0 | 0 | 58 | 4 |
+| 6 | 0 | 0 | 1,976 | 173 |
+| 7 | 0 | 0 | 8,750 | 349 |
+| 8 | 102 | 7 | 154,134 | 6,648 |
+
+In all, to eight steps: 9 shapes by the eight, 7,187 by her 24.
+
+*What the 24 add to the list of things to settle* (ours):
+
+1. *What makes two loops the same particle.* By the energy ledger a fold and a wide bend weigh nothing. If
+   the new turns (half turns, quarter turns) weigh nothing either, loops with the same twists and the same
+   coil weigh the same, and the thousands of shapes could be her "versions" of a few particles and not new
+   particles. That reading is ours; it needs her word, and a weight for the new turns.
+2. *Whether a spiral of quarter turns counts as coil.*
+3. *Tape doubled on itself* (the loop of two steps; working choice yes, ours).
+4. *Work to redo:* the families with long stretches of coil; and the held-out census of rings of 7 to 14
+   coils was made with the eight, so it holds only the rings of the eight.
+
+*New, and it touches the eight as much as the 24: two steps of one loop can cross* (exact; **our guess
+that they cannot failed**; found two ways, which agree on every closing loop of up to six steps).
+
+- Two steps of one step color cross where they are the two diagonals of one two-cube box that join points
+  of one point color: at the box's middle. Two steps of different step color can cross a third of the way
+  along one and a third or two thirds along the other (the directions 60° or 120° apart).
+- None of the handover's eight example rings crosses itself. Of the closing loops of eight steps by the
+  eight, 14 of 102 do (1 shape of 7). By her 24: none to five steps, 324 of 1,976 at six, 1,110 of 8,750
+  at seven, 24,054 of 154,134 at eight; 5,969 of the 7,187 shapes do not cross.
+- This answers the handover's untested note (G-10): yes, steps can pass through each other. Whether a
+  loop may do so is hers. Her words of 30 December lean to no: "a plank space can maybe hold just one coil
+  per box" (read as a Planck space).
+
+### A quark with an antiquark on one loop (her second message)
+
+**Hers, recorded:** "yes this makes sense", to a quark with an antiquark on one loop as a meson's makeup;
+and that the loop "must also have some ... coils to get it up to the pions observed weight".
+
+*Are any of her rules against it?* None stops it. Five bear on it:
+
+1. *"A curl for each quark"* (hers, 29 December). The loop then holds two curls, the quark's and the
+   antiquark's. The bare two steps hold no tight turn, so if a curl is coil on the tape (open, hers) the
+   pion is a longer loop; her line above says the same.
+2. *The mirror rule* (hers, this day: an antiparticle is the mirror image of its particle, every twist
+   reversed and every coil of the other hand). An antiquark's coil is then of the other hand to its
+   quark's. That helps the closing, which needs the two hands in balance. Exact
+   (`sandbox/meson_loop_look.py`, C1): every loop that is its own image through its middle point (m steps,
+   then the same m steps each run the other way; the loop of two steps is m = 1) closes as tape, at any
+   size and with any coil: all 22, 500 and 11,276 of them at four, six and eight steps from one step, and
+   2,000 random ones of up to 40 steps. The smallest that holds one whole turn of tight coil on each half
+   has 10 steps: three tight turns of one hand, then three of the other, which is one coil as the record
+   counts it (our guess "by 16 steps"; held).
+3. *Opposite twists that meet cancel into two photons.* For it: the neutral pion does, and no meson is
+   stable. With its twists, a loop of this kind is its own mirror image exactly when the two twists are
+   opposite (a quark with its own antiquark; C2), and the neutral pion is its own antiparticle (general
+   knowledge, to verify); up with anti-down mirrors into down with anti-up, the pion of the other charge.
+4. *The count of loops is kept* (her leaning, "I think"). A pion is made singly and ends as light, or as
+   a muon and a neutrino (general knowledge, to verify). So the count holds only if a quark-with-antiquark
+   loop counts as no loops, which the record already has (the review packet of this day, item 16): the
+   count goes by what a loop holds, not by the loop.
+5. *The adopted spin rule* allows it: the next part.
+
+*How much coil.* By her weights (`sandbox/meson_loop_look.py`): the charged pion, 139.57039 MeV, less its
+two curls (13 parts, 5.63 MeV) leaves 19.32 coils; the neutral, 134.9768 MeV, leaves 18.97 coils as up with
+anti-up and 18.35 as down with anti-down. About 19 coils, 114 tight turns, half of each hand; not a whole
+number, and chosen to fit, as for every heavy particle. A number near 19 is not a result (rule 13).
+
+*The pion's spin* (her question). 0, for all three pions (measured; general knowledge, the Particle Data
+Group's listing, to verify). By the adopted rule two curls that hold twist give two half spins, so 0 or 1:
+the pion is the 0. The same pair with spin 1 is the rho, about 775 MeV (from memory, to verify). Why that
+one weighs five times as much is open in the record.
+
+### Its colors (her third message)
+
+- *In print* (general knowledge, to verify): a meson is a color with its anti-color, an even mix of the
+  three, colorless as a whole.
+- *The bare loop of two steps:* one diagonal out and back, so one step color and its own reverse. It can
+  lie on any of the three colors, eight ways each at a point (exact), and which color it is cannot be told
+  from outside (exact, this day's drawing: a third of a turn moves the colors on by one and changes
+  nothing else).
+- *With coil:* tight coil runs through the three colors in turn (exact), so a pion with about 19 coils
+  uses all three. In a loop that is its own image through its middle point, the step half-way round from
+  any step is the same diagonal run backward. A quark and an antiquark sitting opposite each other are
+  then a color with its own reverse at every moment, whichever color, changing together as they move
+  along the coil (ours; exact by construction). Of the 11,276 such loops of eight steps, 252 use one step
+  color, 5,568 two and 5,456 all three.
+- *Her own count of 26 December says the same in small:* three steps close only with one of each color
+  (print's rule for three quarks), and two only out and straight back (print's color with its anti-color).
+
+**What it must face** (ours; each with its kind). The coil count is a fit, 19 coils against nothing that
+picks 19 (a theory's structure; the biggest gap above). The rho (a measurement, from memory). Where on
+such a loop the quark and the antiquark sit is not said (hers). "Its own image through its middle" is our
+family, not a rule of hers. A crossing loop may or may not be allowed (hers).
+
+**Not done.** The sources marked "to verify". The rho's weight read from the data service (its identifier
+was not found). Loops of this kind beyond 40 steps. Nothing committed or pushed. `CLAUDE.md` not touched.
+No ring of 7 to 14 coils read. No fresh reader.
+
+## 31 December 2026 (UTC), coils set together and cancel; where the coil goes; the rho; "two curls one for each" and "coil" as a curl without a twist (hers, chat)
+
+**Her words** (on the laptop; as typed; three messages in a row, the second and third sent while the first
+was being worked on):
+
+> Coils set together and cancel.
+>
+> How much coil a partial holds has to do with can they stabilize the particle long enough to be created then observed, and what particles are free to combine from or break down. The rule is at least a curl for each quark, then a bunch of coils in diff handedness. We need to understand where the coils might go: are there some of each type with the quarks folding on one area and coil folds in the other, where there are same number of each hand of coil if it dissolves to just 2 photons
+
+> 0, measured, for all three pions. The same pair with spin 1 is the rho, about 775 MeV (from memory, to verify). Why it weighs five times as much is open. So with this rho, I think that the twist on it and anti twist are held on the opposite side of the particle. They each take half of a spin and there would have to be a lot more coils to support that
+
+> The first thing to settle yes the version seem like a good current hypothesis.
+>
+> Whether a spiral of quarter turns counts as coil. If a turn weighs nothing, 4 turns can't weigh as much as a coil.
+>
+> For your question, that is two curls one for each I use the word coil to mean a curl without a twist
+
+(In the second message the first three sentences are ours, quoted by her; hers begin at "So with this rho".
+In the third, "The first thing to settle" and "Whether a spiral of quarter turns counts as coil" are the
+heads of two items of ours, quoted by her. The first of them read: "What makes two loops the same particle.
+A fold and a wide bend weigh nothing in your ledger. If the new turns weigh nothing too, loops with the same
+twists and coil weigh the same and could be your 'versions' of one particle." "Your question" was ours: on
+the smallest quark-with-antiquark loop that holds coil, ten steps, the quark's half has one whole turn of
+coil of one hand and the antiquark's half one whole turn of the other; "Is that two curls, one for each, or
+one coil?")
+
+**How they are read** (ours, hers to correct). "partial" is read as "particle". The first message: a
+right-handed and a left-handed coil set together cancel; how much coil a particle holds goes by whether the
+coil can keep the particle steady long enough to be made and seen, and by what the particle can be made
+from or break down into; a particle holds at least a curl for each quark and then a number of coils of
+both hands; and a question, where on the loop the coils sit, with the quarks' folds in one place and the
+coil's in another, and with the same number of each hand where the particle ends as two photons. The
+second: in the rho the twist and the anti-twist are held on opposite sides of the particle, each takes
+half a spin, and holding that takes a lot more coil (her "I think"). The third: three answers. Yes, loops
+with the same twists and the same coil as versions of one particle is a good current hypothesis. On the
+spiral of quarter turns: if a turn weighs nothing, four of them cannot weigh what a coil does. And the two
+whole turns of the ten-step loop are two curls, one for each quark, with her use of the word: a coil is a
+curl without a twist.
+
+**Taken from her third message as what a curl is on the tape** (our reading of her answer, hers to
+correct): a curl is one whole turn of tight coil of one hand, three tight turns of one hand in a row; a
+coil is such a whole turn that holds no twist. This replaces the count of a coil as six tight steps of a
+ring's total, three of each hand (the tape handoff of 28 December, to whose "a right-handed stretch of
+tight spiral together with its left-handed mirror stretch" she had said "i think so"): what was counted as
+one coil is now two. The older count goes to `WITHDRAWN.md`, section 4, as her newer words stand. The
+held-out census keeps its name and its rings: "7 to 14 coils" as counted then, 42 to 84 tight steps.
+
+**What was run** (ours; a look, unaudited; no fresh reader yet). `sandbox/coil_layout_look.py`, runs 1 (to
+ten steps) and 2 (to eleven) kept in `sandbox/out/`; four checks, all held, three of them our guesses. No
+close-approach distance was computed and no ring of the held-out census was read. Measured weights are the
+Particle Data Group's, 2026 edition, read this day from its public service (the rho's was found this time:
+775.26 ± 0.23 MeV, neutral, identifier M009M0).
+
+### Where the coil can go (her question)
+
+- *Coil alone never turns back* (exact, K1). A stretch of tight turns, in any order of hands, stays on one
+  of the four corner-to-corner lines, and every step moves the same 2.309 along it. So a right-handed and a
+  left-handed coil set one after the other run straight on. Every turn-back of a loop is made by something
+  that is not coil: a fold, a half turn, a wide bend, a quarter turn. That is her picture of coil in one
+  place and folds in another, as far as the turn-backs go.
+- *A right-handed whole turn and a left-handed one, set one after the other, leave the tape's end turned by
+  nothing* (exact, K1): in the tape's turning they cancel exactly, her first sentence.
+- *Two layouts close, and the closing does not choose between them.* Out in one hand and back in the other:
+  the quark's half holds k whole turns of one hand, the antiquark's half k of the other, k = 1 to 6, 10 to
+  40 steps (K2, our guess, held). Both hands on each half, the hand changing along one line: 16, 28 and 40
+  steps (K3, our guess, held). In none of them do two steps cross. Each turn-around in these is one half
+  turn and one quarter turn; no fold is needed.
+- *Where the quarks sit, the closing does not say:* twists add up the same wherever they sit on the loop
+  (the closing rule). Her mirror rule says more for a particle that is its own antiparticle: on each of
+  the five loops looked at, of the two layouts, only one mirror lays the loop on itself, the image through its middle point, and the
+  pairs of steps it swaps are the pairs half-way round from each other. So a quark and its own antiquark
+  sit on opposite sides, through the middle; side by side on neighboring steps, the loop with its twists
+  is not its own mirror image (exact for these loops, K4; the family is ours).
+- *The same number of each hand holds for every loop that closes*, not only for one that ends as two
+  photons (exact, proved 31 December for all 24 ways on). What marks the two-photon ending is the twists:
+  a twist with its opposite, which her rule of 26 December already has cancelling into two photons.
+
+### A curl cannot sit alone (follows from her answer and the closing rule)
+
+With a curl as one whole turn of one hand, the closing rule asks every loop that holds a curl for three
+tight turns of the other hand as well. Exact, by search (K5): no loop of nine steps or fewer that closes
+holds a curl at all (the earlier count to eight steps agrees; at nine, 244 rings run through a whole turn
+and none closes). At ten steps 26 close: in 24 the other hand's three are in a row, a second curl, and in 2
+they are not (in the first found, one right after the curl and two on the way back). At eleven steps 74
+close, 32 and 42. So the
+smallest loop that can hold any quark has ten steps, and every closing loop of nine steps or fewer holds
+no curl: 7,187 shapes to eight steps, and none of them holds one.
+
+- *A quark with an antiquark is the one makeup whose curls balance each other*, with nothing added: the
+  quark's curl in one hand, the antiquark's in the other, her mirror rule.
+- *An electron is one curl* **(this bullet and the next are wrong about the electron; corrected in the
+  next entry, the same day)** (her ladder: a curl holding three thirds, 1 part). Its loop must hold three
+  tight turns of the other hand. If they sat in a row they would be a coil, 16 parts, and the electron
+  would weigh 17 parts, about 7.4 MeV, against 0.511 measured. So in an electron they sit apart, and a
+  tight turn on its own weighs nothing. *Kind: a measurement, through her ladder.*
+- *Her sentence on the quarter turns cuts both ways.* "If a turn weighs nothing, 4 turns can't weigh as
+  much as a coil": said of tight turns, the same sentence would leave a coil, three tight turns in a row,
+  weighing nothing. The electron picks the way out: weight belongs to a whole turn of tight coil as one
+  thing, not to its turns one by one. Then the spiral of quarter turns is not coil because she says which
+  spiral is coil (a convention, hers), not because of the arithmetic of turns.
+- *Counts.* The hands balance, so if every tight turn of a loop sat in a whole turn the whole turns would
+  be even in number: a quark with an antiquark holds its two curls and an even number of coils, three
+  quarks their three curls and an odd number. By her ladder alone (K6): a charged pion 18 coils gives
+  130.40 MeV and 20 gives 144.26, against 139.57 measured; a proton 133 gives 929.25 and 135 gives 943.12,
+  against 938.27. No allowed count gives the measured weight; loose tight turns, or something that is not
+  coil, make up the rest. Nothing is to be made of how near any of these comes (rule 13).
+- *Her 67 coils* (30 December: "a loop is like a proton, it has 67 coils w no twist"). With today's words
+  a proton's coil by weight, about 134 coils, is 67 of each hand, since the hands balance. Counted the
+  older way, six tight steps to a coil, the same tape is 67. That may be her 67 (ours, to ask).
+
+### The rho (her second message)
+
+**Checks out.** "They each take half of a spin" is the adopted rule, and print's: a rho is the same pair
+as a pion with the two half spins adding to 1, where in a pion they cancel to 0 (general knowledge, to
+verify). "A lot more coils": by her weights a rho holds about 111 coils where a pion holds about 19, so
+about 92 more (measured weights 775.26 and 139.57 MeV; the rho's weight is spread over its measured width,
+147.4 ± 0.8 MeV, so the count is loose by twenty or so). "Held on the opposite side": on the loops of this look a
+quark and its own antiquark must sit on opposite sides for the particle to be its own mirror image
+(exact, K4), which the neutral rho must be (its own antiparticle in print, to verify).
+
+**Does not, as it stands.** The same holds for the neutral pion, which is also its own antiparticle. So in
+a still picture "opposite sides" cannot be what tells a rho from a pion; the two half spins adding or
+cancelling is. *Kind: exact for these loops, with her mirror rule.* Print: the two have the same makeup and
+the same arrangement, and the weight between them is put down to a force between the two spins that acts
+when the two are close and is weaker the heavier the quarks (the quark model's spin-spin term; the
+Particle Data Group's quark model review, section 15.7; its wording from memory, to verify). *Kind: a
+theory's structure.*
+
+**What it must face** (a measurement; K7; Particle Data Group, 2026 edition). The same pair with spin 1
+against spin 0:
+
+| pair | heavier, MeV | lighter, MeV | difference, MeV | in coils | difference of the squares, GeV² |
+|---|---|---|---|---|---|
+| rho and pion (up, down) | 775.26 | 139.57 | 635.69 | 91.7 | 0.582 |
+| K* and K (one strange) | 891.88 | 493.68 | 398.20 | 57.4 | 0.552 |
+| D* and D (one charm) | 2006.86 | 1864.84 | 142.02 | 20.5 | 0.550 |
+| B* and B (one bottom) | 5324.75 | 5279.41 | 45.34 | 6.5 | 0.481 |
+| delta and proton (three quarks) | 1232.0 | 938.27 | 293.73 | 42.4 | 0.637 |
+
+If the extra coil is what it takes to hold two half spins on opposite sides, the number must fall from
+about 92 coils to about 6 as the quarks get heavier, and be about 42 for three quarks. In squares of the
+weights the step is nearly the same for the four pairs, 0.48 to 0.58. A rule of hers for the rho has
+these five numbers to meet. Her line of the same day for three quarks, "Heavy means no cancel 3/2 spin",
+is the same idea, and the delta's 294 MeV is in the same table.
+
+**Nearest in print** (all general knowledge, to verify). A quark with an antiquark as a string with one at
+each end, its weight growing with its length and its spin with its turning: Regge's rule, weight squared
+rising in equal steps with spin, and the string picture that came from it. For a right-handed and a
+left-handed coil set one after the other on one strand, a climbing plant's tendril, whose two hands meet
+at a point and carry no net turning (Goriely and Tabor, 1998). For how much energy a particle holds,
+print's own answer has her form: the least energy that the makeup allows, with everything heavier breaking
+down into what it is free to (the bag model, `docs/design/bag_in_the_toy_2026-11-20.md`; the computed
+weights of the light particles from the strong force alone, 2008).
+
+### "How much coil ... has to do with can they stabilize the particle" (her first message)
+
+**Checks out as a direction, and it is print's.** What lasts in print is the lightest thing that carries a
+kept count; everything else breaks down into what it is free to, and how fast goes by which force does it.
+**What it must face** (measurements). Being seen is not a tight sieve: a rho lasts about 4.5 × 10⁻²⁴ s
+(from its measured width, 147.4 ± 0.8 MeV, Particle Data Group, 2026 edition) and is seen. What is sharp is which weights exist at all: between the pion at 140
+MeV and the next particles of a quark with an antiquark, near 500 and above, nothing is found (general
+knowledge, to verify). So the
+rule has to forbid the counts in between, not only shorten their lives. And a proton, which is not seen to
+break down in more than 9 × 10²⁹ years (Particle Data Group, 2026 edition, a lower limit), must never
+let its right-handed
+and left-handed coil set together and cancel, where a neutral pion lets all of its coil go in 8.4 × 10⁻¹⁷
+s. Her words of 30 December point at what would do it: "The coils and twists keep proton open, they
+repel, and a plank space can maybe hold just one coil per box".
+
+**What it must face, in short** (ours; each with its kind). Equal hands cannot mark the two-photon ending
+(exact). "Opposite sides" cannot by itself tell a rho from a pion (exact for these loops, with her mirror
+rule). The spin-1 to spin-0 steps, 92, 57, 20 and 6.5 coils, and 42 for three quarks (measurement). No
+allowed whole number of coils gives a pion's or a proton's weight by the ladder alone (measurement, with
+arithmetic). The gap in weights between 140 and about 500 MeV (measurement, to verify).
+
+**Not done.** The sources marked "to verify". The two layouts
+on the code's eight ways on. Loops through a whole turn beyond eleven steps. Which ten-step ring an
+electron would be. Nothing committed or pushed. `CLAUDE.md` not touched. No ring of 7 to 14 coils read. No
+fresh reader.
+
+## 31 December 2026 (UTC), a document for the reviewer who made the rulebook; a paper on Zenodo; and a correction of ours on the electron (hers, chat)
+
+**Her words** (on the laptop; as typed; two messages, the second sent while the first was being worked on):
+
+> So can you update the rulebook document or give me a document I can share with the other bot who made the other rulebook and plan?
+
+> https://zenodo.org/records/25842809 any overlap between this guy's work and ours?
+
+**How they are read** (ours, hers to correct). The first is her word that something goes to the outside
+reviewer who wrote Documents B, C and D (`STATE.md`, item 9, asked of her since the morning): either the
+rulebook brought up to date or one document she can hand over. The second asks whether a working paper
+published that day overlaps her picture.
+
+### A correction of ours, found while writing the document (told to her in the reply)
+
+In the entry before this one, and in the reply to her, we wrote: a curl is one whole turn of tight coil of
+one hand; an electron is one curl, so its loop needs three balancing tight turns of the other hand; in a
+row they would be a coil and the electron would weigh 17 parts against 0.511 MeV measured; so a tight turn
+on its own weighs nothing and weight belongs to a whole turn as one thing. **The step about the electron
+was wrong.** The record's ring for an electron is the triangle of three folds, which holds no tight turn at
+all (the geometry handover, D.1 and B-8), and her working assumption of 28 December is that three folds
+make one curl. Nothing on an electron's loop needs balancing, and no measurement decides what a lone tight
+turn weighs. The record was not read before the claim was made.
+
+**What stands.** Her answer: on the ten-step loop the whole turn of one hand on the quark's half and the
+whole turn of the other hand on the antiquark's half are "two curls one for each", and a coil is a curl
+without a twist. So a whole turn of tight coil of one hand can be a quark's curl, and the count of a coil
+as six tight steps is replaced. Exact: a whole turn of *tight coil* cannot sit alone on a loop (three
+tight turns of the other hand are asked for); no closing loop of nine steps or fewer holds one; at ten
+steps 26 through a given one do. The caution on her sentence stands: "If a turn weighs nothing, 4 turns
+can't weigh as much as a coil", said of tight turns, asks that a tight turn weigh something.
+
+**What is open again** (`STATE.md`, items 2 and 16). What a curl is on the tape for an electron and for a
+quark alike, and what a tight turn that is not part of a whole turn weighs.
+
+**A reading that would cover both of her statements** (ours, exact as geometry, asked of her; checked for
+every step, every pole and both ways round by `sandbox/curl_round_pole_look.py`, a look, 1 of 1 held). On the
+handover's eight ways on, each is the last step turned a third of the way round one of the four poles. Three
+in a row round one pole, the same way, are one whole turn round it. Where the step lies across the pole
+they are three folds and close on themselves: the triangle. Where the step lies along the pole they are
+three tight turns: one turn of tight coil, moving four cubes along the pole. Where it lies between they
+are three wide bends: a wider spiral. "A curl is one whole turn round a pole" has the electron's triangle
+and a quark's turn of tight coil as two cases. It leaves open what the spiral of wide bends is, and what a
+triangle without twist weighs: by her word of this day it would be a coil, 16 parts, and by her ledger a
+fold weighs nothing.
+
+### The document for the reviewer
+
+`docs/handoffs/REVIEW_PACKET_2026-12-31_rulebook_update.md`, with the code as
+`docs/handoffs/REVIEW_PACKET_2026-12-31_rulebook_update_code.zip`. It stands on its own. Its parts: the
+short of it; the reviewer's rules R1 to R19 one by one, each marked as standing, replaced by a decision of
+hers, sharpened by an exact result, or open; a geometry addendum for her 24 ways on (the twelve kinds of
+way on, the hand, the closing rule with its proof, straight back and the loop of two steps, the counts,
+that steps can cross, the loops that are their own image through the middle, where coil can go); the
+measured numbers set beside the rules; what is open and hers; three things we had wrong since the
+handover, the electron among them; seven questions; how to run the code. Her name is not in it, and no
+letter of hers or anyone's is quoted.
+
+Two results in it are new to the reviewer's rulebook and bear on it directly (exact). Its R5 asked for
+g + Σt = 3k with g the tape's own turning in thirds: g is 0 for every loop that can close, so three of
+its worksheet's rows (a neutrino as −2, −2, a muon as −3 and −4, a charged pion as −2, +1) cannot close,
+while with her one signed twist every particle's twists add to a multiple of 3. And its count of bare
+coils N is not free: the hands of tight coil must balance, which fixes whether N is odd or even for each
+choice of hands.
+
+The archive was unpacked into an empty folder and each of the five looks run from there, to see that it
+runs on its own (the times and the last lines are in the reply). Whether and when the document is sent is
+hers.
+
+### The paper on Zenodo (her second message)
+
+Read by search, not through: `docs/reading/notes/2026-12-31_duda_one_field_chain.md`. Jarosław Duda, "From
+a grandparent SO(4) field to neutron stars", a self-published working paper of 398 pages dated the same
+day. **Overlap, in the particle part:** a quark as "a step of the twist by a third of a turn"; "A third
+never stands without colour, three thirds do"; a proton as a whole turn that is kept; strands with a
+constant pull; charges that annihilate into light; the electron, muon and tau as three states of one
+charge. **None** in what her picture stands on: its field is smooth and its space and time are given;
+there is no lattice of points, no box diagonal, no tape, coil, fold or hand, and nothing like X or the
+burp. **What it offers:** the published mathematics it cites for a third of a turn carrying a third of a
+unit (Goldstone and Wilczek, 1981; not opened), and its author's own list of what a thirds-of-twist
+picture has to face (the third has no color; nothing holds the step at a third; a step of finite energy
+does not give a constant pull), each of which her picture meets or shares. It is a target, not a
+confirmation (rule 13); no number of hers was compared with its numbers.
+
+**Not done.** The paper read through; the Goldstone and Wilczek paper opened. The document sent (hers).
+Nothing committed or pushed. `CLAUDE.md` not touched. No ring of 7 to 14 coils read. No fresh reader.
+
+## 31 December 2026 (UTC), a new blind reviewer for the files; a short reply to the paper's author (hers, chat)
+
+**Her words** (as typed; two messages, the second sent while the first was being worked on)
+
+> I want to give the files to a new blind reviewer. Do we need any other context other than those two downloads?
+
+> Should we draft a short response to the guy who posted about his Zanodo on Reddit? Something encouraging or something we see that he might find interesting.
+
+**How they are read** (ours, hers to correct). The first: the two files made earlier this day (the rulebook
+update and its code archive) are to go to a reviewer who has seen nothing, and she asks what else that
+reviewer needs. The second: whether to write a few lines to the author of the paper of the entry before
+this one, where he posted about it, and what to say.
+
+### What a new reviewer needs (answered: yes, more is needed; made)
+
+The two files were written to the reviewer who wrote Documents B, C and D. They say "you wrote", they
+answer that reviewer's rules R1 to R19 without holding them, and they hold our conclusions, so a reviewer
+given them first is not blind (rule 12: the question, never the conclusions). Made, in two stages, the way
+the packet of the morning of 31 December was:
+
+- `docs/handoffs/REVIEW_PACKET_2026-12-31_blind_message_1.md`: to send first, alone. The lattice and the
+  tape as definitions; her rules as they stand tonight, each tagged as hers, a leaning, agreed or ours;
+  what is open; eighteen questions, eight of them on the geometry, to be computed by the reviewer with its
+  own code. No answer of ours, no count and no code is in it.
+- `docs/handoffs/REVIEW_PACKET_2026-12-31_blind_stage_2.zip`: to send after the first answer. A cover
+  (`REVIEW_PACKET_2026-12-31_blind_message_2_cover.md`, in the archive as `READ_FIRST.md`) that says the
+  main document was written to an earlier reviewer and what to do with it; the rulebook update; the code
+  and its outputs; the earlier reviewer's Documents B, C and D as received, with our reply to C.
+
+Her name is in none of it, and no letter of hers or anyone's is quoted.
+
+**Two definitions checked before they went into the first message** (scratch checks, not kept as looks).
+The hand of a tight turn, said plainly as the hand of a screw about the corner line both steps lie along,
+is the hand the code uses, on all 48 tight turns. And the path's own turning, worked afresh with decimals
+from the first message's words alone, picks out the same closing runs as `tape24`'s test on every closed
+run of three to six steps (14,500 of them; none differs, and none that can close is turned by anything
+but nothing).
+
+**A mismatch found in the counting, and laid out** (exact; `sandbox/ring_counts_two_ways_look.py`, run 1
+kept; one check, held). The first message asks for closed runs that start with the step (2, 1, 1). Our
+table counts rings that pass along that step, each once however often it passes along it. They part at
+five steps. Closed runs of 3 to 8 steps: 2, 52, 730, 13,716, 241,850, 4,495,968; of them closing as tape
+2, 52, 60, 2,094, 9,548, 171,632; of those by the handover's eight alone 2, 4, 0, 0, 0, 112. Counted as
+rings the same search gives the table of `rings_on_24_look.py` again. The cover of the second stage
+carries both, so that a different count from the reviewer is not taken for an error of either side.
+
+### A reply to the paper's author (answered: yes, short; a draft given in chat)
+
+A draft of a few lines was given to her in the reply. It is not kept in a tracked file. We have not seen
+his post. What it leans on is the reading note of this day
+(`docs/reading/notes/2026-12-31_duda_one_field_chain.md`), which was made by search and not by reading the
+paper through, and the draft says so. Whether it is posted, and in what words, is hers.
+
+**Not done.** Either stage sent (hers). The first reviewer's document changed. A fresh reader of our own
+for the looks of 30 and 31 December (this reviewer would be the first). Nothing committed or pushed.
+`CLAUDE.md` not touched. No ring of 7 to 14 coils read.
+
+## 31 December 2026 (UTC), does the point match public physics; the braided-ribbon models (hers, chat)
+
+**Her words** (as typed)
+
+> Does the point that I bring in match public physics? It seems pretty straightforward so I'm sure somebody else had thought of it. What about those braided ribbon guys?
+
+**How it is read** (ours, hers to correct). "The point" is the one in the draft reply to the paper's
+author of the entry before this one: a closed loop with twists in thirds closes only when they add up to
+whole turns, so a lone third cannot close. "Those braided ribbon guys" are Bilson-Thompson and his
+co-authors, whose papers were read in full for her on 30 October 2026 (the archive's two notes of that
+day; `docs/design/twist_curl_relations_2026-10-30.md` here).
+
+**Answered: yes, it matches, and it is in print in three pieces; one piece is hers alone as far as a short
+search shows** (`docs/reading/notes/2026-12-31_prior_work_closing_rule_and_ribbon_models.md`).
+
+- *The rule is the published rule for a closed ribbon:* twist plus writhe is a whole number (Călugăreanu,
+  White, Fuller), and for a path of straight steps the published "discrete parallel transport" is the
+  record's plain fold (lecture notes on discrete rods, seen in a search excerpt). *Checked (exact;
+  `sandbox/turning_is_writhe_look.py`, runs 1 and 2, three checks written first, all held):* on every ring
+  of three to seven steps from one step in which no two steps touch (241,420 rings) the turn the plain
+  folds bring the tape back by is the writhe, up to whole turns; a ring closes as tape exactly when its
+  writhe is a whole number; none is a third or two thirds off. This had been in `HYPOTHESIS.md` since
+  earlier this day from memory, marked to verify.
+- *Thirds of charge that must add up to a whole on a closed chain:* Su and Schrieffer, 1981, and
+  Goldstone and Wilczek, 1981 (search excerpts; not opened). *Colorless means whole charge* is a
+  published fact about the standard theory's group (search excerpts).
+- *The braided-ribbon models:* charge as thirds of twist on ribbons, an electron as three of them, three
+  colors as three places (2005, read in full on 30 October). The 2012 review has the unit of twist come
+  from a three-fold symmetry at a point of the network, "naturally, rather than by hand". They have no
+  weights and, in their words, no spin yet.
+- *What is hers alone, as far as a short search shows:* that on paths of box diagonals the writhe is
+  never a third or two thirds away from a whole number. The published facts are for three other
+  lattices. *And it is not automatic (exact; `sandbox/writhe_on_corner_lines_look.py`, run 1, one check
+  held):* with the cube's eight corner-to-corner lines as steps, twelve times the writhe is whole, as
+  published (arXiv:1107.2162, a search excerpt), and 72 of the 222 rings of six steps come back turned by
+  a third or two thirds. On that lattice a lone third could close; on hers it cannot.
+
+**What does not check out, and it is a line of ours in the draft** (told to her in the reply). The draft
+said "A third of a turn is built into that geometry (a third of a turn about a cube's corner-to-corner
+line)", as an answer to the author's own remark that nothing in his field holds the step at a third. The
+lattice does have that third, as a way for the *path* to turn. The *twist* is a turn of the tape about a
+box diagonal, which is not a three-fold line, and nothing computed so far ties the one to the other: by
+the closing proof the path's own turning is never a third, and the closing would allow twist in any
+whole-number part of a turn. Twist in thirds is kept by her word (30 December, "Tape closing and twist in
+thirds are kept"), not derived. So that sentence is taken out of the draft; the sentence after it stands.
+*Corrected later the same day* (the entry "why thirds: the three angles in each of the eight directions"
+below): something computed does tie the two, on the triangle of three folds. "Nothing computed so far ties
+the one to the other" was true when written and is too flat now.
+
+**Not done.** The papers named in the note opened, except those read on 30 October. A full-text search.
+Either look read by a fresh reader. Nothing committed or pushed. `CLAUDE.md` not touched. No ring of 7 to
+14 coils read.
+
+## 31 December 2026 (UTC), logs back from the new reviewer (hers, chat; a file path and no words)
+
+**Her message** (as typed, the whole of it)
+
+> "C:\Users\emily\Downloads\lattice_audit_logs.zip"
+
+**How it is read** (ours, hers to correct). The new reviewer's logs from running the second-stage archive
+of the entry before last, handed over to be taken in and checked. No written answer of the reviewer's
+came with it.
+
+**What is in it** (kept as received in `docs/handoffs/blind_review_logs_2026-12-31/`, the C++ file with
+`.txt` added to its name; 20 entries, 42,468 bytes; unpacked into an empty folder and read as data, none
+of it run). Eight logs of seven of our looks (`coil_layout_look` twice, to ten and to eleven steps), an
+exit code for each, a line on its environment (Python 3.13.5, networkx 3.6.1), and a count program of its
+own in C++ with its output.
+
+**What it shows** (exact, by comparing files)
+
+- Every look ended with exit code 0. Five of the eight logs are the same as our kept outputs to the byte.
+  The other three (`rings_on_24`, `shapes_and_crossings`, `ring_counts_two_ways`) differ only in the
+  seconds each part took, so those three at least are fresh runs and not copies of our files. (Our kept output of
+  `shapes_and_crossings_look` run 2 has no seconds on twelve lines where the script prints them: it was
+  kept with them taken off.) So the archive runs on its own on another machine and gives our numbers.
+- Its own count gives, for 3 to 8 steps, closed runs and rings 2/2, 52/52, 730/692, 13,716/13,242,
+  241,850/223,760, 4,495,968/4,124,178; closing 2/2, 52/52, 60/58, 2,094/1,976, 9,548/8,750,
+  171,632/154,134; by the eight alone 2/2, 4/4, 0/0, 0/0, 0/0, 112/102. Every one is ours.
+
+**What it does not show**
+
+- Its count is not independent of our table of turns. The program carries a table of 24 × 24 × 5 numbers
+  (for each way on: the hand at each of the three sizes, whether it is a half turn, whether it is one of
+  the handover's eight). All 2,880 are `tape24`'s, with the steps in `tape24`'s own order. What is its
+  own is the search, in another language and by another route (a plain search to the last two steps,
+  which are then looked up). So the counting is confirmed by a second hand, and the table of turns and
+  the closing proof are not.
+- We could not run its program here (no C++ compiler on this laptop); its numbers are read from its
+  output file.
+- Whether the reviewer answered the first message before it was given the archive cannot be told from
+  the logs. Its count uses both ways of counting, which only the archive's cover explains, so the program
+  was written after the archive was opened.
+- Nothing here is its reading of the closing proof, the rules, or the questions.
+
+**Asked of her:** the reviewer's written answers, and whether it answered the first message before it was
+given the archive.
+
+**Not done.** Nothing committed or pushed. `CLAUDE.md` not touched. No ring of 7 to 14 coils read.
+
+## 31 December 2026 (UTC), why thirds: the three angles in each of the eight directions; part 2 went out alone (hers, chat)
+
+**Her words** (as typed; the first six words are ours, from the draft reply to the paper's author, quoted
+by her)
+
+> It doesn't explain why thirds -> dont we use thirds as the 3 angles in each of 8 directions?
+
+and, sent while that was being looked at:
+
+> I accidently only sent part 2, sending 1 now on fresh reviewes
+
+**How the first is read** (ours, hers to correct). At a point there are eight cubes to go into and three
+boxes in each (her words earlier this day: "Each cube 3 way angle is part of 3 boxes, up, right, and
+left"). The three box diagonals of one cube are a third of a turn apart round that cube's
+corner-to-corner line. She asks whether those thirds are the thirds of twist, against our sentence that
+the picture "doesn't explain why thirds".
+
+**Answered: yes in part, and our sentence was too flat.** Looked at with
+`sandbox/thirds_from_three_angles_look.py` (a look, ours, unaudited; run 1 to seven steps kept as it came,
+run 2 to eight steps with a table of examples added; three checks written before the run, two held).
+
+**What checks out**
+
+- *The lattice has her thirds, and the coil uses them* (exact). In each of the eight directions the three
+  box diagonals are carried one onto the next by a third of a turn round that direction's
+  corner-to-corner line. Going round the three is three tight turns, one turn of coil, moved (4,4,4) along
+  the line (`sandbox/curl_round_pole_look.py`, 48 cases). So each step of coil is a third of a turn round
+  the corner line.
+- *On the smallest loop those thirds reach the twist* (exact; check S1 held). The triangle of three folds,
+  the record's ring for an electron, is carried onto itself by a third of a turn round a corner line,
+  which moves its three steps round; the three are one of each color. Round any loop that closes as tape
+  the twists add to a whole number of turns (the closing proof), and a turn of the lattice keeps the sense
+  of every twist. So three equal twists on those three steps close only when each is a whole number of
+  thirds: worked with frames for every twist from −12 to 12 twelfths, closing at multiples of 4 twelfths
+  and nowhere else. Thirds and nothing finer.
+- *The same on every ring tried* (exact; check S3 held). On 7,878 sets of matching steps (steps moved
+  round among themselves by the turns of the lattice that carry a ring onto itself; rings of up to six
+  steps), equal twists on m matching steps close exactly when m times the twist is whole.
+- *Three matching steps are always one of each color* (exact, on every closing ring of three to eight
+  steps with three matching steps). In print the reason for thirds is three colors (below).
+- *With the handover's eight ways on alone, the triangle is the only one* (exact, to eight steps): no
+  other closing ring of up to eight steps has more than two matching steps (four steps: 4 rings with two;
+  five to seven: none close; eight: 80 with one, 32 with two).
+
+**What does not check out**
+
+- *Our guess S2 failed.* We wrote, worked by hand, that the ring of four wide bends (the record's ring for
+  a neutrino) is carried onto itself by a quarter turn. It is not: only by a quarter turn with a mirror,
+  which reverses twists. Its matching steps come in two pairs. Kept as failed in both runs.
+- *On her 24 ways on the lattice does not single out thirds* (exact). Closing rings with four matching
+  steps exist at four steps (2 of 52), six (6) and eight (80), some with a true quarter turn, and with six
+  matching steps at six steps (4: the triangle with each side two steps long). On those the same argument
+  gives quarters and sixths. So something more must say that matter's twist sits on three matching steps.
+  Ours, hers to say: her three colors would be that something, since three matching steps are always one
+  of each color.
+- *It does not reach a proton* (ours). The argument needs equal twists on matching steps. A proton's are
+  2/3, 2/3 and −1/3, on a loop she has said is not three-way symmetric (30 December: "proton is not 3 way
+  symmetrical because it doesn't have 3 of same"). Why those come in thirds is not shown by this. One way it
+  could follow, ours and untested: if twist moves between loops only in the amounts the smallest loop
+  holds, every loop holds thirds.
+- *How much the lattice adds* (ours, plainly). Given the closing proof, "m equal twists close when m times
+  the twist is whole" is arithmetic. What the lattice adds is which loops have matching steps, and how
+  many.
+
+**Our earlier sentence, corrected** (told to her once). In the entry "does the point match public physics"
+above, in the prior-work note of this day and in row 52 of the handoff we wrote that nothing computed ties
+the lattice's third to the twist. Something now does, on the triangle: the lattice's third of a turn moves
+the triangle's three steps round, and that with the closing forces equal twists there into thirds. What
+still stands of the earlier sentence: the path's own turning is never a third, a twist is a turn about a
+box diagonal, which is not a three-fold line, and twist in thirds on every loop is kept by her word
+(30 December), not derived.
+
+**The nearest published** (a search this day, excerpts only; bodies not opened)
+
+- Print's reason for thirds is the number of colors. With N colors the charges of the two lightest quarks
+  must be ½(1/N + 1) and ½(1/N − 1) for the rules of the published theory to be consistent (the
+  cancelling of anomalies): 2/3 and −1/3 at N = 3 (Bär and Wiese, "Can one see the number of colors?",
+  arXiv:hep-ph/0105258; Wiese, arXiv:hep-ph/0502008; also arXiv:2102.02542). So in print as in the look,
+  thirds because three, and the three is color.
+- The braided-ribbon review of 2012 (arXiv:1109.0080, read in full 30 October) gets its unit of twist
+  from a three-fold symmetry at a point of the network. Hers gets it from a three-fold symmetry of the
+  smallest loop. The same kind of reason in a different place.
+
+**Kind of objection.** None of the three above is a measurement. Each is a gap in a derivation (a theory's
+structure), and none stops her rule: twist in thirds stands by her word.
+
+**The draft reply to the paper's author** (kept in chat only, not in a tracked file). A sentence was
+offered to her in place of "It doesn't explain why thirds": on the smallest loop the lattice's three-fold
+turn forces equal twists into thirds; why larger loops could not hold quarters is not yet shown.
+
+**Her second message, recorded.** The logs of the entry before this one came from a reviewer that was
+given the second-stage archive alone and never the first message. So they are a re-run by a reader that
+had our code and our conclusions, and not a blind answer: they show that the archive runs elsewhere and
+gives our numbers, and nothing about whether a reader with only the rules reaches the same geometry. The
+question asked of her there ("whether it answered the first message before it was given the archive") is
+answered: it never had it. The first message is going out alone to fresh reviewers (her word). Our advice,
+given in chat: the archive to each only after its answer to the first message has come back.
+
+**Not done.** The look read by a fresh reader. Rings of nine or more steps. The papers named above opened.
+The thirds look is in neither reviewer archive. Nothing committed or pushed. `CLAUDE.md` not touched. No
+ring of 7 to 14 coils read.
+
+## 1 January 2027 (UTC), six bodies under gravity and the halting problem: is it connected (hers, chat)
+
+**Her words** (as typed)
+
+> Discovered a link between six body gravitational problem and turing halting problem. Is this all connected to our work?
+
+and, sent while that was being looked up:
+
+> I just saw an article about OpenAI recent publication
+
+**What the publication is** (from two news pages read this day, Kingy AI and OfficeChai, both of 1 January
+2027; the papers themselves not opened; nothing here is checked by us)
+
+- OpenAI's public mathematics repository (github.com/openai/math) was updated on 31 December 2026 with 55
+  papers written by an unnamed internal model. Five are on Newton's gravity: "Sharp phase-volume thresholds
+  for Newtonian explosion and superhyperbolic escape"; "Symplectic approximation and scattering in the
+  Newtonian three-body problem"; "Tidal observation and steering in the Newtonian N-body problem";
+  "Universal computation and algorithmic randomness in Newtonian gravity"; "Newtonian explosions and
+  superlinear escape in the semiclassical limit".
+- *Claimed, the first:* six or more point masses can fly apart to infinity in a finite time without
+  colliding, and from a set of starts of positive volume, so with a chance above nothing; with five or
+  fewer the chance is nothing. That goes against a conjecture of Barry Simon's of 1984.
+- *Claimed, the fourth (her link):* for six equal masses started at random, the chance that the motion
+  lasts to time one equals the halting probability of a universal computer fed random bits.
+- *Claimed, the fifth:* working that chance out to a wanted accuracy, in the limit where quantum mechanics
+  goes over to Newton's, is as hard as the halting problem.
+- *Status:* not peer reviewed; no specialist in the mechanics of the heavens had published a view as of
+  1 January; one page says about 42 % of the release's main results have a formal check and that how much
+  of these five is among them is unclear; the repository calls its contents "raw research data".
+
+**Answered: not directly.** One real link, to a theme already in her record. Nothing in it supports or
+threatens a rule of hers.
+
+**What checks out**
+
+- *The link itself is old and in print* (published; seen this day as search results, bodies not opened).
+  That the long run of a simple moving system can be as hard as the halting problem: Moore, "Unpredictability
+  and undecidability in dynamical systems", Phys. Rev. Lett. 64, 2354 (1990). For bodies under Newton's
+  gravity: Smith, "Church's thesis meets the N-body problem", Applied Mathematics and Computation (2006);
+  Svozil, arXiv:physics/0703031; a review, "Undecidability in physics", arXiv:2410.16532. What would be new is
+  the exact form: six bodies, and a chance equal to a halting probability.
+- *It is her theme* (hers, standing). `HYPOTHESIS.md`, step 8: "very simple rules make the whole pattern";
+  step 10: "The inner shell of a black hole is a computer"; and her words of 24 December 2026, "hugely
+  complex from simple rules". If the claim holds, Newton's law of 1687 is one more simple rule that can carry
+  out any computation, as the Game of Life can (general knowledge, to verify).
+
+**What does not**
+
+- *It is about Newton's law as mathematics, not about nature.* The pages say "ideal point masses", and one
+  says energy is handed over "through infinitely many close encounters". Bodies with no size, no limit on
+  speed, passing closer and closer without end in a finite time. (That such results rest on positions known
+  to endless digits is general knowledge from Moore 1990, to verify; the pages do not say it.) Real gravity
+  has a speed limit (measured). Her picture has a smallest box (her "a plank space can maybe hold just one
+  coil per box", 30 December, a maybe). In either, that motion cannot happen. One of the pages says as much:
+  the result "would give no odds for a real star system". Kind: *a theory's structure*. Not a measurement;
+  it can stop nothing of hers and confirm nothing.
+- *The six is not one of her sixes* (rule 13). It is the number of bodies the construction needs.
+- *"Cannot be decided" does not reach our counts* (exact, by counting). A loop of n steps is one of at most
+  24 to the power n runs; whether it closes as tape is four counts; the toy at a fixed number of points has
+  finitely many wirings. Every question asked so far has a yes or no that a finite count gives. What limits
+  us is cost (the count of runs grows about eighteenfold with each step), not whether an answer exists.
+- *For the whole picture* (ours, open). Whether her rules, on space that keeps growing, can carry out any
+  computation is not known and has not been looked at. If they can, some questions about the far future of
+  a universe would have no shortcut. A particle's weight is not that kind of question.
+
+**Nearer to hers, in the same release** (two news pages only; not read further). Six papers, "Vacuum
+gravitational collapse I to VI", claim that in empty space both of Penrose's guesses about black holes
+("cosmic censorship") can fail, with the same start allowing "multiple smooth futures". Unreviewed; a
+formal check accepted one statement and, in the page's words, cannot "tell us whether its definitions
+capture the physics". This touches what can be foretold inside a black hole, where her daughters are born,
+and it joins the read already owed to her question on the black hole (`STATE.md`: Penrose 1965; Poisson
+and Israel 1990). Nothing is said of it beyond this pointer.
+
+**Not done.** The papers opened. Moore 1990, Smith 2006, Svozil 2007 and the review opened. No look run:
+none fits. Nothing committed or pushed. `CLAUDE.md` not touched. No ring of 7 to 14 coils read.
+
+## 1 January 2027 (UTC), the first blind review is back (hers, chat; a paste and two words)
+
+**Her message** (as typed): the whole of a reviewer's answer, pasted, and after it the two words
+
+> review 1
+
+**How it is read** (ours, hers to correct). The answer of the first fresh reviewer to the first message
+sent alone (her word of 31 December: "sending 1 now on fresh reviewes"), handed over to be taken in and
+checked. Kept as pasted in `docs/handoffs/REVIEW_REPORT_2027-01-01_blind_1.md`. Its three programs were
+links in its window and did not come with the paste.
+
+**Answered** in `docs/handoffs/REVIEW_RESPONSE_2027-01-01_blind_1.md` (the one home of what follows), with a
+look that rebuilds its method from its description and sets it against ours
+(`sandbox/blind_review_1_check_look.py`, run 1; ten checks written before the run, all ten held).
+
+**What checks out**
+
+- *The geometry is the same from the rules alone* (exact). A reader with the definitions and no answer of
+  ours reached the closing rule, all eighteen ring counts to eight steps, the balance of the two hands, ten
+  steps for the smallest ring through a whole turn of tight coil with 26 and 74 closing at ten and eleven
+  steps, the places where two steps cross, the table for the corner lines and the table for the two
+  mirrors. Its closing test (four whole numbers for each fold, multiplied round the run) was written here
+  from its report and agrees with `tape24` on all 4,752,318 closed runs of three to eight steps.
+- *It proves more briefly three things we had counted or proved at length*: the path never turns by a
+  third (the square root of 2 is not a fraction); the hands balance (arithmetic modulo 11); a triangle
+  holds one step of each color (which entries of a step are odd). And it proves for every length that a
+  loop that is its own image through its middle point closes, which we had only counted.
+- *Whole charge follows from the closing* and is not a rule put in: it says so in its own words, "one of
+  the stronger results in this packet", and gives the same published name, triality.
+
+**What does not check out, by its account** (and the record already had each)
+
+- *The weights are a fit that misses* (a measurement). By her ladder and whole coils a neutron asks for
+  134.1751 coils; the nearest counts miss the five weights by 0.19 to 6.7 MeV. Its numbers are ours
+  (`coil_layout_look`, K6; "Misses today" in `STATE.md`; her "Agreed it is a fit").
+- *A curl is not yet one thing on the tape*: three folds in one rule and three tight turns in another. Its
+  nearest single reading, three thirds of a turn about one corner line, is the one already asked of her.
+- *Spin, color and what holds a count of coils steady are assigned, not worked out.*
+
+**What it got wrong** (ours; in full in the response, section 4)
+
+- *(Too strong: corrected the same day in the entry "the blind reviewer's second answer".)* It says no measurement chooses how the tape turns back. One does: about a line fixed in the tape the
+  loop of two steps would hold two quarks and a charge in thirds; about the lattice's line it holds a quark
+  with an antiquark and a whole charge (in the record since 31 December).
+- "W3 fails" is our rounding in the message (0.4332 for 0.43322).
+- "P2 fails" and "S4 fails" are of readings she does not hold; the message left out her leaning on the
+  neutrino's small weight and what her line on heavy and 3/2 was said about.
+- The measurement on electrons spinning two ways does not bear on her one mirror; the measurements where
+  a particle and its mirror image differ do, as the record has it.
+
+**New to the record from it** (published as it reports; not opened by us): a formula for the gap between a
+pair with spin 1 and the same pair with spin 0 (De Rújula, Georgi and Glashow, 1975), which falls as the
+quarks get heavier as the five measured gaps do; rotation-minimizing frames as the published name of a
+frame carried with the least turning (Wang, Jüttler, Zheng and Liu, 2008).
+
+**Asked of her:** the reviewer's three programs, if its window still offers them.
+
+**Not done.** Its measured numbers on mirror images and on the neutrino opened by us (the four weights
+were read from the Particle Data Group's 2026 tables and are as it quotes them). The second-stage archive
+sent to this reviewer (hers). A fresh reader of ours. Nothing committed or pushed. `CLAUDE.md` not
+touched. No ring of 7 to 14 coils read.
+
+## 1 January 2027 (UTC), a reviewer's own count program for the second stage (hers, chat; two files and no words)
+
+**Her message**: two files and no words, `stage2_independent_audit.cpp` and `stage2_independent_audit.txt`.
+
+**How it is read** (ours; confirmed by what she pasted next, the entry after this one). The first blind
+reviewer's own count program, written after it was given the second-stage archive, and the program's
+output. Its second answer names both files and says the program is its first one with the second way of
+counting added. Kept as received in `docs/handoffs/stage2_independent_audit_2027-01-01/` (the program with
+`.txt` added to its name; 4,436 and 1,126 bytes). Read as data; the program was not run (this laptop has
+no C++ compiler).
+
+**What the program is** (by reading it; ours). It builds the 24 steps itself and writes each plain fold as
+four whole numbers, (6 + v·w, v × w) over their greatest common divisor, multiplied round the run. Nothing
+of ours is in it: no table of turns and no number from `tape24`. The count program of 31 December carried
+our table of turns, so only its search was its own; this one has its own closing test as well.
+
+**What it shows** (exact, by setting its output beside our own code's;
+`sandbox/stage2_audit_check_look.py`, run 1; three checks written before the run, all held)
+
+- *Every number in its output is ours, for three to eight steps*: the eight counts on each length, the
+  seven sums, and the closing runs by their numbers of right-handed and left-handed tight turns.
+- *Both ways of counting.* Closed runs from one step: 2, 52, 730, 13,716, 241,850, 4,495,968; closing
+  2, 52, 60, 2,094, 9,548, 171,632; by tight turns, wide bends and folds alone 2, 4, 0, 0, 0, 112; with two
+  steps crossing 0, 0, 0, 352, 1,190, 26,548. Each ring once (its sums over 840): 2, 52, 692, 13,242,
+  223,760, 4,124,178; closing 2, 52, 58, 1,976, 8,750, 154,134; by the three alone 2, 4, 0, 0, 0, 102; with
+  a crossing 0, 0, 0, 324, 1,110, 24,054. All as kept by us on 31 December.
+- *The hands balance on every closing run to eight steps* (its "imbalance 0"), and none holds three tight
+  turns of one hand in a row (its "coil 0"): as the closing proof and the ten-step count have it. At eight
+  steps the closing runs hold no tight turn (153,152), one of each hand (17,624), two of each (840) or
+  three of each (16).
+- *Not on paper before:* runs by tight turns, wide bends and folds alone whether or not they close as
+  tape, 2, 4, 0, 42, 350, 1,152. Its sums for closing rings that hold a tight turn (0, 4, 0, 218, 680,
+  17,330), that keep one color (0, 12, 0, 48, 0, 766) and that have no handed turn (2, 24, 18, 262, 1,142,
+  8,986) are three columns of our own table of 31 December.
+
+**What it does not show.** The program was not run here, so "its output" is the file as handed over. It
+counts to eight steps and proves nothing for every length.
+
+**Also finished this day** (`sandbox/blind_review_1_check_look.py`, run 2): the last row of the reviewer's
+first answer, one step beyond ours. At twelve steps 8,869,690 rings run through one whole turn of tight
+coil and 3,126 of them close, by its test and by ours. Its numbers.
+
+**Not done.** The program compiled and run by us. A fresh reader of ours. Nothing committed or pushed.
+`CLAUDE.md` not touched. No ring of 7 to 14 coils read.
+
+## 1 January 2027 (UTC), the blind reviewer's second answer (hers, chat; "same as the last:")
+
+**Her message** (as typed): "same as the last: " and then the whole of the reviewer's second answer, pasted.
+
+**How it is read** (ours, hers to correct). Do with it what was done with the first: keep it as received,
+check its exact claims with a look whose checks are written first, reply under rule 12, bring the record in
+step. It also settles the two things asked of her in the entry before this one: the count program is this
+reviewer's, and this is the written answer that goes with it. Kept as received:
+`docs/handoffs/REVIEW_REPORT_2027-01-01_blind_1_stage_2.md`. Our reply:
+`docs/handoffs/REVIEW_RESPONSE_2027-01-01_blind_1_stage_2.md`. None of it is hers and none of it is adopted.
+
+**What checks out** (exact; `sandbox/blind_review_1_stage2_check_look.py`, run 1; fifteen checks written
+before the run, all held)
+
+- *Our closing proof survives the place we asked it to press.* Its own table of 36 remainders for step 5
+  is right to the digit, and it found no error. It says our proof is the stronger of the two (each of the
+  three sizes of end turn balances on its own, and the half turns are even); its own is shorter.
+- *Its counts are ours*, from a program that shares nothing with ours (the entry before this one), and it
+  ran our seven scripts and reports our outputs.
+- *Its smaller exact points*: only one rotation of the cube takes one step to another (all 576 pairs); no
+  tight turn fits in a box 2 × 2 × 3 because its two steps span 3, 3 and 2; loops that are their own image
+  through the middle, 1, 22, 500 and 11,276, all close; three folds, three wide bends and three tight
+  turns round one corner line move the path by nothing, 2 root 3 and 4 root 3; all its arithmetic.
+
+**Where it is right against us** (four sentences of ours yield; each told to her once)
+
+1. *The closing rule has to say how the tape goes round a straight back.* Our proof uses the cube's own
+   rotation there, which is one choice. No ring of three or more steps holds a straight back, so no ring
+   and no count depends on it.
+2. *"A measurement picks" that choice: too strong.* No particle with a charge in thirds is found, which
+   rules out the other way of turning back only if every loop that closes is a particle. One step further,
+   ours: by her rule of a curl for each quark the bare loop of two steps holds no quark either way, so as
+   her rules stand the choice decides nothing that can be measured.
+3. *"About 134 coils are 67 of each hand": wrong.* With every tight turn in a whole turn the whole turns
+   are even in number, a proton's three curls are three of them, so the untwisted coils are 133 or 135,
+   never 134. Our own document said 133 or 135 two rows below the sentence that said 67 and 67.
+4. *The bare loop of two steps was given 13 parts, 5.6 MeV.* Those parts are two quarks' curls, and the
+   bare loop has no curl. By her ladder its weight is not defined.
+
+Two smaller ones also hold: our 7,187 shapes are counted by the lattice's own symmetries, and by distances
+alone they are 7,154 (33 pairs the lattice keeps apart are one shape in space: 2 at six steps, 31 at
+eight); and `tape24`'s closing test does not test that a run comes back to its start.
+
+**New from it**
+
+- *Any ring, any size* (exact). Take each step of a ring k times running: the result is a ring k times
+  the size with the same turns, and it closes when the first does. Checked for the electron's triangle to
+  40 times the size and for every closing ring of three to six steps with no crossing, at two and three
+  times. A straight-on is no coil and no turn, and her ledger gives it no weight. So by "versions" as
+  worded the small triangle and every larger one are one particle: nothing in the rules so far picks a
+  particle's size.
+- *The mirror in three parts* (its reading). A particle's own mirror image as its antiparticle: nothing
+  measured stops it. A mirror of the room turning a particle into its antiparticle: a further step her rule
+  does not need. A particle and its mirror image behaving exactly alike: stopped by measurement, as the
+  record already has it.
+- *On the earlier reviewer's rules:* a charge kept apart from the twist should not come back, because
+  with her one signed twist the whole charge of every loop follows from the closing rule.
+
+**Our own first step on its advice** (ours; exact; the same look, E0 and E1). It advises, next, the
+smallest ring that can hold three quarks' curls, with no weight put in. With a quark's curl read as one
+whole turn of tight coil: no closing ring of fewer than 16 steps holds three whole turns of tight coil (our
+guess, written first; held). At 16 steps there are 117 shapes, none crossing itself: 63 with two whole
+turns of each hand (three curls and one coil), 54 with two of one hand, one of the other and the balance
+as loose tight turns. The rest of its computation waits on where a twist sits and on what a color is on
+the tape.
+
+**What does not hold as it made it**
+
+- *"The loop count changes from one to three" in a neutron's decay.* It counted every loop as one. Her
+  words are "if a coil is added to the net then we need an anticurl loop": an antiparticle's loop counts
+  one less, and the decay is 1 = 1 + 1 − 1. In the record since 31 December. The cause is ours: the
+  document it was given left the sign out.
+- *Whether anything measured counts a particle's versions* (it says no). Something does (ours, unaudited;
+  general knowledge, to verify): an atom's shell holds two electrons for each place because an electron
+  has two inner states. If versions were separate states each electron could be in, a shell would hold
+  more. So versions have to be one state that moves among arrangements, as in her words of 29 December,
+  "the twist moves towards its optimal spots as the molecule vibrates".
+
+**Nearest in print** (published as it reports; the formula general knowledge by its own label). For her
+rho: the squares of the weights of a pair with spin 1 and the same pair with spin 0 differ by nearly one
+amount, in print for mesons with one heavy quark (Neubert, "Heavy Quark Symmetry", 1994; its abstract,
+opened by us, does not state it; the body is to be read). One number, 0.550 GeV squared, gives the five
+measured gaps to within 21, 1, 0, 6 and 36 MeV; it is worst for the pion and the delta. Of its two
+published measurements on mirrors, one was opened by us and is as it quotes (−226.5 ± 9.3 parts in a
+thousand million); the other page carries no figure and is not confirmed.
+
+**Asked of her** (one question): does a straight stretch of tape weigh anything, or what else picks how
+big a loop is?
+
+**Not done.** Its program run by us. The second published number; the body of Neubert's review.
+`HYPOTHESIS.md` still carries "a measurement picks the first" and "67 of each hand" as ours; it changes
+only on her word. The second-stage archive is kept as sent, with those sentences in it. A fresh reader of
+ours. Nothing committed or pushed. `CLAUDE.md` not touched. No ring of 7 to 14 coils read.
+
+## 2 January 2027 (UTC), what evidence is there of straight stretches (hers, chat)
+
+**Her message** (as typed; its first sentence is ours, from the reply of 1 January, quoted by her):
+
+> A straight stretch has no weight in your ledger, so nothing yet picks how big a loop is. what evidence do we have of straight stretches?
+>
+> yes make the corrections commmit and push
+
+**What is hers in it.** The question. "yes make the corrections" answers what we asked on 1 January:
+"Want me to correct the two sentences of ours in HYPOTHESIS.md, 'a measurement picks the first' and '67 of
+each hand'?" "commmit and push" is her direct word for what has been held on this laptop since 29 December
+(her note of that afternoon: "Do not commit or push the third batch until I say so directly.").
+
+**Two things our sentence ran together.** Her "stretch of coil" (30 December) is tight turns winding along
+one of the cube's corner lines: it is coil and it weighs, 16 parts a coil. The "straight stretch" of our
+sentence is tape going on the same way for two steps or more, with no turn in it: no coil. Our sentence did
+not say which it meant.
+
+**The answer (rule 21; the look is ours, unaudited).** There is no evidence of straight stretches: none in
+her words and none in any measurement.
+
+- *Not hers.* She has not drawn or named one. Her proton is "67 coils w no twist and wide bends/folds
+  between" (30 December). Going straight on came in on 31 December as one of her 24 ways on ("From a step
+  all 24 are ways on"); the handover's eight ways on hold none (exact).
+- *Not measured.* No measurement shows how the tape lies. What is measured is one weight for each particle
+  and one spread for a proton (0.84 fm; an electron shows none).
+- *Where ours came from.* The blind reviewer's second answer of 1 January: a ring with each step taken k
+  times running is a ring k times the size that closes the same. That family is built from straight
+  stretches.
+- *Against them, in her own record.* Her steady pull of 29 December ("I agree w this approach"): drawing
+  two quarks apart puts more coil between them, and every coil costs the same. Tape that is not coil and
+  weighs nothing would let two quarks part for nothing. So length already weighs in her picture, as coil
+  (our reading of the line she agreed to; hers to confirm).
+
+**The look** (`sandbox/straight_stretches_look.py`; 6 of 6 checks held; three runs kept. Run 1 let a ring
+pass through its own starting point, a slip of ours, caught because its counts at six and seven steps,
+2,126 and 9,660, stood above the record's 2,094 and 9,548. Run 2 is corrected, with the record's counts
+made a check that must hold first. Run 3 adds a check on the electron, its guess written before it ran.)
+
+- *How much the rings lean on going straight on.* Of the closing rings whose tape does not pass through
+  itself (2, 52, 60, 1,742 and 8,358 at three to seven steps, from one step), 0, 0, 10, 178 and 1,652 hold
+  a straight-on: none of three or four steps, about one in ten at six steps, one in five at seven.
+- *Our sentence blamed the wrong thing.* Rings with no coil (no tight turn) and no straight-on: 2, 48, 50,
+  1,366 and 6,174. One family of them grows without end: two steps taken k times, one more step, then the
+  same steps each the other way. It is a ring with no tight turn and no straight-on, it closes as tape and
+  it does not pass through itself, at every k from 1 to 30, which is 6 to 122 steps (our guess, written
+  first; held; 320 choices of the steps work).
+- *The same on the handover's eight ways on,* which hold no straight-on at all. Rings of folds and wide
+  bends alone that close as tape and do not pass through themselves come at 3, 4, 8, 9, 10 and 11 steps
+  (2, 4, 48, 72, 980 and 1,254 runs from one step; none at 5, 6 or 7). Wide bends alone close at 4, 8, 10,
+  12 and 14 steps.
+- *The electron is the exception.* A ring of folds alone is the triangle and nothing else, at every length
+  to 20 steps (our guess, written first; held). An electron made of folds and nothing else has one size; a
+  larger one needs some other way on between its folds.
+
+**What it says (ours).** Her ledger weighs curl and coil. A fold, a wide bend, every other turn and a
+straight step weigh nothing in it, so tape with no coil on it is free at any length, straight or bent.
+"Nothing yet picks how big a loop is" was right of the ledger's numbers and wrong to name straight
+stretches as the cause. Two things of hers would pick a size and have no number in the ledger yet: the
+steady pull above, if every length of a particle's tape is coil; and what holds a proton open ("The coils
+and twists keep proton open, they repel", 30 December).
+
+*If every length of a proton's tape is coil* (ours; arithmetic on the pattern of the look of 1 January,
+exact at 16 steps and not counted at a proton's size; every tight turn taken to sit in a whole turn): a
+whole turn is three steps and each stretch has one step more, so a proton's 136 or 138 whole turns (its
+three curls and 133 or 135 coils) are 408 or 414 steps and one more for each stretch. With 2 to 138
+stretches that is 410 to 552 steps: the length of its tape set by its coil count to within a third.
+
+**In print.** Length weighs. The pull between a quark and an antiquark is steady at "≃0.18 GeV²"
+(Wikipedia's page "Cornell potential", read this day, which gives the figure from Deur, Brodsky and de
+Téramond, Prog. Part. Nucl. Phys. 90, 1 (2016), arXiv:1604.08082; that paper not opened by us). Divided by
+0.19733 GeV fm it is 0.91 GeV for each femtometer (our arithmetic). This is the record's "string tension",
+set beside her steady pull on 29 December (`GLOSSARY.md`, "the pull"; how much distance a coil takes up is
+still open).
+
+**Asked of her** (one question, in place of the one of 1 January): is every length of a proton's tape
+coil, apart from the bends and folds that join the stretches?
+
+**Done on her word.** `HYPOTHESIS.md` corrected in three places, each marked with the date and her word:
+"A measurement picks the first" (and its heading's "and a measurement"); "67 of each hand"; and a third of
+the same list, which our question had not named and of which she is told plainly: the bare loop of two
+steps given "13 parts, 5.6 MeV" (it holds no curl, so her ladder gives it no weight; the 13 parts are the
+two quarks' curls). Everything held since 29 December committed and pushed.
+
+**Not done.** A fresh reader of ours for this look or any look since 30 December. The paper behind the
+published figure opened. `CLAUDE.md` not touched further. No ring of 7 to 14 coils read.
